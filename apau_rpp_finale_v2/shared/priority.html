@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>争议片段复听 · 最后一道交付</title><style>@@CSS@@
+header a{color:white}.container,main{width:min(1180px,93%)}main{padding-top:25px}.mast{display:flex;align-items:center;gap:10px;margin-bottom:24px;flex-wrap:wrap}.mast h1{font-size:32px;letter-spacing:-1px}.grid{grid-template-columns: minmax(0,1fr) minmax(280px,362px);gap:21px}
+#nav{max-height:590px;overflow-y:auto;scrollbar-width:thin;border-radius:12px;border:1px solid var(--border);background:var(--white);padding:5px}.navitem{display:flex;text-align:left;white-space:normal;font-weight:500;gap:9px;width:100%;align-items:center;min-height:46px;border:none;border-bottom:1px solid #edf0e8;border-radius:5px}
+.navitem span{font-size:13px;color:var(--teal);font-family:var(--mono)}.navitem[aria-current=true]{background:#e4f0de;color:#123e36;font-weight:650}
+#name{font-size:23px;margin:11px 0 8px}#text{min-height:53px;font-size:15px}#cue{margin-top:18px}.surface{background:#143b3c;color:#fcfff2;padding:17px 21px;border-radius:11px}
+#plot{display:block;width:100%;height:117px;cursor:pointer;touch-action:pan-y}.surface button,.surface select{background:#254d4e;border-color:#6b8f88;color:white;padding:7px 10px;font-size:13px}.surface select option{color:#163839;background:white}.surface .live,.surface button[aria-pressed=true]{background:var(--lime);color:#193438}
+.surface button:hover{border-color:white}.surface #loop[aria-pressed=true]{background:#386559;color:white;border-color:#a4c9b5}.surface .muted{color:#bfd6cd;font-size:12px}.surface .flex{gap:7px}#clips{margin:0 0 6px}#points{margin:14px 0 5px}#pos{font-size:16px}#ask{font-size:15px}#src{overflow-wrap:anywhere}
+.tiny{font:12px var(--mono)}.flow{display:flex;align-items:center;gap:6px}.flow h2{font-size:16px}.note{margin:14px 0}footer{border-top:1px solid var(--border);padding-top:14px;display:flex;flex-wrap:wrap;gap:12px}#idx{margin-bottom:10px}#status{margin-top:9px;min-height:19px}.caution{color:#79491c}
+@media(max-width:890px){.grid{grid-template-columns:1fr}.mast{gap:7px;margin-bottom:15px}.mast h1{font-size:27px}.surface{padding:13px}#name{font-size:20px}#nav{max-height:290px}#plot{height:97px}.surface button{padding:6px 8px}#pos{width:auto}.box{padding:14px}.spacer.hide{display:none}}
+</style></head><body><header><div class="container"><span class="brand"><i></i><i></i><i></i><i></i><i></i></span><span class="eyebrow">APAU　/　RPP　02</span><span class="spacer"></span><a href="../index.html">回到收官系列</a></div></header>
+<main><div class="mast"><div><h1>争议片段复听</h1><p class="intro">先听原声，再切换对照。听不出或有另一种合理解释时，回到核定表记录分歧。</p></div><span class="spacer"></span><span class="pill hold">评阅保管人专用 · 先封存首听</span></div>
+<div class="grid"><section class="box"><div class="flex"><span class="code accent" id="tag"></span><span class="spacer"></span><span id="flag" class="pill"></span></div>
+<h2 id="name"></h2><p id="text"></p>
+<div class="surface" id="cue"><div class="flex" id="clips"></div>
+<canvas id="plot" role="slider" aria-label="复听位置，按原卷秒计" tabindex="0"></canvas>
+<div class="flex"><button class="live" id="play">▶ 播放</button><button id="back">回片头</button><button id="loop" aria-pressed="true">循环</button>
+<select id="speed" aria-label="回放速度"><option value="1">原速</option><option value=".75">0.75 ×</option><option value=".5">0.50 ×</option></select>
+<span class="spacer hide"></span><span id="pos" class="mono"></span></div>
+<div class="muted" id="status" role="status"></div></div>
+<div class="flex" id="points"></div><div class="note" id="ask"></div>
+<div class="flex"><a id="more">整卷与工程记录 ↗</a><span class="spacer"></span><a id="brief">工单 ↗</a></div>
+<details style="margin-top:12px"><summary>记录版本与原件</summary><p id="src" class="muted"></p></details>
+</section>
+<aside><div class="flow" id="idx"><h2>复听顺序</h2><span class="spacer"></span><span id="count" class="mono"></span><button class="minor" id="prev">上一处</button><button class="minor" id="next">下一处</button></div><nav id="nav" aria-label="复听片段"></nav></aside></div>
+<footer><span class="caution">辅助声与试拼只用于定位，不能作为专家答案。注意对照音量差。</span><a href="../docs/复听清单.html">检查方法</a><a href="../docs/签核操作.html">签核操作</a><a href="versions.csv">存档差异</a></footer></main>
+<script>
+const rows=@@ROWS@@;
+const $=id=>document.getElementById(id),wave=$('plot'),ctx=wave.getContext('2d');
+let index=0,current,clip,looping=true,media=new Audio(),point=0,waiting=false,active=false,raf=0;
+const span=()=>current.hi-current.lo, fit=x=>Math.max(current.lo,Math.min(current.hi,x));
+function button(box,text,fn){const x=document.createElement('button');x.textContent=text;x.onclick=fn;box.append(x);return x}
+function draw(){
+ const w=wave.clientWidth,h=wave.clientHeight,q=window.devicePixelRatio||1;
+ if(!current||!w)return;
+ if(wave.width!==Math.round(w*q)||wave.height!==Math.round(h*q)){wave.width=Math.round(w*q);wave.height=Math.round(h*q)}
+ ctx.setTransform(q,0,0,q,0,0);ctx.clearRect(0,0,w,h);
+ const bar=(point-current.lo)*w/span(),m=(h-19)/2,peaks=current.bins;
+ for(let i=0;i<peaks.length;i++){
+  let x=i*w/peaks.length,v=(m-5)*peaks[i]/255;
+  ctx.fillStyle=x<bar?'#d6eba5':'#73b5a7';ctx.fillRect(x,m-v,Math.max(1,w/peaks.length-.3),2*v+1)
+ }
+ for(const mark of current.marks){let x=(mark[1]-current.lo)*w/span();ctx.fillStyle='#ffb664';ctx.fillRect(x,0,1.4,h-17)}
+ ctx.fillStyle='#fff';ctx.fillRect(bar,1,1.5,h-18);
+ ctx.font='11px Consolas,monospace';ctx.fillStyle='#bbd2cb';
+ for(let i=0;i<=4;i++){ctx.textAlign=i===0?'left':i===4?'right':'center';ctx.fillText((current.lo+span()*i/4).toFixed(2)+' s',i*w/4,h-3)}
+ $('pos').textContent=point.toFixed(3)+' s';wave.setAttribute('aria-valuenow',point.toFixed(3))
+}
+function go(s){point=fit(s);if(!waiting)media.currentTime=point+clip.shift;draw()}
+function pause(){active=false;media.pause();cancelAnimationFrame(raf);$('play').textContent='▶ 播放';draw()}
+function tick(){
+ if(!active||waiting)return;
+ point=fit(media.currentTime-clip.shift);
+ if(point>=current.hi-.006){if(looping)go(current.lo);else{pause();return}}
+ draw();raf=requestAnimationFrame(tick)
+}
+function start(){
+ active=true;$('play').textContent='Ⅱ 暂停';
+ if(waiting)return;
+ if(point>=current.hi-.01)go(current.lo);
+ const a=media;media.play().then(()=>{if(a===media&&active){cancelAnimationFrame(raf);tick()}}).catch(()=>{if(a===media&&active){pause();$('status').textContent='播放失败。请确认文件完整，并在浏览器中重新点击播放。'}})
+}
+function change(i,autoplay){
+ let desired=autoplay;pause();clip=current.clips[i];waiting=true;
+ const a=media=new Audio();a.preload='auto';
+ for(let [n,b]of Array.from($('clips').children).entries())b.setAttribute('aria-pressed',String(i===n));
+ $('status').textContent='波形与秒数固定在原卷。橙线为复核点，先调低音量。';
+ a.onloadedmetadata=()=>{if(media!==a)return;waiting=false;go(point);a.playbackRate=Number($('speed').value);if(active)start()};
+ a.onended=()=>{if(media!==a)return;if(looping&&active){go(current.lo);start()}else pause()};
+ a.onerror=()=>{if(a===media){pause();$('status').textContent='文件不可用，请检查项目目录中的音频。'}};
+ active=desired;if(active)$('play').textContent='Ⅱ 暂停';a.src=clip.url;draw()
+}
+function select(i){
+ pause();index=i;current=rows[i];point=current.lo;
+ $('tag').textContent=current.t.toUpperCase()+'　/　'+current.r+'　·　'+current.id;
+ $('flag').textContent=current.optional?'已豁免 · 待复核':'拟计分 · 待复核';
+ $('flag').className='pill'+(current.optional?' hold':'');$('count').textContent=(i+1)+' / '+rows.length;
+ $('name').textContent=current.topic;$('text').textContent=current.body;$('ask').textContent=current.question;
+ $('src').textContent=current.project+'　·　部分证据行 '+current.lines.join('、')+'。完整记录见整卷复核页。';
+ const url='../tasks/'+current.t+'/';$('more').href=url+'private/index.html#go='+current.r;$('brief').href='../docs/prompts/'+current.t+'.html';
+ wave.setAttribute('aria-valuemin',current.lo);wave.setAttribute('aria-valuemax',current.hi);
+ $('clips').replaceChildren();$('points').replaceChildren();
+ current.clips.forEach((item,j)=>button($('clips'),item.name,()=>change(j,active)));
+ current.marks.forEach(([k,s])=>button($('points'),k+'　'+s.toFixed(3)+' s',()=>{go(s-.85);start()}).className='minor');
+ for(let [j,b]of Array.from($('nav').children).entries())b.setAttribute('aria-current',String(i===j));
+ let picker=$('nav').children[index],sc=$('nav'),y=picker.getBoundingClientRect().top-sc.getBoundingClientRect().top;
+ if(y<0||y+picker.offsetHeight>sc.clientHeight)sc.scrollTop+=y-sc.clientHeight*.3;
+ $('prev').disabled=i===0;$('next').disabled=i===rows.length-1;
+ change(0,false)
+}
+function show(i){if(i<0||i>=rows.length)return;location.hash=rows[i].t+'-'+rows[i].id}
+function follow(){select(Math.max(0,rows.findIndex(item=>location.hash==='#'+item.t+'-'+item.id)))}
+rows.forEach((r,i)=>{const b=button($('nav'),r.topic,()=>show(i));b.className='navitem';const badge=document.createElement('span');badge.textContent=r.t.toUpperCase();b.prepend(badge)});
+$('play').onclick=()=>active?pause():start();$('back').onclick=()=>go(current.lo);
+$('speed').onchange=()=>media.playbackRate=Number($('speed').value);
+$('loop').onclick=()=>{looping=!looping;$('loop').setAttribute('aria-pressed',String(looping))};
+$('prev').onclick=()=>show(index-1);$('next').onclick=()=>show(index+1);
+wave.onpointerdown=e=>go(current.lo+(e.clientX-wave.getBoundingClientRect().left)*span()/wave.clientWidth);
+wave.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();go(point+(e.key==='ArrowLeft'?-.1:.1))}};
+window.addEventListener('resize',draw);window.addEventListener('hashchange',follow);follow();
+</script></body></html>

@@ -1,0 +1,319 @@
+{
+  "task": "r03",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 12.20424,
+  "program_final_norm": 12.20424,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "有额外触发，请逐条复查",
+    "至少一个必要动作的得分不足一半",
+    "错拍号或未交",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "bcfcbea61a213357bee877a48d07826d3383517c497f0fc128fa812e85929556",
+  "reference_id": "388fdf30eac9fa90dcb6983952e2c33edd563c7ef41db4cad23fc55e0c29106a",
+  "rubric_id": "adbca995bc810fc0b658ba9d77ac0146f04f53ba2fe98cb83fcfb70fe57d69f4",
+  "items": [
+    {
+      "id": "a01",
+      "roll": "a01",
+      "credit": 0.35,
+      "decision": {
+        "roll": "a01",
+        "begin": 10.86,
+        "beats": 2,
+        "down": 12.26,
+        "next": 15.059999999999999
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 1.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a03",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a03",
+        "begin": 9.88,
+        "beats": 2,
+        "down": 11.96,
+        "next": 16.12
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": true,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a07",
+      "roll": "a07",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a07",
+        "begin": 11.06,
+        "beats": 2,
+        "down": 12.38,
+        "next": 15.020000000000001
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a08",
+      "roll": "a08",
+      "credit": 0.03125,
+      "decision": {
+        "roll": "a08",
+        "begin": 11.58,
+        "beats": 3,
+        "down": 13.74,
+        "next": 16.62
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": true,
+        "pulses": 0.125
+      }
+    },
+    {
+      "id": "a09",
+      "roll": "a09",
+      "credit": 0.55,
+      "decision": {
+        "roll": "a09",
+        "begin": 8.44,
+        "beats": 2,
+        "down": 9.52,
+        "next": 11.68
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 1.0,
+        "next": 1.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a10",
+      "roll": "a10",
+      "credit": 0.2,
+      "decision": {
+        "roll": "a10",
+        "begin": 11.98,
+        "beats": 2,
+        "down": 13.98,
+        "next": 17.98
+      },
+      "detail": {
+        "begin": 1.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a14",
+      "roll": "a14",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a14",
+        "begin": 2.52,
+        "beats": 2,
+        "down": 4.0,
+        "next": 6.96
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a16",
+      "roll": "a16",
+      "credit": 0.23571429,
+      "decision": {
+        "roll": "a16",
+        "begin": 12.92,
+        "beats": 2,
+        "down": 13.8,
+        "next": 15.56
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 1.0,
+        "meter": true,
+        "pulses": 0.14285714285714285
+      }
+    },
+    {
+      "id": "a17",
+      "roll": "a17",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a17",
+        "begin": 12.08,
+        "beats": 2,
+        "down": 12.76,
+        "next": 14.12
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a19",
+      "roll": "a19",
+      "credit": 0.38571429,
+      "decision": {
+        "roll": "a19",
+        "begin": 9.0,
+        "beats": 2,
+        "down": 9.8,
+        "next": 11.4
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 1.0,
+        "next": 0.0,
+        "meter": true,
+        "pulses": 0.14285714285714285
+      }
+    },
+    {
+      "id": "a20",
+      "roll": "a20",
+      "credit": 0.2,
+      "decision": {
+        "roll": "a20",
+        "begin": 7.579999999999999,
+        "beats": 2,
+        "down": 8.54,
+        "next": 10.459999999999999
+      },
+      "detail": {
+        "begin": 1.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    }
+  ],
+  "extra": [
+    {
+      "roll": "a02",
+      "begin": 5.2,
+      "beats": 2,
+      "down": 5.96,
+      "next": 7.48
+    },
+    {
+      "roll": "a04",
+      "begin": 6.359999999999999,
+      "beats": 2,
+      "down": 8.36,
+      "next": 12.36
+    },
+    {
+      "roll": "a05",
+      "begin": 2.96,
+      "beats": 2,
+      "down": 4.88,
+      "next": 8.719999999999999
+    },
+    {
+      "roll": "a06",
+      "begin": 9.04,
+      "beats": 2,
+      "down": 9.84,
+      "next": 11.44
+    },
+    {
+      "roll": "a11",
+      "begin": 8.08,
+      "beats": 2,
+      "down": 9.48,
+      "next": 12.280000000000001
+    },
+    {
+      "roll": "a12",
+      "begin": 7.38,
+      "beats": 2,
+      "down": 8.34,
+      "next": 10.26
+    },
+    {
+      "roll": "a13",
+      "begin": 6.34,
+      "beats": 3,
+      "down": 8.5,
+      "next": 11.379999999999999
+    },
+    {
+      "roll": "a15",
+      "begin": 11.920000000000002,
+      "beats": 2,
+      "down": 12.96,
+      "next": 15.040000000000001
+    },
+    {
+      "roll": "a18",
+      "begin": 5.28,
+      "beats": 2,
+      "down": 5.92,
+      "next": 7.2
+    },
+    {
+      "roll": "a21",
+      "begin": 13.88,
+      "beats": 2,
+      "down": 14.96,
+      "next": 17.12
+    }
+  ],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 20928000,
+    "peak_residual": 1.1874362826347351e-07,
+    "rms_residual": 7.851297019394903e-09
+  },
+  "program_points": 9.76339,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    9.76339,
+    21.76339
+  ],
+  "control_name": "rise",
+  "wav_sha256": "74adeb7d70b546d106041f899966cf7248a2a1c7b06f6f1764a8d05c745f7217",
+  "review": "CONTROL_ONLY"
+}

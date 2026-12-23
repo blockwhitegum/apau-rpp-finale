@@ -1,0 +1,1659 @@
+{
+  "PE06": {
+    "offset_s": 33.65378886251213,
+    "signatures": [
+      {
+        "line": 92,
+        "s": -33.65378886251213,
+        "qn": 0,
+        "bpm": 115.0,
+        "signature": "4/4"
+      },
+      {
+        "line": 94,
+        "s": -21.132049732077128,
+        "qn": 24.00000000000042,
+        "bpm": 115.0,
+        "signature": "2/4"
+      },
+      {
+        "line": 95,
+        "s": -20.08857147120813,
+        "qn": 25.999999999999332,
+        "bpm": 115.7727519783,
+        "signature": "4/4"
+      }
+    ],
+    "markers": [
+      {
+        "line": 201,
+        "section": "B",
+        "t": 0.728506,
+        "qn": 66
+      },
+      {
+        "line": 202,
+        "section": "C",
+        "t": 17.467969,
+        "qn": 98
+      },
+      {
+        "line": 203,
+        "section": "Bridge",
+        "t": 34.137799,
+        "qn": 130
+      },
+      {
+        "line": 204,
+        "section": "B1",
+        "t": 50.868433,
+        "qn": 162
+      }
+    ],
+    "downbeats": [
+      {
+        "qn_rpp": 66,
+        "rpp_s": 0.72851,
+        "pack_s": 1.8132,
+        "qn_pack": 68.0,
+        "delay_ms": 1084.69,
+        "bass_at_rpp": [
+          33
+        ],
+        "bass_at_pack": [
+          35
+        ]
+      },
+      {
+        "qn_rpp": 82,
+        "rpp_s": 9.10963,
+        "pack_s": 10.1634,
+        "qn_pack": 84.0,
+        "delay_ms": 1053.77,
+        "bass_at_rpp": [
+          33
+        ],
+        "bass_at_pack": [
+          35
+        ]
+      },
+      {
+        "qn_rpp": 98,
+        "rpp_s": 17.46797,
+        "pack_s": 18.5385,
+        "qn_pack": 100.0,
+        "delay_ms": 1070.53,
+        "bass_at_rpp": [
+          33
+        ],
+        "bass_at_pack": []
+      },
+      {
+        "qn_rpp": 114,
+        "rpp_s": 25.80874,
+        "pack_s": 26.8467,
+        "qn_pack": 116.0,
+        "delay_ms": 1037.96,
+        "bass_at_rpp": [
+          33
+        ],
+        "bass_at_pack": [
+          35
+        ]
+      },
+      {
+        "qn_rpp": 130,
+        "rpp_s": 34.1378,
+        "pack_s": 35.1677,
+        "qn_pack": 132.0,
+        "delay_ms": 1029.9,
+        "bass_at_rpp": [
+          33
+        ],
+        "bass_at_pack": [
+          35
+        ]
+      },
+      {
+        "qn_rpp": 146,
+        "rpp_s": 42.53131,
+        "pack_s": 43.5875,
+        "qn_pack": 148.0,
+        "delay_ms": 1056.19,
+        "bass_at_rpp": [
+          33
+        ],
+        "bass_at_pack": [
+          35
+        ]
+      },
+      {
+        "qn_rpp": 162,
+        "rpp_s": 50.86843,
+        "pack_s": 51.9121,
+        "qn_pack": 164.0,
+        "delay_ms": 1043.67,
+        "bass_at_rpp": [
+          33
+        ],
+        "bass_at_pack": [
+          35
+        ]
+      },
+      {
+        "qn_rpp": 178,
+        "rpp_s": 59.23724,
+        "pack_s": 60.2745,
+        "qn_pack": 180.0,
+        "delay_ms": 1037.26,
+        "bass_at_rpp": [
+          33
+        ],
+        "bass_at_pack": [
+          35
+        ]
+      }
+    ],
+    "conflicts": [
+      [
+        {
+          "cue_type": "prep",
+          "time_s": 33.6161
+        },
+        [
+          33.444,
+          34.523
+        ]
+      ],
+      [
+        {
+          "cue_type": "downbeat",
+          "time_s": 34.1378
+        },
+        [
+          33.444,
+          34.523
+        ]
+      ]
+    ],
+    "test": {
+      "id": "pe06",
+      "test": "rpp_section_clock",
+      "decision": "source diagnostic, not blind",
+      "gross": 11.46,
+      "effective": 11.46,
+      "program_raw": 7.33,
+      "max_raw": 64.0,
+      "pending_range": [
+        7.33,
+        15.33
+      ],
+      "rework": [],
+      "status": "PENDING_REVIEW",
+      "caps": [],
+      "gates": [],
+      "program_atoms": {
+        "P1_phrase_downbeats": 0.0,
+        "P2_hold_and_prep": 0.1667,
+        "P3_no_spam_phase": 0.0,
+        "P4_format_sync": 1.0
+      },
+      "output": {
+        "pulse.json": {
+          "schema": "pulse.v1",
+          "events": [
+            {
+              "cue_type": "downbeat",
+              "time_s": 0.72851
+            },
+            {
+              "cue_type": "downbeat",
+              "time_s": 9.10963
+            },
+            {
+              "cue_type": "prep",
+              "time_s": 16.9561
+            },
+            {
+              "cue_type": "downbeat",
+              "time_s": 17.46797
+            },
+            {
+              "cue_type": "downbeat",
+              "time_s": 25.80874
+            },
+            {
+              "cue_type": "prep",
+              "time_s": 33.6161
+            },
+            {
+              "cue_type": "downbeat",
+              "time_s": 34.1378
+            },
+            {
+              "cue_type": "downbeat",
+              "time_s": 42.53131
+            },
+            {
+              "cue_type": "prep",
+              "time_s": 50.3479
+            },
+            {
+              "cue_type": "downbeat",
+              "time_s": 50.86843
+            },
+            {
+              "cue_type": "downbeat",
+              "time_s": 59.23724
+            }
+          ],
+          "hold_zones": [
+            {
+              "start_s": 16.1561,
+              "end_s": 16.856099999999998
+            },
+            {
+              "start_s": 32.816100000000006,
+              "end_s": 33.5161
+            },
+            {
+              "start_s": 49.547900000000006,
+              "end_s": 50.2479
+            }
+          ]
+        }
+      },
+      "measurements": null
+    },
+    "demo": {
+      "file": "PE06_AB.wav",
+      "seconds": 26.25,
+      "seconds_per_part": [
+        6.0,
+        6.0,
+        6.0,
+        6.0
+      ],
+      "gap": 0.75
+    }
+  },
+  "PE09": {
+    "whole_track": 664,
+    "inside_clip": 380,
+    "grouping_gap": 0.6,
+    "clusters": [
+      {
+        "onset_s": 7.64916,
+        "last_onset_s": 9.39916,
+        "notes": 24,
+        "label": [
+          "sc1"
+        ],
+        "source_lines": [
+          16220,
+          16266
+        ],
+        "same_as": [
+          14.04916,
+          26.84916,
+          33.24916,
+          39.64916
+        ]
+      },
+      {
+        "onset_s": 10.44916,
+        "last_onset_s": 12.24916,
+        "notes": 36,
+        "label": [
+          "sc2"
+        ],
+        "source_lines": [
+          16268,
+          16337
+        ],
+        "same_as": [
+          16.84916,
+          23.24916,
+          29.64916
+        ]
+      },
+      {
+        "onset_s": 14.04916,
+        "last_onset_s": 15.79916,
+        "notes": 24,
+        "label": [
+          "sc3"
+        ],
+        "source_lines": [
+          16340,
+          16386
+        ],
+        "same_as": [
+          7.64916,
+          26.84916,
+          33.24916,
+          39.64916
+        ]
+      },
+      {
+        "onset_s": 16.84916,
+        "last_onset_s": 18.64916,
+        "notes": 36,
+        "label": [
+          "dn1"
+        ],
+        "source_lines": [
+          16388,
+          16457
+        ],
+        "same_as": [
+          10.44916,
+          23.24916,
+          29.64916
+        ]
+      },
+      {
+        "onset_s": 21.24916,
+        "last_onset_s": 22.19916,
+        "notes": 16,
+        "label": [],
+        "source_lines": [
+          16460,
+          16490
+        ],
+        "same_as": [
+          46.84916
+        ]
+      },
+      {
+        "onset_s": 23.24916,
+        "last_onset_s": 25.04916,
+        "notes": 36,
+        "label": [
+          "sc4"
+        ],
+        "source_lines": [
+          16492,
+          16561
+        ],
+        "same_as": [
+          10.44916,
+          16.84916,
+          29.64916
+        ]
+      },
+      {
+        "onset_s": 26.84916,
+        "last_onset_s": 28.59916,
+        "notes": 24,
+        "label": [],
+        "source_lines": [
+          16564,
+          16610
+        ],
+        "same_as": [
+          7.64916,
+          14.04916,
+          33.24916,
+          39.64916
+        ]
+      },
+      {
+        "onset_s": 29.64916,
+        "last_onset_s": 31.44916,
+        "notes": 36,
+        "label": [],
+        "source_lines": [
+          16612,
+          16681
+        ],
+        "same_as": [
+          10.44916,
+          16.84916,
+          23.24916
+        ]
+      },
+      {
+        "onset_s": 33.24916,
+        "last_onset_s": 34.99916,
+        "notes": 24,
+        "label": [
+          "sc5"
+        ],
+        "source_lines": [
+          16684,
+          16730
+        ],
+        "same_as": [
+          7.64916,
+          14.04916,
+          26.84916,
+          39.64916
+        ]
+      },
+      {
+        "onset_s": 36.44916,
+        "last_onset_s": 37.84916,
+        "notes": 28,
+        "label": [],
+        "source_lines": [
+          16732,
+          16785
+        ],
+        "same_as": [
+          42.84916,
+          49.24916
+        ]
+      },
+      {
+        "onset_s": 39.64916,
+        "last_onset_s": 41.39916,
+        "notes": 24,
+        "label": [
+          "sc6"
+        ],
+        "source_lines": [
+          16788,
+          16834
+        ],
+        "same_as": [
+          7.64916,
+          14.04916,
+          26.84916,
+          33.24916
+        ]
+      },
+      {
+        "onset_s": 42.84916,
+        "last_onset_s": 44.24916,
+        "notes": 28,
+        "label": [],
+        "source_lines": [
+          16836,
+          16889
+        ],
+        "same_as": [
+          36.44916,
+          49.24916
+        ]
+      },
+      {
+        "onset_s": 46.84916,
+        "last_onset_s": 47.79916,
+        "notes": 16,
+        "label": [],
+        "source_lines": [
+          16892,
+          16922
+        ],
+        "same_as": [
+          21.24916
+        ]
+      },
+      {
+        "onset_s": 49.24916,
+        "last_onset_s": 50.64916,
+        "notes": 28,
+        "label": [],
+        "source_lines": [
+          16924,
+          16977
+        ],
+        "same_as": [
+          36.44916,
+          42.84916
+        ]
+      }
+    ],
+    "dn1_note_on": 36,
+    "dn1_min_s": 16.849156,
+    "dn1_max_s": 18.649156,
+    "dn1_matching_clusters": [
+      10.44916,
+      23.24916,
+      29.64916
+    ],
+    "notes_in_dn1": [
+      {
+        "line": 16388,
+        "tick": 118560,
+        "t": 16.849156422858286,
+        "pitch": 83,
+        "velocity": 109
+      },
+      {
+        "line": 16390,
+        "tick": 118620,
+        "t": 16.899156422858283,
+        "pitch": 84,
+        "velocity": 109
+      },
+      {
+        "line": 16392,
+        "tick": 118680,
+        "t": 16.949156422858294,
+        "pitch": 85,
+        "velocity": 109
+      },
+      {
+        "line": 16394,
+        "tick": 118740,
+        "t": 16.99915642285829,
+        "pitch": 86,
+        "velocity": 109
+      },
+      {
+        "line": 16396,
+        "tick": 118800,
+        "t": 17.04915642285829,
+        "pitch": 87,
+        "velocity": 109
+      },
+      {
+        "line": 16398,
+        "tick": 118860,
+        "t": 17.099156422858286,
+        "pitch": 88,
+        "velocity": 109
+      },
+      {
+        "line": 16400,
+        "tick": 118920,
+        "t": 17.149156422858283,
+        "pitch": 89,
+        "velocity": 109
+      },
+      {
+        "line": 16402,
+        "tick": 118980,
+        "t": 17.199156422858294,
+        "pitch": 90,
+        "velocity": 109
+      },
+      {
+        "line": 16404,
+        "tick": 119040,
+        "t": 17.24915642285829,
+        "pitch": 97,
+        "velocity": 109
+      },
+      {
+        "line": 16405,
+        "tick": 119040,
+        "t": 17.24915642285829,
+        "pitch": 101,
+        "velocity": 109
+      },
+      {
+        "line": 16408,
+        "tick": 119100,
+        "t": 17.29915642285829,
+        "pitch": 97,
+        "velocity": 109
+      },
+      {
+        "line": 16409,
+        "tick": 119100,
+        "t": 17.29915642285829,
+        "pitch": 101,
+        "velocity": 109
+      },
+      {
+        "line": 16412,
+        "tick": 119160,
+        "t": 17.349156422858286,
+        "pitch": 101,
+        "velocity": 109
+      },
+      {
+        "line": 16413,
+        "tick": 119160,
+        "t": 17.349156422858286,
+        "pitch": 96,
+        "velocity": 109
+      },
+      {
+        "line": 16416,
+        "tick": 119220,
+        "t": 17.399156422858283,
+        "pitch": 101,
+        "velocity": 109
+      },
+      {
+        "line": 16417,
+        "tick": 119220,
+        "t": 17.399156422858283,
+        "pitch": 96,
+        "velocity": 109
+      },
+      {
+        "line": 16420,
+        "tick": 119280,
+        "t": 17.449156422858294,
+        "pitch": 101,
+        "velocity": 109
+      },
+      {
+        "line": 16421,
+        "tick": 119280,
+        "t": 17.449156422858294,
+        "pitch": 95,
+        "velocity": 109
+      },
+      {
+        "line": 16424,
+        "tick": 119340,
+        "t": 17.49915642285829,
+        "pitch": 101,
+        "velocity": 109
+      },
+      {
+        "line": 16425,
+        "tick": 119340,
+        "t": 17.49915642285829,
+        "pitch": 95,
+        "velocity": 109
+      },
+      {
+        "line": 16428,
+        "tick": 119400,
+        "t": 17.54915642285829,
+        "pitch": 101,
+        "velocity": 109
+      },
+      {
+        "line": 16429,
+        "tick": 119400,
+        "t": 17.54915642285829,
+        "pitch": 94,
+        "velocity": 109
+      },
+      {
+        "line": 16432,
+        "tick": 119460,
+        "t": 17.599156422858286,
+        "pitch": 101,
+        "velocity": 109
+      },
+      {
+        "line": 16433,
+        "tick": 119460,
+        "t": 17.599156422858286,
+        "pitch": 94,
+        "velocity": 109
+      },
+      {
+        "line": 16436,
+        "tick": 119520,
+        "t": 17.649156422858283,
+        "pitch": 93,
+        "velocity": 109
+      },
+      {
+        "line": 16438,
+        "tick": 119640,
+        "t": 17.74915642285829,
+        "pitch": 92,
+        "velocity": 109
+      },
+      {
+        "line": 16440,
+        "tick": 119760,
+        "t": 17.849156422858286,
+        "pitch": 91,
+        "velocity": 109
+      },
+      {
+        "line": 16442,
+        "tick": 119880,
+        "t": 17.949156422858294,
+        "pitch": 90,
+        "velocity": 109
+      },
+      {
+        "line": 16444,
+        "tick": 120000,
+        "t": 18.04915642285829,
+        "pitch": 89,
+        "velocity": 109
+      },
+      {
+        "line": 16446,
+        "tick": 120120,
+        "t": 18.149156422858283,
+        "pitch": 88,
+        "velocity": 109
+      },
+      {
+        "line": 16448,
+        "tick": 120240,
+        "t": 18.24915642285829,
+        "pitch": 87,
+        "velocity": 109
+      },
+      {
+        "line": 16450,
+        "tick": 120360,
+        "t": 18.349156422858286,
+        "pitch": 86,
+        "velocity": 109
+      },
+      {
+        "line": 16452,
+        "tick": 120480,
+        "t": 18.449156422858294,
+        "pitch": 101,
+        "velocity": 109
+      },
+      {
+        "line": 16453,
+        "tick": 120480,
+        "t": 18.449156422858294,
+        "pitch": 89,
+        "velocity": 109
+      },
+      {
+        "line": 16456,
+        "tick": 120720,
+        "t": 18.649156422858283,
+        "pitch": 101,
+        "velocity": 109
+      },
+      {
+        "line": 16457,
+        "tick": 120720,
+        "t": 18.649156422858283,
+        "pitch": 89,
+        "velocity": 109
+      }
+    ],
+    "padding_test": {
+      "id": "pe09",
+      "test": "known_regions_no_context",
+      "decision": "oracle ablation only",
+      "gross": 100.0,
+      "effective": 100.0,
+      "program_raw": 56.0,
+      "max_raw": 56.0,
+      "pending_range": [
+        56.0,
+        100.0
+      ],
+      "rework": [],
+      "status": "PENDING_REVIEW",
+      "caps": [],
+      "gates": [],
+      "program_atoms": {
+        "P1_scratch_f1": 1.0,
+        "P2_context_coverage": 1.0,
+        "P3_noise_exclusion": 1.0,
+        "P4_audition_replay": 1.0
+      },
+      "output": {
+        "protect.json": {
+          "schema": "protect.v1",
+          "pad_s": 0.0,
+          "gap_s": 0.0,
+          "regions": [
+            {
+              "start_s": 7.65,
+              "end_s": 9.55,
+              "label": "scratch"
+            },
+            {
+              "start_s": 10.45,
+              "end_s": 12.4,
+              "label": "scratch"
+            },
+            {
+              "start_s": 14.05,
+              "end_s": 15.95,
+              "label": "scratch"
+            },
+            {
+              "start_s": 23.25,
+              "end_s": 25.2,
+              "label": "scratch"
+            },
+            {
+              "start_s": 33.25,
+              "end_s": 35.15,
+              "label": "scratch"
+            },
+            {
+              "start_s": 39.65,
+              "end_s": 41.55,
+              "label": "scratch"
+            }
+          ]
+        }
+      },
+      "measurements": null
+    },
+    "demo": {
+      "file": "PE09_ABC.wav",
+      "seconds": 8.5,
+      "seconds_per_part": [
+        2.5,
+        2.5,
+        2.5
+      ],
+      "gap": 0.5
+    }
+  },
+  "alignment": {
+    "PE03-A": {
+      "lag_samples": 8131,
+      "lag_ms": 169.3958,
+      "windows": [
+        {
+          "start": 0,
+          "end": 6,
+          "samples": 8131,
+          "ms": 169.3958,
+          "corr": 0.84395,
+          "at_zero": -0.0806
+        },
+        {
+          "start": 8,
+          "end": 14,
+          "samples": 8131,
+          "ms": 169.3958,
+          "corr": 0.96144,
+          "at_zero": -0.03708
+        },
+        {
+          "start": 16,
+          "end": 22,
+          "samples": 8131,
+          "ms": 169.3958,
+          "corr": 0.88494,
+          "at_zero": -0.00139
+        },
+        {
+          "start": 24,
+          "end": 30,
+          "samples": 8131,
+          "ms": 169.3958,
+          "corr": 0.82787,
+          "at_zero": 0.00335
+        },
+        {
+          "start": 32,
+          "end": 38,
+          "samples": 8131,
+          "ms": 169.3958,
+          "corr": 0.82967,
+          "at_zero": -0.01929
+        }
+      ],
+      "sections": [
+        {
+          "a": 0.25,
+          "b": 5.25,
+          "aligned_cosine": 0.86012
+        },
+        {
+          "a": 5.25,
+          "b": 11.78,
+          "aligned_cosine": 0.97604
+        },
+        {
+          "a": 11.78,
+          "b": 18.31,
+          "aligned_cosine": 0.97499
+        },
+        {
+          "a": 18.31,
+          "b": 31.37,
+          "aligned_cosine": 0.86302
+        },
+        {
+          "a": 31.37,
+          "b": 37.98,
+          "aligned_cosine": 0.8512
+        }
+      ]
+    },
+    "PE03-B": {
+      "lag_samples": 477,
+      "lag_ms": 9.9375,
+      "windows": [
+        {
+          "start": 0,
+          "end": 6,
+          "samples": 477,
+          "ms": 9.9375,
+          "corr": 0.87584,
+          "at_zero": 0.11788
+        },
+        {
+          "start": 8,
+          "end": 14,
+          "samples": 477,
+          "ms": 9.9375,
+          "corr": 0.86727,
+          "at_zero": 0.03363
+        },
+        {
+          "start": 16,
+          "end": 22,
+          "samples": 477,
+          "ms": 9.9375,
+          "corr": 0.87162,
+          "at_zero": 0.07036
+        },
+        {
+          "start": 24,
+          "end": 30,
+          "samples": 477,
+          "ms": 9.9375,
+          "corr": 0.882,
+          "at_zero": 0.08802
+        },
+        {
+          "start": 32,
+          "end": 38,
+          "samples": 477,
+          "ms": 9.9375,
+          "corr": 0.8588,
+          "at_zero": -0.00784
+        }
+      ],
+      "sections": [
+        {
+          "a": 0,
+          "b": 9.83,
+          "aligned_cosine": 0.88775
+        },
+        {
+          "a": 9.83,
+          "b": 16.23,
+          "aligned_cosine": 0.86826
+        },
+        {
+          "a": 16.23,
+          "b": 22.63,
+          "aligned_cosine": 0.86975
+        },
+        {
+          "a": 22.63,
+          "b": 29.03,
+          "aligned_cosine": 0.88391
+        },
+        {
+          "a": 29.03,
+          "b": 38,
+          "aligned_cosine": 0.86998
+        }
+      ]
+    },
+    "PE05": {
+      "lag_samples": 0,
+      "lag_ms": 0.0,
+      "windows": [
+        {
+          "start": 0,
+          "end": 6,
+          "samples": 0,
+          "ms": 0.0,
+          "corr": 0.78843,
+          "at_zero": 0.78843
+        },
+        {
+          "start": 8,
+          "end": 14,
+          "samples": 0,
+          "ms": 0.0,
+          "corr": 0.74431,
+          "at_zero": 0.74431
+        },
+        {
+          "start": 16,
+          "end": 22,
+          "samples": 0,
+          "ms": 0.0,
+          "corr": 0.7562,
+          "at_zero": 0.7562
+        },
+        {
+          "start": 24,
+          "end": 30,
+          "samples": 0,
+          "ms": 0.0,
+          "corr": 0.81523,
+          "at_zero": 0.81523
+        },
+        {
+          "start": 32,
+          "end": 38,
+          "samples": 0,
+          "ms": 0.0,
+          "corr": 0.7873,
+          "at_zero": 0.7873
+        },
+        {
+          "start": 40,
+          "end": 46,
+          "samples": 0,
+          "ms": 0.0,
+          "corr": 0.90017,
+          "at_zero": 0.90017
+        },
+        {
+          "start": 48,
+          "end": 54,
+          "samples": 0,
+          "ms": 0.0,
+          "corr": 0.9916,
+          "at_zero": 0.9916
+        },
+        {
+          "start": 56,
+          "end": 62,
+          "samples": 0,
+          "ms": 0.0,
+          "corr": 0.91758,
+          "at_zero": 0.91758
+        }
+      ],
+      "sections": [
+        {
+          "a": 0.8,
+          "b": 7.1,
+          "aligned_cosine": 0.79207
+        },
+        {
+          "a": 7.4,
+          "b": 13.8,
+          "aligned_cosine": 0.79371
+        },
+        {
+          "a": 14.1,
+          "b": 27.8,
+          "aligned_cosine": 0.77505
+        },
+        {
+          "a": 28.1,
+          "b": 34.6,
+          "aligned_cosine": 0.83608
+        },
+        {
+          "a": 34.9,
+          "b": 47.6,
+          "aligned_cosine": 0.89415
+        },
+        {
+          "a": 47.9,
+          "b": 54.3,
+          "aligned_cosine": 0.98938
+        },
+        {
+          "a": 54.6,
+          "b": 66.8,
+          "aligned_cosine": 0.92516
+        }
+      ]
+    }
+  },
+  "markers": {
+    "PE02": {
+      "markers_mp3_clock": [
+        [
+          -14.12194,
+          "Key=Em"
+        ],
+        [
+          -2.51292,
+          "Intro"
+        ],
+        [
+          1.09611,
+          "A"
+        ],
+        [
+          15.5322,
+          "Bridge"
+        ],
+        [
+          29.96829,
+          "A1"
+        ],
+        [
+          44.40438,
+          "B"
+        ],
+        [
+          62.44949,
+          "C"
+        ],
+        [
+          91.32167,
+          "Bridge"
+        ],
+        [
+          105.75776,
+          "A2"
+        ],
+        [
+          120.19385,
+          "B1"
+        ],
+        [
+          138.23896,
+          "C1"
+        ],
+        [
+          167.11114,
+          "Bridge"
+        ],
+        [
+          181.54723,
+          "D"
+        ],
+        [
+          203.20137,
+          "C2"
+        ],
+        [
+          232.07355,
+          "C3"
+        ],
+        [
+          260.94573,
+          "Ending"
+        ]
+      ],
+      "sha256": "aaf46e86c6970f935d22dcd2619cf0b9eb804b5f0907a0215f4d21ad9d59d25a",
+      "cuts_crossing_B09_notes": {
+        "52.4": [
+          [
+            52.29911,
+            52.52468
+          ]
+        ],
+        "148.2": [
+          [
+            148.16378,
+            148.50212
+          ]
+        ]
+      }
+    },
+    "PE03-A": {
+      "markers_mp3_clock": [
+        [
+          -7.56494,
+          "Key="
+        ],
+        [
+          2.06771,
+          "Intro"
+        ],
+        [
+          15.12894,
+          "A"
+        ],
+        [
+          28.19016,
+          "B"
+        ],
+        [
+          41.25138,
+          "C"
+        ],
+        [
+          54.31261,
+          "A1"
+        ],
+        [
+          67.37383,
+          "B1"
+        ],
+        [
+          80.43506,
+          "D"
+        ],
+        [
+          93.49628,
+          "E"
+        ],
+        [
+          106.55751,
+          "A2"
+        ],
+        [
+          119.61873,
+          "F"
+        ],
+        [
+          134.31261,
+          "B2"
+        ],
+        [
+          147.37383,
+          "C1"
+        ]
+      ],
+      "sha256": "ea8a907b31f45d6f2410d05f0a2d9b71f42c2e5a3fca0c09c31c1827c3688ffc",
+      "near_C_B09_notes": [
+        [
+          39.9249,
+          40.231
+        ],
+        [
+          40.231,
+          40.4351
+        ],
+        [
+          40.4351,
+          40.8432
+        ],
+        [
+          54.3126,
+          54.5167
+        ],
+        [
+          54.5167,
+          54.6187
+        ]
+      ]
+    },
+    "PE03-B": {
+      "markers_mp3_clock": [
+        [
+          -12.97457,
+          "Key=F"
+        ],
+        [
+          1.42543,
+          "Intro"
+        ],
+        [
+          11.02543,
+          "A"
+        ],
+        [
+          36.62543,
+          "B"
+        ],
+        [
+          63.82543,
+          "C"
+        ],
+        [
+          92.62543,
+          "A1"
+        ],
+        [
+          118.22543,
+          "B1"
+        ],
+        [
+          145.42543,
+          "C1"
+        ]
+      ],
+      "sha256": "7b21c483e610e8655edab9775a481347e9b87f185ce773679b62587c01af8c65"
+    },
+    "PE05": {
+      "markers_mp3_clock": [
+        [
+          -8.0,
+          "Key="
+        ],
+        [
+          0.0,
+          "Intro"
+        ],
+        [
+          8.27586,
+          "A"
+        ],
+        [
+          21.51724,
+          "B"
+        ],
+        [
+          34.75862,
+          "C"
+        ],
+        [
+          48.0,
+          "D"
+        ],
+        [
+          62.06897,
+          "E"
+        ],
+        [
+          75.31034,
+          "F"
+        ],
+        [
+          88.55172,
+          "G"
+        ],
+        [
+          101.7931,
+          "C1"
+        ],
+        [
+          115.03448,
+          "D1"
+        ],
+        [
+          128.27586,
+          "G1"
+        ]
+      ],
+      "sha256": "ad9ae09f51d9af5fea16c49bdb0f8b0e086ebb82825693da81f83f1146b39b78"
+    },
+    "PE08": {
+      "markers_mp3_clock": [
+        [
+          -7.50517,
+          "Key=Cm"
+        ],
+        [
+          0.49483,
+          "Intro"
+        ],
+        [
+          14.31301,
+          "Intro"
+        ],
+        [
+          25.94938,
+          "A"
+        ],
+        [
+          37.58574,
+          "Bridge"
+        ],
+        [
+          49.22211,
+          "A1"
+        ],
+        [
+          60.85847,
+          "B"
+        ],
+        [
+          72.49483,
+          "Key=D"
+        ],
+        [
+          95.76756,
+          "Bridge"
+        ],
+        [
+          107.40392,
+          "A2"
+        ],
+        [
+          119.04029,
+          "D"
+        ],
+        [
+          130.67665,
+          "B1"
+        ],
+        [
+          142.31301,
+          "C1  Key=D"
+        ],
+        [
+          165.58574,
+          "Bridge"
+        ],
+        [
+          191.04028,
+          "C2  Key=D"
+        ],
+        [
+          240.49483,
+          "Ending  Key=Cm"
+        ]
+      ],
+      "sha256": "e8c5303181de06a1085af245baa2074dc901451539e41ee2f5cf9bc1ee469488",
+      "tempo_clip": [
+        {
+          "line": 100,
+          "s": 30.585741450285695,
+          "qn": 446.99999999999955,
+          "bpm": 82.5,
+          "signature": null
+        },
+        {
+          "line": 101,
+          "s": 53.85846872301269,
+          "qn": 478.99999999999915,
+          "bpm": 82.5,
+          "signature": "3/4"
+        },
+        {
+          "line": 102,
+          "s": 56.040286904831675,
+          "qn": 482.0000000000002,
+          "bpm": 165.0,
+          "signature": "4/4"
+        }
+      ]
+    },
+    "PE10-A": {
+      "markers_mp3_clock": [
+        [
+          -7.61111,
+          "Key="
+        ],
+        [
+          0.38889,
+          "Intro"
+        ],
+        [
+          18.69397,
+          "A"
+        ],
+        [
+          34.96516,
+          "B"
+        ],
+        [
+          51.23635,
+          "C"
+        ],
+        [
+          67.50753,
+          "D"
+        ],
+        [
+          100.04991,
+          "B1"
+        ],
+        [
+          116.32109,
+          "C1"
+        ],
+        [
+          132.59228,
+          "E"
+        ],
+        [
+          165.13465,
+          "F"
+        ],
+        [
+          181.40584,
+          "C2"
+        ]
+      ],
+      "sha256": "3e5efb770e51bc5ba6eeacdf7dfb0bc8df6cbfd74b914654d4ad97864f45c26c",
+      "overlapping_notes": {
+        "18.7": {
+          "A02-BRASS 1": 6,
+          "A05-BRASS 3": 45,
+          "B09-MELODY": 34
+        },
+        "165.1": {
+          "A02-BRASS 1": 72,
+          "A03-BRASS 2": 84,
+          "B07-CHOIRS  A": 34,
+          "B09-MELODY": 36,
+          "C01-POLY BRASS": 88
+        }
+      }
+    },
+    "PE10-B": {
+      "markers_mp3_clock": [
+        [
+          -8.84358,
+          "Key="
+        ],
+        [
+          -0.84358,
+          "Intro"
+        ],
+        [
+          3.33033,
+          "A"
+        ],
+        [
+          20.02599,
+          "B"
+        ],
+        [
+          24.1999,
+          "C"
+        ],
+        [
+          42.98251,
+          "D"
+        ],
+        [
+          57.5912,
+          "A1"
+        ],
+        [
+          74.28686,
+          "B1"
+        ],
+        [
+          78.46077,
+          "C1"
+        ],
+        [
+          103.50425,
+          "D1"
+        ],
+        [
+          120.1999,
+          "E"
+        ],
+        [
+          136.89555,
+          "F"
+        ],
+        [
+          157.76512,
+          "C2"
+        ],
+        [
+          182.8086,
+          "Ending"
+        ]
+      ],
+      "sha256": "f287dd6b1ec0e22a1c492c50ca872ab6bba55b05eff1a6078d2d93dc94939c41",
+      "overlapping_notes": {
+        "120.2": {
+          "B07-CHOIRS  A": 34,
+          "B08-CHOIRS": 6,
+          "B09-MELODY": 34,
+          "C01-HIGH STRINGS 1": 12,
+          "C02-HIGH STRING 2": 12
+        },
+        "182.0": {
+          "B07-CHOIRS  A": 11,
+          "B09-MELODY": 11,
+          "C06-S.E VOICE TAH": 2
+        }
+      },
+      "final_8s_half_second_rms_dbfs": [
+        -13.09,
+        -14.13,
+        -18.79,
+        -17.77,
+        -21.58,
+        -19.15,
+        -14.77,
+        -18.28,
+        -17.87,
+        -18.1,
+        -19.05,
+        -17.49,
+        -18.69,
+        -21.77,
+        -16.51,
+        -19.34
+      ]
+    }
+  },
+  "RPP_files": {
+    "PE01": {
+      "path": "apau_rpp_library/2026/8/CL539058/CL539058W_R02.rpp-bak",
+      "sha256": "0680255bb5ee5cee41c34e7c7dcd5137b333a1f820b4cb1445ac4ddf30dbdcdf"
+    },
+    "PE02": {
+      "path": "apau_rpp_library/2025/8/366868-20250802-10境界线/366868-20250802-10.rpp",
+      "sha256": "aaf46e86c6970f935d22dcd2619cf0b9eb804b5f0907a0215f4d21ad9d59d25a"
+    },
+    "PE03-A": {
+      "path": "apau_rpp_library/2025/10/368909-20251002-25爱豆/368909-20251002-25.rpp-bak",
+      "sha256": "ea8a907b31f45d6f2410d05f0a2d9b71f42c2e5a3fca0c09c31c1827c3688ffc"
+    },
+    "PE03-B": {
+      "path": "apau_rpp_library/2026/6/377199-20260601-34/377199-20260601-34.rpp",
+      "sha256": "7b21c483e610e8655edab9775a481347e9b87f185ce773679b62587c01af8c65"
+    },
+    "PE04-A": {
+      "path": "apau_rpp_library/2026/8/379596-20260801-27/379596-20260801-27.rpp",
+      "sha256": "ef11542677a4b4eed07ac30274f603fa38864d364d664413c28874b8f6133f7a"
+    },
+    "PE04-B": {
+      "path": "apau_rpp_library/2026(2)/9/380754-20260901-32/380754-20260901-32.rpp-bak",
+      "sha256": "2a5606750f4ec58701703a17672296b227a5aa18110609a1e82d15d1893baa8a"
+    },
+    "PE05": {
+      "path": "apau_rpp_library/2026/2/二次元EDM/372904-20260201-34.rpp-bak",
+      "sha256": "ad9ae09f51d9af5fea16c49bdb0f8b0e086ebb82825693da81f83f1146b39b78"
+    },
+    "PE06": {
+      "path": "apau_rpp_library/2025/6/CQ637955/CQ637955W_R02.rpp",
+      "sha256": "28e92ea5a139ec2484cf8c043b5a548c79ab26a17a1b584a71cb9665a43be8c5"
+    },
+    "PE07-A": {
+      "path": "apau_rpp_library/2025/9/367927-20250902-14/367927-20250902-14.rpp-bak",
+      "sha256": "cf994d4b5c1ab8c6817eab2b8adb986114ae08aacc62d3b1e15bc5611a6a5f46"
+    },
+    "PE07-B": {
+      "path": "apau_rpp_library/2025/6/CP637205乐队/CP637205W_R02.rpp",
+      "sha256": "fdc0ce603c86d85798492b209ede3a3b542630deadaab1dcb21c5c3b781d7841"
+    },
+    "PE08": {
+      "path": "apau_rpp_library/2025/9/367890-20250901-27/367890-20250901-27.rpp",
+      "sha256": "e8c5303181de06a1085af245baa2074dc901451539e41ee2f5cf9bc1ee469488"
+    },
+    "PE09": {
+      "path": "apau_rpp_library/2026/3/373937-20260301-17/373937-20260301-17.rpp-bak",
+      "sha256": "28af64fa9d1c41b7e29894f24db3d155fa30ad4415129144fb84ba93ffbd64ed"
+    },
+    "PE10-A": {
+      "path": "apau_rpp_library/2026/1/371627-20260101-05/371627-20260101-05.rpp-bak",
+      "sha256": "3e5efb770e51bc5ba6eeacdf7dfb0bc8df6cbfd74b914654d4ad97864f45c26c"
+    },
+    "PE10-B": {
+      "path": "apau_rpp_library/2025/12/371157-20251204-01/371157-20251204-01.rpp-bak",
+      "sha256": "f287dd6b1ec0e22a1c492c50ca872ab6bba55b05eff1a6078d2d93dc94939c41"
+    }
+  }
+}

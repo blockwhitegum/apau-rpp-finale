@@ -1,0 +1,199 @@
+{
+  "task": "r06",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 0.0,
+  "program_final_norm": 0.0,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "至少一个必要动作的得分不足一半",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "ad0af9eb540ae20e90641794fdf7e104ec1e66120a8cd97dd9ec033cbe8e0c1a",
+  "reference_id": "1b5b147b61a9d57769a46809eb8fd907a314d5507f9f172ac859375e67c856e0",
+  "rubric_id": "d2f3400f1438e8e633d18b89785aac8971000488d51aa921b817a81d77a9d6ca",
+  "items": [
+    {
+      "id": "h1",
+      "roll": "a01",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h2",
+      "roll": "a01",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h3",
+      "roll": "a02",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h4",
+      "roll": "a02",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h5",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h6",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h7",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h8",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h9",
+      "roll": "a05",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h10",
+      "roll": "a05",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h11",
+      "roll": "a06",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h12",
+      "roll": "a06",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h13",
+      "roll": "a07",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h14",
+      "roll": "a07",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h15",
+      "roll": "a08",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h16",
+      "roll": "a08",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h17",
+      "roll": "a09",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "h18",
+      "roll": "a09",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    }
+  ],
+  "extra": [],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 13104000,
+    "peak_residual": 1.1891825124621391e-07,
+    "rms_residual": 5.5128480644535106e-08
+  },
+  "program_points": 0.0,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    0.0,
+    12.0
+  ],
+  "control_name": "empty",
+  "wav_sha256": "2b470b811b74e026f4b4a1668c213c85532d378b9dfc9717033155576e470181",
+  "review": "CONTROL_ONLY"
+}

@@ -1,0 +1,478 @@
+{
+  "summary": {
+    "empty": [
+      0.0,
+      0.0,
+      0
+    ],
+    "paper": [
+      0.0,
+      0.0,
+      7
+    ],
+    "novelty": [
+      6.59681,
+      6.59681,
+      7
+    ],
+    "rise": [
+      17.18112,
+      17.18112,
+      7
+    ],
+    "rhythm": [
+      5.72721,
+      5.72721,
+      7
+    ],
+    "phrase": [
+      10.0,
+      10.0,
+      7
+    ],
+    "phase": [
+      5.0,
+      5.0,
+      7
+    ],
+    "drum_accents": [
+      5.0,
+      5.0,
+      7
+    ],
+    "separated": [
+      22.85714,
+      22.85714,
+      7
+    ],
+    "phase_music_0.0_best": [
+      12.41455,
+      12.41455,
+      7
+    ],
+    "phase_music_0.0_2": [
+      8.4173,
+      8.4173,
+      7
+    ],
+    "phase_music_0.0_3": [
+      12.41455,
+      12.41455,
+      7
+    ],
+    "phase_music_0.0_5": [
+      5.0,
+      5.0,
+      7
+    ],
+    "phase_music_0.0_prior": [
+      8.4173,
+      8.4173,
+      7
+    ],
+    "phase_music_0.55_best": [
+      10.5102,
+      10.5102,
+      7
+    ],
+    "phase_music_0.55_2": [
+      10.5102,
+      10.5102,
+      7
+    ],
+    "phase_music_0.55_3": [
+      10.44643,
+      10.44643,
+      7
+    ],
+    "phase_music_0.55_5": [
+      5.35714,
+      5.35714,
+      7
+    ],
+    "phase_music_0.55_prior": [
+      10.5102,
+      10.5102,
+      7
+    ],
+    "phase_music_1.2_best": [
+      5.35714,
+      5.35714,
+      7
+    ],
+    "phase_music_1.2_2": [
+      0.0,
+      0.0,
+      7
+    ],
+    "phase_music_1.2_3": [
+      5.0,
+      5.0,
+      7
+    ],
+    "phase_music_1.2_5": [
+      5.35714,
+      5.35714,
+      7
+    ],
+    "phase_music_1.2_prior": [
+      0.0,
+      0.0,
+      7
+    ],
+    "phase_percussion_0.0_best": [
+      12.41455,
+      12.41455,
+      7
+    ],
+    "phase_percussion_0.0_2": [
+      12.92475,
+      12.92475,
+      7
+    ],
+    "phase_percussion_0.0_3": [
+      12.41455,
+      12.41455,
+      7
+    ],
+    "phase_percussion_0.0_5": [
+      7.85714,
+      7.85714,
+      7
+    ],
+    "phase_percussion_0.0_prior": [
+      12.92475,
+      12.92475,
+      7
+    ],
+    "phase_percussion_0.55_best": [
+      0.0,
+      0.0,
+      7
+    ],
+    "phase_percussion_0.55_2": [
+      0.0,
+      0.0,
+      7
+    ],
+    "phase_percussion_0.55_3": [
+      5.44643,
+      5.44643,
+      7
+    ],
+    "phase_percussion_0.55_5": [
+      5.35714,
+      5.35714,
+      7
+    ],
+    "phase_percussion_0.55_prior": [
+      0.0,
+      0.0,
+      7
+    ],
+    "phase_percussion_1.2_best": [
+      0.0,
+      0.0,
+      7
+    ],
+    "phase_percussion_1.2_2": [
+      0.0,
+      0.0,
+      7
+    ],
+    "phase_percussion_1.2_3": [
+      0.44643,
+      0.44643,
+      7
+    ],
+    "phase_percussion_1.2_5": [
+      0.0,
+      0.0,
+      7
+    ],
+    "phase_percussion_1.2_prior": [
+      0.0,
+      0.0,
+      7
+    ],
+    "phase_cue_0.0_best": [
+      18.12883,
+      18.12883,
+      7
+    ],
+    "phase_cue_0.0_2": [
+      18.12883,
+      18.12883,
+      7
+    ],
+    "phase_cue_0.0_3": [
+      20.99592,
+      20.99592,
+      7
+    ],
+    "phase_cue_0.0_5": [
+      19.97829,
+      19.97829,
+      7
+    ],
+    "phase_cue_0.0_prior": [
+      19.91455,
+      19.91455,
+      7
+    ],
+    "phase_cue_0.55_best": [
+      32.65306,
+      32.65306,
+      7
+    ],
+    "phase_cue_0.55_2": [
+      35.5102,
+      35.5102,
+      7
+    ],
+    "phase_cue_0.55_3": [
+      29.45078,
+      29.45078,
+      7
+    ],
+    "phase_cue_0.55_5": [
+      18.21429,
+      18.21429,
+      7
+    ],
+    "phase_cue_0.55_prior": [
+      41.93878,
+      41.93878,
+      7
+    ],
+    "phase_cue_1.2_best": [
+      18.36735,
+      18.36735,
+      7
+    ],
+    "phase_cue_1.2_2": [
+      18.36735,
+      18.36735,
+      7
+    ],
+    "phase_cue_1.2_3": [
+      24.28571,
+      24.28571,
+      7
+    ],
+    "phase_cue_1.2_5": [
+      23.18172,
+      23.18172,
+      7
+    ],
+    "phase_cue_1.2_prior": [
+      18.36735,
+      18.36735,
+      7
+    ]
+  },
+  "best": "phase_cue_0.55_prior",
+  "example": [
+    {
+      "task": "r03",
+      "events": [
+        {
+          "roll": "a01",
+          "begin": 10.86,
+          "down": 12.26,
+          "next": 15.06,
+          "beats": 2
+        },
+        {
+          "roll": "a02",
+          "begin": 5.72,
+          "down": 7.8,
+          "next": 11.96,
+          "beats": 2
+        },
+        {
+          "roll": "a03",
+          "begin": 12.68,
+          "down": 14.84,
+          "next": 16.28,
+          "beats": 3
+        },
+        {
+          "roll": "a04",
+          "begin": 8.2,
+          "down": 9.76,
+          "next": 12.88,
+          "beats": 2
+        },
+        {
+          "roll": "a05",
+          "begin": 7.56,
+          "down": 12.36,
+          "next": 16.2,
+          "beats": 5
+        },
+        {
+          "roll": "a06",
+          "begin": 12.0,
+          "down": 14.0,
+          "next": 18.0,
+          "beats": 2
+        },
+        {
+          "roll": "a07",
+          "begin": 1.06,
+          "down": 2.98,
+          "next": 6.82,
+          "beats": 2
+        }
+      ]
+    },
+    {
+      "program_gross_norm": 41.93878,
+      "program_final_norm": 41.93878,
+      "damage_deduction": 0,
+      "protected_losses": [],
+      "items": [
+        {
+          "id": "a01",
+          "roll": "a01",
+          "credit": 0.35,
+          "decision": {
+            "roll": "a01",
+            "begin": 10.86,
+            "down": 12.26,
+            "next": 15.06,
+            "beats": 2
+          },
+          "detail": {
+            "begin": 0.0,
+            "down": 1.0,
+            "next": 0.0,
+            "meter": false,
+            "pulses": 0.0
+          }
+        },
+        {
+          "id": "a02",
+          "roll": "a02",
+          "credit": 0.38571429,
+          "decision": {
+            "roll": "a02",
+            "begin": 5.72,
+            "down": 7.8,
+            "next": 11.96,
+            "beats": 2
+          },
+          "detail": {
+            "begin": 0.0,
+            "down": 1.0,
+            "next": 0.0,
+            "meter": true,
+            "pulses": 0.14285714285714285
+          }
+        },
+        {
+          "id": "a03",
+          "roll": "a03",
+          "credit": 1.0,
+          "decision": {
+            "roll": "a03",
+            "begin": 12.68,
+            "down": 14.84,
+            "next": 16.28,
+            "beats": 3
+          },
+          "detail": {
+            "begin": 1.0,
+            "down": 1.0,
+            "next": 1.0,
+            "meter": true,
+            "pulses": 1.0
+          }
+        },
+        {
+          "id": "a04",
+          "roll": "a04",
+          "credit": 1.0,
+          "decision": {
+            "roll": "a04",
+            "begin": 8.2,
+            "down": 9.76,
+            "next": 12.88,
+            "beats": 2
+          },
+          "detail": {
+            "begin": 1.0,
+            "down": 1.0,
+            "next": 1.0,
+            "meter": true,
+            "pulses": 1.0
+          }
+        },
+        {
+          "id": "a05",
+          "roll": "a05",
+          "credit": 0.0,
+          "decision": {
+            "roll": "a05",
+            "begin": 7.56,
+            "down": 12.36,
+            "next": 16.2,
+            "beats": 5
+          },
+          "detail": {
+            "begin": 0.0,
+            "down": 0.0,
+            "next": 0.0,
+            "meter": false,
+            "pulses": 0.0
+          }
+        },
+        {
+          "id": "a06",
+          "roll": "a06",
+          "credit": 0.2,
+          "decision": {
+            "roll": "a06",
+            "begin": 12.0,
+            "down": 14.0,
+            "next": 18.0,
+            "beats": 2
+          },
+          "detail": {
+            "begin": 1.0,
+            "down": 0.0,
+            "next": 0.0,
+            "meter": false,
+            "pulses": 0.0
+          }
+        },
+        {
+          "id": "a07",
+          "roll": "a07",
+          "credit": 0.0,
+          "decision": {
+            "roll": "a07",
+            "begin": 1.06,
+            "down": 2.98,
+            "next": 6.82,
+            "beats": 2
+          },
+          "detail": {
+            "begin": 0.0,
+            "down": 0.0,
+            "next": 0.0,
+            "meter": true,
+            "pulses": 0.0
+          }
+        }
+      ],
+      "extra": [],
+      "ignored_optional": [],
+      "rework_reasons": [
+        "至少一个必要动作信用不足一半",
+        "错拍号或未交"
+      ]
+    }
+  ]
+}

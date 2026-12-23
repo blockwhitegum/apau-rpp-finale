@@ -1,0 +1,500 @@
+{
+  "task": "r06",
+  "authority": "PREEXISTING_SESSION_EVENTS",
+  "audibility": "PENDING",
+  "targets": [
+    {
+      "id": "h1",
+      "roll": "a01",
+      "values": {
+        "stem": "s2",
+        "start": 8.9748104,
+        "end": 15.7490039
+      },
+      "source_rule": "上方独奏声部首击到其首个长音后的第一次下行",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A01  E.G SOLO 2",
+          "line": 15895,
+          "end_line": 15896,
+          "item": 15873,
+          "pitch": 61,
+          "vel": 100,
+          "tick": 16320,
+          "qn": 38.0,
+          "on": 18.3748104,
+          "off": 18.85868137,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A01  E.G SOLO 2",
+          "line": 15926,
+          "end_line": 15927,
+          "item": 15873,
+          "pitch": 73,
+          "vel": 100,
+          "tick": 23040,
+          "qn": 52.0,
+          "on": 25.14900395,
+          "off": 25.63287492,
+          "use": "on"
+        }
+      ],
+      "source_role": "guitar"
+    },
+    {
+      "id": "h2",
+      "roll": "a01",
+      "values": {
+        "stem": "s3",
+        "start": 15.7490039,
+        "end": 24.4586814
+      },
+      "source_rule": "相同下行点至第二条独奏线结束",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A01  E.G SOLO 2",
+          "line": 15926,
+          "end_line": 15927,
+          "item": 15873,
+          "pitch": 73,
+          "vel": 100,
+          "tick": 23040,
+          "qn": 52.0,
+          "on": 25.14900395,
+          "off": 25.63287492,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A01  E.G SOLO 2",
+          "line": 15948,
+          "end_line": 15951,
+          "item": 15873,
+          "pitch": 76,
+          "vel": 100,
+          "tick": 30720,
+          "qn": 68.0,
+          "on": 32.89093943,
+          "off": 33.85868137,
+          "use": "off"
+        }
+      ],
+      "source_role": "piano"
+    },
+    {
+      "id": "h3",
+      "roll": "a02",
+      "values": {
+        "stem": "s3",
+        "start": 5.1561007,
+        "end": 8.0593265
+      },
+      "source_rule": "独奏线两枚音组成的孤立回答",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A09  E.G SOLO 1",
+          "line": 15162,
+          "end_line": 15163,
+          "item": 15022,
+          "pitch": 69,
+          "vel": 100,
+          "tick": 71040,
+          "qn": 152.0,
+          "on": 73.53610072,
+          "off": 74.01997169,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A09  E.G SOLO 1",
+          "line": 15164,
+          "end_line": 15165,
+          "item": 15022,
+          "pitch": 64,
+          "vel": 100,
+          "tick": 71520,
+          "qn": 153.0,
+          "on": 74.01997169,
+          "off": 76.43932653,
+          "use": "off"
+        }
+      ],
+      "source_role": "guitar"
+    },
+    {
+      "id": "h4",
+      "roll": "a02",
+      "values": {
+        "stem": "s1",
+        "start": 9.5109394,
+        "end": 11.9302943
+      },
+      "source_rule": "吉他回答后再进入，到钢琴左手最低音下行",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A09  E.G SOLO 1",
+          "line": 15166,
+          "end_line": 15169,
+          "item": 15022,
+          "pitch": 69,
+          "vel": 100,
+          "tick": 75360,
+          "qn": 161.0,
+          "on": 77.89093943,
+          "off": 79.34255234,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A03  A.PIANO",
+          "line": 4890,
+          "end_line": 4894,
+          "item": 4154,
+          "pitch": 38,
+          "vel": 90,
+          "tick": 79680,
+          "qn": 166.0,
+          "on": 80.31029427,
+          "off": 81.27803621,
+          "use": "on"
+        }
+      ],
+      "source_role": "piano"
+    },
+    {
+      "id": "h5",
+      "roll": "a03",
+      "values": {
+        "stem": "s2",
+        "start": 6.7586814,
+        "end": 19.3393265
+      },
+      "source_rule": "钢琴重新进入至吉他同音串首击",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A03  A.PIANO",
+          "line": 5636,
+          "end_line": 5639,
+          "item": 4154,
+          "pitch": 66,
+          "vel": 90,
+          "tick": 182400,
+          "qn": 380.0,
+          "on": 183.85868137,
+          "off": 184.8264233,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A09  E.G SOLO 1",
+          "line": 15388,
+          "end_line": 15389,
+          "item": 15022,
+          "pitch": 64,
+          "vel": 78,
+          "tick": 192960,
+          "qn": 406.0,
+          "on": 196.43932653,
+          "off": 196.9231975,
+          "use": "on"
+        }
+      ],
+      "source_role": "piano"
+    },
+    {
+      "id": "h6",
+      "roll": "a03",
+      "values": {
+        "stem": "s1",
+        "start": 19.3393265,
+        "end": 27.081262
+      },
+      "source_rule": "高音重复串第一个起音至第十七个起音",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A09  E.G SOLO 1",
+          "line": 15388,
+          "end_line": 15389,
+          "item": 15022,
+          "pitch": 64,
+          "vel": 78,
+          "tick": 192960,
+          "qn": 406.0,
+          "on": 196.43932653,
+          "off": 196.9231975,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A09  E.G SOLO 1",
+          "line": 15422,
+          "end_line": 15423,
+          "item": 15022,
+          "pitch": 64,
+          "vel": 78,
+          "tick": 200640,
+          "qn": 422.0,
+          "on": 204.18126201,
+          "off": 204.66513298,
+          "use": "on"
+        }
+      ],
+      "source_role": "guitar"
+    },
+    {
+      "id": "h7",
+      "roll": "a04",
+      "values": {
+        "stem": "s2",
+        "start": 2.7031975,
+        "end": 6.5741652
+      },
+      "source_rule": "同音串下移后的八击",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A09  E.G SOLO 1",
+          "line": 15454,
+          "end_line": 15455,
+          "item": 15022,
+          "pitch": 62,
+          "vel": 78,
+          "tick": 208320,
+          "qn": 438.0,
+          "on": 211.9231975,
+          "off": 212.40706847,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A09  E.G SOLO 1",
+          "line": 15470,
+          "end_line": 15471,
+          "item": 15022,
+          "pitch": 64,
+          "vel": 78,
+          "tick": 212160,
+          "qn": 446.0,
+          "on": 215.79416524,
+          "off": 216.27803621,
+          "use": "on"
+        }
+      ],
+      "source_role": "guitar"
+    },
+    {
+      "id": "h8",
+      "roll": "a04",
+      "values": {
+        "stem": "s1",
+        "start": 6.5741652,
+        "end": 18.1870685
+      },
+      "source_rule": "回到高音至长音起点",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A09  E.G SOLO 1",
+          "line": 15470,
+          "end_line": 15471,
+          "item": 15022,
+          "pitch": 64,
+          "vel": 78,
+          "tick": 212160,
+          "qn": 446.0,
+          "on": 215.79416524,
+          "off": 216.27803621,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A09  E.G SOLO 1",
+          "line": 15518,
+          "end_line": 15519,
+          "item": 15022,
+          "pitch": 64,
+          "vel": 100,
+          "tick": 223680,
+          "qn": 470.0,
+          "on": 227.40706847,
+          "off": 230.31029427,
+          "use": "on"
+        }
+      ],
+      "source_role": "piano"
+    },
+    {
+      "id": "h9",
+      "roll": "a05",
+      "values": {
+        "stem": "s3",
+        "start": 6.6606169,
+        "end": 18.2735201
+      },
+      "source_rule": "尾奏第二线进入到最高音",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A01  E.G SOLO 2",
+          "line": 16009,
+          "end_line": 16010,
+          "item": 15873,
+          "pitch": 61,
+          "vel": 100,
+          "tick": 277440,
+          "qn": 582.0,
+          "on": 281.60061685,
+          "off": 282.08448782,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A01  E.G SOLO 2",
+          "line": 16055,
+          "end_line": 16056,
+          "item": 15873,
+          "pitch": 77,
+          "vel": 100,
+          "tick": 288960,
+          "qn": 606.0,
+          "on": 293.21352008,
+          "off": 294.18126201,
+          "use": "on"
+        }
+      ],
+      "source_role": "piano"
+    },
+    {
+      "id": "h10",
+      "roll": "a05",
+      "values": {
+        "stem": "s1",
+        "start": 18.2735201,
+        "end": 22.2654556
+      },
+      "source_rule": "最高音起至末次双声部起音",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A01  E.G SOLO 2",
+          "line": 16055,
+          "end_line": 16056,
+          "item": 15873,
+          "pitch": 77,
+          "vel": 100,
+          "tick": 288960,
+          "qn": 606.0,
+          "on": 293.21352008,
+          "off": 294.18126201,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A01  E.G SOLO 2",
+          "line": 16071,
+          "end_line": 16072,
+          "item": 15873,
+          "pitch": 73,
+          "vel": 100,
+          "tick": 292920,
+          "qn": 614.25,
+          "on": 297.20545556,
+          "off": 305.79416524,
+          "use": "on"
+        }
+      ],
+      "source_role": "guitar"
+    },
+    {
+      "id": "h11",
+      "roll": "a06",
+      "values": {
+        "stem": "s3",
+        "start": 5.8470685,
+        "end": 9.7180362
+      },
+      "source_rule": "领奏低点至左手下移",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A09  E.G SOLO 1",
+          "line": 15223,
+          "end_line": 15225,
+          "item": 15022,
+          "pitch": 51,
+          "vel": 100,
+          "tick": 104640,
+          "qn": 222.0,
+          "on": 107.40706847,
+          "off": 109.34255234,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A03  A.PIANO",
+          "line": 5142,
+          "end_line": 5146,
+          "item": 4154,
+          "pitch": 38,
+          "vel": 90,
+          "tick": 110400,
+          "qn": 230.0,
+          "on": 111.27803621,
+          "off": 112.24577814,
+          "use": "on"
+        }
+      ],
+      "source_role": "guitar"
+    },
+    {
+      "id": "h12",
+      "roll": "a06",
+      "values": {
+        "stem": "s2",
+        "start": 9.7180362,
+        "end": 20.3631975
+      },
+      "source_rule": "左手下移至领奏最高点",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A03  A.PIANO",
+          "line": 5142,
+          "end_line": 5146,
+          "item": 4154,
+          "pitch": 38,
+          "vel": 90,
+          "tick": 110400,
+          "qn": 230.0,
+          "on": 111.27803621,
+          "off": 112.24577814,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A09  E.G SOLO 1",
+          "line": 15251,
+          "end_line": 15252,
+          "item": 15022,
+          "pitch": 64,
+          "vel": 100,
+          "tick": 119040,
+          "qn": 252.0,
+          "on": 121.9231975,
+          "off": 122.89093943,
+          "use": "on"
+        }
+      ],
+      "source_role": "piano"
+    }
+  ],
+  "context": {}
+}

@@ -1,0 +1,248 @@
+{
+  "task": "r02",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 0.0,
+  "program_final_norm": 0.0,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "有额外触发，请逐条复查",
+    "至少一个必要动作的得分不足一半",
+    "伴唱定音有缺漏，请核对进退提示",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "55a33a2cb3583a47ce320229ccb52fb85f004bdda5e4f7df5b2d239ef23e4024",
+  "reference_id": "db6ea2315da6ea10c6ebf7d0e8f38822b30cab43b4d639f85b7b106c05dff20d",
+  "rubric_id": "8116d246d7358f5fdc61a520017972e708eee2979f8ca22954f800f69fef4942",
+  "items": [
+    {
+      "id": "a01v1",
+      "roll": "a01",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a04v1",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a04v2",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a06v1",
+      "roll": "a06",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a07v2",
+      "roll": "a07",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a11v1",
+      "roll": "a11",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "roll": "a01",
+      "start": 0.48,
+      "end": 21.52,
+      "last": 21.2,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a02",
+      "start": 0.48,
+      "end": 47.52,
+      "last": 47.2,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a03",
+      "start": 0.48,
+      "end": 27.52,
+      "last": 27.2,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a04",
+      "start": 0.48,
+      "end": 47.52,
+      "last": 47.2,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a05",
+      "start": 0.48,
+      "end": 35.52,
+      "last": 35.2,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a06",
+      "start": 0.48,
+      "end": 35.52,
+      "last": 35.2,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a07",
+      "start": 0.48,
+      "end": 29.52,
+      "last": 29.2,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a08",
+      "start": 0.48,
+      "end": 21.52,
+      "last": 21.2,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a09",
+      "start": 0.48,
+      "end": 22.52,
+      "last": 22.2,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a10",
+      "start": 0.48,
+      "end": 22.52,
+      "last": 22.2,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a11",
+      "start": 0.48,
+      "end": 22.52,
+      "last": 22.2,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    }
+  ],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 16752000,
+    "peak_residual": 1.189691829495132e-07,
+    "rms_residual": 4.681846145559444e-08
+  },
+  "program_points": 0.0,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    0.0,
+    12.0
+  ],
+  "control_name": "spread1",
+  "wav_sha256": "a0aca13a9f9c8ba182da64407b4d505cc59536bd73e722db41a9562c3bd1b64a",
+  "review": "CONTROL_ONLY"
+}

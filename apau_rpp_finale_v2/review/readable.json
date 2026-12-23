@@ -1,0 +1,117 @@
+{
+  "pages": [
+    {
+      "name": "guide.html",
+      "title": "最后一道交付 · 收官系列重做版",
+      "sections": 5,
+      "links": 42
+    },
+    {
+      "name": "docs/分发说明.html",
+      "title": "分包清单",
+      "sections": 3,
+      "links": 29
+    },
+    {
+      "name": "docs/十题去留与证据.html",
+      "title": "从旧十题到六个试听候选",
+      "sections": 4,
+      "links": 33
+    },
+    {
+      "name": "docs/压测与失败记录.html",
+      "title": "纯代码能拿多少分",
+      "sections": 7,
+      "links": 39
+    },
+    {
+      "name": "docs/复听清单.html",
+      "title": "复听前，先把程序没法确认的地方挑出来",
+      "sections": 3,
+      "links": 46
+    },
+    {
+      "name": "docs/复核与重建.html",
+      "title": "怎样复核这批题",
+      "sections": 3,
+      "links": 36
+    },
+    {
+      "name": "docs/复核边界.html",
+      "title": "评阅资料的使用边界",
+      "sections": 3,
+      "links": 8
+    },
+    {
+      "name": "docs/录音与分谱对时.html",
+      "title": "录音里的演奏和工程时码合得上吗？",
+      "sections": 4,
+      "links": 33
+    },
+    {
+      "name": "docs/撤题留档.html",
+      "title": "R07 已撤下",
+      "sections": 0,
+      "links": 8
+    },
+    {
+      "name": "docs/签核操作.html",
+      "title": "从首听到交付的操作顺序",
+      "sections": 3,
+      "links": 8
+    },
+    {
+      "name": "docs/素材覆盖与换曲测试.html",
+      "title": "哪些素材值得留下",
+      "sections": 3,
+      "links": 26
+    },
+    {
+      "name": "docs/prompts/r01.html",
+      "title": "R01　把六张审听批注放回原带",
+      "sections": 4,
+      "links": 9
+    },
+    {
+      "name": "docs/prompts/r02.html",
+      "title": "R02　和声歌手的换线返送",
+      "sections": 3,
+      "links": 8
+    },
+    {
+      "name": "docs/prompts/r03.html",
+      "title": "R03　多一拍，少一拍",
+      "sections": 4,
+      "links": 9
+    },
+    {
+      "name": "docs/prompts/r04.html",
+      "title": "R04　去杂音之前，先保护搓碟",
+      "sections": 3,
+      "links": 8
+    },
+    {
+      "name": "docs/prompts/r05.html",
+      "title": "R05　双版锁画串剪",
+      "sections": 4,
+      "links": 9
+    },
+    {
+      "name": "docs/prompts/r06.html",
+      "title": "R06　三路伴奏的现场交接",
+      "sections": 4,
+      "links": 9
+    },
+    {
+      "name": "docs/prompts/r07.html",
+      "title": "R07　片尾四次切镜与主持开麦",
+      "sections": 4,
+      "links": 9
+    }
+  ],
+  "network": [],
+  "errors": [],
+  "tested_links": 369,
+  "adjacent_project_sources": 1,
+  "status": "PASS_OFFLINE_GUIDES"
+}

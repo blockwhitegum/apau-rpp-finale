@@ -1,0 +1,8 @@
+﻿id,title,status,work_count,duration_s,reels,verified_files,mandatory,optional,tested_dsp_rows,distinct_dsp_answers,program_gross_norm,program_final_norm,dsp_above_limit,known_overlap_s,formal_score,average_guess,highest_guess,raw_audio,with_separation
+r01,把六张审听批注放回原带,LOCAL_PILOT_ONLY,4,110,5,5,6,0,131,49,19.16667,19.16667,0,21.0,,3.6813,24.16667,19.16667,19.16667
+r02,和声歌手的换线返送,LOCAL_PILOT_ONLY,6,242,8,8,6,2,2496,2251,12.14286,12.14286,0,62.24,,0.2095,2.38148,4.47368,12.14286
+r03,多一拍，少一拍,LOCAL_PILOT_ONLY,10,416,21,21,11,0,337,168,27.67196,27.67196,0,64.0,,1.525,9.94344,12.20424,27.67196
+r04,去杂音之前，先保护搓碟,LOCAL_PILOT_ONLY,6,107,6,6,12,0,435,215,15.11881,15.11881,0,52.29,,3.7388,21.39142,15.11881,15.11881
+r05,双版锁画串剪,LOCAL_PILOT_ONLY,9,264,12,12,12,0,353,319,20.05647,20.05647,0,35.88,,0.968,11.66667,10.83333,20.05647
+r06,三路伴奏的现场交接,LOCAL_PILOT_ONLY,1,265,9,27,18,0,148,148,23.8712,23.8712,0,62.62,,3.5831,10.26764,23.8712,
+r07,片尾四次切镜与主持开麦,HOLD_DIAGNOSTIC,4,150,4,4,4,0,855,850,42.3989,42.3989,134,78.0,,3.3615,17.65111,17.80037,42.3989

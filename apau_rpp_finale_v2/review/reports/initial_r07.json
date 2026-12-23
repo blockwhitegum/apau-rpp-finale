@@ -1,0 +1,1267 @@
+{
+  "empty": {
+    "program_gross_norm": 0.0,
+    "items": [
+      {
+        "id": "a01",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "paper": {
+    "program_gross_norm": 3.59006,
+    "items": [
+      {
+        "id": "a01",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a01",
+          "band": 16.770000000000003,
+          "voice": 26.520000000000003,
+          "release": 28.220000000000002,
+          "coda": 28.665,
+          "host": 28.92
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            32.90571,
+            33.70571
+          ],
+          "early": true
+        }
+      },
+      {
+        "id": "a02",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a02",
+          "band": 16.770000000000003,
+          "voice": 26.520000000000003,
+          "release": 28.220000000000002,
+          "coda": 28.665,
+          "host": 28.92
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            22.40661,
+            23.20661
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a03",
+        "roll": "a03",
+        "credit": 0.1436024,
+        "decision": {
+          "roll": "a03",
+          "band": 16.770000000000003,
+          "voice": 26.520000000000003,
+          "release": 28.220000000000002,
+          "coda": 28.665,
+          "host": 28.92
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.5983433333333221,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            29.6677,
+            30.4677
+          ],
+          "early": true
+        }
+      },
+      {
+        "id": "a04",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a04",
+          "band": 14.190000000000001,
+          "voice": 22.44,
+          "release": 24.14,
+          "coda": 24.255,
+          "host": 24.84
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            27.9253,
+            28.7253
+          ],
+          "early": true
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "话筒抢入"
+    ]
+  },
+  "rel": {
+    "program_gross_norm": 21.21659,
+    "items": [
+      {
+        "id": "a01",
+        "roll": "a01",
+        "credit": 0.31866344,
+        "decision": {
+          "roll": "a01",
+          "band": 30.98,
+          "voice": 28.36,
+          "release": 31.48,
+          "coda": 27.76,
+          "host": 32.22
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 1.0,
+          "release": 0.39331718749999567,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            32.90571,
+            33.70571
+          ],
+          "early": true
+        }
+      },
+      {
+        "id": "a02",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a02",
+          "band": 10.5,
+          "voice": 21.36,
+          "release": 24.26,
+          "coda": 21.36,
+          "host": 25.0
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            22.40661,
+            23.20661
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a03",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a03",
+          "band": 13.5,
+          "voice": 26.94,
+          "release": 28.02,
+          "coda": 24.46,
+          "host": 28.759999999999998
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            29.6677,
+            30.4677
+          ],
+          "early": true
+        }
+      },
+      {
+        "id": "a04",
+        "roll": "a04",
+        "credit": 0.53,
+        "decision": {
+          "roll": "a04",
+          "band": 20.26,
+          "voice": 27.459999999999997,
+          "release": 27.58,
+          "coda": 22.98,
+          "host": 28.319999999999997
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 1.0,
+          "coda": 1.0,
+          "host": 1.0,
+          "allow": [
+            27.9253,
+            28.7253
+          ],
+          "early": false
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "话筒抢入"
+    ]
+  },
+  "rel_tight": {
+    "program_gross_norm": 12.5,
+    "items": [
+      {
+        "id": "a01",
+        "roll": "a01",
+        "credit": 0.2,
+        "decision": {
+          "roll": "a01",
+          "band": 30.98,
+          "voice": 27.76,
+          "release": 30.76,
+          "coda": 27.76,
+          "host": 31.5
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 1.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            32.90571,
+            33.70571
+          ],
+          "early": true
+        }
+      },
+      {
+        "id": "a02",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a02",
+          "band": 10.5,
+          "voice": 21.36,
+          "release": 23.54,
+          "coda": 20.16,
+          "host": 24.279999999999998
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            22.40661,
+            23.20661
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a03",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a03",
+          "band": 13.5,
+          "voice": 24.46,
+          "release": 27.2,
+          "coda": 22.16,
+          "host": 27.939999999999998
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            29.6677,
+            30.4677
+          ],
+          "early": true
+        }
+      },
+      {
+        "id": "a04",
+        "roll": "a04",
+        "credit": 0.3,
+        "decision": {
+          "roll": "a04",
+          "band": 20.26,
+          "voice": 25.08,
+          "release": 27.54,
+          "coda": 22.68,
+          "host": 28.279999999999998
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 1.0,
+          "coda": 0.0,
+          "host": 1.0,
+          "allow": [
+            27.9253,
+            28.7253
+          ],
+          "early": false
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "话筒抢入"
+    ]
+  },
+  "rel_loose": {
+    "program_gross_norm": 9.56716,
+    "items": [
+      {
+        "id": "a01",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a01",
+          "band": 30.98,
+          "voice": 30.1,
+          "release": 32.12,
+          "coda": 27.76,
+          "host": 32.86
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            32.90571,
+            33.70571
+          ],
+          "early": true
+        }
+      },
+      {
+        "id": "a02",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a02",
+          "band": 10.5,
+          "voice": 24.48,
+          "release": 27.06,
+          "coda": 24.48,
+          "host": 27.799999999999997
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            22.40661,
+            23.20661
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a03",
+        "roll": "a03",
+        "credit": 0.08268638,
+        "decision": {
+          "roll": "a03",
+          "band": 13.5,
+          "voice": 26.94,
+          "release": 28.76,
+          "coda": 24.46,
+          "host": 29.5
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.41343187500000145,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            29.6677,
+            30.4677
+          ],
+          "early": true
+        }
+      },
+      {
+        "id": "a04",
+        "roll": "a04",
+        "credit": 0.3,
+        "decision": {
+          "roll": "a04",
+          "band": 20.26,
+          "voice": 27.5,
+          "release": 27.62,
+          "coda": 27.52,
+          "host": 28.36
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 1.0,
+          "coda": 0.0,
+          "host": 1.0,
+          "allow": [
+            27.9253,
+            28.7253
+          ],
+          "early": false
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "话筒抢入"
+    ]
+  },
+  "changes": {
+    "program_gross_norm": 5.75,
+    "items": [
+      {
+        "id": "a01",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a01",
+          "band": 27.92,
+          "voice": 36.58,
+          "release": 38.14,
+          "coda": 27.76,
+          "host": 38.88
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            32.90571,
+            33.70571
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a02",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a02",
+          "band": 11.44,
+          "voice": 28.94,
+          "release": 33.7,
+          "coda": 21.36,
+          "host": 34.440000000000005
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            22.40661,
+            23.20661
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a03",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a03",
+          "band": 28.84,
+          "voice": 32.12,
+          "release": 36.42,
+          "coda": 24.46,
+          "host": 37.160000000000004
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            29.6677,
+            30.4677
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a04",
+        "roll": "a04",
+        "credit": 0.23,
+        "decision": {
+          "roll": "a04",
+          "band": 23.1,
+          "voice": 27.52,
+          "release": 30.68,
+          "coda": 22.98,
+          "host": 31.419999999999998
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 1.0,
+          "host": 0.0,
+          "allow": [
+            27.9253,
+            28.7253
+          ],
+          "early": false
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "valley": {
+    "program_gross_norm": 0.0,
+    "items": [
+      {
+        "id": "a01",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a01",
+          "band": 21.1,
+          "voice": 36.58,
+          "release": 38.14,
+          "coda": 24.68,
+          "host": 38.88
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            32.90571,
+            33.70571
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a02",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a02",
+          "band": 11.12,
+          "voice": 28.94,
+          "release": 33.7,
+          "coda": 17.76,
+          "host": 34.440000000000005
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            22.40661,
+            23.20661
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a03",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a03",
+          "band": 21.78,
+          "voice": 32.12,
+          "release": 36.42,
+          "coda": 22.16,
+          "host": 37.160000000000004
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            29.6677,
+            30.4677
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a04",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a04",
+          "band": 20.86,
+          "voice": 27.52,
+          "release": 30.68,
+          "coda": 21.04,
+          "host": 31.419999999999998
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            27.9253,
+            28.7253
+          ],
+          "early": false
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "split8": {
+    "program_gross_norm": 20.75,
+    "items": [
+      {
+        "id": "a01",
+        "roll": "a01",
+        "credit": 0.2,
+        "decision": {
+          "roll": "a01",
+          "band": 36.6,
+          "voice": 27.28,
+          "release": 30.74,
+          "coda": 29.26,
+          "host": 37.120000000000005
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 1.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            32.90571,
+            33.70571
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a02",
+        "roll": "a02",
+        "credit": 0.1,
+        "decision": {
+          "roll": "a02",
+          "band": 11.48,
+          "voice": 21.86,
+          "release": 22.04,
+          "coda": 20.16,
+          "host": 22.779999999999998
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 1.0,
+          "allow": [
+            22.40661,
+            23.20661
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a03",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a03",
+          "band": 26.86,
+          "voice": 22.82,
+          "release": 26.32,
+          "coda": 24.46,
+          "host": 27.38
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            29.6677,
+            30.4677
+          ],
+          "early": true
+        }
+      },
+      {
+        "id": "a04",
+        "roll": "a04",
+        "credit": 0.53,
+        "decision": {
+          "roll": "a04",
+          "band": 15.08,
+          "voice": 25.04,
+          "release": 27.52,
+          "coda": 26.04,
+          "host": 28.259999999999998
+        },
+        "detail": {
+          "band": 1.0,
+          "voice": 0.0,
+          "release": 1.0,
+          "coda": 0.0,
+          "host": 1.0,
+          "allow": [
+            27.9253,
+            28.7253
+          ],
+          "early": false
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "话筒抢入"
+    ]
+  },
+  "split12": {
+    "program_gross_norm": 27.57661,
+    "items": [
+      {
+        "id": "a01",
+        "roll": "a01",
+        "credit": 0.2,
+        "decision": {
+          "roll": "a01",
+          "band": 36.6,
+          "voice": 27.28,
+          "release": 30.9,
+          "coda": 30.0,
+          "host": 37.120000000000005
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 1.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            32.90571,
+            33.70571
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a02",
+        "roll": "a02",
+        "credit": 0.33,
+        "decision": {
+          "roll": "a02",
+          "band": 11.48,
+          "voice": 22.1,
+          "release": 22.24,
+          "coda": 22.34,
+          "host": 22.979999999999997
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 1.0,
+          "host": 1.0,
+          "allow": [
+            22.40661,
+            23.20661
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a03",
+        "roll": "a03",
+        "credit": 0.04306427,
+        "decision": {
+          "roll": "a03",
+          "band": 26.86,
+          "voice": 25.94,
+          "release": 27.74,
+          "coda": 24.46,
+          "host": 28.479999999999997
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.17943444444444534,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            29.6677,
+            30.4677
+          ],
+          "early": true
+        }
+      },
+      {
+        "id": "a04",
+        "roll": "a04",
+        "credit": 0.53,
+        "decision": {
+          "roll": "a04",
+          "band": 15.08,
+          "voice": 25.04,
+          "release": 27.54,
+          "coda": 26.04,
+          "host": 28.279999999999998
+        },
+        "detail": {
+          "band": 1.0,
+          "voice": 0.0,
+          "release": 1.0,
+          "coda": 0.0,
+          "host": 1.0,
+          "allow": [
+            27.9253,
+            28.7253
+          ],
+          "early": false
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "话筒抢入"
+    ]
+  },
+  "split17": {
+    "program_gross_norm": 19.32661,
+    "items": [
+      {
+        "id": "a01",
+        "roll": "a01",
+        "credit": 0.2,
+        "decision": {
+          "roll": "a01",
+          "band": 36.6,
+          "voice": 27.28,
+          "release": 30.96,
+          "coda": 31.88,
+          "host": 37.120000000000005
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 1.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            32.90571,
+            33.70571
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a02",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a02",
+          "band": 11.48,
+          "voice": 22.1,
+          "release": 22.3,
+          "coda": 24.22,
+          "host": 24.68
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            22.40661,
+            23.20661
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a03",
+        "roll": "a03",
+        "credit": 0.04306427,
+        "decision": {
+          "roll": "a03",
+          "band": 26.86,
+          "voice": 25.94,
+          "release": 28.58,
+          "coda": 24.46,
+          "host": 29.319999999999997
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.17943444444444534,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            29.6677,
+            30.4677
+          ],
+          "early": true
+        }
+      },
+      {
+        "id": "a04",
+        "roll": "a04",
+        "credit": 0.53,
+        "decision": {
+          "roll": "a04",
+          "band": 15.08,
+          "voice": 27.459999999999997,
+          "release": 27.58,
+          "coda": 26.04,
+          "host": 28.319999999999997
+        },
+        "detail": {
+          "band": 1.0,
+          "voice": 0.0,
+          "release": 1.0,
+          "coda": 0.0,
+          "host": 1.0,
+          "allow": [
+            27.9253,
+            28.7253
+          ],
+          "early": false
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "话筒抢入"
+    ]
+  },
+  "split22": {
+    "program_gross_norm": 21.70627,
+    "items": [
+      {
+        "id": "a01",
+        "roll": "a01",
+        "credit": 0.2,
+        "decision": {
+          "roll": "a01",
+          "band": 36.6,
+          "voice": 27.78,
+          "release": 31.08,
+          "coda": 31.88,
+          "host": 37.120000000000005
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 1.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            32.90571,
+            33.70571
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a02",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a02",
+          "band": 11.48,
+          "voice": 22.1,
+          "release": 23.36,
+          "coda": 25.48,
+          "host": 25.94
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            22.40661,
+            23.20661
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a03",
+        "roll": "a03",
+        "credit": 0.13825064,
+        "decision": {
+          "roll": "a03",
+          "band": 26.86,
+          "voice": 25.94,
+          "release": 28.78,
+          "coda": 24.46,
+          "host": 29.52
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.17943444444444534,
+          "release": 0.4759318750000001,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            29.6677,
+            30.4677
+          ],
+          "early": true
+        }
+      },
+      {
+        "id": "a04",
+        "roll": "a04",
+        "credit": 0.53,
+        "decision": {
+          "roll": "a04",
+          "band": 15.08,
+          "voice": 27.46,
+          "release": 27.6,
+          "coda": 26.04,
+          "host": 28.34
+        },
+        "detail": {
+          "band": 1.0,
+          "voice": 0.0,
+          "release": 1.0,
+          "coda": 0.0,
+          "host": 1.0,
+          "allow": [
+            27.9253,
+            28.7253
+          ],
+          "early": false
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "话筒抢入"
+    ]
+  },
+  "stem_peaks": {
+    "program_gross_norm": 25.32661,
+    "items": [
+      {
+        "id": "a01",
+        "roll": "a01",
+        "credit": 0.2,
+        "decision": {
+          "roll": "a01",
+          "band": 36.6,
+          "voice": 30.18,
+          "release": 30.92,
+          "coda": 31.4,
+          "host": 37.120000000000005
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 1.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            32.90571,
+            33.70571
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a02",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "roll": "a02",
+          "band": 11.48,
+          "voice": 22.1,
+          "release": 22.26,
+          "coda": 23.18,
+          "host": 23.64
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.0,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            22.40661,
+            23.20661
+          ],
+          "early": false
+        }
+      },
+      {
+        "id": "a03",
+        "roll": "a03",
+        "credit": 0.04306427,
+        "decision": {
+          "roll": "a03",
+          "band": 26.86,
+          "voice": 25.94,
+          "release": 28.04,
+          "coda": 24.46,
+          "host": 28.779999999999998
+        },
+        "detail": {
+          "band": 0.0,
+          "voice": 0.17943444444444534,
+          "release": 0.0,
+          "coda": 0.0,
+          "host": 0.0,
+          "allow": [
+            29.6677,
+            30.4677
+          ],
+          "early": true
+        }
+      },
+      {
+        "id": "a04",
+        "roll": "a04",
+        "credit": 0.77,
+        "decision": {
+          "roll": "a04",
+          "band": 15.08,
+          "voice": 23.18,
+          "release": 27.56,
+          "coda": 20.72,
+          "host": 28.299999999999997
+        },
+        "detail": {
+          "band": 1.0,
+          "voice": 1.0,
+          "release": 1.0,
+          "coda": 0.0,
+          "host": 1.0,
+          "allow": [
+            27.9253,
+            28.7253
+          ],
+          "early": false
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "话筒抢入"
+    ]
+  }
+}

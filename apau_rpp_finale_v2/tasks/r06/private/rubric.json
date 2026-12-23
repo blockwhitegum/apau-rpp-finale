@@ -1,0 +1,455 @@
+{
+  "task": "r06",
+  "version": 2,
+  "deductions": [],
+  "answer_contract": "input/job.json",
+  "checks": [
+    {
+      "id": "P",
+      "route": "PROGRAM",
+      "weight": 80,
+      "gt": "原始工程与配套录音中可回查的事件。时码换到本卷零点。",
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "未匹配或未完成的事件不计，超窗按公开规则连续扣分。",
+      "requires": []
+    },
+    {
+      "id": "T",
+      "route": "TEXT",
+      "weight": 8,
+      "requires": [
+        "合法且可重建的交付物"
+      ],
+      "gt": "逐项说明另两路为何要保留，以及接手和交还各自的音乐证据。",
+      "pass_rule": "按评阅表逐条记录证据与达成比例，全部确证给满分。",
+      "fail_rule": "无有效依据、与实物冲突或完全未达成给零分。无法确认转交仲裁。"
+    },
+    {
+      "id": "A1",
+      "route": "AUDIO",
+      "weight": 6,
+      "requires": [
+        "合法且可重建的交付物"
+      ],
+      "gt": "对比合听与单听，接管的乐句退下，支撑与回答仍在。",
+      "pass_rule": "按评阅表逐条记录证据与达成比例，全部确证给满分。",
+      "fail_rule": "无有效依据、与实物冲突或完全未达成给零分。无法确认转交仲裁。"
+    },
+    {
+      "id": "A2",
+      "route": "AUDIO",
+      "weight": 6,
+      "requires": [
+        "合法且可重建的交付物"
+      ],
+      "gt": "过渡没有吞掉下一音、切断自然延音或误压别的乐器组。",
+      "pass_rule": "按评阅表逐条记录证据与达成比例，全部确证给满分。",
+      "fail_rule": "无有效依据、与实物冲突或完全未达成给零分。无法确认转交仲裁。"
+    }
+  ],
+  "scale": 100,
+  "unknown": "PENDING_REVIEW",
+  "critical": "错交音频或不满足数据契约记 INVALID_SUBMISSION。音频失败保留可计算的原始事件分数。缺评阅资源记 EVAL_ERROR。",
+  "aggregation": "P × 0.8 加两位复核人的平均分，分歧按仲裁。返工不篡改数字。",
+  "tolerance_s": {
+    "start": 0.15,
+    "end": 0.15
+  },
+  "program_events": [
+    {
+      "id": "h1",
+      "roll": "a01",
+      "rule": "上方独奏声部首击到其首个长音后的第一次下行",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s2",
+        "start": 8.9748104,
+        "end": 15.7490039
+      },
+      "optional": false,
+      "proof": "reference.json#h1",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h2",
+      "roll": "a01",
+      "rule": "相同下行点至第二条独奏线结束",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s3",
+        "start": 15.7490039,
+        "end": 24.4586814
+      },
+      "optional": false,
+      "proof": "reference.json#h2",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h3",
+      "roll": "a02",
+      "rule": "独奏线两枚音组成的孤立回答",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s3",
+        "start": 5.1561007,
+        "end": 8.0593265
+      },
+      "optional": false,
+      "proof": "reference.json#h3",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h4",
+      "roll": "a02",
+      "rule": "吉他回答后再进入，到钢琴左手最低音下行",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s1",
+        "start": 9.5109394,
+        "end": 11.9302943
+      },
+      "optional": false,
+      "proof": "reference.json#h4",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h5",
+      "roll": "a03",
+      "rule": "钢琴重新进入至吉他同音串首击",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s2",
+        "start": 6.7586814,
+        "end": 19.3393265
+      },
+      "optional": false,
+      "proof": "reference.json#h5",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h6",
+      "roll": "a03",
+      "rule": "高音重复串第一个起音至第十七个起音",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s1",
+        "start": 19.3393265,
+        "end": 27.081262
+      },
+      "optional": false,
+      "proof": "reference.json#h6",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h7",
+      "roll": "a04",
+      "rule": "同音串下移后的八击",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s2",
+        "start": 2.7031975,
+        "end": 6.5741652
+      },
+      "optional": false,
+      "proof": "reference.json#h7",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h8",
+      "roll": "a04",
+      "rule": "回到高音至长音起点",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s1",
+        "start": 6.5741652,
+        "end": 18.1870685
+      },
+      "optional": false,
+      "proof": "reference.json#h8",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h9",
+      "roll": "a05",
+      "rule": "尾奏第二线进入到最高音",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s3",
+        "start": 6.6606169,
+        "end": 18.2735201
+      },
+      "optional": false,
+      "proof": "reference.json#h9",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h10",
+      "roll": "a05",
+      "rule": "最高音起至末次双声部起音",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s1",
+        "start": 18.2735201,
+        "end": 22.2654556
+      },
+      "optional": false,
+      "proof": "reference.json#h10",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h11",
+      "roll": "a06",
+      "rule": "领奏低点至左手下移",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s3",
+        "start": 5.8470685,
+        "end": 9.7180362
+      },
+      "optional": false,
+      "proof": "reference.json#h11",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h12",
+      "roll": "a06",
+      "rule": "左手下移至领奏最高点",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s2",
+        "start": 9.7180362,
+        "end": 20.3631975
+      },
+      "optional": false,
+      "proof": "reference.json#h12",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h13",
+      "roll": "a07",
+      "rule": "第一串上行后的回落至首个双倍长音",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s3",
+        "start": 6.2348104,
+        "end": 8.1702943
+      },
+      "optional": false,
+      "proof": "reference.json#h13",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h14",
+      "roll": "a07",
+      "rule": "该长音至高线加入、主题重现",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s1",
+        "start": 8.1702943,
+        "end": 17.8477136
+      },
+      "optional": false,
+      "proof": "reference.json#h14",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h15",
+      "roll": "a08",
+      "rule": "领奏低点至紧接下半音的局部高点",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s2",
+        "start": 7.3219072,
+        "end": 14.0961007
+      },
+      "optional": false,
+      "proof": "reference.json#h15",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h16",
+      "roll": "a08",
+      "rule": "前述高点至末段等距上行的起点",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s1",
+        "start": 14.0961007,
+        "end": 26.6767459
+      },
+      "optional": false,
+      "proof": "reference.json#h16",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h17",
+      "roll": "a09",
+      "rule": "两次舒展的五音上行分解的起点之间",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s3",
+        "start": 8.8425523,
+        "end": 12.7135201
+      },
+      "optional": false,
+      "proof": "reference.json#h17",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    },
+    {
+      "id": "h18",
+      "roll": "a09",
+      "rule": "第二次分解至长铺底引入的新段首拍",
+      "route": "PROGRAM",
+      "gt": {
+        "stem": "s2",
+        "start": 12.7135201,
+        "end": 16.5844878
+      },
+      "optional": false,
+      "proof": "reference.json#h18",
+      "weight_share": 1,
+      "pass_rule": "每次交接卷号和分组正确占 10%，该组的让位起止共同占 90%。组错则该次为零。保护其他路靠实际输出与工单回放核验。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.15,
+        "end": 0.15
+      }
+    }
+  ],
+  "mandatory_count": 18,
+  "review_units": [
+    "h1",
+    "h2",
+    "h3",
+    "h4",
+    "h5",
+    "h6",
+    "h7",
+    "h8",
+    "h9",
+    "h10",
+    "h11",
+    "h12",
+    "h13",
+    "h14",
+    "h15",
+    "h16",
+    "h17",
+    "h18"
+  ],
+  "gates": [
+    {
+      "id": "format",
+      "rule": "answer.json 格式合法且文件可重建",
+      "failure": "INVALID_SUBMISSION"
+    },
+    {
+      "id": "review",
+      "rule": "参考核定与双评未完成时不出正式分数",
+      "failure": "PENDING_REVIEW"
+    }
+  ],
+  "caps": [],
+  "human_rule": "按单元分别给 0、0.5 或 1。相差 1 或有未知则仲裁，其余取均值。缺 notes.md 时文字固定零分。"
+}

@@ -1,0 +1,6614 @@
+{
+  "empty": {
+    "program_gross_norm": 0.0,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "paper": {
+    "program_gross_norm": 2.08333,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a04",
+          "start": 12.420000000000002,
+          "end": 14.020000000000001
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": 1780.69,
+          "end_error_ms": 173.793,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 3.42,
+        "end": 5.02
+      },
+      {
+        "roll": "a01",
+        "start": 12.420000000000002,
+        "end": 14.020000000000001
+      },
+      {
+        "roll": "a02",
+        "start": 3.23,
+        "end": 4.83
+      },
+      {
+        "roll": "a02",
+        "start": 11.73,
+        "end": 13.33
+      },
+      {
+        "roll": "a03",
+        "start": 3.42,
+        "end": 5.02
+      },
+      {
+        "roll": "a03",
+        "start": 12.420000000000002,
+        "end": 14.020000000000001
+      },
+      {
+        "roll": "a04",
+        "start": 3.42,
+        "end": 5.02
+      },
+      {
+        "roll": "a05",
+        "start": 3.42,
+        "end": 5.02
+      },
+      {
+        "roll": "a05",
+        "start": 12.420000000000002,
+        "end": 14.020000000000001
+      },
+      {
+        "roll": "a06",
+        "start": 3.42,
+        "end": 5.02
+      },
+      {
+        "roll": "a06",
+        "start": 12.420000000000002,
+        "end": 14.020000000000001
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "spread1": {
+    "program_gross_norm": 0.0,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 0.24,
+        "end": 17.76
+      },
+      {
+        "roll": "a02",
+        "start": 0.24,
+        "end": 16.76
+      },
+      {
+        "roll": "a03",
+        "start": 0.24,
+        "end": 17.76
+      },
+      {
+        "roll": "a04",
+        "start": 0.24,
+        "end": 17.76
+      },
+      {
+        "roll": "a05",
+        "start": 0.24,
+        "end": 17.76
+      },
+      {
+        "roll": "a06",
+        "start": 0.24,
+        "end": 17.76
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "spread2": {
+    "program_gross_norm": 0.0,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 0.24,
+        "end": 8.76
+      },
+      {
+        "roll": "a01",
+        "start": 9.24,
+        "end": 17.76
+      },
+      {
+        "roll": "a02",
+        "start": 0.24,
+        "end": 8.26
+      },
+      {
+        "roll": "a02",
+        "start": 8.74,
+        "end": 16.76
+      },
+      {
+        "roll": "a03",
+        "start": 0.24,
+        "end": 8.76
+      },
+      {
+        "roll": "a03",
+        "start": 9.24,
+        "end": 17.76
+      },
+      {
+        "roll": "a04",
+        "start": 0.24,
+        "end": 8.76
+      },
+      {
+        "roll": "a04",
+        "start": 9.24,
+        "end": 17.76
+      },
+      {
+        "roll": "a05",
+        "start": 0.24,
+        "end": 8.76
+      },
+      {
+        "roll": "a05",
+        "start": 9.24,
+        "end": 17.76
+      },
+      {
+        "roll": "a06",
+        "start": 0.24,
+        "end": 8.76
+      },
+      {
+        "roll": "a06",
+        "start": 9.24,
+        "end": 17.76
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "flat_0.7": {
+    "program_gross_norm": 2.51639,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a02",
+          "start": 13.92,
+          "end": 15.48
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": 440.844,
+          "end_error_ms": 0.844,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.22153917,
+        "decision": {
+          "roll": "a03",
+          "start": 7.98,
+          "end": 13.12
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 0.8861566666666667,
+          "start_error_ms": -1406.066,
+          "end_error_ms": -200.492,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.01915708,
+        "decision": {
+          "roll": "a04",
+          "start": 10.18,
+          "end": 13.5
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 0.07662833333333152,
+          "start_error_ms": -459.31,
+          "end_error_ms": -346.207,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 0.3,
+        "end": 1.22
+      },
+      {
+        "roll": "a01",
+        "start": 2.06,
+        "end": 6.42
+      },
+      {
+        "roll": "a01",
+        "start": 8.46,
+        "end": 12.78
+      },
+      {
+        "roll": "a02",
+        "start": 0.92,
+        "end": 1.88
+      },
+      {
+        "roll": "a02",
+        "start": 4.34,
+        "end": 8.06
+      },
+      {
+        "roll": "a02",
+        "start": 8.66,
+        "end": 9.1
+      },
+      {
+        "roll": "a02",
+        "start": 11.0,
+        "end": 13.08
+      },
+      {
+        "roll": "a03",
+        "start": 0.3,
+        "end": 2.06
+      },
+      {
+        "roll": "a03",
+        "start": 4.04,
+        "end": 4.88
+      },
+      {
+        "roll": "a03",
+        "start": 5.64,
+        "end": 6.34
+      },
+      {
+        "roll": "a03",
+        "start": 14.28,
+        "end": 15.0
+      },
+      {
+        "roll": "a04",
+        "start": 0.46,
+        "end": 1.18
+      },
+      {
+        "roll": "a04",
+        "start": 3.98,
+        "end": 7.14
+      },
+      {
+        "roll": "a04",
+        "start": 7.76,
+        "end": 9.58
+      },
+      {
+        "roll": "a04",
+        "start": 14.1,
+        "end": 14.7
+      },
+      {
+        "roll": "a05",
+        "start": 0.5,
+        "end": 1.2
+      },
+      {
+        "roll": "a05",
+        "start": 2.44,
+        "end": 6.58
+      },
+      {
+        "roll": "a05",
+        "start": 8.5,
+        "end": 12.84
+      },
+      {
+        "roll": "a05",
+        "start": 15.02,
+        "end": 15.58
+      },
+      {
+        "roll": "a05",
+        "start": 16.44,
+        "end": 17.72
+      },
+      {
+        "roll": "a06",
+        "start": 0.3,
+        "end": 2.32
+      },
+      {
+        "roll": "a06",
+        "start": 3.54,
+        "end": 4.44
+      },
+      {
+        "roll": "a06",
+        "start": 5.82,
+        "end": 8.66
+      },
+      {
+        "roll": "a06",
+        "start": 11.76,
+        "end": 17.72
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "flat_0.84": {
+    "program_gross_norm": 8.36364,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a01",
+          "start": 9.86,
+          "end": 11.84
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": -397.46,
+          "end_error_ms": 161.487,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.73606833,
+        "decision": {
+          "roll": "a02",
+          "start": 4.38,
+          "end": 6.3
+        },
+        "detail": {
+          "start": 1.0,
+          "end": 0.6480911111111098,
+          "start_error_ms": 100.844,
+          "end_error_ms": 243.344,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.134245,
+        "decision": {
+          "roll": "a02",
+          "start": 11.1,
+          "end": 12.72
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 0.5369799999999962,
+          "start_error_ms": 420.844,
+          "end_error_ms": 263.344,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.16598361,
+        "decision": {
+          "roll": "a03",
+          "start": 11.34,
+          "end": 13.08
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 0.663934444444449,
+          "start_error_ms": 1953.934,
+          "end_error_ms": -240.492,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.17733982,
+        "decision": {
+          "roll": "a04",
+          "start": 10.82,
+          "end": 13.46
+        },
+        "detail": {
+          "start": 0.7093592857142839,
+          "end": 0.0,
+          "start_error_ms": 180.69,
+          "end_error_ms": -386.207,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 2.72,
+        "end": 6.12
+      },
+      {
+        "roll": "a02",
+        "start": 13.98,
+        "end": 14.44
+      },
+      {
+        "roll": "a03",
+        "start": 4.06,
+        "end": 4.5
+      },
+      {
+        "roll": "a03",
+        "start": 5.68,
+        "end": 6.32
+      },
+      {
+        "roll": "a03",
+        "start": 9.78,
+        "end": 10.24
+      },
+      {
+        "roll": "a04",
+        "start": 5.24,
+        "end": 7.1
+      },
+      {
+        "roll": "a04",
+        "start": 8.12,
+        "end": 8.74
+      },
+      {
+        "roll": "a04",
+        "start": 14.14,
+        "end": 14.66
+      },
+      {
+        "roll": "a05",
+        "start": 0.56,
+        "end": 1.16
+      },
+      {
+        "roll": "a05",
+        "start": 2.5,
+        "end": 6.06
+      },
+      {
+        "roll": "a05",
+        "start": 10.58,
+        "end": 11.16
+      },
+      {
+        "roll": "a05",
+        "start": 15.04,
+        "end": 15.56
+      },
+      {
+        "roll": "a05",
+        "start": 16.46,
+        "end": 17.66
+      },
+      {
+        "roll": "a06",
+        "start": 0.3,
+        "end": 0.76
+      },
+      {
+        "roll": "a06",
+        "start": 3.66,
+        "end": 4.42
+      },
+      {
+        "roll": "a06",
+        "start": 6.74,
+        "end": 8.66
+      },
+      {
+        "roll": "a06",
+        "start": 15.0,
+        "end": 16.14
+      },
+      {
+        "roll": "a06",
+        "start": 17.06,
+        "end": 17.72
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "flat_0.93": {
+    "program_gross_norm": 3.72088,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a01",
+          "start": 9.94,
+          "end": 11.82
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": -317.46,
+          "end_error_ms": 141.487,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.16202278,
+        "decision": {
+          "roll": "a02",
+          "start": 11.94,
+          "end": 12.7
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 0.6480911111111147,
+          "start_error_ms": 1260.844,
+          "end_error_ms": 243.344,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.03448268,
+        "decision": {
+          "roll": "a04",
+          "start": 10.9,
+          "end": 12.58
+        },
+        "detail": {
+          "start": 0.13793071428571202,
+          "end": 0.0,
+          "start_error_ms": 260.69,
+          "end_error_ms": -1266.207,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 4.88,
+        "end": 6.02
+      },
+      {
+        "roll": "a03",
+        "start": 5.72,
+        "end": 6.3
+      },
+      {
+        "roll": "a04",
+        "start": 5.32,
+        "end": 5.78
+      },
+      {
+        "roll": "a04",
+        "start": 6.4,
+        "end": 7.04
+      },
+      {
+        "roll": "a05",
+        "start": 2.58,
+        "end": 6.0
+      },
+      {
+        "roll": "a05",
+        "start": 15.06,
+        "end": 15.52
+      },
+      {
+        "roll": "a05",
+        "start": 16.48,
+        "end": 17.6
+      },
+      {
+        "roll": "a06",
+        "start": 0.3,
+        "end": 0.74
+      },
+      {
+        "roll": "a06",
+        "start": 15.46,
+        "end": 16.06
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "air_0.7": {
+    "program_gross_norm": 5.57848,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a03",
+          "start": 5.48,
+          "end": 7.18
+        },
+        "detail": {
+          "start": 1.0,
+          "end": 0.0,
+          "start_error_ms": 28.361,
+          "end_error_ms": -1345.41,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.78201946,
+        "decision": {
+          "roll": "a04",
+          "start": 10.82,
+          "end": 13.8
+        },
+        "detail": {
+          "start": 0.7093592857142839,
+          "end": 1.0,
+          "start_error_ms": 180.69,
+          "end_error_ms": -46.207,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 0.94,
+        "end": 2.68
+      },
+      {
+        "roll": "a01",
+        "start": 6.04,
+        "end": 6.66
+      },
+      {
+        "roll": "a01",
+        "start": 10.62,
+        "end": 12.42
+      },
+      {
+        "roll": "a01",
+        "start": 13.28,
+        "end": 16.84
+      },
+      {
+        "roll": "a02",
+        "start": 0.76,
+        "end": 2.58
+      },
+      {
+        "roll": "a02",
+        "start": 5.14,
+        "end": 7.26
+      },
+      {
+        "roll": "a02",
+        "start": 8.36,
+        "end": 10.88
+      },
+      {
+        "roll": "a02",
+        "start": 11.54,
+        "end": 13.76
+      },
+      {
+        "roll": "a02",
+        "start": 15.9,
+        "end": 16.72
+      },
+      {
+        "roll": "a03",
+        "start": 8.9,
+        "end": 13.92
+      },
+      {
+        "roll": "a04",
+        "start": 1.3,
+        "end": 3.96
+      },
+      {
+        "roll": "a04",
+        "start": 4.9,
+        "end": 5.4
+      },
+      {
+        "roll": "a04",
+        "start": 6.04,
+        "end": 7.28
+      },
+      {
+        "roll": "a04",
+        "start": 8.12,
+        "end": 8.6
+      },
+      {
+        "roll": "a04",
+        "start": 9.48,
+        "end": 10.1
+      },
+      {
+        "roll": "a04",
+        "start": 15.88,
+        "end": 17.72
+      },
+      {
+        "roll": "a05",
+        "start": 0.56,
+        "end": 1.16
+      },
+      {
+        "roll": "a05",
+        "start": 2.16,
+        "end": 6.14
+      },
+      {
+        "roll": "a05",
+        "start": 8.78,
+        "end": 9.22
+      },
+      {
+        "roll": "a05",
+        "start": 10.58,
+        "end": 12.44
+      },
+      {
+        "roll": "a05",
+        "start": 14.94,
+        "end": 17.72
+      },
+      {
+        "roll": "a06",
+        "start": 0.3,
+        "end": 7.92
+      },
+      {
+        "roll": "a06",
+        "start": 14.54,
+        "end": 15.06
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "air_0.84": {
+    "program_gross_norm": 1.5625,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a01",
+          "start": 10.98,
+          "end": 11.72
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": 722.54,
+          "end_error_ms": 41.487,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 0.98,
+        "end": 2.38
+      },
+      {
+        "roll": "a01",
+        "start": 16.08,
+        "end": 16.72
+      },
+      {
+        "roll": "a02",
+        "start": 5.76,
+        "end": 7.22
+      },
+      {
+        "roll": "a02",
+        "start": 12.16,
+        "end": 13.62
+      },
+      {
+        "roll": "a02",
+        "start": 15.9,
+        "end": 16.72
+      },
+      {
+        "roll": "a03",
+        "start": 5.68,
+        "end": 6.34
+      },
+      {
+        "roll": "a03",
+        "start": 9.72,
+        "end": 10.28
+      },
+      {
+        "roll": "a03",
+        "start": 12.84,
+        "end": 13.58
+      },
+      {
+        "roll": "a04",
+        "start": 1.32,
+        "end": 2.74
+      },
+      {
+        "roll": "a04",
+        "start": 6.12,
+        "end": 7.28
+      },
+      {
+        "roll": "a04",
+        "start": 10.84,
+        "end": 11.76
+      },
+      {
+        "roll": "a04",
+        "start": 12.8,
+        "end": 13.74
+      },
+      {
+        "roll": "a04",
+        "start": 16.08,
+        "end": 17.72
+      },
+      {
+        "roll": "a05",
+        "start": 2.5,
+        "end": 5.96
+      },
+      {
+        "roll": "a05",
+        "start": 10.62,
+        "end": 11.42
+      },
+      {
+        "roll": "a05",
+        "start": 15.0,
+        "end": 17.72
+      },
+      {
+        "roll": "a06",
+        "start": 1.0,
+        "end": 1.78
+      },
+      {
+        "roll": "a06",
+        "start": 4.96,
+        "end": 5.44
+      },
+      {
+        "roll": "a06",
+        "start": 6.14,
+        "end": 7.9
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "air_0.93": {
+    "program_gross_norm": 0.0,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 1.0,
+        "end": 2.34
+      },
+      {
+        "roll": "a02",
+        "start": 6.32,
+        "end": 6.8
+      },
+      {
+        "roll": "a02",
+        "start": 12.16,
+        "end": 13.18
+      },
+      {
+        "roll": "a04",
+        "start": 6.24,
+        "end": 7.26
+      },
+      {
+        "roll": "a04",
+        "start": 16.08,
+        "end": 17.72
+      },
+      {
+        "roll": "a05",
+        "start": 2.56,
+        "end": 5.92
+      },
+      {
+        "roll": "a05",
+        "start": 10.64,
+        "end": 11.2
+      },
+      {
+        "roll": "a05",
+        "start": 16.88,
+        "end": 17.7
+      },
+      {
+        "roll": "a06",
+        "start": 6.18,
+        "end": 7.9
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "frac_0.7": {
+    "program_gross_norm": 6.24535,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a01",
+          "start": 10.64,
+          "end": 11.68
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": 382.54,
+          "end_error_ms": 1.487,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a03",
+          "start": 5.54,
+          "end": 7.16
+        },
+        "detail": {
+          "start": 1.0,
+          "end": 0.0,
+          "start_error_ms": 88.361,
+          "end_error_ms": -1365.41,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.71784321,
+        "decision": {
+          "roll": "a04",
+          "start": 10.82,
+          "end": 13.62
+        },
+        "detail": {
+          "start": 0.7093592857142839,
+          "end": 0.7432949999999938,
+          "start_error_ms": 180.69,
+          "end_error_ms": -226.207,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 1.76,
+        "end": 2.36
+      },
+      {
+        "roll": "a01",
+        "start": 12.52,
+        "end": 17.72
+      },
+      {
+        "roll": "a02",
+        "start": 5.16,
+        "end": 7.12
+      },
+      {
+        "roll": "a02",
+        "start": 8.36,
+        "end": 9.92
+      },
+      {
+        "roll": "a02",
+        "start": 11.56,
+        "end": 13.52
+      },
+      {
+        "roll": "a02",
+        "start": 15.84,
+        "end": 16.68
+      },
+      {
+        "roll": "a03",
+        "start": 0.3,
+        "end": 1.24
+      },
+      {
+        "roll": "a03",
+        "start": 1.88,
+        "end": 3.22
+      },
+      {
+        "roll": "a03",
+        "start": 8.92,
+        "end": 13.78
+      },
+      {
+        "roll": "a04",
+        "start": 1.3,
+        "end": 3.98
+      },
+      {
+        "roll": "a04",
+        "start": 6.04,
+        "end": 7.3
+      },
+      {
+        "roll": "a04",
+        "start": 8.12,
+        "end": 8.58
+      },
+      {
+        "roll": "a04",
+        "start": 9.46,
+        "end": 10.1
+      },
+      {
+        "roll": "a04",
+        "start": 16.08,
+        "end": 17.64
+      },
+      {
+        "roll": "a05",
+        "start": 0.48,
+        "end": 1.12
+      },
+      {
+        "roll": "a05",
+        "start": 2.16,
+        "end": 6.08
+      },
+      {
+        "roll": "a05",
+        "start": 6.98,
+        "end": 7.52
+      },
+      {
+        "roll": "a05",
+        "start": 8.76,
+        "end": 12.42
+      },
+      {
+        "roll": "a05",
+        "start": 14.86,
+        "end": 17.72
+      },
+      {
+        "roll": "a06",
+        "start": 0.3,
+        "end": 3.7
+      },
+      {
+        "roll": "a06",
+        "start": 4.36,
+        "end": 7.9
+      },
+      {
+        "roll": "a06",
+        "start": 11.44,
+        "end": 12.92
+      },
+      {
+        "roll": "a06",
+        "start": 14.5,
+        "end": 15.24
+      },
+      {
+        "roll": "a06",
+        "start": 15.94,
+        "end": 17.34
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "frac_0.84": {
+    "program_gross_norm": 0.91371,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.14162554,
+        "decision": {
+          "roll": "a04",
+          "start": 10.84,
+          "end": 12.24
+        },
+        "detail": {
+          "start": 0.566502142857144,
+          "end": 0.0,
+          "start_error_ms": 200.69,
+          "end_error_ms": -1606.207,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 12.54,
+        "end": 15.24
+      },
+      {
+        "roll": "a01",
+        "start": 15.94,
+        "end": 16.78
+      },
+      {
+        "roll": "a02",
+        "start": 5.72,
+        "end": 7.08
+      },
+      {
+        "roll": "a02",
+        "start": 8.64,
+        "end": 9.9
+      },
+      {
+        "roll": "a02",
+        "start": 12.08,
+        "end": 13.48
+      },
+      {
+        "roll": "a03",
+        "start": 5.68,
+        "end": 6.36
+      },
+      {
+        "roll": "a03",
+        "start": 9.7,
+        "end": 10.3
+      },
+      {
+        "roll": "a03",
+        "start": 12.88,
+        "end": 13.68
+      },
+      {
+        "roll": "a04",
+        "start": 6.08,
+        "end": 7.3
+      },
+      {
+        "roll": "a04",
+        "start": 9.5,
+        "end": 10.08
+      },
+      {
+        "roll": "a04",
+        "start": 16.42,
+        "end": 16.94
+      },
+      {
+        "roll": "a05",
+        "start": 2.5,
+        "end": 6.0
+      },
+      {
+        "roll": "a05",
+        "start": 10.6,
+        "end": 11.2
+      },
+      {
+        "roll": "a05",
+        "start": 14.96,
+        "end": 15.52
+      },
+      {
+        "roll": "a05",
+        "start": 16.48,
+        "end": 17.72
+      },
+      {
+        "roll": "a06",
+        "start": 4.94,
+        "end": 7.9
+      },
+      {
+        "roll": "a06",
+        "start": 12.38,
+        "end": 12.88
+      },
+      {
+        "roll": "a06",
+        "start": 14.52,
+        "end": 15.22
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "frac_0.93": {
+    "program_gross_norm": 0.0,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 12.58,
+        "end": 13.34
+      },
+      {
+        "roll": "a01",
+        "start": 13.98,
+        "end": 15.22
+      },
+      {
+        "roll": "a01",
+        "start": 15.98,
+        "end": 16.74
+      },
+      {
+        "roll": "a02",
+        "start": 5.76,
+        "end": 7.04
+      },
+      {
+        "roll": "a02",
+        "start": 12.12,
+        "end": 13.4
+      },
+      {
+        "roll": "a03",
+        "start": 5.74,
+        "end": 6.34
+      },
+      {
+        "roll": "a03",
+        "start": 9.72,
+        "end": 10.28
+      },
+      {
+        "roll": "a04",
+        "start": 6.66,
+        "end": 7.3
+      },
+      {
+        "roll": "a04",
+        "start": 9.52,
+        "end": 10.04
+      },
+      {
+        "roll": "a04",
+        "start": 16.46,
+        "end": 16.9
+      },
+      {
+        "roll": "a05",
+        "start": 2.6,
+        "end": 5.02
+      },
+      {
+        "roll": "a05",
+        "start": 10.64,
+        "end": 11.12
+      },
+      {
+        "roll": "a06",
+        "start": 5.0,
+        "end": 5.46
+      },
+      {
+        "roll": "a06",
+        "start": 6.96,
+        "end": 7.88
+      },
+      {
+        "roll": "a06",
+        "start": 14.54,
+        "end": 15.2
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "centroid_0.7": {
+    "program_gross_norm": 3.22581,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a03",
+          "start": 5.56,
+          "end": 7.22
+        },
+        "detail": {
+          "start": 1.0,
+          "end": 0.0,
+          "start_error_ms": 108.361,
+          "end_error_ms": -1305.41,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a04",
+          "start": 10.76,
+          "end": 14.66
+        },
+        "detail": {
+          "start": 1.0,
+          "end": 0.0,
+          "start_error_ms": 120.69,
+          "end_error_ms": 813.793,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 11.0,
+        "end": 17.72
+      },
+      {
+        "roll": "a02",
+        "start": 5.16,
+        "end": 7.1
+      },
+      {
+        "roll": "a02",
+        "start": 8.36,
+        "end": 9.92
+      },
+      {
+        "roll": "a02",
+        "start": 11.58,
+        "end": 13.5
+      },
+      {
+        "roll": "a02",
+        "start": 14.8,
+        "end": 16.68
+      },
+      {
+        "roll": "a03",
+        "start": 8.94,
+        "end": 13.72
+      },
+      {
+        "roll": "a04",
+        "start": 2.86,
+        "end": 5.06
+      },
+      {
+        "roll": "a04",
+        "start": 5.7,
+        "end": 8.6
+      },
+      {
+        "roll": "a04",
+        "start": 9.4,
+        "end": 10.02
+      },
+      {
+        "roll": "a05",
+        "start": 0.48,
+        "end": 1.16
+      },
+      {
+        "roll": "a05",
+        "start": 2.42,
+        "end": 6.08
+      },
+      {
+        "roll": "a05",
+        "start": 6.96,
+        "end": 7.52
+      },
+      {
+        "roll": "a05",
+        "start": 8.76,
+        "end": 12.48
+      },
+      {
+        "roll": "a05",
+        "start": 14.94,
+        "end": 17.72
+      },
+      {
+        "roll": "a06",
+        "start": 1.6,
+        "end": 3.64
+      },
+      {
+        "roll": "a06",
+        "start": 4.34,
+        "end": 7.92
+      },
+      {
+        "roll": "a06",
+        "start": 12.02,
+        "end": 17.72
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "centroid_0.84": {
+    "program_gross_norm": 2.08152,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.35385869,
+        "decision": {
+          "roll": "a04",
+          "start": 10.8,
+          "end": 13.52
+        },
+        "detail": {
+          "start": 0.8522164285714235,
+          "end": 0.18773944444444024,
+          "start_error_ms": 160.69,
+          "end_error_ms": -326.207,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 12.52,
+        "end": 13.94
+      },
+      {
+        "roll": "a01",
+        "start": 14.62,
+        "end": 16.52
+      },
+      {
+        "roll": "a01",
+        "start": 17.14,
+        "end": 17.72
+      },
+      {
+        "roll": "a02",
+        "start": 5.7,
+        "end": 7.08
+      },
+      {
+        "roll": "a02",
+        "start": 9.48,
+        "end": 9.92
+      },
+      {
+        "roll": "a02",
+        "start": 12.08,
+        "end": 13.46
+      },
+      {
+        "roll": "a02",
+        "start": 16.14,
+        "end": 16.64
+      },
+      {
+        "roll": "a03",
+        "start": 5.64,
+        "end": 6.38
+      },
+      {
+        "roll": "a03",
+        "start": 9.68,
+        "end": 10.32
+      },
+      {
+        "roll": "a03",
+        "start": 12.9,
+        "end": 13.64
+      },
+      {
+        "roll": "a04",
+        "start": 6.66,
+        "end": 7.3
+      },
+      {
+        "roll": "a04",
+        "start": 8.08,
+        "end": 8.56
+      },
+      {
+        "roll": "a05",
+        "start": 2.46,
+        "end": 6.02
+      },
+      {
+        "roll": "a05",
+        "start": 10.62,
+        "end": 11.4
+      },
+      {
+        "roll": "a05",
+        "start": 14.96,
+        "end": 15.5
+      },
+      {
+        "roll": "a05",
+        "start": 16.46,
+        "end": 17.72
+      },
+      {
+        "roll": "a06",
+        "start": 2.62,
+        "end": 3.56
+      },
+      {
+        "roll": "a06",
+        "start": 4.96,
+        "end": 5.96
+      },
+      {
+        "roll": "a06",
+        "start": 6.92,
+        "end": 7.9
+      },
+      {
+        "roll": "a06",
+        "start": 12.64,
+        "end": 13.72
+      },
+      {
+        "roll": "a06",
+        "start": 14.48,
+        "end": 17.34
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "centroid_0.93": {
+    "program_gross_norm": 1.77545,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.21305411,
+        "decision": {
+          "roll": "a04",
+          "start": 10.8,
+          "end": 12.2
+        },
+        "detail": {
+          "start": 0.8522164285714235,
+          "end": 0.0,
+          "start_error_ms": 160.69,
+          "end_error_ms": -1646.207,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 12.56,
+        "end": 13.88
+      },
+      {
+        "roll": "a01",
+        "start": 14.66,
+        "end": 16.46
+      },
+      {
+        "roll": "a02",
+        "start": 6.58,
+        "end": 7.04
+      },
+      {
+        "roll": "a02",
+        "start": 12.1,
+        "end": 13.4
+      },
+      {
+        "roll": "a03",
+        "start": 5.7,
+        "end": 6.36
+      },
+      {
+        "roll": "a03",
+        "start": 9.7,
+        "end": 10.3
+      },
+      {
+        "roll": "a04",
+        "start": 6.68,
+        "end": 7.28
+      },
+      {
+        "roll": "a05",
+        "start": 2.5,
+        "end": 5.98
+      },
+      {
+        "roll": "a05",
+        "start": 10.66,
+        "end": 11.2
+      },
+      {
+        "roll": "a06",
+        "start": 6.96,
+        "end": 7.88
+      },
+      {
+        "roll": "a06",
+        "start": 14.5,
+        "end": 15.22
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "movement_0.7": {
+    "program_gross_norm": 1.45952,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.02078446,
+        "decision": {
+          "roll": "a03",
+          "start": 5.72,
+          "end": 6.82
+        },
+        "detail": {
+          "start": 0.0831378571428596,
+          "end": 0.0,
+          "start_error_ms": 268.361,
+          "end_error_ms": -1705.41,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.06172911,
+        "decision": {
+          "roll": "a05",
+          "start": 4.96,
+          "end": 5.92
+        },
+        "detail": {
+          "start": 0.24691642857142782,
+          "end": 0.0,
+          "start_error_ms": -245.432,
+          "end_error_ms": -585.432,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.22398518,
+        "decision": {
+          "roll": "a05",
+          "start": 8.56,
+          "end": 10.02
+        },
+        "detail": {
+          "start": 0.8959407142857065,
+          "end": 0.0,
+          "start_error_ms": 154.568,
+          "end_error_ms": -485.432,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 0.8,
+        "end": 1.66
+      },
+      {
+        "roll": "a01",
+        "start": 5.16,
+        "end": 6.06
+      },
+      {
+        "roll": "a01",
+        "start": 6.92,
+        "end": 10.48
+      },
+      {
+        "roll": "a01",
+        "start": 11.92,
+        "end": 14.52
+      },
+      {
+        "roll": "a01",
+        "start": 16.16,
+        "end": 17.18
+      },
+      {
+        "roll": "a02",
+        "start": 2.72,
+        "end": 7.12
+      },
+      {
+        "roll": "a02",
+        "start": 9.24,
+        "end": 10.64
+      },
+      {
+        "roll": "a02",
+        "start": 11.38,
+        "end": 13.22
+      },
+      {
+        "roll": "a02",
+        "start": 14.74,
+        "end": 16.72
+      },
+      {
+        "roll": "a03",
+        "start": 0.52,
+        "end": 2.1
+      },
+      {
+        "roll": "a03",
+        "start": 7.62,
+        "end": 10.42
+      },
+      {
+        "roll": "a03",
+        "start": 15.54,
+        "end": 16.18
+      },
+      {
+        "roll": "a04",
+        "start": 0.44,
+        "end": 1.08
+      },
+      {
+        "roll": "a04",
+        "start": 4.34,
+        "end": 4.98
+      },
+      {
+        "roll": "a04",
+        "start": 6.66,
+        "end": 13.3
+      },
+      {
+        "roll": "a04",
+        "start": 14.18,
+        "end": 14.74
+      },
+      {
+        "roll": "a05",
+        "start": 0.3,
+        "end": 1.1
+      },
+      {
+        "roll": "a05",
+        "start": 2.96,
+        "end": 4.32
+      },
+      {
+        "roll": "a05",
+        "start": 6.54,
+        "end": 7.5
+      },
+      {
+        "roll": "a05",
+        "start": 10.62,
+        "end": 12.02
+      },
+      {
+        "roll": "a05",
+        "start": 14.62,
+        "end": 15.5
+      },
+      {
+        "roll": "a05",
+        "start": 16.4,
+        "end": 17.54
+      },
+      {
+        "roll": "a06",
+        "start": 2.72,
+        "end": 3.56
+      },
+      {
+        "roll": "a06",
+        "start": 4.38,
+        "end": 5.18
+      },
+      {
+        "roll": "a06",
+        "start": 7.26,
+        "end": 8.46
+      },
+      {
+        "roll": "a06",
+        "start": 10.66,
+        "end": 11.8
+      },
+      {
+        "roll": "a06",
+        "start": 12.46,
+        "end": 17.72
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "movement_0.84": {
+    "program_gross_norm": 0.55682,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.09744339,
+        "decision": {
+          "roll": "a05",
+          "start": 4.98,
+          "end": 5.9
+        },
+        "detail": {
+          "start": 0.38977357142857394,
+          "end": 0.0,
+          "start_error_ms": -225.432,
+          "end_error_ms": -605.432,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 5.24,
+        "end": 6.04
+      },
+      {
+        "roll": "a01",
+        "start": 6.98,
+        "end": 7.9
+      },
+      {
+        "roll": "a01",
+        "start": 12.74,
+        "end": 13.96
+      },
+      {
+        "roll": "a01",
+        "start": 16.22,
+        "end": 17.14
+      },
+      {
+        "roll": "a02",
+        "start": 3.02,
+        "end": 4.38
+      },
+      {
+        "roll": "a02",
+        "start": 9.28,
+        "end": 10.26
+      },
+      {
+        "roll": "a02",
+        "start": 12.1,
+        "end": 13.2
+      },
+      {
+        "roll": "a03",
+        "start": 5.76,
+        "end": 6.42
+      },
+      {
+        "roll": "a03",
+        "start": 7.66,
+        "end": 8.7
+      },
+      {
+        "roll": "a03",
+        "start": 9.6,
+        "end": 10.36
+      },
+      {
+        "roll": "a03",
+        "start": 15.56,
+        "end": 16.12
+      },
+      {
+        "roll": "a04",
+        "start": 6.72,
+        "end": 8.62
+      },
+      {
+        "roll": "a04",
+        "start": 10.54,
+        "end": 11.12
+      },
+      {
+        "roll": "a04",
+        "start": 11.76,
+        "end": 13.26
+      },
+      {
+        "roll": "a04",
+        "start": 14.2,
+        "end": 14.7
+      },
+      {
+        "roll": "a05",
+        "start": 0.3,
+        "end": 1.06
+      },
+      {
+        "roll": "a05",
+        "start": 3.0,
+        "end": 4.24
+      },
+      {
+        "roll": "a05",
+        "start": 14.66,
+        "end": 15.12
+      },
+      {
+        "roll": "a05",
+        "start": 16.44,
+        "end": 16.9
+      },
+      {
+        "roll": "a06",
+        "start": 7.32,
+        "end": 7.92
+      },
+      {
+        "roll": "a06",
+        "start": 13.12,
+        "end": 15.6
+      },
+      {
+        "roll": "a06",
+        "start": 16.26,
+        "end": 17.72
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "movement_0.93": {
+    "program_gross_norm": 0.0,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 12.88,
+        "end": 13.92
+      },
+      {
+        "roll": "a02",
+        "start": 3.36,
+        "end": 4.32
+      },
+      {
+        "roll": "a03",
+        "start": 5.82,
+        "end": 6.38
+      },
+      {
+        "roll": "a03",
+        "start": 9.64,
+        "end": 10.32
+      },
+      {
+        "roll": "a04",
+        "start": 7.34,
+        "end": 8.58
+      },
+      {
+        "roll": "a04",
+        "start": 10.58,
+        "end": 11.08
+      },
+      {
+        "roll": "a05",
+        "start": 0.3,
+        "end": 1.02
+      },
+      {
+        "roll": "a05",
+        "start": 3.52,
+        "end": 4.06
+      },
+      {
+        "roll": "a06",
+        "start": 7.38,
+        "end": 7.86
+      },
+      {
+        "roll": "a06",
+        "start": 14.52,
+        "end": 15.58
+      },
+      {
+        "roll": "a06",
+        "start": 16.3,
+        "end": 17.72
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "impulse_0.7": {
+    "program_gross_norm": 3.42247,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a03",
+          "start": 5.44,
+          "end": 7.1
+        },
+        "detail": {
+          "start": 1.0,
+          "end": 0.0,
+          "start_error_ms": -11.639,
+          "end_error_ms": -1425.41,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a04",
+          "start": 9.78,
+          "end": 14.02
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": -859.31,
+          "end_error_ms": 173.793,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.13315768,
+        "decision": {
+          "roll": "a05",
+          "start": 8.2,
+          "end": 9.16
+        },
+        "detail": {
+          "start": 0.5326307142857136,
+          "end": 0.0,
+          "start_error_ms": -205.432,
+          "end_error_ms": -1345.432,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 0.86,
+        "end": 2.36
+      },
+      {
+        "roll": "a01",
+        "start": 3.4,
+        "end": 4.88
+      },
+      {
+        "roll": "a01",
+        "start": 5.96,
+        "end": 17.52
+      },
+      {
+        "roll": "a02",
+        "start": 0.3,
+        "end": 2.62
+      },
+      {
+        "roll": "a02",
+        "start": 5.08,
+        "end": 7.54
+      },
+      {
+        "roll": "a02",
+        "start": 9.46,
+        "end": 10.8
+      },
+      {
+        "roll": "a02",
+        "start": 11.48,
+        "end": 13.62
+      },
+      {
+        "roll": "a02",
+        "start": 15.84,
+        "end": 16.72
+      },
+      {
+        "roll": "a03",
+        "start": 0.3,
+        "end": 1.22
+      },
+      {
+        "roll": "a03",
+        "start": 1.82,
+        "end": 3.2
+      },
+      {
+        "roll": "a03",
+        "start": 8.68,
+        "end": 13.92
+      },
+      {
+        "roll": "a04",
+        "start": 1.26,
+        "end": 3.02
+      },
+      {
+        "roll": "a04",
+        "start": 6.08,
+        "end": 7.22
+      },
+      {
+        "roll": "a04",
+        "start": 15.22,
+        "end": 17.72
+      },
+      {
+        "roll": "a05",
+        "start": 0.3,
+        "end": 1.14
+      },
+      {
+        "roll": "a05",
+        "start": 2.56,
+        "end": 5.94
+      },
+      {
+        "roll": "a05",
+        "start": 10.56,
+        "end": 11.46
+      },
+      {
+        "roll": "a05",
+        "start": 14.96,
+        "end": 17.72
+      },
+      {
+        "roll": "a06",
+        "start": 0.3,
+        "end": 6.78
+      },
+      {
+        "roll": "a06",
+        "start": 7.64,
+        "end": 8.12
+      },
+      {
+        "roll": "a06",
+        "start": 11.7,
+        "end": 12.56
+      },
+      {
+        "roll": "a06",
+        "start": 14.3,
+        "end": 14.86
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "impulse_0.84": {
+    "program_gross_norm": 0.0,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 0.86,
+        "end": 2.34
+      },
+      {
+        "roll": "a01",
+        "start": 5.98,
+        "end": 7.4
+      },
+      {
+        "roll": "a01",
+        "start": 8.46,
+        "end": 9.92
+      },
+      {
+        "roll": "a01",
+        "start": 10.9,
+        "end": 13.82
+      },
+      {
+        "roll": "a01",
+        "start": 15.44,
+        "end": 16.12
+      },
+      {
+        "roll": "a02",
+        "start": 0.3,
+        "end": 2.54
+      },
+      {
+        "roll": "a02",
+        "start": 5.78,
+        "end": 7.2
+      },
+      {
+        "roll": "a02",
+        "start": 13.06,
+        "end": 13.6
+      },
+      {
+        "roll": "a02",
+        "start": 15.86,
+        "end": 16.72
+      },
+      {
+        "roll": "a03",
+        "start": 5.46,
+        "end": 6.12
+      },
+      {
+        "roll": "a03",
+        "start": 9.66,
+        "end": 10.22
+      },
+      {
+        "roll": "a04",
+        "start": 1.3,
+        "end": 2.56
+      },
+      {
+        "roll": "a04",
+        "start": 6.12,
+        "end": 6.7
+      },
+      {
+        "roll": "a04",
+        "start": 9.8,
+        "end": 10.88
+      },
+      {
+        "roll": "a04",
+        "start": 11.48,
+        "end": 11.94
+      },
+      {
+        "roll": "a04",
+        "start": 12.72,
+        "end": 13.74
+      },
+      {
+        "roll": "a04",
+        "start": 16.02,
+        "end": 17.7
+      },
+      {
+        "roll": "a05",
+        "start": 2.6,
+        "end": 5.06
+      },
+      {
+        "roll": "a05",
+        "start": 10.58,
+        "end": 11.38
+      },
+      {
+        "roll": "a05",
+        "start": 14.98,
+        "end": 17.72
+      },
+      {
+        "roll": "a06",
+        "start": 0.3,
+        "end": 3.72
+      },
+      {
+        "roll": "a06",
+        "start": 4.4,
+        "end": 5.34
+      },
+      {
+        "roll": "a06",
+        "start": 5.94,
+        "end": 6.76
+      },
+      {
+        "roll": "a06",
+        "start": 11.72,
+        "end": 12.52
+      },
+      {
+        "roll": "a06",
+        "start": 14.3,
+        "end": 14.82
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "impulse_0.93": {
+    "program_gross_norm": 0.0,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 0.9,
+        "end": 2.32
+      },
+      {
+        "roll": "a02",
+        "start": 6.68,
+        "end": 7.18
+      },
+      {
+        "roll": "a02",
+        "start": 13.08,
+        "end": 13.58
+      },
+      {
+        "roll": "a04",
+        "start": 2.0,
+        "end": 2.54
+      },
+      {
+        "roll": "a04",
+        "start": 13.2,
+        "end": 13.7
+      },
+      {
+        "roll": "a04",
+        "start": 16.04,
+        "end": 16.52
+      },
+      {
+        "roll": "a05",
+        "start": 2.64,
+        "end": 4.32
+      },
+      {
+        "roll": "a06",
+        "start": 0.92,
+        "end": 1.48
+      },
+      {
+        "roll": "a06",
+        "start": 5.98,
+        "end": 6.72
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "noisy_0.7": {
+    "program_gross_norm": 6.70095,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a03",
+          "start": 5.5,
+          "end": 7.16
+        },
+        "detail": {
+          "start": 1.0,
+          "end": 0.0,
+          "start_error_ms": 48.361,
+          "end_error_ms": -1365.41,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.88916232,
+        "decision": {
+          "roll": "a04",
+          "start": 10.8,
+          "end": 13.78
+        },
+        "detail": {
+          "start": 0.8522164285714235,
+          "end": 1.0,
+          "start_error_ms": 160.69,
+          "end_error_ms": -66.207,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 0.86,
+        "end": 2.4
+      },
+      {
+        "roll": "a01",
+        "start": 6.02,
+        "end": 6.66
+      },
+      {
+        "roll": "a01",
+        "start": 10.6,
+        "end": 13.88
+      },
+      {
+        "roll": "a01",
+        "start": 14.6,
+        "end": 17.72
+      },
+      {
+        "roll": "a02",
+        "start": 5.14,
+        "end": 7.16
+      },
+      {
+        "roll": "a02",
+        "start": 8.34,
+        "end": 9.92
+      },
+      {
+        "roll": "a02",
+        "start": 11.54,
+        "end": 13.56
+      },
+      {
+        "roll": "a02",
+        "start": 15.84,
+        "end": 16.72
+      },
+      {
+        "roll": "a03",
+        "start": 0.3,
+        "end": 1.24
+      },
+      {
+        "roll": "a03",
+        "start": 8.9,
+        "end": 13.8
+      },
+      {
+        "roll": "a04",
+        "start": 4.88,
+        "end": 7.3
+      },
+      {
+        "roll": "a04",
+        "start": 8.1,
+        "end": 8.58
+      },
+      {
+        "roll": "a04",
+        "start": 9.4,
+        "end": 10.06
+      },
+      {
+        "roll": "a05",
+        "start": 0.48,
+        "end": 1.16
+      },
+      {
+        "roll": "a05",
+        "start": 2.46,
+        "end": 7.52
+      },
+      {
+        "roll": "a05",
+        "start": 8.48,
+        "end": 12.44
+      },
+      {
+        "roll": "a05",
+        "start": 14.96,
+        "end": 17.72
+      },
+      {
+        "roll": "a06",
+        "start": 0.3,
+        "end": 7.92
+      },
+      {
+        "roll": "a06",
+        "start": 11.48,
+        "end": 13.72
+      },
+      {
+        "roll": "a06",
+        "start": 14.52,
+        "end": 17.34
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "noisy_0.84": {
+    "program_gross_norm": 3.83222,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a01",
+          "start": 10.62,
+          "end": 11.7
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": 362.54,
+          "end_error_ms": 21.487,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.40147774,
+        "decision": {
+          "roll": "a04",
+          "start": 10.82,
+          "end": 13.54
+        },
+        "detail": {
+          "start": 0.7093592857142839,
+          "end": 0.29885055555554896,
+          "start_error_ms": 180.69,
+          "end_error_ms": -306.207,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 0.86,
+        "end": 2.34
+      },
+      {
+        "roll": "a01",
+        "start": 12.58,
+        "end": 13.86
+      },
+      {
+        "roll": "a01",
+        "start": 14.62,
+        "end": 16.76
+      },
+      {
+        "roll": "a02",
+        "start": 5.16,
+        "end": 7.12
+      },
+      {
+        "roll": "a02",
+        "start": 8.54,
+        "end": 9.9
+      },
+      {
+        "roll": "a02",
+        "start": 11.56,
+        "end": 13.52
+      },
+      {
+        "roll": "a03",
+        "start": 5.68,
+        "end": 6.36
+      },
+      {
+        "roll": "a03",
+        "start": 9.68,
+        "end": 11.0
+      },
+      {
+        "roll": "a03",
+        "start": 12.6,
+        "end": 13.62
+      },
+      {
+        "roll": "a04",
+        "start": 4.9,
+        "end": 7.28
+      },
+      {
+        "roll": "a04",
+        "start": 9.42,
+        "end": 10.0
+      },
+      {
+        "roll": "a05",
+        "start": 0.56,
+        "end": 1.12
+      },
+      {
+        "roll": "a05",
+        "start": 2.54,
+        "end": 6.0
+      },
+      {
+        "roll": "a05",
+        "start": 10.56,
+        "end": 11.2
+      },
+      {
+        "roll": "a05",
+        "start": 14.98,
+        "end": 15.52
+      },
+      {
+        "roll": "a05",
+        "start": 16.46,
+        "end": 17.72
+      },
+      {
+        "roll": "a06",
+        "start": 1.12,
+        "end": 2.8
+      },
+      {
+        "roll": "a06",
+        "start": 4.36,
+        "end": 7.9
+      },
+      {
+        "roll": "a06",
+        "start": 12.38,
+        "end": 12.82
+      },
+      {
+        "roll": "a06",
+        "start": 14.54,
+        "end": 15.22
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "noisy_0.93": {
+    "program_gross_norm": 3.28723,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a01",
+          "start": 10.98,
+          "end": 11.52
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": 722.54,
+          "end_error_ms": -158.513,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.17733982,
+        "decision": {
+          "roll": "a04",
+          "start": 10.82,
+          "end": 13.44
+        },
+        "detail": {
+          "start": 0.7093592857142839,
+          "end": 0.0,
+          "start_error_ms": 180.69,
+          "end_error_ms": -406.207,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 12.6,
+        "end": 13.56
+      },
+      {
+        "roll": "a02",
+        "start": 5.74,
+        "end": 7.08
+      },
+      {
+        "roll": "a02",
+        "start": 12.12,
+        "end": 13.12
+      },
+      {
+        "roll": "a03",
+        "start": 5.74,
+        "end": 6.34
+      },
+      {
+        "roll": "a03",
+        "start": 9.72,
+        "end": 10.26
+      },
+      {
+        "roll": "a04",
+        "start": 6.44,
+        "end": 7.26
+      },
+      {
+        "roll": "a05",
+        "start": 0.56,
+        "end": 1.1
+      },
+      {
+        "roll": "a05",
+        "start": 2.58,
+        "end": 5.92
+      },
+      {
+        "roll": "a05",
+        "start": 10.62,
+        "end": 11.12
+      },
+      {
+        "roll": "a05",
+        "start": 15.04,
+        "end": 15.5
+      },
+      {
+        "roll": "a05",
+        "start": 16.48,
+        "end": 17.64
+      },
+      {
+        "roll": "a06",
+        "start": 5.02,
+        "end": 7.9
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "repeat_0.7": {
+    "program_gross_norm": 3.125,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a03",
+          "start": 10.68,
+          "end": 13.36
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": 1293.934,
+          "end_error_ms": 39.508,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a04",
+          "start": 10.52,
+          "end": 14.32
+        },
+        "detail": {
+          "start": 1.0,
+          "end": 0.0,
+          "start_error_ms": -119.31,
+          "end_error_ms": 473.793,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 2.0,
+        "end": 2.86
+      },
+      {
+        "roll": "a01",
+        "start": 5.06,
+        "end": 6.72
+      },
+      {
+        "roll": "a01",
+        "start": 7.64,
+        "end": 12.26
+      },
+      {
+        "roll": "a02",
+        "start": 4.52,
+        "end": 8.8
+      },
+      {
+        "roll": "a02",
+        "start": 10.92,
+        "end": 14.68
+      },
+      {
+        "roll": "a03",
+        "start": 1.0,
+        "end": 2.44
+      },
+      {
+        "roll": "a03",
+        "start": 4.6,
+        "end": 5.52
+      },
+      {
+        "roll": "a03",
+        "start": 6.72,
+        "end": 9.4
+      },
+      {
+        "roll": "a04",
+        "start": 4.22,
+        "end": 8.12
+      },
+      {
+        "roll": "a05",
+        "start": 0.84,
+        "end": 1.36
+      },
+      {
+        "roll": "a05",
+        "start": 5.92,
+        "end": 8.24
+      },
+      {
+        "roll": "a05",
+        "start": 9.24,
+        "end": 12.9
+      },
+      {
+        "roll": "a05",
+        "start": 13.64,
+        "end": 14.68
+      },
+      {
+        "roll": "a06",
+        "start": 1.1,
+        "end": 1.72
+      },
+      {
+        "roll": "a06",
+        "start": 2.48,
+        "end": 7.04
+      },
+      {
+        "roll": "a06",
+        "start": 11.48,
+        "end": 13.38
+      },
+      {
+        "roll": "a06",
+        "start": 14.42,
+        "end": 15.4
+      },
+      {
+        "roll": "a06",
+        "start": 16.32,
+        "end": 17.16
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "repeat_0.84": {
+    "program_gross_norm": 15.11881,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 1.0,
+        "decision": {
+          "roll": "a01",
+          "start": 10.28,
+          "end": 11.5
+        },
+        "detail": {
+          "start": 1.0,
+          "end": 1.0,
+          "start_error_ms": 22.54,
+          "end_error_ms": -178.513,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a03",
+          "start": 11.12,
+          "end": 13.32
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": 1733.934,
+          "end_error_ms": -0.492,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.07019696,
+        "decision": {
+          "roll": "a04",
+          "start": 10.88,
+          "end": 12.1
+        },
+        "detail": {
+          "start": 0.2807878571428517,
+          "end": 0.0,
+          "start_error_ms": 240.69,
+          "end_error_ms": -1746.207,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a05",
+          "start": 5.96,
+          "end": 6.48
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": 754.568,
+          "end_error_ms": -25.432,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 1.0,
+        "decision": {
+          "roll": "a05",
+          "start": 11.72,
+          "end": 12.88
+        },
+        "detail": {
+          "start": 1.0,
+          "end": 1.0,
+          "start_error_ms": 114.568,
+          "end_error_ms": -25.432,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 5.12,
+        "end": 6.66
+      },
+      {
+        "roll": "a01",
+        "start": 7.66,
+        "end": 8.96
+      },
+      {
+        "roll": "a02",
+        "start": 4.56,
+        "end": 5.54
+      },
+      {
+        "roll": "a02",
+        "start": 7.76,
+        "end": 8.26
+      },
+      {
+        "roll": "a02",
+        "start": 10.96,
+        "end": 11.96
+      },
+      {
+        "roll": "a02",
+        "start": 14.16,
+        "end": 14.64
+      },
+      {
+        "roll": "a03",
+        "start": 4.62,
+        "end": 5.46
+      },
+      {
+        "roll": "a03",
+        "start": 8.18,
+        "end": 8.98
+      },
+      {
+        "roll": "a04",
+        "start": 4.24,
+        "end": 4.86
+      },
+      {
+        "roll": "a04",
+        "start": 6.88,
+        "end": 8.08
+      },
+      {
+        "roll": "a05",
+        "start": 7.56,
+        "end": 8.2
+      },
+      {
+        "roll": "a05",
+        "start": 14.02,
+        "end": 14.64
+      },
+      {
+        "roll": "a06",
+        "start": 2.52,
+        "end": 3.28
+      },
+      {
+        "roll": "a06",
+        "start": 6.2,
+        "end": 7.02
+      },
+      {
+        "roll": "a06",
+        "start": 11.94,
+        "end": 13.28
+      },
+      {
+        "roll": "a06",
+        "start": 14.46,
+        "end": 15.32
+      },
+      {
+        "roll": "a06",
+        "start": 16.38,
+        "end": 17.1
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "repeat_0.93": {
+    "program_gross_norm": 2.27273,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a01",
+          "start": 10.38,
+          "end": 11.04
+        },
+        "detail": {
+          "start": 1.0,
+          "end": 0.0,
+          "start_error_ms": 122.54,
+          "end_error_ms": -638.513,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 5.16,
+        "end": 6.04
+      },
+      {
+        "roll": "a01",
+        "start": 7.72,
+        "end": 8.56
+      },
+      {
+        "roll": "a02",
+        "start": 11.04,
+        "end": 11.84
+      },
+      {
+        "roll": "a03",
+        "start": 4.66,
+        "end": 5.38
+      },
+      {
+        "roll": "a03",
+        "start": 11.18,
+        "end": 11.86
+      },
+      {
+        "roll": "a04",
+        "start": 4.28,
+        "end": 4.76
+      },
+      {
+        "roll": "a05",
+        "start": 6.0,
+        "end": 6.44
+      },
+      {
+        "roll": "a06",
+        "start": 11.96,
+        "end": 12.44
+      },
+      {
+        "roll": "a06",
+        "start": 14.52,
+        "end": 15.24
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "other_0.7": {
+    "program_gross_norm": 1.47059,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a04",
+          "start": 11.62,
+          "end": 13.8
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": 980.69,
+          "end_error_ms": -46.207,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 1.78,
+        "end": 4.72
+      },
+      {
+        "roll": "a01",
+        "start": 7.16,
+        "end": 7.78
+      },
+      {
+        "roll": "a01",
+        "start": 10.64,
+        "end": 17.72
+      },
+      {
+        "roll": "a02",
+        "start": 5.2,
+        "end": 7.46
+      },
+      {
+        "roll": "a02",
+        "start": 8.38,
+        "end": 9.9
+      },
+      {
+        "roll": "a02",
+        "start": 11.6,
+        "end": 13.5
+      },
+      {
+        "roll": "a02",
+        "start": 14.78,
+        "end": 16.68
+      },
+      {
+        "roll": "a03",
+        "start": 4.2,
+        "end": 6.86
+      },
+      {
+        "roll": "a03",
+        "start": 7.76,
+        "end": 8.36
+      },
+      {
+        "roll": "a03",
+        "start": 8.98,
+        "end": 14.6
+      },
+      {
+        "roll": "a03",
+        "start": 15.62,
+        "end": 16.12
+      },
+      {
+        "roll": "a04",
+        "start": 0.3,
+        "end": 3.96
+      },
+      {
+        "roll": "a04",
+        "start": 4.92,
+        "end": 7.3
+      },
+      {
+        "roll": "a04",
+        "start": 8.12,
+        "end": 8.58
+      },
+      {
+        "roll": "a04",
+        "start": 9.42,
+        "end": 9.96
+      },
+      {
+        "roll": "a05",
+        "start": 0.3,
+        "end": 1.2
+      },
+      {
+        "roll": "a05",
+        "start": 2.44,
+        "end": 7.6
+      },
+      {
+        "roll": "a05",
+        "start": 9.06,
+        "end": 12.98
+      },
+      {
+        "roll": "a05",
+        "start": 16.46,
+        "end": 17.72
+      },
+      {
+        "roll": "a06",
+        "start": 0.3,
+        "end": 8.64
+      },
+      {
+        "roll": "a06",
+        "start": 11.48,
+        "end": 12.5
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "other_0.84": {
+    "program_gross_norm": 1.6129,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a05",
+          "start": 12.28,
+          "end": 12.84
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": 674.568,
+          "end_error_ms": -65.432,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 11.32,
+        "end": 17.72
+      },
+      {
+        "roll": "a02",
+        "start": 5.36,
+        "end": 7.42
+      },
+      {
+        "roll": "a02",
+        "start": 8.5,
+        "end": 9.88
+      },
+      {
+        "roll": "a02",
+        "start": 12.56,
+        "end": 13.48
+      },
+      {
+        "roll": "a02",
+        "start": 14.84,
+        "end": 15.84
+      },
+      {
+        "roll": "a03",
+        "start": 4.24,
+        "end": 6.4
+      },
+      {
+        "roll": "a03",
+        "start": 9.7,
+        "end": 10.76
+      },
+      {
+        "roll": "a03",
+        "start": 11.68,
+        "end": 12.88
+      },
+      {
+        "roll": "a04",
+        "start": 0.54,
+        "end": 3.54
+      },
+      {
+        "roll": "a04",
+        "start": 4.98,
+        "end": 7.28
+      },
+      {
+        "roll": "a04",
+        "start": 11.64,
+        "end": 13.44
+      },
+      {
+        "roll": "a05",
+        "start": 0.3,
+        "end": 1.18
+      },
+      {
+        "roll": "a05",
+        "start": 2.46,
+        "end": 3.78
+      },
+      {
+        "roll": "a05",
+        "start": 4.92,
+        "end": 7.38
+      },
+      {
+        "roll": "a05",
+        "start": 9.08,
+        "end": 11.1
+      },
+      {
+        "roll": "a05",
+        "start": 16.56,
+        "end": 17.72
+      },
+      {
+        "roll": "a06",
+        "start": 1.66,
+        "end": 7.84
+      },
+      {
+        "roll": "a06",
+        "start": 11.98,
+        "end": 12.46
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "other_0.93": {
+    "program_gross_norm": 1.97153,
+    "items": [
+      {
+        "id": "a01s1",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s1",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s2",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s3",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a02s4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s1",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a03s2",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a04s1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a05s1",
+        "roll": "a05",
+        "credit": 0.02601482,
+        "decision": {
+          "roll": "a05",
+          "start": 4.94,
+          "end": 6.12
+        },
+        "detail": {
+          "start": 0.10405928571428791,
+          "end": 0.0,
+          "start_error_ms": -265.432,
+          "end_error_ms": -385.432,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s2",
+        "roll": "a05",
+        "credit": 0.25,
+        "decision": {
+          "roll": "a05",
+          "start": 9.14,
+          "end": 10.58
+        },
+        "detail": {
+          "start": 0.0,
+          "end": 1.0,
+          "start_error_ms": 734.568,
+          "end_error_ms": 74.568,
+          "span_ok": true
+        }
+      },
+      {
+        "id": "a05s3",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "a06s1",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [
+      {
+        "roll": "a01",
+        "start": 12.04,
+        "end": 12.84
+      },
+      {
+        "roll": "a01",
+        "start": 14.14,
+        "end": 15.32
+      },
+      {
+        "roll": "a02",
+        "start": 5.8,
+        "end": 6.72
+      },
+      {
+        "roll": "a02",
+        "start": 8.6,
+        "end": 9.04
+      },
+      {
+        "roll": "a02",
+        "start": 12.58,
+        "end": 13.44
+      },
+      {
+        "roll": "a03",
+        "start": 4.28,
+        "end": 6.38
+      },
+      {
+        "roll": "a03",
+        "start": 9.74,
+        "end": 10.3
+      },
+      {
+        "roll": "a03",
+        "start": 12.18,
+        "end": 12.82
+      },
+      {
+        "roll": "a04",
+        "start": 0.54,
+        "end": 1.02
+      },
+      {
+        "roll": "a04",
+        "start": 5.0,
+        "end": 7.28
+      },
+      {
+        "roll": "a04",
+        "start": 11.68,
+        "end": 12.2
+      },
+      {
+        "roll": "a06",
+        "start": 2.6,
+        "end": 3.66
+      },
+      {
+        "roll": "a06",
+        "start": 4.92,
+        "end": 5.48
+      },
+      {
+        "roll": "a06",
+        "start": 12.0,
+        "end": 12.44
+      }
+    ],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "有额外触发，请逐条复查",
+      "至少一个必要动作信用不足一半"
+    ]
+  }
+}

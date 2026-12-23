@@ -1,0 +1,281 @@
+{
+  "task": "r03",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 27.67196,
+  "program_final_norm": 27.67196,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "有额外触发，请逐条复查",
+    "至少一个必要动作的得分不足一半",
+    "错拍号或未交",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "d10ef12a2dd3ec8d9306e707aab7cf6f62236a153e202a2af7d163c2001e246f",
+  "reference_id": "388fdf30eac9fa90dcb6983952e2c33edd563c7ef41db4cad23fc55e0c29106a",
+  "rubric_id": "adbca995bc810fc0b658ba9d77ac0146f04f53ba2fe98cb83fcfb70fe57d69f4",
+  "items": [
+    {
+      "id": "a01",
+      "roll": "a01",
+      "credit": 0.35,
+      "decision": {
+        "roll": "a01",
+        "begin": 10.86,
+        "down": 12.26,
+        "next": 15.06,
+        "beats": 2
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 1.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a03",
+      "roll": "a03",
+      "credit": 0.38571429,
+      "decision": {
+        "roll": "a03",
+        "begin": 5.72,
+        "down": 7.8,
+        "next": 11.96,
+        "beats": 2
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 1.0,
+        "next": 0.0,
+        "meter": true,
+        "pulses": 0.14285714285714285
+      }
+    },
+    {
+      "id": "a07",
+      "roll": "a07",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a07",
+        "begin": 12.08,
+        "down": 12.72,
+        "next": 14.0,
+        "beats": 2
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a08",
+      "roll": "a08",
+      "credit": 0.55,
+      "decision": {
+        "roll": "a08",
+        "begin": 12.64,
+        "down": 14.84,
+        "next": 19.24,
+        "beats": 2
+      },
+      "detail": {
+        "begin": 1.0,
+        "down": 1.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a09",
+      "roll": "a09",
+      "credit": 0.35,
+      "decision": {
+        "roll": "a09",
+        "begin": 7.96,
+        "down": 9.6,
+        "next": 12.88,
+        "beats": 2
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 1.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a10",
+      "roll": "a10",
+      "credit": 0.2,
+      "decision": {
+        "roll": "a10",
+        "begin": 12.0,
+        "down": 14.0,
+        "next": 18.0,
+        "beats": 2
+      },
+      "detail": {
+        "begin": 1.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a14",
+      "roll": "a14",
+      "credit": 0.35,
+      "decision": {
+        "roll": "a14",
+        "begin": 11.36,
+        "down": 11.92,
+        "next": 13.04,
+        "beats": 2
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 1.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a16",
+      "roll": "a16",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a17",
+      "roll": "a17",
+      "credit": 0.55,
+      "decision": {
+        "roll": "a17",
+        "begin": 12.82,
+        "down": 14.18,
+        "next": 16.9,
+        "beats": 2
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 1.0,
+        "next": 1.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a19",
+      "roll": "a19",
+      "credit": 1.0,
+      "decision": {
+        "roll": "a19",
+        "begin": 8.2,
+        "down": 9.76,
+        "next": 12.88,
+        "beats": 2
+      },
+      "detail": {
+        "begin": 1.0,
+        "down": 1.0,
+        "next": 1.0,
+        "meter": true,
+        "pulses": 1.0
+      }
+    },
+    {
+      "id": "a20",
+      "roll": "a20",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a20",
+        "begin": 8.22,
+        "down": 10.46,
+        "next": 14.94,
+        "beats": 2
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    }
+  ],
+  "extra": [
+    {
+      "roll": "a02",
+      "begin": 8.0,
+      "down": 8.76,
+      "next": 10.28,
+      "beats": 2
+    },
+    {
+      "roll": "a04",
+      "begin": 1.34,
+      "down": 3.34,
+      "next": 7.34,
+      "beats": 2
+    },
+    {
+      "roll": "a05",
+      "begin": 1.7,
+      "down": 3.58,
+      "next": 7.34,
+      "beats": 2
+    },
+    {
+      "roll": "a06",
+      "begin": 9.04,
+      "down": 9.84,
+      "next": 11.44,
+      "beats": 2
+    },
+    {
+      "roll": "a13",
+      "begin": 9.98,
+      "down": 11.42,
+      "next": 12.86,
+      "beats": 2
+    },
+    {
+      "roll": "a21",
+      "begin": 15.72,
+      "down": 16.8,
+      "next": 18.96,
+      "beats": 2
+    }
+  ],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 20928000,
+    "peak_residual": 1.1874362826347351e-07,
+    "rms_residual": 6.807017142460911e-09
+  },
+  "program_points": 22.13757,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    22.13757,
+    34.13757
+  ],
+  "control_name": "phase_cue_0.55_2_0.75",
+  "wav_sha256": "e09164727ed31ba5d15faf90d171e3f3730ec663217cbfa92c5449e8ec15ae2e",
+  "review": "CONTROL_ONLY"
+}

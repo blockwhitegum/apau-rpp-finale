@@ -1,0 +1,230 @@
+{
+  "task": "r05",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 10.83333,
+  "program_final_norm": 10.83333,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "至少一个必要动作的得分不足一半",
+    "m2 切边穿过主唱或伴唱音符，请复听有无断词",
+    "m8 切边穿过主唱或伴唱音符，请复听有无断词",
+    "m5 切边穿过主唱或伴唱音符，请复听有无断词",
+    "m7 切边穿过主唱或伴唱音符，请复听有无断词",
+    "m1 切边穿过主唱或伴唱音符，请复听有无断词",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "b2eca4e365e89df7a79477918e3afd570cb48a3f2f69f69cb7ea23cb61852cb6",
+  "reference_id": "46b4a7e0b81e8d914688176a5881f1034394ef09bf396b14e24d0b039e12cc5b",
+  "rubric_id": "2f63576e1c9acb2baf23467db991e250f51804c36d7a523f55aa31585348dd38",
+  "items": [
+    {
+      "id": "m2",
+      "roll": "a01",
+      "credit": 0.1,
+      "decision": {
+        "slot": "m2",
+        "roll": "a01",
+        "in_sample": 529920,
+        "gain_db": -1.0,
+        "fade_ms": 45.0
+      },
+      "detail": {
+        "roll": 1,
+        "anchor": 0.0,
+        "sync_error_ms": 580.1
+      }
+    },
+    {
+      "id": "m11",
+      "roll": "a02",
+      "credit": 0.0,
+      "decision": {
+        "slot": "m11",
+        "roll": "a08",
+        "in_sample": 639360,
+        "gain_db": -1.0,
+        "fade_ms": 45.0
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "m4",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": {
+        "slot": "m4",
+        "roll": "a02",
+        "in_sample": 39360,
+        "gain_db": -1.0,
+        "fade_ms": 45.0
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "m1",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": {
+        "slot": "m1",
+        "roll": "a12",
+        "in_sample": 664320,
+        "gain_db": -1.0,
+        "fade_ms": 45.0
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "m7",
+      "roll": "a05",
+      "credit": 0.0,
+      "decision": {
+        "slot": "m7",
+        "roll": "a11",
+        "in_sample": 44160,
+        "gain_db": -1.0,
+        "fade_ms": 45.0
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "m9",
+      "roll": "a06",
+      "credit": 0.0,
+      "decision": {
+        "slot": "m9",
+        "roll": "a05",
+        "in_sample": 699840,
+        "gain_db": -1.0,
+        "fade_ms": 45.0
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "m6",
+      "roll": "a07",
+      "credit": 0.1,
+      "decision": {
+        "slot": "m6",
+        "roll": "a07",
+        "in_sample": 652800,
+        "gain_db": -1.0,
+        "fade_ms": 45.0
+      },
+      "detail": {
+        "roll": 1,
+        "anchor": 0.0,
+        "sync_error_ms": 4155.623
+      }
+    },
+    {
+      "id": "m8",
+      "roll": "a08",
+      "credit": 0.0,
+      "decision": {
+        "slot": "m8",
+        "roll": "a03",
+        "in_sample": 348480,
+        "gain_db": -1.0,
+        "fade_ms": 45.0
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "m3",
+      "roll": "a09",
+      "credit": 1.0,
+      "decision": {
+        "slot": "m3",
+        "roll": "a09",
+        "in_sample": 553920,
+        "gain_db": -1.0,
+        "fade_ms": 45.0
+      },
+      "detail": {
+        "roll": 1,
+        "anchor": 1.0,
+        "sync_error_ms": 51.713
+      }
+    },
+    {
+      "id": "m12",
+      "roll": "a10",
+      "credit": 0.1,
+      "decision": {
+        "slot": "m12",
+        "roll": "a10",
+        "in_sample": 364800,
+        "gain_db": -1.0,
+        "fade_ms": 45.0
+      },
+      "detail": {
+        "roll": 1,
+        "anchor": 0.0,
+        "sync_error_ms": -6272.456
+      }
+    },
+    {
+      "id": "m5",
+      "roll": "a11",
+      "credit": 0.0,
+      "decision": {
+        "slot": "m5",
+        "roll": "a06",
+        "in_sample": 158400,
+        "gain_db": -1.0,
+        "fade_ms": 45.0
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "m10",
+      "roll": "a12",
+      "credit": 0.0,
+      "decision": {
+        "slot": "m10",
+        "roll": "a04",
+        "in_sample": 788160,
+        "gain_db": -1.0,
+        "fade_ms": 45.0
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    }
+  ],
+  "extra": [],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 3840000,
+    "peak_residual": 1.1896323570681488e-07,
+    "rms_residual": 6.485564548279248e-08
+  },
+  "program_points": 8.66666,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    8.66666,
+    20.66666
+  ],
+  "control_name": "v2_scene_0.12_1.1_2.3_activity",
+  "wav_sha256": "032a2c2b661ef4505c775c89ae8e90ae827534e142507e4ff00e6740110a7888",
+  "review": "CONTROL_ONLY"
+}

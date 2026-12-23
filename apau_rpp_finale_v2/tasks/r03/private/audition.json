@@ -1,0 +1,362 @@
+{
+  "a01": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a01.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a01_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a01": {
+        "first_bpm": 171.0,
+        "second_bpm": 171.0,
+        "hits_near_first": 1
+      }
+    }
+  },
+  "a02": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a02.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a02_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  },
+  "a03": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a03.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a03_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a03": {
+        "first_bpm": 115.0,
+        "second_bpm": 115.773,
+        "hits_near_first": 1
+      }
+    }
+  },
+  "a04": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a04.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a04_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  },
+  "a05": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a05.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a05_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  },
+  "a06": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a06.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a06_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  },
+  "a07": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a07.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a07_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a07": {
+        "first_bpm": 92.5,
+        "second_bpm": 92.317,
+        "hits_near_first": 5
+      }
+    }
+  },
+  "a08": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a08.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a08_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a08": {
+        "first_bpm": 82.5,
+        "second_bpm": 165.0,
+        "hits_near_first": 1
+      }
+    }
+  },
+  "a09": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a09.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a09_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a09": {
+        "first_bpm": 110.0,
+        "second_bpm": 110.0,
+        "hits_near_first": 6
+      }
+    }
+  },
+  "a10": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a10.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a10_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a10": {
+        "first_bpm": 120.0,
+        "second_bpm": 120.0,
+        "hits_near_first": 1
+      }
+    }
+  },
+  "a11": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a11.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a11_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  },
+  "a12": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a12.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a12_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  },
+  "a13": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a13.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a13_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  },
+  "a14": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a14.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a14_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a14": {
+        "first_bpm": 80.0,
+        "second_bpm": 80.0,
+        "hits_near_first": 1
+      }
+    }
+  },
+  "a15": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a15.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a15_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  },
+  "a16": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a16.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a16_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a16": {
+        "first_bpm": 64.0,
+        "second_bpm": 59.755,
+        "hits_near_first": 6
+      }
+    }
+  },
+  "a17": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a17.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a17_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a17": {
+        "first_bpm": 92.991,
+        "second_bpm": 87.538,
+        "hits_near_first": 0
+      }
+    }
+  },
+  "a18": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a18.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a18_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  },
+  "a19": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a19.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a19_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a19": {
+        "first_bpm": 75.0,
+        "second_bpm": 75.0,
+        "hits_near_first": 2
+      }
+    }
+  },
+  "a20": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a20.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a20_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a20": {
+        "first_bpm": 94.0,
+        "second_bpm": 94.0,
+        "hits_near_first": 6
+      }
+    }
+  },
+  "a21": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a21.wav"
+      },
+      {
+        "label": "按工程数拍",
+        "path": "listen/a21_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  }
+}

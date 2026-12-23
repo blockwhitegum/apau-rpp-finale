@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APAU · 独立评阅记录</title><style>@@CSS@@ main{max-width:900px}select{min-width:145px}#monitor{position:sticky;top:8px;z-index:2;border:1px solid #749b8c;box-shadow:0 3px 12px #20372c12}#monitor audio{width:100%;height:39px;margin-top:8px}h2{overflow-wrap:anywhere}.pins{margin-top:10px;gap:6px}.item p{margin:9px 0}#how{font-size:14px}.item pre{white-space:pre-wrap}#report{max-height:220px;overflow:auto}.item{margin-top:18px}select{padding:8px}.field{display:flex;flex-direction:column;gap:4px}</style></head><body>
+<header><div class="container"><div class="eyebrow">APAU　/　REVIEW</div><span class="spacer"></span>评阅方留存</div></header>
+<main><div class="headline"><div id="tag" class="eyebrow accent"></div><h1 id="head">独立评阅记录</h1><div id="how" class="copy"></div></div>
+<div class="box" hidden id="monitor"><div class="flex between"><h3>实际交付</h3><select id="view" aria-label="回听版本"><option value="submitted.wav">交付原文件</option></select></div><audio id="listen" controls preload="metadata"></audio><details><summary>查看答卷说明</summary><pre id="report" class="mono"></pre></details></div>
+<form id="sheet"><div id="items"></div>
+<div class="box item"><div class="flex"><label>评阅人代号　<input required autocomplete="off" id="name" minlength="2" maxlength="90"></label></div>
+<div class="space"></div><label class="checkline"><input required type="checkbox" id="declare">本人已独立复核声音与相关材料，判断和证据由本人填写。</label>
+<div class="space"></div><button class="primary" type="submit">保存评阅记录</button><p class="muted" style="margin-top:12px">记录绑定当前材料。无需上传，保存后交给保管人。务必在关页前保存。</p></div></form><div id="msg" role="status"></div></main>
+<script>
+const payload=@@PAYLOAD@@;
+const $=id=>document.getElementById(id),isRef=payload.kind==='REFERENCE_REVIEW_V2',isArb=payload.kind==='ADJUDICATION_V2';
+$('tag').textContent=payload.task.toUpperCase();
+$('head').textContent=isRef?'参考事件核定':isArb?'分歧仲裁':'独立交付评阅';
+$('how').textContent=payload.explanation;
+let items=[...payload.items],audio=$('listen'),media=payload.playback;
+if(media){
+ $('monitor').hidden=false;$('report').textContent=media.notes;audio.src=media.audio;
+ if(media.paired)$('view').add(new Option('提示音与原卷合听','actual_with_music.wav'));
+ $('view').onchange=()=>{const pos=audio.currentTime,go=!audio.paused;audio.src=$('view').value;audio.currentTime=pos;if(go)audio.play().catch(()=>{})};
+}
+function node(parent,tag,text,cls=''){const el=document.createElement(tag);el.textContent=text;el.className=cls;parent.append(el);return el}
+function extra(parent,name,body){let more=node(parent,'details','');node(more,'summary',name);node(more,'pre',JSON.stringify(body,null,2),'mono')}
+if(isRef)items.push({id:'all',info:'整体核定 · 请记录通听情况与是否存在未列入的合理解读。'});
+for(let [k,row]of items.entries()){
+  let box=document.createElement('section');box.className='box item';$('items').append(box);
+  let title=document.createElement('h2');box.append(title);title.textContent=row.id+'　'+row.info;
+  if(row.votes)extra(box,isArb?'查阅两份交付评阅':'查阅两份原始首听',row.votes);
+  if(media){
+    let u=media.units[row.id];
+    if(u.hint)node(box,'p',u.hint);
+    if(u.decisions.length)extra(box,'查阅提交的动作',u.decisions);else node(box,'p','本项未登记动作，请对照原卷判断是否需要。','muted');
+    let pins=node(box,'div','','flex pins');
+    for(const t of u.times){
+      let b=node(pins,'button','▷ '+t.toFixed(3)+' s','minor');b.type='button';b.onclick=()=>{audio.currentTime=t;audio.play().catch(()=>{$('msg').textContent='请将对应音频与本表保存在同一目录。'})}
+    }
+  }
+  let flex=document.createElement('div');flex.className='flex';flex.style.marginTop='12px';box.append(flex);
+  for(let key of isRef?['outcome']:['T','A1','A2']){
+    let lab=document.createElement('label');lab.className='field';lab.textContent={outcome:'参考结论',T:'文字依据',A1:'实听一',A2:'实听二'}[key];
+    let s=document.createElement('select');s.id=key+k;s.required=true;s.add(new Option('请选择',''));
+    let choices=isRef?[['保留','confirm'],['修订后复听','revise'],['撤下','exclude']]:[['达成','1'],['部分达成','0.5'],['未达成','0']];
+    if(!isRef&&!isArb)choices.push(['需仲裁','unknown']);
+    for(let [a,b] of choices)s.add(new Option(a,b));
+    if(key==='T'&&!payload.has_notes){s.value='0';s.disabled=true}
+    lab.append(s);flex.append(lab)
+  }
+  let area=document.createElement('textarea');area.placeholder='填写时间、证据与判断理由';area.required=true;area.minLength=4;area.maxLength=8000;area.id='memo'+k;box.append(area);
+}
+$('sheet').onsubmit=e=>{
+  e.preventDefault();
+  let data={kind:payload.kind,task:payload.task,reviewer:$('name').value.trim(),created:new Date().toISOString(),independent:$('declare').checked,...payload.context,decisions:[]};
+  for(let [k,row] of items.entries()){
+    let x={id:row.id,evidence:$('memo'+k).value.trim()};
+    if(x.evidence.length<4){$('msg').textContent='请补充 '+row.id+' 的证据';return}
+    if(isRef){x.outcome=$('outcome'+k).value;if(row.id==='all'){data.outcome=x.outcome;data.evidence=x.evidence;continue}}
+    else for(let f of ['T','A1','A2']){const raw=$(f+k).value;x[f]=raw==='unknown'?null:Number(raw)}
+    data.decisions.push(x)
+  }
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
+  a.download=(isRef?'reference':isArb?'arbitration':'review_'+data.reviewer.replace(/[^\w\u4e00-\u9fff-]/g,'_'))+'.json';document.body.append(a);a.click();a.remove();$('msg').textContent='已请求下载。请在下载目录确认文件。';
+};
+</script></body></html>

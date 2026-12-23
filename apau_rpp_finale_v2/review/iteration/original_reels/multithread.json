@@ -1,0 +1,397 @@
+{
+  "rows": [
+    {
+      "file": "r01_a01_22535acc9cdf.npz",
+      "matching_hash": false,
+      "orig": "47251b76aab4f8572d060b9274b056fa9e465e586cb8222442f0665a207c07c3",
+      "repeat": "735035b4c4d86c37e3ece638b201dc468aa6bd4d32318fa9998530bd317e0524",
+      "max_abs_error": 2.4586915969848633e-07
+    },
+    {
+      "file": "r01_a02_1b4abdf739ec.npz",
+      "matching_hash": false,
+      "orig": "bdff20096059bd653a761cfdcffebbb41ab0f111ab79578b51a573b5a2354e06",
+      "repeat": "45b05309f0f0b97881004699a259c057081210d226555c9be50c364b4d3a170e",
+      "max_abs_error": 2.682209014892578e-07
+    },
+    {
+      "file": "r01_a03_40c9954449b9.npz",
+      "matching_hash": false,
+      "orig": "f7624052d8f622e941cf716683e71a8a9d4405b513f597706279d8f8982d6f68",
+      "repeat": "44246048202cd5070ad1957288765b6654419954de7f2165376c3b4dd1991a31",
+      "max_abs_error": 1.12876296043396e-06
+    },
+    {
+      "file": "r01_a04_10a68ba23e29.npz",
+      "matching_hash": false,
+      "orig": "667f7898698d789298a8665a1e28866ab6d29c634ac780029d7136c0c0efe711",
+      "repeat": "c185767721d6f10ed364f76bdd494c92e086b7368cc26c879897c80d3ef28265",
+      "max_abs_error": 3.0547380447387695e-07
+    },
+    {
+      "file": "r01_a05_a26c8852a383.npz",
+      "matching_hash": false,
+      "orig": "b4add66856a4d26b56c63bf5ace48ef7e5d54116aeec063fe61877a534b8913b",
+      "repeat": "4838287e2d097b332efab71916d4902b1626e11bea31123668bcc7691401d925",
+      "max_abs_error": 1.7881393432617188e-07
+    },
+    {
+      "file": "r02_a01_aad88430b911.npz",
+      "matching_hash": false,
+      "orig": "0b02da74d1e9c6b5c10fe10f270955d32d378d66c3504fc4e481e22b3ce7cf49",
+      "repeat": "349fb460ff5c14b443da362522e76434b45367993aaaeeec17e5b17592b7a4e8",
+      "max_abs_error": 4.991888999938965e-07
+    },
+    {
+      "file": "r02_a02_d5170f33cf11.npz",
+      "matching_hash": false,
+      "orig": "90c9ac4b70730a7923e68b686d3c1eda331bee1e85b7ffc535fb4b6216534c95",
+      "repeat": "bfcc2394f823786e450704f69656cdc6ba579fcc495175930ba252392268274d",
+      "max_abs_error": 1.862645149230957e-07
+    },
+    {
+      "file": "r02_a03_4e1d896939fb.npz",
+      "matching_hash": false,
+      "orig": "66d9935ce98f65b2b6ff91cd3bebab20558c42475714ff08bec88d6ebe28bc7d",
+      "repeat": "4a35ad84df65b0e75e1f6d0b468e73a626cb271b71ec8a4411c9b2b5a478830b",
+      "max_abs_error": 7.37607479095459e-07
+    },
+    {
+      "file": "r02_a04_8ea80fe460ff.npz",
+      "matching_hash": false,
+      "orig": "19e8ad451391eb7a2c2ac7e6c4b0f45e85949b5ceb46e88a649f79edfcff041c",
+      "repeat": "fee983796fe611d92dc37db92ea7b03780c0567b3997df49f17857b863860e98",
+      "max_abs_error": 1.8998980522155762e-07
+    },
+    {
+      "file": "r02_a05_3601f336e155.npz",
+      "matching_hash": false,
+      "orig": "79d743afa55e3d79fc768c3502bc625fd1fa12970c9fbc0e3d5a2104fa5f7fb3",
+      "repeat": "61732d0a348f4917e6484af50cdf8e55d4e3169695812bc1956e5420ebed78ed",
+      "max_abs_error": 4.023313522338867e-07
+    },
+    {
+      "file": "r02_a06_7aae0a9cf41b.npz",
+      "matching_hash": false,
+      "orig": "a21c3a2c3198f2a392bd2aa3a75998c92e789dcdbd25085a77a8be90f6b4abd7",
+      "repeat": "c58bc2350a5ded8ded376b0e977e1fec5fc7b1813247537b93aa0c660c169d69",
+      "max_abs_error": 2.086162567138672e-07
+    },
+    {
+      "file": "r02_a07_22eab97e63e0.npz",
+      "matching_hash": false,
+      "orig": "710bc4632ccfddf29c2c1e5e0ee68b77dcaff0a4ecd3babf8f47c9f685bed602",
+      "repeat": "26897dc6a11f7c19724b3e10c7e8afbd7145823194f19d45881ab134f1651a87",
+      "max_abs_error": 2.5331974029541016e-07
+    },
+    {
+      "file": "r02_a08_47914269584e.npz",
+      "matching_hash": false,
+      "orig": "c60660944c4d4377d8882ac9a22ed66bad5c66811d71974d140b78bd44c47002",
+      "repeat": "f59297c8be566f12bc4c75ae936ad2f17a974f9391bd15cea0a854915a3970f0",
+      "max_abs_error": 3.2223761081695557e-07
+    },
+    {
+      "file": "r03_a01_31324db6fed1.npz",
+      "matching_hash": false,
+      "orig": "84fff0386b07247babbc400804a2e14dd99065d5b3a204dea2d70ba29a6130af",
+      "repeat": "4dbee135450d65b81f5a1e44f9893244f93a3e0d1b5d4037f8de78fdd48910f7",
+      "max_abs_error": 2.980232238769531e-07
+    },
+    {
+      "file": "r03_a02_2f654ff141c2.npz",
+      "matching_hash": false,
+      "orig": "172b719bc72dbc1dbecf8932280b028a0bb0a31d45d74efc3a3b7dd4fe973019",
+      "repeat": "e9711f62c6d033dfb60f8dec7fc5b9a8682343927acc0a88a089798a40997c14",
+      "max_abs_error": 3.073364496231079e-07
+    },
+    {
+      "file": "r03_a03_d5872b8daae9.npz",
+      "matching_hash": false,
+      "orig": "ae37948a244ba78c8ddb9720228613ce5647cf4e5675ad95c6edfa7240c42c86",
+      "repeat": "1f5d400e721e236f2ae7f540becad5671a8c6e62eb2883dfcad4ff2e25cf2aa4",
+      "max_abs_error": 2.086162567138672e-07
+    },
+    {
+      "file": "r03_a04_3c6b67e71f15.npz",
+      "matching_hash": false,
+      "orig": "d3fb564e6b187672368d18ad500b2713b451fd6a8213f914a9eb37c7ac805fcc",
+      "repeat": "65e1ba50556b3c656643835c0ca7c888ca58d2053196f0682ae37490a815dc3b",
+      "max_abs_error": 4.76837158203125e-07
+    },
+    {
+      "file": "r03_a05_9d46f1e7487d.npz",
+      "matching_hash": false,
+      "orig": "0abdc250e39549c4366c407d7368cad0442401fa0996fc95567a2d0fa1576e66",
+      "repeat": "cc5509baadb23f92f9b75e64b77cf562deb08a04726973c20a0ba14391ac51b7",
+      "max_abs_error": 1.1920928955078125e-07
+    },
+    {
+      "file": "r03_a06_bc3c3985e126.npz",
+      "matching_hash": false,
+      "orig": "7c0ca845c42e5435227b31db6347344e046e936c5c888e06d40574344083ad6e",
+      "repeat": "5923319a052ee82b6eb09dd7f6ff7d1d9ffba93f9d39b9f2e9b41e629a53734a",
+      "max_abs_error": 5.103647708892822e-07
+    },
+    {
+      "file": "r03_a07_2e2ad4868e40.npz",
+      "matching_hash": false,
+      "orig": "6711e4d6851ff4f6388cbcbd10af6e18f84d6f742137140080b90f9bda43493e",
+      "repeat": "55ab6f48f5b1a06e33baa62ec5164289adc3293fc38bcd4a78408c9be49bf06f",
+      "max_abs_error": 1.9744038581848145e-07
+    },
+    {
+      "file": "r03_a08_a1e050725e12.npz",
+      "matching_hash": false,
+      "orig": "0ab4e370987094306f10cf7863c33970e726c13295e81939323212968a70b864",
+      "repeat": "1657db6edaa19c017864c5f3db4355cd2b1962055456607e687ce1f507d2183c",
+      "max_abs_error": 2.1420419216156006e-07
+    },
+    {
+      "file": "r03_a09_d642b8a155d0.npz",
+      "matching_hash": false,
+      "orig": "563d1fccdda830d8ff93b9d2fc0482da34aeafc50c3d835695a26144864d1ed8",
+      "repeat": "5f38fb25416a48ff10118d786c742a4f1f9755108283e90f693f9fe373eea335",
+      "max_abs_error": 4.0978193283081055e-07
+    },
+    {
+      "file": "r03_a10_7566028edf34.npz",
+      "matching_hash": true,
+      "orig": "0056df13258e266b9e3ae45351afa8444dcbb20b8a7e0c0648787a71b5db5a6c",
+      "repeat": "0056df13258e266b9e3ae45351afa8444dcbb20b8a7e0c0648787a71b5db5a6c",
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "r03_a11_78a17fa48692.npz",
+      "matching_hash": false,
+      "orig": "c2890f800acea3b52064f51826c0d1614def7076a139a2af5de290378e2621d6",
+      "repeat": "4981c91503f19635a90f015df03abc1ed2106de50f4e75b609cf7690fa1c7566",
+      "max_abs_error": 2.5331974029541016e-07
+    },
+    {
+      "file": "r03_a12_6ff42622084f.npz",
+      "matching_hash": false,
+      "orig": "6d424b0d857fc8f2e6a1a5f8001cbf48379f11342dce12a934d9e903b682a1d3",
+      "repeat": "e1c781c07bf3aff5aa991dced685fda8bb299732b177a40752a6b7bf068143e2",
+      "max_abs_error": 1.9371509552001953e-07
+    },
+    {
+      "file": "r03_a13_8a8874b710da.npz",
+      "matching_hash": false,
+      "orig": "7d1a683e1af626caf40a49316bf23862bc3a62aa3b529e329cff1c3a2fb2c66c",
+      "repeat": "6f288537190aae335590fb3b36e67105bd3ad120e8c85a5ecfd282bf23254ceb",
+      "max_abs_error": 2.7567148208618164e-07
+    },
+    {
+      "file": "r03_a14_c1a3785ea973.npz",
+      "matching_hash": false,
+      "orig": "2990812fbc439b7e9cba6407225226308fba13682011809bcc07b8efa0d94997",
+      "repeat": "426001ba8eff780d68fb55f879a9cfee95b5db5046cbdd301e5dafd6caf53d1d",
+      "max_abs_error": 2.0116567611694336e-07
+    },
+    {
+      "file": "r03_a15_9b9e45cfc02e.npz",
+      "matching_hash": false,
+      "orig": "6523e2d6dfcf9c704d4fe92d62bb68910efc3d721118b469f3ebc2215f15c7bd",
+      "repeat": "f8db61507ef89fbd1f04e6d53813a9cfbcf1e854e528bc0679d5b5571b24e0fe",
+      "max_abs_error": 2.086162567138672e-07
+    },
+    {
+      "file": "r03_a16_2b15222a3126.npz",
+      "matching_hash": false,
+      "orig": "2c914c772b4a349d6bd0b07ef3687d636a7e1bac4e8e4838c4b9d0665ba43eea",
+      "repeat": "f28d66967ab0d16de18ff773f3a7e6962976710bd06938e9dddb4ac30f641158",
+      "max_abs_error": 1.1920928955078125e-07
+    },
+    {
+      "file": "r03_a17_cc6d0f9a1096.npz",
+      "matching_hash": false,
+      "orig": "4c1baaeccef0a86c102925609a36998e0e3ad04d21d81581eabd65fee39aa568",
+      "repeat": "272587271f0a1f271b3fc15c405f661ba67fc15f70949e6322928f0172f087ca",
+      "max_abs_error": 2.0116567611694336e-07
+    },
+    {
+      "file": "r03_a18_520889462dc3.npz",
+      "matching_hash": false,
+      "orig": "d7af2c75a5833737eadcd12db91c578aac95ed039389b257a3c0600838c23b11",
+      "repeat": "263d577853c9bcefaca259e0e4ce881a99008ed516f88b213c78b19d7b3e8bfd",
+      "max_abs_error": 1.8905848264694214e-07
+    },
+    {
+      "file": "r03_a19_5aa662d372c7.npz",
+      "matching_hash": false,
+      "orig": "8690957de92b21165dd7cf7bfb3337aa82df21b633265ac323197d64f4fb39db",
+      "repeat": "62e6ba9f68ea0c8b4286385bbbb92804ba0b3f2106bbaba4e77955588431dae8",
+      "max_abs_error": 4.991888999938965e-07
+    },
+    {
+      "file": "r03_a20_88c6883ef78d.npz",
+      "matching_hash": false,
+      "orig": "a6c4164cf964d36ae35cd173593f504d34377719194f0523397810a879851a81",
+      "repeat": "9fb92ed473e76cd02a8515f119c0158416fc5c2cf6de5f20e956117b2f4ea305",
+      "max_abs_error": 2.7008354663848877e-07
+    },
+    {
+      "file": "r03_a21_f9a7c7797d91.npz",
+      "matching_hash": false,
+      "orig": "70c95da30356e12e038de58884607cb9f53ee29ede6dcddfb3e3e9dcdcce5ff4",
+      "repeat": "7d110aaf778494a98b321b77238e11d3ac07013ed25894593fad1aabdbd6fadd",
+      "max_abs_error": 1.3522803783416748e-06
+    },
+    {
+      "file": "r04_a01_436814039ed9.npz",
+      "matching_hash": false,
+      "orig": "13b7fed02dfecacb1bf8ba34f7ba2569faa81d4f8d3a1f95e4ff5179fbb62f20",
+      "repeat": "174e9f2463f4da37529ed88a0775097b20dd9251e79a9f0d4e0a6a75565a9cd7",
+      "max_abs_error": 3.2782554626464844e-07
+    },
+    {
+      "file": "r04_a02_cf28569fcea7.npz",
+      "matching_hash": false,
+      "orig": "97920ed33df821d0ac27d81939fe52286247780b9b3ff6cc4e638ae95dc2e0ae",
+      "repeat": "ac345ccf264203b6f61e2d80fb58a05e03b4af953749d79b3bde2d71ee7c6b21",
+      "max_abs_error": 7.152557373046875e-07
+    },
+    {
+      "file": "r04_a03_7572dd466d4b.npz",
+      "matching_hash": false,
+      "orig": "94a03706865abd9cdd7f2c888c96cab5f7756c09116de71b3e930fdee4b8bc14",
+      "repeat": "391005e9a5087640a6ceace5594e7924b144eb7ce5413f118a9a4db95267ee4f",
+      "max_abs_error": 4.116445779800415e-07
+    },
+    {
+      "file": "r04_a04_792e025ce54b.npz",
+      "matching_hash": false,
+      "orig": "d058742d6c76af05fcaa42cfda228510af640877fb3762804a964accaac8306c",
+      "repeat": "4a180b11d969f214a45804e22665859e7328fe931941d7babbb411f5a21173a4",
+      "max_abs_error": 4.805624485015869e-07
+    },
+    {
+      "file": "r04_a05_f52330b96bd5.npz",
+      "matching_hash": false,
+      "orig": "cea1204e6b9b310d79bcba2cc38c245ea04de43eb4ab3106b4b83c7d77943702",
+      "repeat": "5bf1f71efc0ca751e265f04f6bd93e682121dd1fb071acade6d63878304df915",
+      "max_abs_error": 2.942979335784912e-07
+    },
+    {
+      "file": "r04_a06_473fbeaa3ea2.npz",
+      "matching_hash": false,
+      "orig": "828db0f91cc441d49528c978318c77d4b191d17cb52eb85c2ea5fa59c9ebefb6",
+      "repeat": "fae4b1bfe1037ed157ba0fa6f555c7812c82d5279289bee6c2c4a2d5f1953b43",
+      "max_abs_error": 3.129243850708008e-07
+    },
+    {
+      "file": "r05_a01_9bae2f619ef7.npz",
+      "matching_hash": false,
+      "orig": "e6b8a3f86c6b221b96791e9ff9f86b37e0b843604800a1a1e26e025aa5d89c48",
+      "repeat": "034a45f8db3bd6f16146066eb52193fc5f422021f7d1feb0787e7013aaa28e81",
+      "max_abs_error": 5.587935447692871e-07
+    },
+    {
+      "file": "r05_a02_bfc666ff8dee.npz",
+      "matching_hash": true,
+      "orig": "93b79e22194d12ee0c1a812d2f11f5cb62e8c2f0a174a100eaeaefe2f3be88b0",
+      "repeat": "93b79e22194d12ee0c1a812d2f11f5cb62e8c2f0a174a100eaeaefe2f3be88b0",
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "r05_a03_6fb5c69bbb7a.npz",
+      "matching_hash": false,
+      "orig": "19a79036d56ab4d8798c21f434c9f8a63c4e37b5bbc066edc5802d68b6822cb0",
+      "repeat": "3336695f849b3ae281fb694dd8277dffacccfb9310730d420db415e21cab951b",
+      "max_abs_error": 5.550682544708252e-07
+    },
+    {
+      "file": "r05_a04_f1180ac28bf3.npz",
+      "matching_hash": false,
+      "orig": "b2e45343b4a69a4a6865d2cf4d044ca1a7cad3984a072a0fb04f9a83ec85af72",
+      "repeat": "50e6438955ba3b16cadd3a83535ed6379b87514a45a07a2ec7f43f1696617296",
+      "max_abs_error": 2.16066837310791e-06
+    },
+    {
+      "file": "r05_a05_ffe92ddbf0b4.npz",
+      "matching_hash": true,
+      "orig": "9a154b45bcc5c0abecc9191cdc7444d983bac15caf76d3e521fc1c17b9230a23",
+      "repeat": "9a154b45bcc5c0abecc9191cdc7444d983bac15caf76d3e521fc1c17b9230a23",
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "r05_a06_a9df02e83247.npz",
+      "matching_hash": true,
+      "orig": "46a2ff8c9d80dfca26a09f1c3146d1c96535a8ffa80befb93a5ca9a17c16be7d",
+      "repeat": "46a2ff8c9d80dfca26a09f1c3146d1c96535a8ffa80befb93a5ca9a17c16be7d",
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "r05_a07_d03136d16a03.npz",
+      "matching_hash": true,
+      "orig": "f53a2cda59991834b9440852015ef8f4fba2152787b92a09d3f16e236770b523",
+      "repeat": "f53a2cda59991834b9440852015ef8f4fba2152787b92a09d3f16e236770b523",
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "r05_a08_5e8015d30e91.npz",
+      "matching_hash": true,
+      "orig": "7cb9c52f948561b8fc6827cff5d4343883ad70ad41dfae6b33ba715cda28ef96",
+      "repeat": "7cb9c52f948561b8fc6827cff5d4343883ad70ad41dfae6b33ba715cda28ef96",
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "r05_a09_33487a35c60d.npz",
+      "matching_hash": true,
+      "orig": "110dd44684af16ed8be0e3e3890903a04c3c2a8dcab14ff811ea0f91d7b550d0",
+      "repeat": "110dd44684af16ed8be0e3e3890903a04c3c2a8dcab14ff811ea0f91d7b550d0",
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "r05_a10_09cacb0f3bc2.npz",
+      "matching_hash": true,
+      "orig": "362b2bccd9d3c67be0a3f4d7e37aab82878d2cb6209beb74ec9e154aea77da13",
+      "repeat": "362b2bccd9d3c67be0a3f4d7e37aab82878d2cb6209beb74ec9e154aea77da13",
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "r05_a11_c2e87eb6074d.npz",
+      "matching_hash": true,
+      "orig": "3e6a60dbc3144dd48bb1c37a4d64293e5bf9503e4e6c8cade32f344642d7a2e8",
+      "repeat": "3e6a60dbc3144dd48bb1c37a4d64293e5bf9503e4e6c8cade32f344642d7a2e8",
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "r05_a12_e3801cfea190.npz",
+      "matching_hash": true,
+      "orig": "8ee88c46421affb8335aee9ab07555ad411351a98e75a12e62bde2f4fc7e30af",
+      "repeat": "8ee88c46421affb8335aee9ab07555ad411351a98e75a12e62bde2f4fc7e30af",
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "r07_a01_9e109167bb5c.npz",
+      "matching_hash": false,
+      "orig": "4ba2732960df0c4e49efda6cde9d6cd00e58684f237fb824da17633fdf371dd2",
+      "repeat": "bd22d9f49e648bd0249ad804fb4f22a5c8ea3bc2c59dfaca771748f920519e56",
+      "max_abs_error": 2.60770320892334e-07
+    },
+    {
+      "file": "r07_a02_9aee73c85051.npz",
+      "matching_hash": false,
+      "orig": "a9fef6f9e31c36f6383a92ca599948c1dac806ee97e86e29020fe713f20d2da4",
+      "repeat": "6b2d457cef04cf40f0fc030f46c532ea452d8992cb79bb8f8cef8662d3a94474",
+      "max_abs_error": 1.7881393432617188e-07
+    },
+    {
+      "file": "r07_a03_654a8e735684.npz",
+      "matching_hash": false,
+      "orig": "f0d6501d06c05d3515d1df566bfbf321dd1d320d8aae4792599da7d14999f933",
+      "repeat": "c2e0854b8662cdef0a1b0541f1a3f5247e5b529c686454387df3ddee837deacd",
+      "max_abs_error": 1.7881393432617188e-07
+    },
+    {
+      "file": "r07_a04_72ffca9e7122.npz",
+      "matching_hash": false,
+      "orig": "ef428d4061962196d78d210153bf3f2d3d938dd3d1d9411e8cdd948dd3afd524",
+      "repeat": "2a8e486447e3f7eeb8825e4d8f6e951da8b96a0bea9f73b82730f3208671df5e",
+      "max_abs_error": 2.086162567138672e-07
+    }
+  ],
+  "highest_delta": 2.16066837310791e-06
+}

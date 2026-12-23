@@ -1,0 +1,137 @@
+{
+  "task": "r03",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 0.0,
+  "program_final_norm": 0.0,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "至少一个必要动作的得分不足一半",
+    "错拍号或未交",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "6dcd1333c5eaedaa04f2364c38f89857d654c5f39967a48c1c1688193bb61c8a",
+  "reference_id": "d10e36332fd8b21dbe42c77a45101df2af5a2c1b83d3c9da7fa4e3eec7dbf913",
+  "rubric_id": "efbe3651506bd72b4ca3dc54b168229925cbbadafbb426911a93bdd8814025be",
+  "items": [
+    {
+      "id": "a01",
+      "roll": "a01",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a03",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a07",
+      "roll": "a07",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a08",
+      "roll": "a08",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a09",
+      "roll": "a09",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a10",
+      "roll": "a10",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a14",
+      "roll": "a14",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a16",
+      "roll": "a16",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a17",
+      "roll": "a17",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a19",
+      "roll": "a19",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a20",
+      "roll": "a20",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    }
+  ],
+  "extra": [],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 20928000,
+    "peak_residual": 0.0,
+    "rms_residual": 0.0
+  },
+  "program_points": 0.0,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    0.0,
+    12.0
+  ],
+  "control_name": "empty",
+  "wav_sha256": "12852ddfa4fcf5eb49c1dee48d82006c8fba71a2189aeca64a21cea5b7e239cd",
+  "review": "CONTROL_ONLY"
+}

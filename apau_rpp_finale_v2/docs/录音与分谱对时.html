@@ -1,0 +1,156 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>录音里的演奏和工程时码合得上吗？ · APAU</title><style>*{box-sizing:border-box}
+:root{font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:#182e30;background:#f5f4ef;--fg:#183033;--soft:#627373;--border:#d4dcd7;--white:#fffefa;--lime:#d7ec9e;--teal:#116553;--orange:#e28c50;--mono:Consolas,"SFMono-Regular",monospace}
+body{margin:0;font-size:14px;line-height:1.7}main,.container{width:min(1230px,93%);margin:auto}a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}header{padding:17px 0;background:#183033;color:#f7f5ed}header .container,.flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.between{justify-content:space-between}.eyebrow,.code,code,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:600}header .eyebrow{color:var(--lime)}.brand{display:flex;align-items:center;gap:4px;margin-right:8px;height:24px}.brand i{display:block;border-radius:5px;width:3px;height:11px;background:var(--lime)}.brand i:nth-child(2){height:22px}.brand i:nth-child(3){height:17px}.brand i:nth-child(4){height:7px}.brand i:nth-child(5){height:16px}.spacer{flex:1}
+main{padding:30px 0 62px}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3vw,38px);line-height:1.32;font-weight:650;letter-spacing:-.035em;margin:8px 0 12px}h2{font-size:18px;line-height:1.4;font-weight:650}h3{font-size:15px}p+p{margin-top:9px}small,.muted{color:var(--soft);font-size:13px}.intro{font-size:15px;max-width:920px;color:#394e4f;white-space:pre-wrap}.headline{margin-bottom:22px}.pill{font-size:12px;display:inline-flex;background:#e0ecdd;border-radius:6px;color:#25583d;padding:3px 9px;align-items:center;gap:6px;font-weight:600}.hold{background:#f9e7d7;color:#874716}.box,details.block{background:var(--white);border:1px solid var(--border);border-radius:13px;padding:19px 22px;min-width:0}.box+.box,.box+details,details+.box,details+details{margin-top:15px}
+button,select,input,textarea,.filebutton{font:inherit;color:inherit;background:#fff;border:1px solid #c6d0cb;border-radius:7px;padding:8px 11px;max-width:100%;min-width:0;line-height:1.4}select{padding-right:20px}input[type=number]{font:14px var(--mono)}button,.filebutton{font-weight:550;cursor:pointer;transition:color .15s,background .15s,border-color .15s;white-space:nowrap}button:hover,.filebutton:hover{background:#e9f0ea;border-color:#91a79b}button:disabled{opacity:.48;cursor:default}.primary{background:var(--teal);color:white;border-color:var(--teal)}.primary:hover{background:#124c44;border-color:#124c44}.minor{padding:5px 9px;font-size:13px}.subtle{border-color:transparent;background:none;color:var(--teal)}button:focus-visible,summary:focus-visible,input:focus,textarea:focus,select:focus{outline:3px solid #d2a672;outline-offset:1px}textarea{display:block;width:100%;resize:vertical;background:#fff;line-height:1.65;min-height:70px;padding:10px;margin:9px 0}details summary{cursor:pointer;user-select:none;font-weight:600}details[open] summary{margin-bottom:11px}pre,.copy{white-space:pre-wrap;word-break:break-word;font:inherit;line-height:1.86}pre.mono{font-family:var(--mono);font-size:13px;background:#f0f2ed;border-radius:8px;padding:12px;overflow:auto;max-height:380px}.row{border-bottom:1px solid #e1e6e2;padding:11px 0}.row:last-child{border-bottom:0}.row .code,.accent{color:var(--teal);font-weight:650}.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(305px,1fr);gap:18px;align-items:start}.stack{min-width:0}.num{font-family:var(--mono);font-weight:500;letter-spacing:-.02em;font-size:25px}.note{border-left:3px solid #be9662;background:#faf1e5;padding:12px 16px;margin:16px 0;color:#594127;border-radius:0 7px 7px 0}hr{border:0;border-top:1px solid var(--border);margin:17px 0}footer{margin-top:28px;color:var(--soft);font-size:12px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left}th,td{vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--border);white-space:nowrap}th{background:#edf2eb;font-weight:500}td.wide{white-space:normal;min-width:170px}.space{height:12px}.checkline{display:flex;align-items:center;gap:8px}.checkline input{accent-color:var(--teal);width:17px;height:17px}
+#msg{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);padding:11px 19px;background:#173435;color:white;border-radius:9px;box-shadow:0 3px 20px #172a2930;max-width:85vw;z-index:4}#msg:empty{display:none}
+@media(max-width:900px){.grid{grid-template-columns:1fr}main{padding-top:18px}.box,details.block{padding:15px}.flex{gap:8px}.intro{font-size:14px}.num{font-size:22px}header{padding:11px 0}.widehide{display:none}}
+article{color:#203f41;background:#fffefb;border:1px solid #cddbd6;border-radius:18px;padding:clamp(16px,4.5vw,60px);max-width:100%;overflow-wrap:anywhere;line-height:1.88}main{max-width:1130px}h1{text-wrap:balance;font-size:clamp(26px,3.4vw,48px);letter-spacing:-.02em;line-height:1.26;margin:0 0 26px}h2{font-size:23px;margin:38px 0 15px;padding-top:21px;border-top:1px solid #d6dcd5;scroll-margin-top:12px}h3{font-size:18px;margin:23px 0 8px}li{margin:8px 0}p{margin:13px 0}ul,ol{padding-left:1.45em}strong{color:#144e46}a{font-weight:550;text-underline-offset:.22em}article a:hover{background:#e8f4df}article code{font: .91em var(--mono);padding:.12em .26em;background:#eaf1ed;border-radius:4px}article pre{border-radius:10px;background:#173b3c;padding:15px 19px;overflow-x:auto;line-height:1.7}article pre code{display:block;background:none;color:#fffefa;font-size:14px}.scroll{overflow-x:auto;margin:23px 0}table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.75}td,th{border-bottom:1px solid #dce4da;min-width:90px;vertical-align:top;padding:11px 12px}th{background:#e5efe8;text-align:left;white-space:nowrap;color:#144a44}tr:nth-child(even){background:#f4f7f1}nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}nav a,.jump{display:inline-block;border:1px solid #c7d6d2;border-radius:8px;color:#146354;background:#fffefa;padding:6px 12px;text-decoration:none;font-size:13px}header a{color:#fff}main .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:15px}img{max-width:100%}.warning{font-size:13px;color:#934310}@media(max-width:600px){header .eyebrow{font-size:10px}header .brand{display:none}h2{font-size:20px}td,th{min-width:113px}.jump{font-size:12px}article{font-size:15px}nav a{padding:5px 7px;font-size:12px}}@media print{nav,header,footer,.tools{display:none}article{padding:0;border:none}body{background:white}.scroll{overflow:visible}td,th{min-width:0;white-space:normal}pre{white-space:pre-wrap}h2,h3{break-after:avoid}tr{break-inside:avoid}}</style></head><body><header><div class="container"><span class="brand"><i></i><i></i><i></i><i></i><i></i></span><span class="eyebrow">APAU　/　RPP　02</span><span class="spacer"></span><a href="../index.html">回到收官系列</a></div></header><main><div class="tools"><a class="jump" href="../review/priority.html">争议复听 ↗</a><a class="jump" href="../guide.html">阅读总览</a><a class="jump" href="录音与分谱对时.md">原始 Markdown</a><span class="spacer"></span><span class="warning">保管人阅读　·　内含评阅线索</span></div><nav><a href="#p1">先听九卷</a><a href="#p2">R05 的两组回应</a><a href="#p3">分声部重查的限制</a><a href="#p4">怎样复算</a></nav><article><h1>录音里的演奏和工程时码合得上吗？</h1>
+<p><a href="../review/timing/index.html">打开 64 卷对时与复听</a>　<a href="../review/timing/rolls.csv">原始记录</a>　<a href="../review/timing/level_check.csv">另一种测法</a>　<a href="复听清单.html">核定清单</a></p>
+<p><strong>目前没有支持整卷平移的充分证据。</strong> 最好先看 <a href="../review/timing/index.html#r03-a17">R03 的五拍小节</a>。把整组演奏起音向前移 315 毫秒，或向后移 25 毫秒，两处的相关系数几乎相同。若只取最高相关的位置，可能错过整整一个细分拍。实际听者还要决定那个延音能否作为小节第一拍。</p>
+<p>本次新增的检查直接读取六个考生包里的录音，并从存档重新解析所有在用声部。共 64 卷、65,812 次音符起音，重叠声部各计一次。程序在比较时把同一时间格的起音合并，扣掉卷边后剩 16,755 个有效格。没有用示范成品生成测试依据。检查只供保管人排查时钟和遮蔽问题，不改变评分、容差或正式资格。</p>
+<h2 id="p1">先听九卷</h2>
+<p>两种起音测法分别考察频谱变化和短时电平上升。先在前后半秒里寻找最强的整体吻合，再看原点前后 75 毫秒内最强的位置。表中时间单位为毫秒，正值表示录音中的变化较晚。箭头左边是近处的结果，右边是半秒内的全域结果。若两个结果相同，只写一次。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>卷</th>
+<th align="right">频谱起音</th>
+<th align="right">电平起音</th>
+<th align="right">音级轮廓全域峰</th>
+<th>优先核对</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../review/timing/index.html#r03-a17">R03 a17</a></td>
+<td align="right">+25 → −315</td>
+<td align="right">+30</td>
+<td align="right">+80</td>
+<td>延音起拍后能否数足五拍。两个频谱峰的相关系数为 0.15997 和 0.16032</td>
+</tr>
+<tr>
+<td><a href="../review/timing/index.html#r03-a20">R03 a20</a></td>
+<td align="right">+10 → +490</td>
+<td align="right">+20</td>
+<td align="right">+40</td>
+<td>两峰相隔 480 毫秒，相关系数 0.42508 和 0.43091。请听六拍过门与人声交接</td>
+</tr>
+<tr>
+<td><a href="../review/timing/index.html#r01-a03">R01 a03</a></td>
+<td align="right">+15</td>
+<td align="right">+30 → −190</td>
+<td align="right">−40</td>
+<td>先后两张批注分别对应底鼓变化与主音进入</td>
+</tr>
+<tr>
+<td><a href="../review/timing/index.html#r02-a11">R02 a11</a></td>
+<td align="right">+15</td>
+<td align="right">+20 → −430</td>
+<td align="right">+40</td>
+<td>辨别独立跟唱的第一次起音及最后一次释放</td>
+</tr>
+<tr>
+<td><a href="../review/timing/index.html#r03-a05">R03 a05</a></td>
+<td align="right">−20</td>
+<td align="right">−20 → −405</td>
+<td align="right">+40</td>
+<td>普通四拍，换乐器后能否连续数下去</td>
+</tr>
+<tr>
+<td><a href="../review/timing/index.html#r03-a07">R03 a07</a></td>
+<td align="right">+5</td>
+<td align="right">+10 → −315</td>
+<td align="right">+40</td>
+<td>听弦乐退下后独奏与唱线如何接手</td>
+</tr>
+<tr>
+<td><a href="../review/timing/index.html#r03-a02">R03 a02</a></td>
+<td align="right">+20</td>
+<td align="right">+30</td>
+<td align="right">+120</td>
+<td>普通四拍，延长音与换音有无错位</td>
+</tr>
+<tr>
+<td><a href="../review/timing/index.html#r05-a11">R05 a11</a></td>
+<td align="right">−15</td>
+<td align="right">−15</td>
+<td align="right">+140</td>
+<td>两组人声回应，见下文</td>
+</tr>
+<tr>
+<td><a href="../review/timing/index.html#r05-a07">R05 a07</a></td>
+<td align="right">+15</td>
+<td align="right">+15</td>
+<td align="right">+60</td>
+<td>后半卷起音少于 12 格。复听钢琴高音后留下的尾声</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>频谱起音有 62 卷、电平起音有 60 卷的全域最高点在 ±75 毫秒内。两者都在该范围的共 58 卷。所有卷的频谱近峰落在 −25 至 +25 毫秒，电平近峰落在 −20 至 +40 毫秒。两种近峰位置相差的中位数为 5 毫秒，最大 20 毫秒。</li>
+<li>近峰只允许在原点附近找，天然偏向原位置。因此保留全域结果和整条曲线。强烈重复的节奏会产生多个竞争位置。同卷两种测法也共享录音和分谱，不是两份独立听证。</li>
+<li>音级轮廓有 62 卷的全域峰在 ±100 毫秒内。加上前两项的远处峰和不能比较后半卷的一项，列出上表九卷。其余 55 卷仍须独立听辨。筛查阈值不进入评分。另列的 17 个争议片段与这里九卷有交集，检查目的不同。</li>
+</ul>
+<h2 id="p2">R05 的两组回应</h2>
+<p><a href="../review/timing/index.html#r05-a11">直接播放两处首音</a>　<a href="../tasks/r05/private/index.html#go=a11">声音和分谱</a>　<a href="../review/timing/responses.json">计算结果</a></p>
+<p>这一卷的音级峰偏后 140 毫秒，超过同步动作 ±80 毫秒的满分容差。全卷音高轮廓的移动量不能直接拿来改一个字的起点。为此，看到整卷结果后又单查 m5 的两个局部。</p>
+<p>原工程 B09-MELODY 的第 22477 至 22499 行有两组 64、64、52、59、59、47。分谱换算到原混音的两个起点相距 4.173913 秒。比较首音前 80 至 40 毫秒和首音前后各 20 毫秒的两个等长窗口。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>卷内分谱首音</th>
+<th align="right">先前电平</th>
+<th align="right">首音附近电平</th>
+<th align="right">上升幅度</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>11.99903 秒</td>
+<td align="right">−33.43 dBFS</td>
+<td align="right">−14.49 dBFS</td>
+<td align="right">18.94 dB</td>
+</tr>
+<tr>
+<td>16.17294 秒</td>
+<td align="right">−32.60 dBFS</td>
+<td align="right">−14.48 dBFS</td>
+<td align="right">18.12 dB</td>
+</tr>
+</tbody></table></div>
+<p>两处都出现了明显的声音变化。按分谱位置从各自首音前 50 毫秒开始，取 1.15 秒双声道原声片段，未移位的归一化内积约 0.011。前后 350 毫秒内搜索，最高约 0.089。另用 10 毫秒窗、5 毫秒步长，在各首音前 200 至后 1,250 毫秒比较分贝轮廓，相关系数约 0.433。分谱相同不表示能在混音中逐采样相消。这些量也不能证明是哪一个人唱了这个字。仍须听首字是否完整、第二次回应是否自然收住。</p>
+<h2 id="p3">分声部重查的限制</h2>
+<p>除 64 组合奏外，还检查了 35 组分声部关系。R02 和 R04 只改变用来比较的分谱，实际播放完整录音。R06 可以切换真正的分组文件。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>组合</th>
+<th>观察</th>
+<th>首听后怎样使用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R02 的 11 卷人声分谱</td>
+<td>a03 与 a05 的频谱变化在另一处更强，a08 的音级全域峰在 +140 毫秒</td>
+<td>三卷都未列入必报。请确认是否漏掉持续异音级的跟唱，不能以整卷对齐为理由排除</td>
+</tr>
+<tr>
+<td>R04 的 6 卷搓碟分谱</td>
+<td>a01 和 a06 只有 9 和 7 个有效起音格。a03、a05 的全域与近峰分离，a02 和 a04 比较接近</td>
+<td>混音中其他鼓击与节奏会抬高结果。两卷不足以估计，另两卷有竞争位置。不能用此法自动批准或排除任何一组搓碟</td>
+</tr>
+<tr>
+<td>R06 的 9 组吉他和 9 组钢琴</td>
+<td>18 组频谱起音峰都在 ±30 毫秒内。a03 的钢琴前半卷太稀疏</td>
+<td>有助检查换线与整卷错位。是否听得出接手、压低后是否吞掉支撑仍需单听和合听</td>
+</tr>
+</tbody></table></div>
+<h2 id="p4">怎样复算</h2>
+<ol>
+<li>校验考生 ZIP 和每段录音的指纹。按存档版本、媒体偏移、速度图和音符事件重新构造时间序列。R06 合奏用三路和除以三。另保留单路检查。</li>
+<li>频谱法把 48 kHz 立体声降采样到 24 kHz，用 40 毫秒 Hann 窗、5 毫秒步长，逐频带按原卷均值压缩，汇总前后 5 毫秒之间的正增量，并做 12 毫秒标准差的平滑。分谱侧按 5 毫秒每格汇总起音力度再开平方。</li>
+<li>电平法另从 48 kHz 录音和另一套工程读取程序出发。逐 5 毫秒比较相邻两个 20 毫秒 RMS 窗，只保留电平增加。两种方法均在固定的谱面区间上去均值计算相关系数，预留两端各 0.5 秒。半卷计算共享分界附近用于检验偏移的录音。</li>
+<li>音级法剔除按轨名识别出的鼓、搓碟、噪声与控制轨等。用 160 毫秒窗、20 毫秒步长在 32 至 95 的 MIDI 音域提取局部频谱峰，折到十二音级。按时刻归一化、各音级去全卷比较区间的均值，合并比较。轨名不保证分类正确，持续音与混响会使峰值变宽。</li>
+<li>测量前保存方法和脚本指纹。频谱法与电平法是本轮工程内的两种测法。检查相对方向时用真实测试片段的已知平移副本，共做九次检查。这些副本不进入题目或评阅依据。最初电平法把恰在卷尾的分析时刻也计入序列，导致五卷在裁去半秒后多一个非空格。已改为区间左闭右开，64 卷均逐个核对有效格数。</li>
+</ol>
+<p><a href="../tools/timing.py">频谱与分谱方法</a>　<a href="../tests/timing.py">另一套电平计算</a>　<a href="../review/timing/method.json">设置和指纹</a>　<a href="../review/timing/results.json">汇总</a>　<a href="../review/timing/profiles.json">曲线</a>　<a href="../review/timing/verified.json">测试</a>　<a href="../review/timing/viewer.json">网页复核</a></p>
+<p>本页只做工程诊断。真实录音与历史分谱对时是必要的检查。判断某个乐器在混音里是否可辨，仍应先封存不知答案的听者意见，再对照原工程和争议记录核定。</p>
+</article><footer><a href="../index.html">回到首页</a><span>仅限内部获准使用　·　禁止训练与公开传播</span></footer></main></body></html>

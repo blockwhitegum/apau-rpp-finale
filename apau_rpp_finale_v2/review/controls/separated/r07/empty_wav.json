@@ -1,0 +1,73 @@
+{
+  "task": "r07",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 0.0,
+  "program_final_norm": 0.0,
+  "release_status": "HOLD_DIAGNOSTIC",
+  "integrity": [],
+  "rework_reasons": [
+    "至少一个必要动作的得分不足一半",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "2b5ede7be56e9bc9bba85c5f849de9520404c3cf291ad6fe9b07d0c5c7f189b9",
+  "reference_id": "2c221e29180d091310e07bfd71f15f3d51b4c35ea81fd04dc11ddf7b2cf241a7",
+  "rubric_id": "2dbd8ebbe081c71c31825ca808a228ef1ecc82ba347825b7a186a0bb7fe90aec",
+  "items": [
+    {
+      "id": "a01",
+      "roll": "a01",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a02",
+      "roll": "a02",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a03",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a04",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    }
+  ],
+  "extra": [],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 7344000,
+    "peak_residual": 0.0,
+    "rms_residual": 0.0
+  },
+  "program_points": 0.0,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    0.0,
+    12.0
+  ],
+  "control_name": "empty",
+  "wav_sha256": "4cf6abeeaae326a2f346be606c37345be93fca7eacabfa3a6b86a782bcce2433",
+  "review": "CONTROL_ONLY"
+}

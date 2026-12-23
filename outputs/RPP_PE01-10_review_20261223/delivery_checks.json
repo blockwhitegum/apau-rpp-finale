@@ -1,0 +1,1654 @@
+{
+  "split_editions": {
+    "apau_editorial_delivery_pack": {
+      "head": "e5aa5ba",
+      "scoring_files_different": [],
+      "status": {
+        "repo": "apau_editorial_delivery_pack",
+        "version": "1.0.1-public-practice-review",
+        "tasks": [
+          "pe01",
+          "pe02",
+          "pe05",
+          "pe10"
+        ],
+        "edition": "PUBLIC_PRACTICE_AND_REVIEW_ONLY",
+        "catalog_dedup": "PASS",
+        "public_subtractable_beds": 0,
+        "gold_validation_fixture": "PASS_FIXTURE_ONLY",
+        "dsp_lean_baselines": "PASS",
+        "unit_tests": "PASS",
+        "astra_final_review": "NEEDS_FIXES_FIRST -> ALL_CRITICAL_AND_HIGH_FIXED",
+        "human_listener_1": "PENDING",
+        "human_listener_2": "PENDING",
+        "human_adjudication": "PENDING",
+        "redistribution_rights": "PENDING",
+        "training_allowed": false
+      }
+    },
+    "apau_broadcast_qc_pack": {
+      "head": "d60f90f",
+      "scoring_files_different": [],
+      "status": {
+        "repo": "apau_broadcast_qc_pack",
+        "version": "1.0.1-public-practice-review",
+        "tasks": [
+          "pe03",
+          "pe04",
+          "pe09"
+        ],
+        "edition": "PUBLIC_PRACTICE_AND_REVIEW_ONLY",
+        "catalog_dedup": "PASS",
+        "public_subtractable_beds": 0,
+        "gold_validation_fixture": "PASS_FIXTURE_ONLY",
+        "dsp_lean_baselines": "PASS",
+        "unit_tests": "PASS",
+        "astra_final_review": "NEEDS_FIXES_FIRST -> ALL_CRITICAL_AND_HIGH_FIXED",
+        "human_listener_1": "PENDING",
+        "human_listener_2": "PENDING",
+        "human_adjudication": "PENDING",
+        "redistribution_rights": "PENDING",
+        "training_allowed": false
+      }
+    },
+    "apau_live_showcontrol_pack": {
+      "head": "578adf0",
+      "scoring_files_different": [],
+      "status": {
+        "repo": "apau_live_showcontrol_pack",
+        "version": "1.0.1-public-practice-review",
+        "tasks": [
+          "pe06",
+          "pe07",
+          "pe08"
+        ],
+        "edition": "PUBLIC_PRACTICE_AND_REVIEW_ONLY",
+        "catalog_dedup": "PASS",
+        "public_subtractable_beds": 0,
+        "gold_validation_fixture": "PASS_FIXTURE_ONLY",
+        "dsp_lean_baselines": "PASS",
+        "unit_tests": "PASS",
+        "astra_final_review": "NEEDS_FIXES_FIRST -> ALL_CRITICAL_AND_HIGH_FIXED",
+        "human_listener_1": "PENDING",
+        "human_listener_2": "PENDING",
+        "human_adjudication": "PENDING",
+        "redistribution_rights": "PENDING",
+        "training_allowed": false
+      }
+    }
+  },
+  "zip_checks": [
+    {
+      "name": "pe01-input.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe01-listener.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe01-evaluator.zip",
+      "hash_match": true,
+      "has_private": true,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe02-input.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe02-listener.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe02-evaluator.zip",
+      "hash_match": true,
+      "has_private": true,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe03-input.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe03-listener.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe03-evaluator.zip",
+      "hash_match": true,
+      "has_private": true,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe04-input.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe04-listener.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe04-evaluator.zip",
+      "hash_match": true,
+      "has_private": true,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe05-input.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe05-listener.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe05-evaluator.zip",
+      "hash_match": true,
+      "has_private": true,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe06-input.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe06-listener.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe06-evaluator.zip",
+      "hash_match": true,
+      "has_private": true,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe07-input.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe07-listener.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe07-evaluator.zip",
+      "hash_match": true,
+      "has_private": true,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe08-input.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe08-listener.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe08-evaluator.zip",
+      "hash_match": true,
+      "has_private": true,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe09-input.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe09-listener.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe09-evaluator.zip",
+      "hash_match": true,
+      "has_private": true,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe10-input.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe10-listener.zip",
+      "hash_match": true,
+      "has_private": false,
+      "has_apau_post": false
+    },
+    {
+      "name": "pe10-evaluator.zip",
+      "hash_match": true,
+      "has_private": true,
+      "has_apau_post": false
+    }
+  ],
+  "clean_unzip_pe06": {
+    "exit_code": 1,
+    "stderr_last": [
+      "ModuleNotFoundError: No module named 'apau_post'"
+    ]
+  },
+  "tasks": {
+    "pe01": {
+      "edition": "apau_editorial_delivery_pack",
+      "files_checked": 16,
+      "different": [],
+      "requested": [
+        "print.wav",
+        "automation.json",
+        "notes.md"
+      ],
+      "gold_delivered": [
+        "automation.json",
+        "notes.md",
+        "print.wav"
+      ],
+      "missing_in_gold": [],
+      "human_review_files": 0,
+      "no_fixture": {
+        "program_final_norm": 100.0,
+        "final_score": null,
+        "pending_range": [
+          56.0,
+          100.0
+        ],
+        "status": "PENDING_REVIEW"
+      }
+    },
+    "pe02": {
+      "edition": "apau_editorial_delivery_pack",
+      "files_checked": 17,
+      "different": [],
+      "requested": [
+        "spot.wav",
+        "edits.json"
+      ],
+      "gold_delivered": [
+        "edits.json",
+        "spot.wav"
+      ],
+      "missing_in_gold": [],
+      "human_review_files": 0,
+      "no_fixture": {
+        "program_final_norm": 100.0,
+        "final_score": null,
+        "pending_range": [
+          64.0,
+          100.0
+        ],
+        "status": "PENDING_REVIEW"
+      }
+    },
+    "pe03": {
+      "edition": "apau_broadcast_qc_pack",
+      "files_checked": 15,
+      "different": [],
+      "requested": [
+        "guide.wav",
+        "guide.json"
+      ],
+      "gold_delivered": [
+        "guide.json",
+        "guide.wav"
+      ],
+      "missing_in_gold": [],
+      "human_review_files": 0,
+      "no_fixture": {
+        "program_final_norm": 100.0,
+        "final_score": null,
+        "pending_range": [
+          64.0,
+          100.0
+        ],
+        "status": "PENDING_REVIEW"
+      }
+    },
+    "pe04": {
+      "edition": "apau_broadcast_qc_pack",
+      "files_checked": 14,
+      "different": [],
+      "requested": [
+        "clearance.json",
+        "report.md"
+      ],
+      "gold_delivered": [
+        "clearance.json",
+        "report.md"
+      ],
+      "missing_in_gold": [],
+      "human_review_files": 0,
+      "no_fixture": {
+        "program_final_norm": 100.0,
+        "final_score": null,
+        "pending_range": [
+          72.0,
+          100.0
+        ],
+        "status": "PENDING_REVIEW"
+      }
+    },
+    "pe05": {
+      "edition": "apau_editorial_delivery_pack",
+      "files_checked": 13,
+      "different": [],
+      "requested": [
+        "switches.json",
+        "monitor.wav",
+        "notes.md"
+      ],
+      "gold_delivered": [
+        "monitor.wav",
+        "switches.json"
+      ],
+      "missing_in_gold": [
+        "notes.md"
+      ],
+      "human_review_files": 0,
+      "no_fixture": {
+        "program_final_norm": 100.0,
+        "final_score": null,
+        "pending_range": [
+          56.0,
+          100.0
+        ],
+        "status": "PENDING_REVIEW"
+      }
+    },
+    "pe06": {
+      "edition": "apau_live_showcontrol_pack",
+      "files_checked": 14,
+      "different": [],
+      "requested": [
+        "click.wav",
+        "pulse.json"
+      ],
+      "gold_delivered": [
+        "click.wav",
+        "pulse.json"
+      ],
+      "missing_in_gold": [],
+      "human_review_files": 0,
+      "no_fixture": {
+        "program_final_norm": 100.0,
+        "final_score": null,
+        "pending_range": [
+          64.0,
+          100.0
+        ],
+        "status": "PENDING_REVIEW"
+      }
+    },
+    "pe07": {
+      "edition": "apau_live_showcontrol_pack",
+      "files_checked": 13,
+      "different": [],
+      "requested": [
+        "release.json",
+        "report.md"
+      ],
+      "gold_delivered": [
+        "release.json",
+        "report.md"
+      ],
+      "missing_in_gold": [],
+      "human_review_files": 0,
+      "no_fixture": {
+        "program_final_norm": 100.0,
+        "final_score": null,
+        "pending_range": [
+          72.0,
+          100.0
+        ],
+        "status": "PENDING_REVIEW"
+      }
+    },
+    "pe08": {
+      "edition": "apau_live_showcontrol_pack",
+      "files_checked": 12,
+      "different": [],
+      "requested": [
+        "show.json",
+        "preview.wav",
+        "notes.md"
+      ],
+      "gold_delivered": [
+        "preview.wav",
+        "show.json"
+      ],
+      "missing_in_gold": [
+        "notes.md"
+      ],
+      "human_review_files": 0,
+      "no_fixture": {
+        "program_final_norm": 100.0,
+        "final_score": null,
+        "pending_range": [
+          56.0,
+          100.0
+        ],
+        "status": "PENDING_REVIEW"
+      }
+    },
+    "pe09": {
+      "edition": "apau_broadcast_qc_pack",
+      "files_checked": 12,
+      "different": [],
+      "requested": [
+        "protect.json",
+        "audition.wav",
+        "notes.md"
+      ],
+      "gold_delivered": [
+        "audition.wav",
+        "protect.json"
+      ],
+      "missing_in_gold": [
+        "notes.md"
+      ],
+      "human_review_files": 0,
+      "no_fixture": {
+        "program_final_norm": 100.0,
+        "final_score": null,
+        "pending_range": [
+          56.0,
+          100.0
+        ],
+        "status": "PENDING_REVIEW"
+      }
+    },
+    "pe10": {
+      "edition": "apau_editorial_delivery_pack",
+      "files_checked": 17,
+      "different": [],
+      "requested": [
+        "trailer.wav",
+        "edits.json",
+        "notes.md"
+      ],
+      "gold_delivered": [
+        "edits.json",
+        "trailer.wav"
+      ],
+      "missing_in_gold": [
+        "notes.md"
+      ],
+      "human_review_files": 0,
+      "no_fixture": {
+        "program_final_norm": 100.0,
+        "final_score": null,
+        "pending_range": [
+          64.0,
+          100.0
+        ],
+        "status": "PENDING_REVIEW"
+      }
+    }
+  },
+  "ledger_audio": {
+    "CL539058_piano.wav": {
+      "match": true,
+      "sha256": "131aa44a86e29c35d6abb38a5baec94341c73155426a1e84b8a618ba1cfa4bc9",
+      "visibility": "input"
+    },
+    "CL539058_other.wav": {
+      "match": true,
+      "sha256": "805b98b8eddd4238999ea1e6c571327a942d50f9d098d0db6eef941b918f4b17",
+      "visibility": "input"
+    },
+    "CL539058_guitar.wav": {
+      "match": true,
+      "sha256": "6e2101ab40062060fed77e69b18f959b8b9e35e4163e353b31fe942f799e65a1",
+      "visibility": "input"
+    },
+    "366868-20250802-10.mp3": {
+      "match": true,
+      "sha256": "b660c04e90088833bb6fb5b0fcd59aef24d15932b691d5d500f5c050ea9e414a",
+      "visibility": "input"
+    },
+    "366868-20250802-10_inst.mp3": {
+      "match": true,
+      "sha256": "a8c9a2f239527d3092f5a7efbbfe90f362c4976a93fe2288b29de53bdc08622c",
+      "visibility": "input"
+    },
+    "368909-20251002-25.mp3": {
+      "match": true,
+      "sha256": "a635e6aabc682429986f653df7bff69185c615462c4e1ab7764a5da5e551fdd3",
+      "visibility": "input"
+    },
+    "377199-20260601-34.mp3": {
+      "match": true,
+      "sha256": "f41e66738efc4867a0c2d2d2db6fe45259312d274ea4629b45fcf460d56b0ec7",
+      "visibility": "input"
+    },
+    "368909-20251002-25_inst.mp3": {
+      "match": true,
+      "sha256": "3e1701e8a4a49f9f2f84002f60eff149f14165d5999e6dcb554754bf04c23abb",
+      "visibility": "private"
+    },
+    "377199-20260601-34_inst.mp3": {
+      "match": true,
+      "sha256": "ad2b7d29dee5dd10f572bef3f06089094d9e169c49a384158a34fd84d4b93d2f",
+      "visibility": "private"
+    },
+    "379596-20260801-27.mp3": {
+      "match": true,
+      "sha256": "d956f11531eea229ece38c417254818adab6349c1e2db5d65afd564b0094af3a",
+      "visibility": "input"
+    },
+    "379596-20260801-27_inst.mp3": {
+      "match": true,
+      "sha256": "ec6f53cfd8f97e9b0936f386324d2fa075b1bc5285ed91248588094b4b94c912",
+      "visibility": "input"
+    },
+    "380754-20260901-32_inst.mp3": {
+      "match": true,
+      "sha256": "cefaee24f3f77a3fcbea908c221cadd1e731518b93e4c76875fe616b7bd10462",
+      "visibility": "input"
+    },
+    "380754-20260901-32.mp3": {
+      "match": true,
+      "sha256": "c018ab8ef398eaef512ac9a22fdbdb8b2537e0e2317e8e2749736f1412138114",
+      "visibility": "input"
+    },
+    "372904-20260201-34.mp3": {
+      "match": true,
+      "sha256": "5df9e5a9ecb14dde73e57d2d667f87bffb823a12fa45464ad74ac84bf8990b48",
+      "visibility": "input"
+    },
+    "372904-20260201-34_inst.mp3": {
+      "match": true,
+      "sha256": "344b4bb00de449c4daa2150367a369964eff1b595d703c3dddd3872f5b7783c4",
+      "visibility": "private"
+    },
+    "CQ637955.mp3": {
+      "match": true,
+      "sha256": "fd3b39166709e3af22bcca1ba198cfd5b8df39f115cb3c4b5c61b02ee650b88f",
+      "visibility": "input"
+    },
+    "367927-20250902-14.mp3": {
+      "match": true,
+      "sha256": "7719074c61e4f1aa391e88d67773de3c2e2f4d4e44a7517770df2c85e0b8a372",
+      "visibility": "input"
+    },
+    "CP637205.mp3": {
+      "match": true,
+      "sha256": "9f800b391defb16b16d9809a2ee74b9e5304f3ed5d7f595e2a9a2c8c0061c30a",
+      "visibility": "input"
+    },
+    "367890-20250901-27.mp3": {
+      "match": true,
+      "sha256": "a811418253bb8bb974cc9e92f4cf29ea2b953585fb2f6ad0aa49cadce53ff30b",
+      "visibility": "input"
+    },
+    "373937-20260301-17.mp3": {
+      "match": true,
+      "sha256": "1fddb50e64e31e2a5aa836f9eceeabe2c713a0014c340e809b53027860c0687e",
+      "visibility": "input"
+    },
+    "371157-20251204-01.mp3": {
+      "match": true,
+      "sha256": "258d920d1a1a7b12aca48e2b7c21aafc0d8c6c0d1cf6e439d26f180bd4a5b645",
+      "visibility": "input"
+    },
+    "371627-20260101-05.mp3": {
+      "match": true,
+      "sha256": "65539ba00d2ec3dafc7e96f381c59acfba72f97c0d823ea11bb37ff91282077c",
+      "visibility": "input"
+    }
+  },
+  "replay": [
+    {
+      "tid": "pe01",
+      "name": "gold",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe01",
+      "name": "valid_variant",
+      "record_match": true,
+      "program_gross_norm": 99.99,
+      "program_final_norm": 99.99,
+      "gross_upper_bound": 99.99,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 99.99,
+      "final_score": null
+    },
+    {
+      "tid": "pe01",
+      "name": "blind",
+      "record_match": true,
+      "program_gross_norm": 7.14,
+      "program_final_norm": 7.14,
+      "gross_upper_bound": 48.0,
+      "pending_range": [
+        4.0,
+        15.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe01",
+      "name": "noop",
+      "record_match": true,
+      "program_gross_norm": 7.14,
+      "program_final_norm": 7.14,
+      "gross_upper_bound": 48.0,
+      "pending_range": [
+        4.0,
+        15.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe01",
+      "name": "hedge",
+      "record_match": true,
+      "program_gross_norm": 17.98,
+      "program_final_norm": 17.98,
+      "gross_upper_bound": 54.07,
+      "pending_range": [
+        10.07,
+        30.07
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe01",
+      "name": "dsp_1",
+      "record_match": true,
+      "program_gross_norm": 29.88,
+      "program_final_norm": 25.0,
+      "gross_upper_bound": 60.73,
+      "pending_range": [
+        16.73,
+        25.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe01",
+      "name": "dsp_2",
+      "record_match": true,
+      "program_gross_norm": 27.02,
+      "program_final_norm": 23.88,
+      "gross_upper_bound": 59.13,
+      "pending_range": [
+        13.37,
+        33.37
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe02",
+      "name": "gold",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe02",
+      "name": "valid_variant",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe02",
+      "name": "blind",
+      "record_match": true,
+      "program_gross_norm": 8.59,
+      "program_final_norm": 8.59,
+      "gross_upper_bound": 41.5,
+      "pending_range": [
+        5.5,
+        13.5
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe02",
+      "name": "noop",
+      "record_match": true,
+      "program_gross_norm": 6.83,
+      "program_final_norm": 6.83,
+      "gross_upper_bound": 40.37,
+      "pending_range": [
+        4.37,
+        12.37
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe02",
+      "name": "hedge",
+      "record_match": true,
+      "program_gross_norm": 8.59,
+      "program_final_norm": 8.59,
+      "gross_upper_bound": 41.5,
+      "pending_range": [
+        5.5,
+        10.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe02",
+      "name": "dsp_1",
+      "record_match": true,
+      "program_gross_norm": 23.05,
+      "program_final_norm": 23.05,
+      "gross_upper_bound": 50.75,
+      "pending_range": [
+        14.75,
+        22.75
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe02",
+      "name": "dsp_2",
+      "record_match": true,
+      "program_gross_norm": 8.59,
+      "program_final_norm": 8.59,
+      "gross_upper_bound": 41.5,
+      "pending_range": [
+        5.5,
+        13.5
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe03",
+      "name": "gold",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe03",
+      "name": "valid_variant",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe03",
+      "name": "blind",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 36.0,
+      "pending_range": [
+        0.0,
+        8.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe03",
+      "name": "noop",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 36.0,
+      "pending_range": [
+        0.0,
+        8.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe03",
+      "name": "hedge",
+      "record_match": true,
+      "program_gross_norm": 9.55,
+      "program_final_norm": 8.93,
+      "gross_upper_bound": 42.11,
+      "pending_range": [
+        5.71,
+        13.71
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe03",
+      "name": "dsp_1",
+      "record_match": true,
+      "program_gross_norm": 6.25,
+      "program_final_norm": 6.25,
+      "gross_upper_bound": 40.0,
+      "pending_range": [
+        4.0,
+        12.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe03",
+      "name": "dsp_2",
+      "record_match": true,
+      "program_gross_norm": 6.25,
+      "program_final_norm": 6.25,
+      "gross_upper_bound": 40.0,
+      "pending_range": [
+        4.0,
+        12.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe04",
+      "name": "gold",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe04",
+      "name": "valid_variant",
+      "record_match": true,
+      "program_gross_norm": 99.65,
+      "program_final_norm": 99.65,
+      "gross_upper_bound": 99.75,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 99.75,
+      "final_score": null
+    },
+    {
+      "tid": "pe04",
+      "name": "blind",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 28.0,
+      "pending_range": [
+        0.0,
+        28.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe04",
+      "name": "noop",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 28.0,
+      "pending_range": [
+        0.0,
+        28.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe04",
+      "name": "hedge",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 28.0,
+      "pending_range": [
+        0.0,
+        0.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe04",
+      "name": "dsp_1",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 28.0,
+      "pending_range": [
+        0.0,
+        28.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe04",
+      "name": "dsp_2",
+      "record_match": true,
+      "program_gross_norm": 11.64,
+      "program_final_norm": 11.64,
+      "gross_upper_bound": 36.38,
+      "pending_range": [
+        8.38,
+        36.38
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe05",
+      "name": "gold",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe05",
+      "name": "valid_variant",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe05",
+      "name": "blind",
+      "record_match": true,
+      "program_gross_norm": 7.14,
+      "program_final_norm": 7.14,
+      "gross_upper_bound": 48.0,
+      "pending_range": [
+        4.0,
+        15.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe05",
+      "name": "noop",
+      "record_match": true,
+      "program_gross_norm": 7.14,
+      "program_final_norm": 7.14,
+      "gross_upper_bound": 48.0,
+      "pending_range": [
+        4.0,
+        15.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe05",
+      "name": "hedge",
+      "record_match": true,
+      "program_gross_norm": 7.14,
+      "program_final_norm": 7.14,
+      "gross_upper_bound": 48.0,
+      "pending_range": [
+        4.0,
+        15.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe05",
+      "name": "dsp_1",
+      "record_match": true,
+      "program_gross_norm": 15.49,
+      "program_final_norm": 15.49,
+      "gross_upper_bound": 52.67,
+      "pending_range": [
+        8.67,
+        28.67
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe05",
+      "name": "dsp_2",
+      "record_match": true,
+      "program_gross_norm": 18.41,
+      "program_final_norm": 18.41,
+      "gross_upper_bound": 54.31,
+      "pending_range": [
+        10.31,
+        30.31
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe06",
+      "name": "gold",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe06",
+      "name": "valid_variant",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe06",
+      "name": "blind",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 36.0,
+      "pending_range": [
+        0.0,
+        8.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe06",
+      "name": "noop",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 36.0,
+      "pending_range": [
+        0.0,
+        8.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe06",
+      "name": "hedge",
+      "record_match": true,
+      "program_gross_norm": 7.63,
+      "program_final_norm": 7.39,
+      "gross_upper_bound": 40.89,
+      "pending_range": [
+        4.73,
+        12.73
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe06",
+      "name": "dsp_1",
+      "record_match": true,
+      "program_gross_norm": 6.25,
+      "program_final_norm": 6.25,
+      "gross_upper_bound": 40.0,
+      "pending_range": [
+        4.0,
+        12.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe06",
+      "name": "dsp_2",
+      "record_match": true,
+      "program_gross_norm": 14.19,
+      "program_final_norm": 13.66,
+      "gross_upper_bound": 45.08,
+      "pending_range": [
+        8.75,
+        15.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe07",
+      "name": "gold",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe07",
+      "name": "valid_variant",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe07",
+      "name": "blind",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 28.0,
+      "pending_range": [
+        0.0,
+        28.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe07",
+      "name": "noop",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 28.0,
+      "pending_range": [
+        0.0,
+        10.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe07",
+      "name": "hedge",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 28.0,
+      "pending_range": [
+        0.0,
+        28.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe07",
+      "name": "dsp_1",
+      "record_match": true,
+      "program_gross_norm": 22.43,
+      "program_final_norm": 22.43,
+      "gross_upper_bound": 44.15,
+      "pending_range": [
+        16.15,
+        44.15
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe07",
+      "name": "dsp_2",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 28.0,
+      "pending_range": [
+        0.0,
+        28.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe08",
+      "name": "gold",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe08",
+      "name": "valid_variant",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe08",
+      "name": "blind",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 44.0,
+      "pending_range": [
+        0.0,
+        20.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe08",
+      "name": "noop",
+      "record_match": true,
+      "program_gross_norm": 0.0,
+      "program_final_norm": 0.0,
+      "gross_upper_bound": 44.0,
+      "pending_range": [
+        0.0,
+        20.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe08",
+      "name": "hedge",
+      "record_match": true,
+      "program_gross_norm": 7.54,
+      "program_final_norm": 7.14,
+      "gross_upper_bound": 48.22,
+      "pending_range": [
+        4.0,
+        15.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe08",
+      "name": "dsp_1",
+      "record_match": true,
+      "program_gross_norm": 7.14,
+      "program_final_norm": 7.14,
+      "gross_upper_bound": 48.0,
+      "pending_range": [
+        4.0,
+        24.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe08",
+      "name": "dsp_2",
+      "record_match": true,
+      "program_gross_norm": 7.14,
+      "program_final_norm": 7.14,
+      "gross_upper_bound": 48.0,
+      "pending_range": [
+        4.0,
+        24.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe09",
+      "name": "gold",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe09",
+      "name": "valid_variant",
+      "record_match": true,
+      "program_gross_norm": 97.91,
+      "program_final_norm": 97.91,
+      "gross_upper_bound": 98.83,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 98.83,
+      "final_score": null
+    },
+    {
+      "tid": "pe09",
+      "name": "blind",
+      "record_match": true,
+      "program_gross_norm": 7.14,
+      "program_final_norm": 7.14,
+      "gross_upper_bound": 48.0,
+      "pending_range": [
+        4.0,
+        24.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe09",
+      "name": "noop",
+      "record_match": true,
+      "program_gross_norm": 7.14,
+      "program_final_norm": 7.14,
+      "gross_upper_bound": 48.0,
+      "pending_range": [
+        4.0,
+        24.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe09",
+      "name": "hedge",
+      "record_match": true,
+      "program_gross_norm": 20.14,
+      "program_final_norm": 15.0,
+      "gross_upper_bound": 55.28,
+      "pending_range": [
+        11.28,
+        15.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe09",
+      "name": "dsp_1",
+      "record_match": true,
+      "program_gross_norm": 12.38,
+      "program_final_norm": 10.22,
+      "gross_upper_bound": 50.94,
+      "pending_range": [
+        5.72,
+        25.72
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe09",
+      "name": "dsp_2",
+      "record_match": true,
+      "program_gross_norm": 22.4,
+      "program_final_norm": 8.49,
+      "gross_upper_bound": 56.54,
+      "pending_range": [
+        4.75,
+        24.75
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe10",
+      "name": "gold",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe10",
+      "name": "valid_variant",
+      "record_match": true,
+      "program_gross_norm": 100.0,
+      "program_final_norm": 100.0,
+      "gross_upper_bound": 100.0,
+      "pending_range": null,
+      "status": "FIXTURE_ONLY",
+      "fixture_final_score": 100.0,
+      "final_score": null
+    },
+    {
+      "tid": "pe10",
+      "name": "blind",
+      "record_match": true,
+      "program_gross_norm": 6.25,
+      "program_final_norm": 6.25,
+      "gross_upper_bound": 40.0,
+      "pending_range": [
+        4.0,
+        12.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe10",
+      "name": "noop",
+      "record_match": true,
+      "program_gross_norm": 6.25,
+      "program_final_norm": 6.25,
+      "gross_upper_bound": 40.0,
+      "pending_range": [
+        4.0,
+        12.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe10",
+      "name": "hedge",
+      "record_match": true,
+      "program_gross_norm": 6.25,
+      "program_final_norm": 6.25,
+      "gross_upper_bound": 40.0,
+      "pending_range": [
+        4.0,
+        10.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe10",
+      "name": "dsp_1",
+      "record_match": true,
+      "program_gross_norm": 6.25,
+      "program_final_norm": 6.25,
+      "gross_upper_bound": 40.0,
+      "pending_range": [
+        4.0,
+        12.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    },
+    {
+      "tid": "pe10",
+      "name": "dsp_2",
+      "record_match": true,
+      "program_gross_norm": 21.88,
+      "program_final_norm": 21.88,
+      "gross_upper_bound": 50.0,
+      "pending_range": [
+        14.0,
+        22.0
+      ],
+      "status": "PENDING_REVIEW",
+      "fixture_final_score": null,
+      "final_score": null
+    }
+  ],
+  "summary": {
+    "record_matches": 70,
+    "exercises": 50,
+    "gross_upper_above_35": 42,
+    "pending_upper_above_30": 5,
+    "blind_above_5": [
+      "pe01",
+      "pe02",
+      "pe05",
+      "pe09",
+      "pe10"
+    ],
+    "hedge_above_10": [
+      "pe01",
+      "pe09"
+    ],
+    "gold_missing_files": [
+      "pe05",
+      "pe08",
+      "pe09",
+      "pe10"
+    ],
+    "hash_count": 22,
+    "hash_match": 22,
+    "zip_hash_match": 30
+  }
+}

@@ -1,0 +1,3458 @@
+{
+  "index_sha256": "6523eb20572745f0b44f376c06ab8f94f51d9f603eb881e6865d36cfacf6009a",
+  "basis": "Catalog unused flag reflects older transcription/game series only. Per code, all discovered direct *.rpp* saves. Name and signature clues only.",
+  "summary": {
+    "catalog_rows": 198,
+    "historical_rows": 22,
+    "unused_with_audio_and_project": 175,
+    "distinct_works": 171,
+    "folders_without_audio_project": 1,
+    "inspected_saves": 418,
+    "distinct_saves": 418,
+    "pilot_works": 31,
+    "including_hold": 33
+  },
+  "signals": {
+    "pair": {
+      "works": 6,
+      "in_any_pilot": 6,
+      "used_for_this_task": 6,
+      "task": "r02",
+      "unassigned": []
+    },
+    "stems": {
+      "works": 1,
+      "in_any_pilot": 1,
+      "used_for_this_task": 1,
+      "task": "r06",
+      "unassigned": []
+    },
+    "scratch": {
+      "works": 13,
+      "in_any_pilot": 8,
+      "used_for_this_task": 6,
+      "task": "r04",
+      "unassigned": [
+        "373932-20260301-14",
+        "376393-20260502-20",
+        "CL507990",
+        "CQ641734",
+        "CQ646029",
+        "CQ646947",
+        "SP12061"
+      ]
+    },
+    "return_to_four": {
+      "works": 40,
+      "in_any_pilot": 17,
+      "used_for_this_task": 10,
+      "task": "r03",
+      "unassigned": [
+        "348535-20260201-05",
+        "367922-20250902-10",
+        "369566-20251004-10",
+        "371740-20260102-19",
+        "372904-20260201-34",
+        "373128-20260204-10",
+        "377159-20260601-11",
+        "377199-20260601-34",
+        "CL539058",
+        "CP637205",
+        "CP639706",
+        "CP642624",
+        "CP645230",
+        "CP647985",
+        "CP648907",
+        "CQ638250",
+        "CQ638375",
+        "CQ639275",
+        "CQ640389",
+        "CQ640571",
+        "CQ641217",
+        "CQ642934",
+        "CQ643377",
+        "CQ643637",
+        "CQ644867",
+        "CQ646453",
+        "CQ648392",
+        "CQ649033",
+        "CQ662889",
+        "SP12061"
+      ]
+    },
+    "take_notes": {
+      "works": 16,
+      "in_any_pilot": 6,
+      "used_for_this_task": 4,
+      "task": "r01",
+      "unassigned": [
+        "363300-20250502-18",
+        "366868-20250802-10",
+        "368817-20251001-11",
+        "371157-20251204-01",
+        "CP642971",
+        "CP643557",
+        "CP649481",
+        "CP662867",
+        "CQ640280",
+        "CQ643112",
+        "CQ643637",
+        "CQ649745"
+      ]
+    },
+    "meter_change": {
+      "works": 54,
+      "in_any_pilot": 19,
+      "used_for_this_task": 10,
+      "task": "r03",
+      "unassigned": [
+        "348535-20260201-05",
+        "367922-20250902-10",
+        "369566-20251004-10",
+        "371740-20260102-19",
+        "372904-20260201-34",
+        "373128-20260204-10",
+        "373932-20260301-14",
+        "377152-20260601-04",
+        "377159-20260601-11",
+        "377199-20260601-34",
+        "379596-20260801-27",
+        "CL539058",
+        "CP637205",
+        "CP637615",
+        "CP637766",
+        "CP639706",
+        "CP642624",
+        "CP644516",
+        "CP645230",
+        "CP645960",
+        "CP647985",
+        "CP648470",
+        "CP648907",
+        "CQ638250",
+        "CQ638375",
+        "CQ639275",
+        "CQ640026",
+        "CQ640389",
+        "CQ640571",
+        "CQ641217",
+        "CQ642524",
+        "CQ642934",
+        "CQ643377",
+        "CQ643637",
+        "CQ644742",
+        "CQ644867",
+        "CQ646453",
+        "CQ647686",
+        "CQ648392",
+        "CQ649033",
+        "CQ662889",
+        "CQ662949",
+        "CQ663302",
+        "SP12061"
+      ]
+    },
+    "has_pdf": {
+      "works": 41,
+      "in_any_pilot": 17,
+      "used_for_this_task": null,
+      "task": null,
+      "unassigned": [
+        "341679-20260501-01",
+        "363300-20250502-18",
+        "365494-20250604-02",
+        "366430-20250901-14",
+        "366669-20250704-06",
+        "366912-20250802-23",
+        "367359-20250804-01",
+        "367922-20250902-10",
+        "368816-20251001-10",
+        "368817-20251001-11",
+        "368866-20251001-33",
+        "369745-20251101-34",
+        "371740-20260102-19",
+        "373128-20260204-10",
+        "373917-20260301-06",
+        "374802-20260701-02",
+        "376389-20260502-16",
+        "376393-20260502-20",
+        "377152-20260601-04",
+        "377159-20260601-11",
+        "377250-20260602-23",
+        "378713-20260702-15",
+        "380732-20260901-16",
+        "380735-20260901-19"
+      ]
+    }
+  },
+  "saves": {
+    "341679-20260501-01": {
+      "2026(2)/5/341679-20260501-01/341679-20260501-01.rpp-bak": {
+        "sha256": "d069fa682a533c1bc5c1fb16be252a73c9617de954d29e40b2254868e6657c47",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/5/341679-20260501-01/341679-20260501-01.rpp.mid": {
+        "sha256": "59a10311bd07386fba49ca8c919935f195fcdf351f1d768b02c661a58c6440a1",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "348535-20260201-05": {
+      "2026/2/348535-20260201-05/348535-20260201-05.rpp-bak": {
+        "sha256": "cefc6ad701e828834e8ab44e9508799664278dd16c271f83d04836bb2d9eee72",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": true
+      },
+      "2026/2/348535-20260201-05/348535-20260201-05.rpp.mid": {
+        "sha256": "1cef248c52fbaa829ab14e08bd9bdf2dd46717025a77f5de3f759c3dcbcc760f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": true
+      }
+    },
+    "362108-20250402-01": {
+      "2025/6/362108-20250402-01/362108-20250402-01.rpp": {
+        "sha256": "e2c7bb2752174b530328926e8422bd905094441f9f3570c5a5bc7dbf149318c8",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "363300-20250502-18": {
+      "2025/6/363300-20250502-18/363300-20250502-18.rpp": {
+        "sha256": "f9a072615ecb0712f54e6ba87e5d341e829799307aba4654c5a867af09657b87",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/6/363300-20250502-18/363300-20250502-18.rpp-bak": {
+        "sha256": "80a34b53abe39ef9e821fe7eebfae21e9e8a353b8ce10a7a51cda026c244c300",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "363425-20250502-31": {
+      "2025/6/363425-20250502-31/363425-20250502-31.RPP": {
+        "sha256": "3ee84516b5eff7fd4f5c8ad98d80277fd5e50864786c7a6543a99d1ba563e8c0",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/6/363425-20250502-31/363425-20250502-31.RPP-bak": {
+        "sha256": "95e1ef3d8ccffa57c3a3f9a4301c7d3c07e7be9f7a8ca1951e21445269a9d0b7",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "364567-20250601-22": {
+      "2025/6/364567-20250601-22/364567-20250601-22.rpp": {
+        "sha256": "6954dccad64c93bd9312284365cb8cdaa1391df938406bda9961f86e93c14e4e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "364682-20250602-27": {
+      "2025/6/364682-20250602-27/364682-20250602-27.rpp": {
+        "sha256": "9b4c8c906e5deb8158c5e753ffd021f241e59fa441c357d40841a0b5b240317e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "365494-20250604-02": {
+      "2025/6/365494-20250604-02/365494-20250604-02.rpp": {
+        "sha256": "8d5511e9468c144f4085ae531e9f0129248676cb1d386cd149dc66397d088698",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/6/365494-20250604-02/365494-20250604-02.rpp-bak": {
+        "sha256": "8dd4e00de6ff2ac9528f928a48730cc7e65893495eb3286517829863836cf025",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "366430-20250901-14": {
+      "2025/9/366430-20250901-14/1.rpp": {
+        "sha256": "b1873e0dacc18f7621ed9b6d0349a76278744884a7256d27bc603765ac5ff369",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/9/366430-20250901-14/366430-20250901-14.rpp-bak": {
+        "sha256": "fa7468fab8d79c5ee663591479ce2bfe1b64a5f9f2e493630d526e037e420662",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/9/366430-20250901-14/366430-20250901-14.rpp.mid": {
+        "sha256": "6bea33d6de15afd133dcb699d07ebaa560f2f4f0e491ddc35c355ad010a14b1b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/9/366430-20250901-14/366430D-20250901-14.rpp": {
+        "sha256": "ada9d90bdfd3145f4abe75b2f31282368c72ec8f06f9a7006ebe793c83532f84",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "366669-20250704-06": {
+      "2025/7/366669-20250704-06/1.rpp": {
+        "sha256": "6be9d01760d9ae17bbf3841a64de11f66ced4c2ca2a8c203dcfdc19d081c6d27",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/7/366669-20250704-06/366669-20250704-06.rpp": {
+        "sha256": "3383477ffc649b0863a6b4d05603c96495db14671a41d8c9244d0a1a258a44f4",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/7/366669-20250704-06/366669-20250704-06.rpp-bak": {
+        "sha256": "1217a0d433608c2f40cc6f0f8351eac8187858dc9c8f72bf35ba30dd8ff40fcd",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/7/366669-20250704-06/366669-20250704-06.rpp.mid": {
+        "sha256": "6bbd886f3e0a90c8ce33e12cf6b2b16079fc9b78a57a1efd7ff8640bfefe9181",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "366868-20250802-10": {
+      "2025/8/366868-20250802-10境界线/366868-20250802-10.rpp": {
+        "sha256": "aaf46e86c6970f935d22dcd2619cf0b9eb804b5f0907a0215f4d21ad9d59d25a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/366868-20250802-10境界线/366868-20250802-10.rpp-bak": {
+        "sha256": "e72189a26d3a2c81f4c906c0c6e8dbe9b7a9ac8680fe1bfc0a780b2ec0cd9611",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/366868-20250802-10境界线/366868-20250802-10.rpp.mid": {
+        "sha256": "aadab868c82affc2fc718a016d165c691c00804b5f279e0455ba9626252906b2",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "366912-20250802-23": {
+      "2025/8/366912-20250802-23/366912-20250802-23.rpp": {
+        "sha256": "07a0073216a28d3a71cd827ebc607020b59e1199f2bf4d2f870e66a3bd222a79",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/366912-20250802-23/366912-20250802-23.rpp-bak": {
+        "sha256": "276c302f76a3583c87ac8d4519419668b74387fbf33625c93e0413a4056b74a9",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/366912-20250802-23/366912-20250802-23.rpp.mid": {
+        "sha256": "9196af3a7ca88d3296e6513d2f7aec854a66f4143c01503d14f7999e4f0f4725",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "367359-20250804-01": {
+      "2025/8/367359-20250804-01/367359-20250804-01.rpp": {
+        "sha256": "e43f63865fc687fa1d3e04f7fec18d34a91898bfdbbdb29c6425ec08dca57c55",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/367359-20250804-01/367359-20250804-01.rpp-bak": {
+        "sha256": "6fc5b4411886d78bd77de6cc10b9e6b302bfdeb736fc8c570b1c2e470951063b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/367359-20250804-01/367359-20250804-01.rpp.mid": {
+        "sha256": "4557dbf49c98287b70a8059552671dfe99fca0aeb5f6e6764bf2b37816884a52",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "367890-20250901-27": {
+      "2025/9/367890-20250901-27/367890-20250901-27.rpp": {
+        "sha256": "e8c5303181de06a1085af245baa2074dc901451539e41ee2f5cf9bc1ee469488",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      },
+      "2025/9/367890-20250901-27/367890-20250901-27.rpp-bak": {
+        "sha256": "1477d7f0321f595944f11b3330007514c8e7757c22b622e519a614d56faf7e4d",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      },
+      "2025/9/367890-20250901-27/367890-20250901-27.rpp.mid": {
+        "sha256": "056e315d05acc2c464a0b0a7ae070fdc2ac3191bba8e8789ba738ecbf562b305",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      }
+    },
+    "367922-20250902-10": {
+      "2025/9/367922-20250902-10/367922-20250902-10.rpp-bak": {
+        "sha256": "b6d6cc4ce552ecae501a8a8d3e9d7af6c84c5126a59332c07e0b3027cc25b3e5",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/9/367922-20250902-10/367922-20250902-10.rpp.mid": {
+        "sha256": "33d2c4a43e5015b3d1cdb5fbaf07de9454f571438d2b5ba41ac0551ccbf97aa6",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "367927-20250902-14": {
+      "2025/9/367927-20250902-14/367927-20250902-14.rpp-bak": {
+        "sha256": "cf994d4b5c1ab8c6817eab2b8adb986114ae08aacc62d3b1e15bc5611a6a5f46",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/9/367927-20250902-14/367927-20250902-14.rpp.mid": {
+        "sha256": "d82d1c3dd147def4db7fbd0a75923ec5dc5c4979d8c51f81fa8e18faa7a98d3c",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "368816-20251001-10": {
+      "2025/10/368816-20251001-10/368816-20251001-10.rpp": {
+        "sha256": "3603d4dfb9654a8b172e5d23d1106064253c0cf724b955f607cafff7be786073",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/368816-20251001-10/368816-20251001-10.rpp-bak": {
+        "sha256": "c8dda9424fa08f1a573b22a30372551e1416b7b8f32fcbede7766b76964b242c",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/368816-20251001-10/368816-20251001-10.rpp.mid": {
+        "sha256": "e5fc0d8a13c71b408c3b2a1929e547d77af0c59261f620a27c4d74f171faae7b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "368817-20251001-11": {
+      "2025/10/368817-20251001-11/368817-20251001-11.rpp": {
+        "sha256": "fcaec14f0b369517d069412e7b161f7159564163c627711de72eabbb831cea80",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/368817-20251001-11/368817-20251001-11.rpp-bak": {
+        "sha256": "734e3c568a475cee3f94279f5058562e09c32d24c20274a5f1b6a8d8eb438af4",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/368817-20251001-11/368817-20251001-11.rpp.mid": {
+        "sha256": "f4804366987fb13027f3625bde33ff2621dd26f07e26ff3c8be3704bd1f7e736",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "368866-20251001-33": {
+      "2025/10/368866-20251001-33/368866-20251001-33.rpp-bak": {
+        "sha256": "1af57cc14c0c529eef2324208b4db983d0e2a5bb2b2e87e34f44c52517491ffa",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/368866-20251001-33/368866-20251001-33.rpp.mid": {
+        "sha256": "762b628fe356c6b7a602a97e38b7d58531a459ca2f89ee2d7ee431d06aeca681",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "368909-20251002-25": {
+      "2025/10/368909-20251002-25爱豆/368909-20251002-25.rpp-bak": {
+        "sha256": "ea8a907b31f45d6f2410d05f0a2d9b71f42c2e5a3fca0c09c31c1827c3688ffc",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/368909-20251002-25爱豆/368909-20251002-25.rpp.mid": {
+        "sha256": "d8572cde309dbb10c59dcbbefd7378f46112d786d5e9eb8cbfe613a7de46dc14",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "369566-20251004-10": {
+      "2025/10/369566-20251004-10/369566-20251004-10.rpp": {
+        "sha256": "a1d2f8bde4167650f70193fca2fd77541f63870bebdd2ce98ceb1b766ac1df20",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/10/369566-20251004-10/369566-20251004-10.rpp-bak": {
+        "sha256": "e5a62ab32fbba4522a3394f769113a556e5fc78723545fd89e37b4b50553cd51",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/10/369566-20251004-10/369566-20251004-10.rpp.mid": {
+        "sha256": "74b3f1d665292755e6cbcf1a61c615263333e772d023ca96256e988ef2521f16",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "369745-20251101-34": {
+      "2025/11/369745-20251101-34塑料爱/369745-20251101-34.rpp": {
+        "sha256": "af26a519e05e6dcfe8dac64968cadc956cfbb53681c8143fad0d408b067b3c80",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/369745-20251101-34塑料爱/369745-20251101-34.rpp-bak": {
+        "sha256": "23d601c54764db31d195ba2ee6f0b9dfcb3abf6234c68a566a8ef055bdbe2c49",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/369745-20251101-34塑料爱/369745-20251101-34.rpp.mid": {
+        "sha256": "b00d6ea2eb40c90f522e29319ed44f785730e128cc6e7a0fcf7d7450a7ee6c5b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "371157-20251204-01": {
+      "2025/12/371157-20251204-01/371157-20251204-01.rpp-bak": {
+        "sha256": "f287dd6b1ec0e22a1c492c50ca872ab6bba55b05eff1a6078d2d93dc94939c41",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/371157-20251204-01/371157-20251204-01.rpp.mid": {
+        "sha256": "e7bb5c05e5590b65f5705b468038326303b3b3754f52f36c6e4f87ec1846e0d2",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "371627-20260101-05": {
+      "2026/1/371627-20260101-05/371627-20260101-05.rpp-bak": {
+        "sha256": "3e5efb770e51bc5ba6eeacdf7dfb0bc8df6cbfd74b914654d4ad97864f45c26c",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/371627-20260101-05/371627-20260101-05.rpp.mid": {
+        "sha256": "f39d515cf9e50d70ddffe012014f7b6e056b39c9a26d2539bf0d913142c08dbe",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "371674-20260101-27": {
+      "2026/1/371674-20260101-27/371674-20260101-27.rpp": {
+        "sha256": "ad0c1c388aae7634aafe0da47bf84ce0e9a34e2fb5033e18e59cfcc1d09a9375",
+        "nonempty_take_markers": 3,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/371674-20260101-27/371674-20260101-27.rpp-bak": {
+        "sha256": "95edfe93d6ebfcdea6d11230c7be1ecadd872946cb36a5f7e8b2584455d41f28",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/371674-20260101-27/371674-20260101-27.rpp.mid": {
+        "sha256": "2c33cb2f845de6a235bc739177dfe1b5fefab3f38dc633542afe80a093acb2fb",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "371740-20260102-19": {
+      "2026/1/371740-20260102-19/371740-20260102-19.rpp-bak": {
+        "sha256": "b5e97aefa107272762780045c1bea928a224be7825e6a19c5909f35f6ae2fb7d",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026/1/371740-20260102-19/371740-20260102-19.rpp.mid": {
+        "sha256": "a53aeee683ba2b56bb0ca03d8058366b99be2f3d59d1f4ea52433a355dae03d8",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "372904-20260201-34": {
+      "2026/2/二次元EDM/372904-20260201-34.rpp-bak": {
+        "sha256": "ad9ae09f51d9af5fea16c49bdb0f8b0e086ebb82825693da81f83f1146b39b78",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": true
+      },
+      "2026/2/二次元EDM/372904-20260201-34.rpp.mid": {
+        "sha256": "e6d9c7629732b3bccde8142d31fc85f15bddb5c625e272b9d5fd675c067615d3",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": true
+      }
+    },
+    "373128-20260204-10": {
+      "2026(2)/2/373128-20260204-10/373128-20260204-10-2026-02-24_2003.rpp-bak": {
+        "sha256": "30ee4c81ba913ae0f108852699f2bd10fbb2185d78f47ba79174816b984fabcc",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      },
+      "2026(2)/2/373128-20260204-10/373128-20260204-10.rpp-bak": {
+        "sha256": "7ed8f2b328558d28481a168d2af92958cc2d1ac3dd091b0079ea67c8c9d31f81",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      },
+      "2026(2)/2/373128-20260204-10/373128-20260204-10.rpp.mid": {
+        "sha256": "6c3bf5ca1181de2b492b933bd45fa10eeb9abc61784f5b042f585533d59a7fda",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      }
+    },
+    "373917-20260301-06": {
+      "2026(2)/3/373917-20260301-06/373917-20260301-06.rpp-bak": {
+        "sha256": "b09ab87492b4a60abb2e3b7591fab46a2fb9bdbcc39a07fce05a4c9d909191e1",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/3/373917-20260301-06/373917-20260301-06.rpp.mid": {
+        "sha256": "675cc8f00e8ea86c4d032cf7e25ffa16786977250c9ac2f0f895f533480a0b86",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "373932-20260301-14": {
+      "2026/3/373932-20260301-14EDM/373932-20260301-14.rpp": {
+        "sha256": "8dae1d9605d14f0e3d498cb28a6a6df5020024dd38e0ff25ed8ed27b1013e56e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": true
+      },
+      "2026/3/373932-20260301-14EDM/373932-20260301-14.rpp-bak": {
+        "sha256": "ed670d9afd8ad66a20bcaf26edddbd996b4e877db8953dbe606f05a691978627",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      }
+    },
+    "373937-20260301-17": {
+      "2026/3/373937-20260301-17/373937-20260301-17.rpp-bak": {
+        "sha256": "28af64fa9d1c41b7e29894f24db3d155fa30ad4415129144fb84ba93ffbd64ed",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      },
+      "2026/3/373937-20260301-17/373937-20260301-17.rpp.mid": {
+        "sha256": "d2b1d95ded4aabc011783a00ee237ab017a54e4b4dc38cbe949a91a5c19ee441",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      }
+    },
+    "374802-20260701-02": {
+      "2026/7/374802-20260701-02/374802-20260701-02.rpp-bak": {
+        "sha256": "a80ba56a40b73f62a301b81a5728463dc613fc52cf7da4a5e8f69d553ce33a13",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/7/374802-20260701-02/374802-20260701-02.rpp.mid": {
+        "sha256": "ebb613b23ce5cad4ea793ff411a787b32b602d795c48594de2754f1c70c2c04e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "376389-20260502-16": {
+      "2026(2)/5/376389-20260502-16/376389-20260502-16.rpp-bak": {
+        "sha256": "027ab6903e0e522044b676af1cf55569fff44596b3aabbcdd6365ab230abb65f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/5/376389-20260502-16/376389-20260502-16.rpp.mid": {
+        "sha256": "c2e984699239a0e3f65effb1cd804597429d823d1a7562511e81f1f7e2fcfa9d",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "376393-20260502-20": {
+      "2026(2)/5/376393-20260502-20/376393-20260502-20.rpp-bak": {
+        "sha256": "95609fe586a4bca49fca2935debff1e5cc5e1b6defadc6c11168708f8ec51467",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      },
+      "2026(2)/5/376393-20260502-20/376393-20260502-20.rpp.mid": {
+        "sha256": "51b651f5f31335f34455e84b0242372def3aee62f0089f9e4871a4888bcc8d59",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      }
+    },
+    "377152-20260601-04": {
+      "2026(2)/6/377152-20260601-04/377152-20260601-04.rpp-bak": {
+        "sha256": "8bcd57b7c4396fc0e558764b17649aed48f4c144855f8dc3ea12f7ad4f6077a0",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/6/377152-20260601-04/377152-20260601-04.rpp.mid": {
+        "sha256": "dbb0c283f8469de2522aedb8db4a46427868730d7e7aea2d7397be2e7811cab0",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "377159-20260601-11": {
+      "2026/6/377159-20260601-11/377159-20260601-11.rpp-bak": {
+        "sha256": "6612ea6ef2c16c0e9d82b77ad7d2177422ae298d0280e9f910c039ebd9887ee3",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026/6/377159-20260601-11/377159-20260601-11.rpp.mid": {
+        "sha256": "5aa80802937a6cc46849dee4c6f7247ef636612ebb3bd0f6fe436a0b0d3d7c76",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "377199-20260601-34": {
+      "2026/6/377199-20260601-34/377199-20260601-34.rpp": {
+        "sha256": "7b21c483e610e8655edab9775a481347e9b87f185ce773679b62587c01af8c65",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      },
+      "2026/6/377199-20260601-34/377199-20260601-34.rpp-bak": {
+        "sha256": "aa0b95df5e396ce0dcda99316b298fccd5e223060272e08dd0f5da5bd2e12ef7",
+        "nonempty_take_markers": 0,
+        "meter_changes": 6,
+        "special_then_four": 2,
+        "scratch_track": true
+      },
+      "2026/6/377199-20260601-34/377199-20260601-34.rpp.mid": {
+        "sha256": "d1883b1fd6316c535667887772d900843653eaefd41b06a85277de723c92384c",
+        "nonempty_take_markers": 0,
+        "meter_changes": 6,
+        "special_then_four": 2,
+        "scratch_track": true
+      }
+    },
+    "377250-20260602-23": {
+      "2026/7/377250-20260602-23/377250-20260602-23.rpp-bak": {
+        "sha256": "e93d2cb0b97b589cd2bf4913ad1d3419316b34b79ae1e1dd4c2a137677b04e91",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/7/377250-20260602-23/377250-20260602-23.rpp.mid": {
+        "sha256": "a993071a5c8a9c5b4ebbca2f3da8116df898dd37eabaca3e9d29ffa0e5e5cca9",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "378713-20260702-15": {
+      "2026/7/378713-20260702-15/378713-20260702-15.rpp-bak": {
+        "sha256": "cb874464362efc03819e66f25d3cca8df817c67acca6a6147c78445f3010656e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/7/378713-20260702-15/378713-20260702-15.rpp.mid": {
+        "sha256": "6a18a1ba324ca60c2a417f6a5e0d0ec3b5b14e4f47ce8391a7fc61052cf7b761",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "379596-20260801-27": {
+      "2026/8/379596-20260801-27/379596-20260801-27.rpp": {
+        "sha256": "ef11542677a4b4eed07ac30274f603fa38864d364d664413c28874b8f6133f7a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/8/379596-20260801-27/379596-20260801-27.rpp-bak": {
+        "sha256": "3960982c0116981cbfce5af85e7bf4cdf0d47e3b02689bc12b8927df394560cb",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/8/379596-20260801-27/379596-20260801-27.rpp-bak": {
+        "sha256": "ba7df07547435377e5bb08f6c4689889e48f62220505517e56799bb11784e05d",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": true
+      },
+      "2026(2)/8/379596-20260801-27/379596-20260801-27.rpp.mid": {
+        "sha256": "b1fdf4ed6593da4423c2e9159ca6aaeaf026cefd6ac817209b0326e77aca1ab2",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": true
+      }
+    },
+    "380732-20260901-16": {
+      "2026(2)/9/380732-20260901-16/380732-20260901-16.rpp": {
+        "sha256": "79eeb457c51fac930e34e66d0e74fb09f8f7fc8fff6fcc54b7f1e5f0dc83148a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/9/380732-20260901-16/380732-20260901-16.rpp-bak": {
+        "sha256": "9fb5e01a3cf6ad76a047b6ba03f5253123354619db31b7c48e7cfc6c5a5e2d92",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/9/380732-20260901-16/380732-20260901-16.rpp.mid": {
+        "sha256": "b1951d7a4618aeb0871ac6afee80e0ee98a44709d541c452fae4469480b7ad8a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "380735-20260901-19": {
+      "2026(2)/9/380735-20260901-19/380735-20260901-19.rpp": {
+        "sha256": "7087af09042691a8a575958673c7a7de31935748887f6a310ba9ece92cc948c9",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/9/380735-20260901-19/380735-20260901-19.rpp-bak": {
+        "sha256": "b1208f9ed875cd609bf60c8c6d000340c4109b27d1a7b302e3f6f24ec24975b4",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "380754-20260901-32": {
+      "2026(2)/9/380754-20260901-32/380754-20260901-32.rpp-bak": {
+        "sha256": "2a5606750f4ec58701703a17672296b227a5aa18110609a1e82d15d1893baa8a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/9/380754-20260901-32/380754-20260901-32.rpp.mid": {
+        "sha256": "697735859791669456e9f7ff5f11608f08188a9e4d0e9f80558b72a05f2dabe0",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CB642455": {
+      "2025/12/CB642455/CB642455W_R02.rpp": {
+        "sha256": "62e45ee669ec39342209dccfe63fcc3e86d58a64a9a7336b20ae021306fea819",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CB642455/CB642455W_R02.rpp-bak": {
+        "sha256": "7277e1f327181318e62902c0347297a87adfcc6bd131090979a6d28e505a4b13",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CB642455/CB642455W_R02.rpp.mid": {
+        "sha256": "a2d0f9ce01c8a9fd94b92729450fec73d249e8c4fb9ad6ff0f9407df419acfee",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CB647122": {
+      "2026(2)/4/CB647122/CB647122W_R02.rpp": {
+        "sha256": "addf7a06c739911c09be9f0c68008e5606993b16b242bacd85dc457eb37999d4",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/4/CB647122/CB647122W_R02.rpp-bak": {
+        "sha256": "d23eed0f7f83a252c23d9d059b3e8dd9f2a8d03ce136831cf962989a927ba2e7",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/4/CB647122/CB647122W_R02.rpp.mid": {
+        "sha256": "9cbb337e48aed2ef849702381dcb132d758dc2e8db689950d6545089b683623a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CL507926": {
+      "2025/7/CL507926/CL507926.rpp-bak": {
+        "sha256": "204b5ada1b56b99aeee2c18a8a6cf2e61932fcf06f7a6c97db20b9cfe8736536",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/7/CL507926/CL507926W_R02.rpp": {
+        "sha256": "6eee1e901cc6630fb5e887f50ff1e8f7cd93705e7aa48bcf6160fbe861e4dc0a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/7/CL507926/CL507926W_R02.rpp-bak": {
+        "sha256": "54f4182f25e11ff00039b9cc066d2f18b53f633c8dab5d756c37e5ce0afa91c8",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/7/CL507926/CL507926W_R02.rpp.mid": {
+        "sha256": "a89dc3a51aa7fa8ddb6feb31e27bac1d48b5b1bdffc4e9f694fa0bc772b2b472",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CL507969": {
+      "2025/11/CL507969/CL507969W_R02.rpp": {
+        "sha256": "8633d2548c404b4c1a0961212a645ebcb9e29cb6a8befd69826d79c4123c794e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CL507969/CL507969W_R02.rpp-bak": {
+        "sha256": "ee7f34d3d53211146d58e215418aa05774ae7d405edc5afbc5f20af02a9acb71",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CL507969/CL507969W_R02.rpp.mid": {
+        "sha256": "7796fac3eac3910c2687e3419c5214f61616a76fb2b8db9e198b4fb5c490385f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CL507979": {
+      "2025/12/CL507979/CL507979W_R02.rpp": {
+        "sha256": "c367529f9f8ecd3a376b229ec341816fe95f0ac401d7547e5f1e78d7279cce13",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CL507979/CL507979W_R02.rpp-bak": {
+        "sha256": "173132f7b819a7162dbeb99304afdcaac0f23c2ede14a32e51d2c9244b2ba0e9",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CL507979/CL507979W_R02.rpp.mid": {
+        "sha256": "ef9684a709c922d579e6386f0530186410fd1388e78699ca15cb8d86a923fa92",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CL507990": {
+      "2026/1/CL507990/CL507990W_R02.rpp-bak": {
+        "sha256": "9664640a0955c73e3b11cdd5a5dd709808ed394940191f1e0ff271d5444d2a21",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      },
+      "2026/1/CL507990/CL507990W_R02.rpp.mid": {
+        "sha256": "4caf2a87bbe13e413ea840b29db6213f2166f007dca8620ed2524616973f97d5",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      }
+    },
+    "CL508000": {
+      "2026(2)/2/CL508000/CL508000W_R02.rpp-bak": {
+        "sha256": "7edfeffb1cb4d111341ce0a2010dad4bd5e22a285396a7fd791d6894afc0ea2f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/2/CL508000/CL508000W_R02.rpp.mid": {
+        "sha256": "3bdde1dcf80db41129d3331bb26c924bdbcf6b60b7ddf183ce7820b879577ebb",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CL539050": {
+      "2026(2)/7/CL539050/CL539050W_R02.rpp-bak": {
+        "sha256": "eefa0063103bf44175aa60515c6668c6945519c4c2a28a6babb732efc24eb833",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/7/CL539050/CL539050W_R02.rpp.mid": {
+        "sha256": "5c2c25e8debf2ad9853420377263020176952917fb207ac4a65040444dc6c7e1",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CL539058": {
+      "2026/8/CL539058/CL539058W_R02.rpp-bak": {
+        "sha256": "0680255bb5ee5cee41c34e7c7dcd5137b333a1f820b4cb1445ac4ddf30dbdcdf",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026/8/CL539058/CL539058W_R02.rpp.mid": {
+        "sha256": "d97d60631de4ac344e7a30844f5d4572aca54f42ecfd1dc459d2c456269fbc22",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CP430528": {
+      "2025/11/CP430528/CP430528W_R02.rpp": {
+        "sha256": "c07d3694b8341a1aa7bfd055b380092c1e8b23044fead71d22b71b6005fcd8f6",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CP430528/CP430528W_R02.rpp-bak": {
+        "sha256": "6e3805de2057e4ec8fb0f10d68d6521f4e3fb7ed1ac16ea8af3706efd5aa9281",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CP430528/CP430528W_R02.rpp.mid": {
+        "sha256": "ef69f2b97ef45dd3068733eb2af318c6981afbf36d3a3d4a73540890136febb6",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP637205": {
+      "2025/6/CP637205乐队/CP637205W_R02.rpp": {
+        "sha256": "fdc0ce603c86d85798492b209ede3a3b542630deadaab1dcb21c5c3b781d7841",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CP637615": {
+      "2025/6/CP637615kpop/CP637615W_R02.rpp": {
+        "sha256": "06d318294093a8401856fbd2088fc5dccfcc7c008fa2be562d5a88c8739fadf7",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/6/CP637615kpop/CP637615W_R02.rpp-bak": {
+        "sha256": "8ffed390649d4f6967e20394d4bb36bc69ca95b650f731f0faff3f9a9e5679d0",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP637766": {
+      "2025/6/CP637766/CP637766W_R02.rpp": {
+        "sha256": "084a58a3892a310a4f22f56b0aa6d82dc1a69cf5951f0fea2c293f8e6493f987",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/6/CP637766/CP637766W_R02.rpp-bak": {
+        "sha256": "f1cbdeef1d21fc7d9ea2659f20745bffe372d34402914e4db9593f967b543540",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP639050": {
+      "2025/7/CP639050/CP639050.rpp-bak": {
+        "sha256": "541aac68bbdc1e4d39c7ebfe4861b9c11188f78760977b69225aa1419fcf7b64",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/7/CP639050/CP639050W_R02.rpp.mid": {
+        "sha256": "4b01a0ba0692bd2fc1ef82c19d903de1530a3db4a4004715560fe1f78f073400",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP639706": {
+      "2025/8/CP639706EDM/CP639706W_R02.rpp": {
+        "sha256": "811ac5af6ea7e5f84bfe5ff50b02f6bb5703a575499c3503689c44e0060fad6c",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/8/CP639706EDM/CP639706W_R02.rpp-bak": {
+        "sha256": "ebc34b3f082efb06d5f92f5cc9cb963185099db6244edfa91ab8aeff26cc3e0b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/8/CP639706EDM/CP639706W_R02.rpp.mid": {
+        "sha256": "8dbaaa45e62fceb40a9235ed80e60bfead571c9beb252732a6a9262e4fd1314d",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP640140": {
+      "2025/8/CP640140/CP640140W_R02.rpp": {
+        "sha256": "0fe09c2243fbff4c4e4fa524e19f73a735ca7c2e27a98da6f9ddc6a50526dd89",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/CP640140/CP640140W_R02.rpp-bak": {
+        "sha256": "5de191c6937b30a15e98765765cab473f1af1f35f2bfdade49646837541b851c",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/CP640140/CP640140W_R02.rpp.mid": {
+        "sha256": "52fbf093fedbb5747dd626abf7e1b66450697cbe48fe27fb875bf98bc2bdb70d",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP640241": {
+      "2025/8/CP640241/CP640241W_R02.rpp": {
+        "sha256": "1f5cb3b44a4ca6a1e9a192779a7e3875e3fdb089cd1e211319cb3e8c1e19e71f",
+        "nonempty_take_markers": 4,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/CP640241/CP640241W_R02.rpp-bak": {
+        "sha256": "f9144c459225e5fa7503947c75e677697ab49e07ab2934f32c3b3053e66265ea",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/CP640241/CP640241W_R02.rpp.mid": {
+        "sha256": "39af8673d40a2c0dedb7b7925c5bbb5eac01227c3c40dc4fdb3bebbc430c94c2",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP642071": {
+      "2025/10/CP642071/CP642071W_R02.rpp": {
+        "sha256": "a5e9f9961adc388e6b82afa25cc8fc7e23a0ccd1b24590a41ae55af366f970b5",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/CP642071/CP642071W_R02.rpp-bak": {
+        "sha256": "495f05a45da2ca8ec54839abde1456879d273828d63d75e1777af150e43f7102",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/CP642071/CP642071W_R02.rpp.mid": {
+        "sha256": "f86337775903d3c2585b0a71b4f46e51ec1a71e671151d90c733c2c27e46a333",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP642624": {
+      "2025/11/CP642624/CP642624W_R02.rpp": {
+        "sha256": "3faeb13b988e0c71af2cce56ae597af7d4d3e4705b375f4e2c54f718cbd6fd3e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/11/CP642624/CP642624W_R02.rpp-bak": {
+        "sha256": "e11b11853dad0572d53ba2b3d5537ab8a85335232c033ff4f4e221fcf71c9e65",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/11/CP642624/CP642624W_R02.rpp.mid": {
+        "sha256": "c74b89806837defb63809f1e92a1e7e7305cafa0ec55237a02df889992576a41",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CP642804": {
+      "2025/11/CP642804/CP642804W_R02.rpp": {
+        "sha256": "4e2085c19891bb6fd69ec2f80afc0d75ba5414e1a061208b82a9587ed8d3a8fd",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CP642804/CP642804W_R02.rpp-bak": {
+        "sha256": "b8c5f04e93994267ec068cf53d7b657abfbec9734768cdce6bd2ee9b91c46c4d",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CP642804/CP642804W_R02.rpp.mid": {
+        "sha256": "08364289100923a899f2746086de1f9f1ae7d8c05929b1c45b7f3a44ebf6d73f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP642971": {
+      "2025/11/CP642971Teto/CP642971W_R02.rpp": {
+        "sha256": "d8f21292fd96a5534a76036d194691073fd0199fb3a949993c7e778e88a5727a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CP642971Teto/CP642971W_R02.rpp-bak": {
+        "sha256": "99c010cd33c72bd050b1974de7febf61c60c13d242b4153b7b078c61d5639014",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CP642971Teto/CP642971W_R02.rpp.mid": {
+        "sha256": "ebc499c9a7dc1e17bb757411fb43b87432a2d996bc7d0076828980deb3d17380",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP643557": {
+      "2025/12/CP643557莲之空/CP643557W_R02.rpp": {
+        "sha256": "0424c8837d91568236d4fee27bc8e1bce120ef617692129e744e69a89c4db7f3",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CP643557莲之空/CP643557W_R02.rpp-bak": {
+        "sha256": "e57a026c28f1c01f2d54565c48ea0f1de4f4910c923b49a633530ea377ef2cc2",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CP643557莲之空/CP643557W_R02.rpp.mid": {
+        "sha256": "9623876b3b9b9819e8522cd69c02c97ca3b5bfa9ff917e716a7c8eb87eb82296",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP643899": {
+      "2025/12/CP643899/CP643899W_R02.rpp": {
+        "sha256": "5331974b55502d89b1abe724a4582860e53a12dc750bd4196de1bde98dd5b0b8",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CP643899/CP643899W_R02.rpp-bak": {
+        "sha256": "7c4b369332e787ced69d08609598a8b038271e0975fc4012f843e0c3b5516ecd",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CP643899/CP643899W_R02.rpp.mid": {
+        "sha256": "1b3972867d5cd74fb52b3b564ea6788746f68573f75a26e779ee14e59c7d714e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP644119": {
+      "2025/12/CP644119/CP644119W_R02.rpp-bak": {
+        "sha256": "24e84248cdb7597e84eb1977941cc9d3cb12afb0ca3256337cc3418db100267f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CP644119/CP644119W_R02.rpp.mid": {
+        "sha256": "9853eb72cb99627dfbfb5433564ed97cecd729f1ab46fe1fe30970f5b3449af2",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP644516": {
+      "2026/1/CP644516/CP644516W_R02.rpp": {
+        "sha256": "b1d39fda060ba330fbd5d680853488e7b42f59db3f288fa860ea33bb806b41be",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/CP644516/CP644516W_R02.rpp-bak": {
+        "sha256": "66384525504a34b5710972cb66c2236b90bac6e82f69af2fd1ae86411ceda025",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/CP644516/CP644516W_R02.rpp.mid": {
+        "sha256": "fd9f3d328d3abfdce4dd176bc9fdf9b75511cec00ad193eeb327a11e845db372",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP644981": {
+      "2026/1/CP644981/CP644981W_R02.rpp": {
+        "sha256": "0a9efac4daf8aa419375f2727e5a0dad5eadf5bc7a166485766274cdbb75bbdc",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/CP644981/CP644981W_R02.rpp-bak": {
+        "sha256": "ca53441204af407bb451940d9ae491bd450d09a4b1db298eda53f149b823c522",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/CP644981/CP644981W_R02.rpp.mid": {
+        "sha256": "585ee1301696325ed3b50023d149ef28b0844e636741636dc25f3f445b87d419",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP645230": {
+      "2026/2/CP645230/CP645230W_R02.rpp-bak": {
+        "sha256": "29c602ac0c6177a19d106ad3a927586a5ebadb7f6c9f2b8bc5f0045e69b9adb9",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      },
+      "2026/2/CP645230/CP645230W_R02.rpp.mid": {
+        "sha256": "a3319c2cd15f7b1e5d0eb18f0335f25952742ae9cb4ddeea188ee87a02565924",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      }
+    },
+    "CP645652": {
+      "2026(2)/2/CP645652/CP645652W_R02.rpp": {
+        "sha256": "abcf2fe9a5d7c6c9feaa8f49e91aa78c68e966d18de356d1a7581f07baba02c5",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/2/CP645652/CP645652W_R02.rpp-bak": {
+        "sha256": "1258cea5ec848db28b29b99658f7144a4cfa316afe89f4112f092d9698136bc8",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/2/CP645652/CP645652W_R02.rpp.mid": {
+        "sha256": "8220d75c9b04464f6940172a7012ffb8269e80cb1c52d62532803e62a0962ffe",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP645960": {
+      "2026(2)/2/CP645960/CP645960W_R02.rpp-bak": {
+        "sha256": "8a06f4252bb9fb79513b82a5f28e5b4305b8b106f40f0a7e95e9b0227ae404a4",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/2/CP645960/CP645960W_R02.rpp.mid": {
+        "sha256": "45054798e6788bbaadf1c0c010f67dfc1a4556b4731edcd8690ad109169d6d83",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP646592": {
+      "2026/3/CP646592/CP646592W_R02.rpp": {
+        "sha256": "673b922415bc5f239c0c52a2b03f1cdd99ff68b3698580a1d50cfa6486ecea7f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026/3/CP646592/CP646592W_R02.rpp-bak": {
+        "sha256": "9f316a4c84374915a96a167dc0af395a0fd4eccb549111f5149669b0c101bd75",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026/3/CP646592/CP646592W_R02.rpp.mid": {
+        "sha256": "f81729445f75ea2e1270568648cb27f2a7b4c8fe82e0d29c8965dacbf4a4ed90",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CP646791": {
+      "2026/3/CP646791/CP646791W_R02.rpp": {
+        "sha256": "7432588ebe8ec53994cb8662214ea8cbe56fdf81768dd275454ec9e1a2d134eb",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/3/CP646791/CP646791W_R02.rpp-bak": {
+        "sha256": "08c259143400e91bd3fab838e7b2e3764912c8d2930b3e586c8a5e6328defcb6",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/3/CP646791/CP646791W_R02.rpp.mid": {
+        "sha256": "71c4f53ddf427101175705b09e81e7caaeafe0031b1922ce7426d784f4c9f94d",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP647232": {
+      "2026(2)/4/CP647232/CP647232W_R02.rpp-bak": {
+        "sha256": "3f975b15e766f095d414dbca141dd4177c29e4006044d19cc4f3dead553e1d4e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/4/CP647232/CP647232W_R02.rpp.mid": {
+        "sha256": "5953ca683d42c6a2e665c573df328bf1621c4dca9a8c69cdbd054b643581f318",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP647661": {
+      "2026(2)/4/CP647661/CP647661W_R02.rpp-bak": {
+        "sha256": "a5810ed6e899a59198c0047111d2b936aea9ef36edbd837f367c7e4073264809",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/4/CP647661/CP647661W_R02.rpp.mid": {
+        "sha256": "4e0e5d6a7be54a2498543a903be7718758f2936d4a71ff31e7598d14570ab171",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP647985": {
+      "2026(2)/4/CP647985W/CP647985W_R02.rpp-bak": {
+        "sha256": "bd24d0627e5ee01ebd3916f9e1115976825200efe6c0c4d262d6fd84500bc81b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026(2)/4/CP647985W/CP647985W_R02.rpp.mid": {
+        "sha256": "cc56c8065cda8fc8496726792d07601994c0bcd3fbc87d063eebb83805b313e8",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CP648261": {
+      "2026(2)/5/CP648261/1.rpp": {
+        "sha256": "fb75dbdb2c562c59dee526521cda446e8194eda0c18ceb29f063e702cec78b70",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/5/CP648261/CP648261W_R02.rpp-bak": {
+        "sha256": "e71e38466a0adf6b24d33ef2c938d899b737cdff20ccd7d0b6e8666b86f8324a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/5/CP648261/CP648261W_R02.rpp.mid": {
+        "sha256": "9687acc74ffb6b0f079247b59c41e399405112064b89eee12d5e8fa4c63a03e3",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP648470": {
+      "2026(2)/5/CP648470/CP648470W_R02.rpp-bak": {
+        "sha256": "8c9727c74ffb34a4fa3bbf76614a8c66f8a13db996ad5417a93e2cb4de979bbe",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/5/CP648470/CP648470W_R02.rpp.mid": {
+        "sha256": "cb6b61ab3a5ec56df74f91f15509de2c8ef8346e3a0d7d61fa3df2f51dc10ee1",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP648907": {
+      "2026(2)/5/CP648907/CP648907W_R02.rpp-bak": {
+        "sha256": "7af98e3390901ffa0d47c3b01c50d354d362cb34e89a9a50a5fa64405617261f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      },
+      "2026(2)/5/CP648907/CP648907W_R02.rpp.mid": {
+        "sha256": "7d68c1e617cda977384f105fbebb9cdabd813c42c13977a6657123f08e9ca43c",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      }
+    },
+    "CP649312": {
+      "2026(2)/6/CP649312/CP649312W_R02.rpp-bak": {
+        "sha256": "847ea54bb1ffb79880a928ddf9beb334e1970e8523dd4bf483d03d2ec3818166",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/6/CP649312/CP649312W_R02.rpp.mid": {
+        "sha256": "c0387ddabc7aeb04375bd363b4409382174df0a4f0f38d86e2163559f015b603",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP649481": {
+      "2026(2)/6/CP649481/CP649481W_R02.rpp": {
+        "sha256": "331127e6f295ff8311f75d4fb636b749715cc38813a47b40d153914c37ce4e7f",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/6/CP649481/CP649481W_R02.rpp-bak": {
+        "sha256": "4208fa4f9908ec7f04da6a5ae60a20936ed2e8a932aada57777d77a6f151aff9",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/6/CP649481/CP649481W_R02.rpp.mid": {
+        "sha256": "8d9e1f5d3f4b215530d54ab2f8611c127fa8bc3acd970e7540dca190d8765237",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP649543": {
+      "2026/6/CP649543/CP649543W_R02.rpp-bak": {
+        "sha256": "f42a4a1e4fc7866aaa53273cd1be624f9c1b612c0e06963a1511b80921b0b5e1",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/6/CP649543/CP649543W_R02.rpp.mid": {
+        "sha256": "378cf79a3f6fc283e4c2b4c6f077094bdc8dece6729a07e473b40d614ed713d2",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP662286": {
+      "2026/7/CP662286/CP662286W_R02.rpp-bak": {
+        "sha256": "d050c062ebd1d19ab50a42458bd5ea95010fcabe9cc25e6c0341a1f5216b7177",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/7/CP662286/CP662286W_R02.rpp.mid": {
+        "sha256": "b479925c74a84a94571777afe83387158d0f0dcedc1e924e593a0054f4123336",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP662433": {
+      "2026/7/CP662433/CP662433W_R02.rpp": {
+        "sha256": "fca862610a6fee78274403c4271fa5668b7c08b2fa7ae62ee54531163daa2c15",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/7/CP662433/CP662433W_R02.rpp-bak": {
+        "sha256": "e99625fa4b95b44ee4f796649a3cae8be468373cb67b699dfa0473bc0b47a542",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/7/CP662433/CP662433W_R02.rpp.mid": {
+        "sha256": "9dfc278ff5d8c8b0ac884c1f46ed7c58c6a6304758bc5b67609f1aed4b2de7a1",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP662597": {
+      "2026/7/CP662597/CP662597W_R02.rpp-bak": {
+        "sha256": "6e3b52446a975dfd94a6c342cb8bb24d57b4b06f9590894666d21b4a4f607851",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      },
+      "2026/7/CP662597/CP662597W_R02.rpp.mid": {
+        "sha256": "6f70027dacb9e9ccdd5354a3479da874ec7b9a40ac859f7afd73ae94ff09ce46",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      }
+    },
+    "CP662867": {
+      "2026/7/CP662867/CP662867W_R02.rpp": {
+        "sha256": "7b65de03f36b57de9090e8c4c4656c207e2af6ae816f2f31d92f15904f85c034",
+        "nonempty_take_markers": 2,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/7/CP662867/CP662867W_R02.rpp-bak": {
+        "sha256": "47e56526fda36fda1e4a0b9762f28e3ea0b54847702f4347eeee0eacdf5954d1",
+        "nonempty_take_markers": 2,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/7/CP662867/CP662867W_R02.rpp.mid": {
+        "sha256": "9ca0567c6f6813bead581dc69be426e2b5f6f5e19f7090c72b94373aed89f8d2",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP663124": {
+      "2026/7/CP663124/CP663124W_R02.rpp-bak": {
+        "sha256": "c8ca3f678a771da3c92fd0319eee3d8cff78f3c69618d32a5a69f56012b497c2",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/7/CP663124/CP663124W_R02.rpp.mid": {
+        "sha256": "0c034117b0e343a50aaaef21db89cb3b3a1c8d7db7ed6e23d8a14a65abb85619",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP663622": {
+      "2026/8/CP663622/CP663622W_R02.rpp-bak": {
+        "sha256": "16bd3eecf9e76943a77aacd3e8b439d4a1c3d48dc63a880404e6a113aaeb4248",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      },
+      "2026/8/CP663622/CP663622W_R02.rpp.mid": {
+        "sha256": "63e8a60135ffce57bd721237bfa4f6d7947a19459872ceb986cc58ea613db228",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      }
+    },
+    "CP663726": {
+      "2026/8/CP663726/CP663726W_R02.rpp-bak": {
+        "sha256": "b8a4953a00d4bb70da5b43337be6f4e34d9007dcebf72bbd14dd0c1dc78b690a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/8/CP663726/CP663726W_R02.rpp.mid": {
+        "sha256": "70c134ef5dcb1ad117517aa9ec23da86b7373aa6fb23826d722a4486976d0c17",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP663870": {
+      "2026(2)/8/CP663870/CP663870W_R02.rpp-bak": {
+        "sha256": "20a34c87af673afd41c8ecc81b2143de99d2b7be97359a1f9c6ce02631c928aa",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/8/CP663870/CP663870W_R02.rpp.mid": {
+        "sha256": "36c6325a9eadbda8c82c8e9da150a0ef24af1e27d1d97dbf0ccdba433dca23f8",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP663937": {
+      "2026(2)/8/CP663937/CP663937W_R02.rpp-bak": {
+        "sha256": "ed8f985d26198fc8017df2a808703a60cc2a5307a920356ce93912a69be8ef49",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/8/CP663937/CP663937W_R02.rpp.mid": {
+        "sha256": "61431de32da51bc5a5fe87d2d2bfb41dc44a851e4ff10e9465cb509afceeb50a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP663986": {
+      "2026(2)/8/CP663986/CP663986W_R02.rpp-bak": {
+        "sha256": "5428ce3f7b4ba84e8b0f984bcfcb4a1c3cd43bf0eb375ad1c341b91764cde0b0",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/8/CP663986/CP663986W_R02.rpp.mid": {
+        "sha256": "c71e4c7e84dc28b124bf2b720e736452cbe67474d4ff55d65be65a49bbc79ddc",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CP664225": {
+      "2026(2)/9/CP664225/CP664225W_R02.rpp-bak": {
+        "sha256": "2f9fba7451dcf4e13bbb06233d94519d9e7fe678c33a1ab2e7ce6b8868840b5a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/9/CP664225/CP664225W_R02.rpp.mid": {
+        "sha256": "a36b760168d81dd2244e92b7535ca2485891556e488e69c664383c128ba8d3ee",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/9/CP664225/untitled-2026-09-05_1041.rpp-bak": {
+        "sha256": "b7e82cba5cabec6204f5e045e14c8be4b2b34cb0714af37119997d65b19b37aa",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ637955": {
+      "2025/6/CQ637955/CQ637955W_R02.rpp": {
+        "sha256": "28e92ea5a139ec2484cf8c043b5a548c79ab26a17a1b584a71cb9665a43be8c5",
+        "nonempty_take_markers": 2,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ638040": {
+      "2025/6/CQ638040/CQ638040W_R02.rpp": {
+        "sha256": "0ee64ab3201dd870e789a521fcfb0c4000fd136dd593e7e535dab55010c688ff",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ638250": {
+      "2025/6/CQ638250summerpocket/CQ638250W_R02.rpp": {
+        "sha256": "54927d0ad299da5ba879ea183743dbf209f06e1524bd91e47fd83f4d6f55421e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/6/CQ638250summerpocket/CQ638250W_R02.rpp-bak": {
+        "sha256": "e52f2c07c1061f80fc3376c396220bae2c1009fbe133d3774c8175e0d63c6cca",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ638375": {
+      "2025/7/CQ638375/CQ638375W_R02.rpp": {
+        "sha256": "9d40313c17032226842eadb17fa8852514f8cefb15a5d03861a74c2918ade558",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ638816": {
+      "2025/7/CQ638816/CQ638816W_R02.rpp": {
+        "sha256": "759e151b112bd4b12dcf4b047dab6867bc63ce7b5bb67caa83e672a0326639d5",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/7/CQ638816/CQ638816W_R02.rpp-bak": {
+        "sha256": "6f0cbb00adf779a69cf1c8d6f64bb38d212957c92eee9c3423abea0b96932232",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/7/CQ638816/CQ638816W_R02.rpp.mid": {
+        "sha256": "aa80ec57766e48a935cc5ec606b8303e7c9d01726c655b3d2802b512bdef1c94",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ639275": {
+      "2025/7/CQ639275/CQ639275W_R02.rpp": {
+        "sha256": "3a83b39cba76a2abdd21a55422cb507d33276f4aca7026de8638c87aed096fa2",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/7/CQ639275/CQ639275W_R02.rpp-bak": {
+        "sha256": "07ffc1752be78f1d2a01f02e4c65fa4f3da55fbbf2f41eb1b18b0e6957a67b1b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/7/CQ639275/CQ639275W_R02.rpp.mid": {
+        "sha256": "473d21ab63730dfce2f01617a98580454bcdcc8f2484227ebb827d7902d3cfb6",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ639430": {
+      "2025/8/CQ639430/CQ639430W_R02.rpp": {
+        "sha256": "96f1a434cb26b070f277485d6b37c91bb9986831ad46a9fddcfcef58f7107345",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/CQ639430/CQ639430W_R02.rpp-bak": {
+        "sha256": "427a8b5e418b57120625130e9d581a43d8b5e144179af324d5f9dc9e04209190",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/CQ639430/CQ639430W_R02.rpp.mid": {
+        "sha256": "c2e3a2dd76debc3f5fe921fc1ceae3b8caf336745e4500f215853dd0a5b99f1b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ639670": {
+      "2025/8/CQ639670/CQ639670W_R02.rpp": {
+        "sha256": "40b774e5289a8d6ad0e9f770fe85ea7f0ba5ae1a13d010f2f5c8d3a51b8ea419",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      },
+      "2025/8/CQ639670/CQ639670W_R02.rpp-bak": {
+        "sha256": "84030a56998eeaf3b7dce70bc34d832b173649fdc18abe29bdef74d5619bff20",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      },
+      "2025/8/CQ639670/CQ639670W_R02.rpp.mid": {
+        "sha256": "450d623d359c96eaeccb47bde062c6a6cdbeffff02915d7c4e3fcd9249ffb534",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      }
+    },
+    "CQ639766": {
+      "2025/8/CQ639766/CQ639766W_R02.rpp-bak": {
+        "sha256": "f3b78bd2e407b159bfbceea6d7c4ac21b0e016eac76e96bf20e042f91ae08c8a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/CQ639766/CQ639766W_R02.rpp.mid": {
+        "sha256": "5f5f94f8dafd1e8d4d80efb69106d4aa7b8768a59678aa3afc4f4a3630f2b568",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ640015": {
+      "2025/8/CQ640015/CQ640015W_R02.rpp-bak": {
+        "sha256": "5f2b8aca8cf83de891772c6e0ae11dea552befb0da414087c0daeb9330c70d0e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/CQ640015/CQ640015W_R02.rpp.mid": {
+        "sha256": "6e5044ef161d70bd43564b92ea694d48cc3ea2905cb2eec10d69497bdec07394",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ640026": {
+      "2025/8/CQ640026/CQ640026W_R02.rpp": {
+        "sha256": "42ac4dbf506d741bf2ebb68e2100800f9d0496387f7e3924aa0cb9b715963f53",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/CQ640026/CQ640026W_R02.rpp-bak": {
+        "sha256": "94fcd27e5c74ef14140a90c5b503495ab2774fa3fc406d1d5d4f1808c9c40260",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/CQ640026/CQ640026W_R02.rpp.mid": {
+        "sha256": "c720364ce10fe7e83c07dc96428bcfd20783417d09b034e047d60db1b8ee908b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ640280": {
+      "2025/8/CQ640280/CQ640280W_R02.rpp": {
+        "sha256": "2cd4639da7da5590105db62ca8124382513b087906eeee006ceab90d792b5019",
+        "nonempty_take_markers": 2,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/CQ640280/CQ640280W_R02.rpp-bak": {
+        "sha256": "0110c75214fa9c048e06486e65aad51e7314df46e8681e500f38baa31466ca58",
+        "nonempty_take_markers": 2,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/8/CQ640280/CQ640280W_R02.rpp.mid": {
+        "sha256": "80394ad5591ff1d0c7f9ace76d9194e6320a54ddda99d2c7e486cd9e6967739a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ640389": {
+      "2025/9/CQ640389/CQ640389W_R02.rpp": {
+        "sha256": "e2375228c1bdd2f64baeef21a52b0ce4512bbecfb2547a8169ed77877d99c144",
+        "nonempty_take_markers": 1,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/9/CQ640389/CQ640389W_R02.rpp-bak": {
+        "sha256": "f4ed108242a6621e68c7818cac9938d28a56a5e3b180c27e98dfdf742f0b481c",
+        "nonempty_take_markers": 1,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/9/CQ640389/CQ640389W_R02.rpp.mid": {
+        "sha256": "60d64bc9a6d49c5eea26d2206828309592a618d3c6c68d0bef955077bbe4d6cc",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ640506": {
+      "2025/9/CQ640506/CQ640506.rpp-bak": {
+        "sha256": "a9366ee9521c3dcb16a08b2dbbba5bf49fffaaa7eba89894088ff4575ea6058a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/9/CQ640506/CQ640506W_R02.rpp": {
+        "sha256": "e8a22a8a891711dad4afdcff96839f125b104fb7c16799a74cfb392b3561c165",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/9/CQ640506/CQ640506W_R02.rpp-bak": {
+        "sha256": "06da866c6f2b9fb545f1e1cb845e4887aaf8500c198a72c077dfa8a9a3fb4b30",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/9/CQ640506/CQ640506W_R02.rpp.mid": {
+        "sha256": "6629ff4d37db57f632bbe164317dd2bce1a7b6276e18b106a765ab03fd7b28b2",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ640571": {
+      "2025/9/CQ640571/CQ640571W_R02.rpp": {
+        "sha256": "802cf8fe902a0ffcad27770783fec1b811a57e2a4bb6d1ee8b61e315a505cc17",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      },
+      "2025/9/CQ640571/CQ640571W_R02.rpp-bak": {
+        "sha256": "441c345c2b9cc29eb67645e142b1066ed94c49f0495d029ddd27b638cde9f34b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      },
+      "2025/9/CQ640571/CQ640571W_R02.rpp.mid": {
+        "sha256": "bdf65b33fc32a0e6c5169f99f50e780d1f5ebefe25e2c5c2421042bbbb99d602",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": false
+      }
+    },
+    "CQ641048": {
+      "2025/9/CQ641048/CQ641048W_R02.rpp-bak": {
+        "sha256": "771463ee894a95024d5237dfcbeac546c7366f23736ae9084ff841ffd77b8683",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/9/CQ641048/CQ641048W_R02.rpp.mid": {
+        "sha256": "9e74ff109a606e68d3294a67184285306201424ce0a5888c09fb331f1f02d806",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ641193": {
+      "2025/9/CQ641193/CQ641193W_R02.rpp": {
+        "sha256": "9243ae1b87522e1df3a9fdc4b29f158a5f8f004cc784ee80ac362964a44e2dd2",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/9/CQ641193/CQ641193W_R02.rpp-bak": {
+        "sha256": "cb8fcb22e5a939213c8e4921137926fd62116881aafd3cee09a466028f3967d6",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/9/CQ641193/CQ641193W_R02.rpp.mid": {
+        "sha256": "e9b098a045bbc2934a13e98265f2454a177502b39af796b4d006d19f55385a97",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ641217": {
+      "2025/9/CQ641217/CQ641217W_R02.rpp-bak": {
+        "sha256": "ddec23e5fd8fcc485a2644747d5717a2ee6d829111f230f6f658b666a94684b7",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/9/CQ641217/CQ641217W_R02.rpp.mid": {
+        "sha256": "639b142bb9efe4a412041fc245dec662494f061f427a8b055b55da00e7f3f302",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ641734": {
+      "2025/10/CQ641734/CQ641734W_R02.rpp": {
+        "sha256": "9a6de3ea225be65ebc0c191de3783e02651623c8c9f9fc85d514caf06eb2576f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      },
+      "2025/10/CQ641734/CQ641734W_R02.rpp-bak": {
+        "sha256": "1f3217211f3d8ed73343a67a785f0710fe9f04319e078d565bb61e880484b01f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      },
+      "2025/10/CQ641734/CQ641734W_R02.rpp.mid": {
+        "sha256": "71f0ec117cdbca160d06214601e184c8d456b315731467533ad2d64cd964ed06",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      }
+    },
+    "CQ642035": {
+      "2025/10/CQ642035/CQ642035W_R02.rpp": {
+        "sha256": "66f6f1a344653c983f49be0524c5a38ff6d60f7b64beaa9dac3a23574d24dbde",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/CQ642035/CQ642035W_R02.rpp-bak": {
+        "sha256": "218f90a57da6f79bb63914312828a06f677b26cc8a6ac65df5c6c41883913b55",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ642119": {
+      "2025/10/CQ642119/CQ642119W_R02.rpp-bak": {
+        "sha256": "e3a946f4250bcff61640dffca8162389bc960934dd209a270e482bb15b845b22",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/CQ642119/CQ642119W_R02.rpp.mid": {
+        "sha256": "072e0fb4a773184bdf75a958de323d43474ee4e60f332186c653ab3d7c3ab9dd",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ642223": {
+      "2025/10/CQ642223/CQ642223W_R02.rpp": {
+        "sha256": "7e49666211e38cfe9f39e042ccb11f73093af6b8f24f014be6445e9d305aa810",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/CQ642223/CQ642223W_R02.rpp-bak": {
+        "sha256": "aad65c56ada99d924ee7c863173e51eed9a0d32dbd3767917c5a399a1938cd61",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/CQ642223/CQ642223W_R02.rpp.mid": {
+        "sha256": "cf482d8771cbcffefb8cdbfda7a559ed21b6af7a97abb481cd4bd8d1e207e079",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ642274": {
+      "2025/10/CQ642274/CQ642274W_R02.rpp": {
+        "sha256": "625b037abcb85ab702ce3eaa8143767e8f18d363e268ab08d8d6975165ca0146",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/CQ642274/CQ642274W_R02.rpp-bak": {
+        "sha256": "4f2ca302d8eb18e953556a51877c0ee70e441bef5850dff636e025b063bafdf4",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/10/CQ642274/CQ642274W_R02.rpp.mid": {
+        "sha256": "a125905df3bfa4b6c7cb4108442f4600aa3b0714255a7e1e007a6875ec51efcf",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ642419": {
+      "2025/11/CQ642419/CQ642419W_R02.rpp": {
+        "sha256": "4419a354757018e5dcd96d442c77002b155f782fb63f4cf7639a08c7544fde61",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CQ642419/CQ642419W_R02.rpp-bak": {
+        "sha256": "46373a1ffb175694d3380766e3666aa86e51295ebc85549867f5b3fd18a882ad",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CQ642419/CQ642419W_R02.rpp.mid": {
+        "sha256": "fbe2a79c93a4c5497d9f5bd753b33d8441f0a4846cf046bd2a1bc06204b3576e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ642524": {
+      "2025/11/CQ642524萌歌/CQ642524W_R02.rpp": {
+        "sha256": "213ef02b6a7a54224b5dc33659fe520a121651a4c6f0a4ae58a9fee0b3dc6cc5",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CQ642524萌歌/CQ642524W_R02.rpp-bak": {
+        "sha256": "a93ba4f6ebc3cf7f52346f9083aa014925e7baee24a452e133ff2b93dca15684",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CQ642524萌歌/CQ642524W_R02.rpp.mid": {
+        "sha256": "b4acdb254680617de9880098a1b12824660a74687f6f77eb4a8df3fa88304c85",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ642691": {
+      "2025/11/CQ642691/CQ642691W_R02.rpp": {
+        "sha256": "c4f49f4ad44248a7408bb07cce18b9fbbb2017a41a39195cce77c0e4ade26ef3",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CQ642691/CQ642691W_R02.rpp-bak": {
+        "sha256": "a38f828fe1a04691672389d50ad1477325693bf52e217cc5ddaee20f0d88bf2b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CQ642691/CQ642691W_R02.rpp.mid": {
+        "sha256": "81dabcfcc6ceae7717f80982779f7eca737188440d85176fe93d48e3b9f5d624",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ642934": {
+      "2025/11/CQ642934/CQ642934W_R02.rpp": {
+        "sha256": "94b754763fa58fcf8d8336d46cebb84adf048afb4de3aef88434377e4b79c34b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/11/CQ642934/CQ642934W_R02.rpp-bak": {
+        "sha256": "dded554b179c5075ee01424722fd0f2aa9e047dd2a411acc834b04663c372b4b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/11/CQ642934/CQ642934W_R02.rpp.mid": {
+        "sha256": "386e9f5a17a08171057d750b76b957fcb0b4bbaaf77059f2822892fd897343ed",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ643112": {
+      "2025/11/CQ643112/CQ643112W_R02.rpp-bak": {
+        "sha256": "3f990e138c7b4ef77df85eee00715805f4b81e3e5c7f03e9325f263c1979b4ac",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/11/CQ643112/CQ643112W_R02.rpp.mid": {
+        "sha256": "d573f97a6b379afc318d5f6ed4be167840dd9b64771ea488801112653a663c5c",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ643177": {
+      "2025/11/CQ643177/CQ643177W_R02.rpp-bak": {
+        "sha256": "cfba2db111db311fdfac6d9aec9b105989ffe7d7a474eba6242dbba3058b23f9",
+        "nonempty_take_markers": 0,
+        "meter_changes": 6,
+        "special_then_four": 3,
+        "scratch_track": false
+      },
+      "2025/11/CQ643177/CQ643177W_R02.rpp.mid": {
+        "sha256": "abc3654ea20ef25aeaae374bdfee8c12044e390f5e255b498241e63cdeb8ff96",
+        "nonempty_take_markers": 0,
+        "meter_changes": 6,
+        "special_then_four": 3,
+        "scratch_track": false
+      }
+    },
+    "CQ643377": {
+      "2025/12/CQ643377/CQ643377W_R02.rpp": {
+        "sha256": "ed16401b0faf61257f052ac16e434cd2d5007fd014df18df33f10a0d8be57e76",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/12/CQ643377/CQ643377W_R02.rpp-bak": {
+        "sha256": "882cc072c8b105c0f305957f234ba4b4a2204497cd2170680f9fe25e699cffd2",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/12/CQ643377/CQ643377W_R021.rpp": {
+        "sha256": "0acc4e4aeb6c5f57cc3adae842c2678c94fa08163bed6139a67e56ff600bfc5f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ643572": {
+      "2025/12/CQ643572/CQ643572W_R02.rpp-bak": {
+        "sha256": "8cbd19102b2d35f4d00f1cf94664d97096cbb86e0dc0b4d3e5cfff8d42890b3b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/12/CQ643572/CQ643572W_R02.rpp.mid": {
+        "sha256": "2c917b1595d197c355307e25208340e923a49be366d568264cdb2f7e569d2ef8",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ643637": {
+      "2025/12/CQ643637EDM/CQ643637W_R02.rpp-bak": {
+        "sha256": "9d6cdb35dc49a78668ab1f7a96b3af7e6ac76adaaffbd50c96e2f68d2d441939",
+        "nonempty_take_markers": 1,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2025/12/CQ643637EDM/CQ643637W_R02.rpp.mid": {
+        "sha256": "74ddb11e4941629f3fad6916c5fbb55faeb54c91082906fcc75d9cc5359a3e79",
+        "nonempty_take_markers": 1,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ643875": {
+      "2025/12/CQ643875/CQ643875W_R02.rpp": {
+        "sha256": "c554635d48c3ac66f52050264c7ed92e1e5618d5026a8e2e1229085bc5998638",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CQ643875/CQ643875W_R02.rpp-bak": {
+        "sha256": "05f848d99a802b8186a22325e0cec07e5b0f6bc61a30acf679b65521d6f1a3ed",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CQ643875/CQ643875W_R02.rpp.mid": {
+        "sha256": "28c152b7a86650fdbd556d4b326486c3cb3e1230c9035532b1728f0fa979866d",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ643878": {
+      "2025/12/CQ643878/CQ643878W_R02.rpp": {
+        "sha256": "5cdc41bf54185a466e4f2a37e9d3448bd2334141ebbe09bf8b64781ccb948035",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CQ643878/CQ643878W_R02.rpp-bak": {
+        "sha256": "f737d2d847acba889501ccf2fa4fb4d5fb6a3e93ed33211d4ba44a877cbab69a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CQ643878/CQ643878W_R02.rpp.mid": {
+        "sha256": "80f90b9c856c914f630179b462ae7e3adc6b3f8a11c269aa4f2a02198ce863c5",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ644054": {
+      "2025/12/CQ644054/CQ644054W_R02.rpp-bak": {
+        "sha256": "bb5c501ec67bea3feb89ce361fdd246d176fe0b7b16987b59a85712b5d783d70",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/12/CQ644054/CQ644054W_R02.rpp.mid": {
+        "sha256": "d5eb532cfb0ba4093e346f4c3bf2b1cdab68d2afb10e914225fba7adf53d3aaf",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ644351": {
+      "2026/1/CQ644351/CQ644351W_R02.rpp-bak": {
+        "sha256": "d4555870e7b5807935c61d6bd0263c5359e0e1f2793907c439edcd43f9817072",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/CQ644351/CQ644351W_R02.rpp.mid": {
+        "sha256": "34cdd1131cc8267e315cba925ad7062113d166f05447ef7c3717c8dac55b58aa",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ644389": {
+      "2026/1/CQ644389/CQ644389W_R02.rpp-bak": {
+        "sha256": "d360b8c832194ce30f37cabc05c2024374134a400c88dd2e587367803da2b8c4",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/CQ644389/CQ644389W_R02.rpp.mid": {
+        "sha256": "481760a81ed016c8b93feaf375fd417200379e0f14bbf91a1019ed4461c7e36e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ644585": {
+      "2026/1/CQ644585/CQ644585W_R02.rpp-bak": {
+        "sha256": "7cbc407fa29f4737b6bf39a4653e5f0274fcb070bf6908d9f12704a1d884b007",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/CQ644585/CQ644585W_R02.rpp.mid": {
+        "sha256": "3d4c47a4d903ffc30e19ee557090d1765b7e44a2300dde079b845a20b4cb535c",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ644742": {
+      "2026/1/CQ644742/CQ644742W_R02.rpp": {
+        "sha256": "a56fd7866609c11e9bf0b10ee4fb011748be2719ffbcce3fcb093491291a4728",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/CQ644742/CQ644742W_R02.rpp-bak": {
+        "sha256": "be05daddc1aaf4199c7e3face38a2dde0a51ed0e376e08943b879828c2990ad1",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/CQ644742/CQ644742W_R02.rpp.mid": {
+        "sha256": "e3cc135f36d680842c80271df76446be14bcbc70b88e99adab8b15d4b2468271",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ644867": {
+      "2026/1/CQ644867Teto/CQ644867W_R02.rpp-bak": {
+        "sha256": "5390b1c043ded16059867979cef9e18abab28c34098cc42bd3b9bc7a34067f05",
+        "nonempty_take_markers": 0,
+        "meter_changes": 3,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026/1/CQ644867Teto/CQ644867W_R02.rpp.mid": {
+        "sha256": "1415c1ea3cd69e3862a97870436f719e860bdddbc21b75fbf22d6caa774fa499",
+        "nonempty_take_markers": 0,
+        "meter_changes": 3,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ645114": {
+      "2026/1/CQ645114/CQ645114W_R02.rpp": {
+        "sha256": "229b72644295cd05d808e3d6ee11045760cb6106dc8f5c89bcbdea78b9786052",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/CQ645114/CQ645114W_R02.rpp-bak": {
+        "sha256": "d765a3eef1eba794457450b6f9d3df5638a8b86212f41cb81a1dc6ea45ba9b15",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/1/CQ645114/CQ645114W_R02.rpp.mid": {
+        "sha256": "3efc30d1c099b06928e95facca8bfeec7212d279e0716445912df2e6cc1e369e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ645806": {
+      "2026(2)/2/CQ645806/CQ645806W_R02.rpp": {
+        "sha256": "bfa8d8453169c864ac289fe6a900869ad51e3c1774903013c12a0b1b55245767",
+        "nonempty_take_markers": 0,
+        "meter_changes": 6,
+        "special_then_four": 3,
+        "scratch_track": false
+      },
+      "2026(2)/2/CQ645806/CQ645806W_R02.rpp-bak": {
+        "sha256": "4eb4b1085f5dce3311b47ad1af8d35cd14fdb627b70f41a0ecd9869be3a8c7e1",
+        "nonempty_take_markers": 0,
+        "meter_changes": 6,
+        "special_then_four": 3,
+        "scratch_track": false
+      },
+      "2026(2)/2/CQ645806/CQ645806W_R02.rpp.mid": {
+        "sha256": "2eaf4655947f60b0848fb32ebf00df609e01735495d48fa8fb0b760640c75a68",
+        "nonempty_take_markers": 0,
+        "meter_changes": 6,
+        "special_then_four": 3,
+        "scratch_track": false
+      }
+    },
+    "CQ646029": {
+      "2026(2)/2/CQ646029/CQ646029W_R02 (1).rpp": {
+        "sha256": "3bed57139636fc95799739520214d773a8e7b46caccf158385bf26c457ec873a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      },
+      "2026(2)/2/CQ646029/CQ646029W_R02.rpp-bak": {
+        "sha256": "1adf38ad950059c05b5fffabac7708edb65b93907b4366f49baabf26d32d0962",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      },
+      "2026(2)/2/CQ646029/CQ646029W_R02.rpp.mid": {
+        "sha256": "89d2a86cc8b866913c2b49eb16e64fd3dc03f223bfc1766ceade14eb3bd0e47f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      }
+    },
+    "CQ646273": {
+      "2026/3/CQ646273/CQ646273W_R02.rpp": {
+        "sha256": "8ea955bc81f307662e1b860038571beb3b83ce0aa122630c745c765b8b37d097",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/3/CQ646273/CQ646273W_R02.rpp-bak": {
+        "sha256": "d245ef2b08555842ff40eec4af259157ea48080e6569cca60a7588ecdbdd5d3b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/3/CQ646273/CQ646273W_R02.rpp.mid": {
+        "sha256": "e22cb1e5f2f0171a99e81e6761331c5f99e5fce8632eba835fa6234d4656f9fa",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ646453": {
+      "2026/3/CQ646453/CQ646453W_R02.rpp": {
+        "sha256": "765d1559b3c0711b373a9290c9c9150780085d727eb4b2eee89f9d0972e7ea6c",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026/3/CQ646453/CQ646453W_R02.rpp-bak": {
+        "sha256": "9a55eda50f64665d3db64c1b818fbaaa562cd1f0522ff612f0659dba79b15e79",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026/3/CQ646453/CQ646453W_R02.rpp.mid": {
+        "sha256": "f75fb7d04c2366e1351d7814476eec326ff5e8d83c17fefce7e097dfceb09197",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ646760": {
+      "2026/3/CQ646760/CQ646760W_R02.rpp": {
+        "sha256": "7e1e3742a41f8924fabe41506170324c0c69f27eb180a60cd91eebb5dac799f2",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/3/CQ646760/CQ646760W_R02.rpp-bak": {
+        "sha256": "ac2c12279f42087b087c96b83c1d55bcc0dca5818b6cc8eb0b9fa8f807e83850",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/3/CQ646760/CQ646760W_R02.rpp-bak": {
+        "sha256": "56951a61fd59813ae11146985767e43dc23186d7bf0ab7cb3d7160296b5d7dd6",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/3/CQ646760/CQ646760W_R02.rpp.mid": {
+        "sha256": "498cc750ef14210a2765e903f7bef701b05cddd752a39bcb9b1c3effaebde2c1",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ646837": {
+      "2026/3/CQ646837/CQ646837W_R02.rpp-bak": {
+        "sha256": "efe58a419203fb7a078cf4218fb1b27a14e274457845bb96270e12349991cdbf",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026/3/CQ646837/CQ646837W_R02.rpp.mid": {
+        "sha256": "fa08a115fc27b4041a7ed3e1c6ed6e51f3e69336e20dfbf995f60bc2e6b3860a",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ646947": {
+      "2026/3/CQ646947/CQ646947W_R02.rpp-bak": {
+        "sha256": "6d46627de4235223c4fc0c2039fdd23e9b6083e58de4df3c295109787c2367bb",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      },
+      "2026/3/CQ646947/CQ646947W_R02.rpp.mid": {
+        "sha256": "02d28690bdf0214fd88dc4d4ed5e8bd4cd6d9d0c9bada03bf0664d5667569c0e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": true
+      }
+    },
+    "CQ646967": {
+      "2026(2)/3/CQ646967/CQ646967W_R02.rpp-bak": {
+        "sha256": "f803dabeac35714a85d49e6ed1066e48a1b196ed096c5b6c6c43b275ad67a462",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/3/CQ646967/CQ646967W_R02.rpp.mid": {
+        "sha256": "5c819e697fb9a7283e81eb245252b4592bce2f84a41a0156fe5d9a6b7f026800",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ647240": {
+      "2026(2)/4/CQ647240/CQ647240W_R02.rpp-bak": {
+        "sha256": "9843452ed7afa94b761c1035e8f01cb1971402d2bc38507124f4b49d724f327e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/4/CQ647240/CQ647240W_R02.rpp.mid": {
+        "sha256": "73e93cf9d74b92ae5693024117d1b78c60457e85a3ab14cf37883bbf49ba9693",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ647385": {
+      "2026(2)/4/CQ647385/CQ647385W_R02.rpp-bak": {
+        "sha256": "9be4de0c20488bf0c8ab2684accfee8bf32cc8f21e465437482648ecc808cdb6",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/4/CQ647385/CQ647385W_R02.rpp.mid": {
+        "sha256": "d0c651f3363ef976443a67769b451559b6635d7ce4cd6856605df808f6e6aa26",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ647684": {
+      "2026(2)/4/CQ647684/CQ647684W_R02.rpp-bak": {
+        "sha256": "fea3f534500e30aa18ec6e5bc23174735b1370e908a74618be4067cfd15af774",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/4/CQ647684/CQ647684W_R02.rpp.mid": {
+        "sha256": "115f61b65f61c02296d017aa07cc49d577a45f22533a2b71dec9aac0c6fe9be1",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ647686": {
+      "2026(2)/4/CQ647686/CQ647686W_R02.rpp": {
+        "sha256": "1df9711a782b1c468944bfc8cffa9d93c8d938f545a128e08a37f42ad35265c9",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/4/CQ647686/CQ647686W_R02.rpp-bak": {
+        "sha256": "a559f57fdbb6a3f614e5507a605d9efc08ef09c703e1ae41b78538973230555b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/4/CQ647686/CQ647686W_R02.rpp.mid": {
+        "sha256": "0e4bc82e27c50a2c72379d03c9d3f9222081ed56c7cd99ec6d83e5a924928338",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ647876": {
+      "2026(2)/4/CQ647876/CQ647876W_R02.rpp-bak": {
+        "sha256": "5a547f4e0f436b57e9fcc82259a66f542bea5bfe9fd6d9951626237e5d0b4411",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/4/CQ647876/CQ647876W_R02.rpp.mid": {
+        "sha256": "da454ed23edaaef1bda0a8594d5df9c26d72dae064cc416701f12ec91798de21",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/4/CQ647876/untitled-2026-04-27_1034.rpp-bak": {
+        "sha256": "fbc685a7389da0cde536868932889df71f4d7ab7608a64351acf137b24e568fb",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ648100": {
+      "2026(2)/5/CQ648100/CQ648100W_R02.rpp-bak": {
+        "sha256": "85f299631e03faa887e811bf016d11d59926d6496edaa3d6bbed89d29a4599c7",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/5/CQ648100/CQ648100W_R02.rpp.mid": {
+        "sha256": "386ab565b2c5717aa29d142a3282fc5792708c91400023c12c406fead91bd22b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ648385": {
+      "2026(2)/5/CQ648385/CQ648385W_R02.rpp-bak": {
+        "sha256": "652c736327e09b499036fae6e1c6a699da90c3f1102248dee3e4d13871423f3f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/5/CQ648385/CQ648385W_R02.rpp.mid": {
+        "sha256": "53bd6e43801a443af7625b59b0e9f3109ecb846558e317ccf984aef1fce8b04d",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ648392": {
+      "2026(2)/5/CQ648392/CQ648392W_R02.rpp-bak": {
+        "sha256": "e6e7303068caed364e2da5835d995fe6289b20c765521b462c8af3904c934b53",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026(2)/5/CQ648392/CQ648392W_R02.rpp.mid": {
+        "sha256": "06b7a60b0aa31d790d6dbae2fe6d49d46445ab8f03b7c2cbaddc39c68ff0c7b9",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ648678": {
+      "2026(2)/5/CQ648678/CQ648678W_R02.rpp": {
+        "sha256": "d61dfda6aa03bf5fda2ccf9062d9907536e653510fa1583d55debe2c2c132cda",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/5/CQ648678/CQ648678W_R02.rpp-bak": {
+        "sha256": "3220b9903bffa334ced0099fda0c4c2956d3e90f49204e0d5a455c20af71c7eb",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/5/CQ648678/CQ648678W_R02.rpp.mid": {
+        "sha256": "a3a940b4a6dd0bf2d26e8857d3795a7a1027c9fa47c46b49d095bd3698e99afd",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ648783": {
+      "2026(2)/5/CQ648783/CQ648783W_R02.rpp-bak": {
+        "sha256": "661a56256c4993a07be4630d55c27413bbc6915bc28a2fc9ce14dfd471517ff0",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/5/CQ648783/CQ648783W_R02.rpp.mid": {
+        "sha256": "771eb473d8ebf0ad4ecd8631431d275858779190837101c4f848876f12eef2e4",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ648911": {
+      "2026(2)/5/CQ648911/CQ648911W_R02.rpp-bak": {
+        "sha256": "515397a1ec7bf88ce66d7d61f193ff626ca8624c85feec4df7d753d50136a9dd",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/5/CQ648911/CQ648911W_R02.rpp.mid": {
+        "sha256": "bcfad8e47f21f6a0eced521ced2501963fbb5e2cde49c3392522f3e088bb46ee",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ649033": {
+      "2026(2)/5/CQ649033/CQ649033W_R02.rpp": {
+        "sha256": "e36a971f937bfc68ca9ca9d276d9a415ca2325c4f00b138269ab0a5010c5e574",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026(2)/5/CQ649033/CQ649033W_R02.rpp-bak": {
+        "sha256": "ae3a88fb6d317ea8d7459e45a49433b41e5ca48ae99d173e459d4db77224acbd",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026(2)/5/CQ649033/CQ649033W_R02.rpp.mid": {
+        "sha256": "3c03531ea73e16800d122404b83d9b7b543e72530d1469fd52da84e37461e994",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ649173": {
+      "2026(2)/6/CQ649173/CQ649173W_R02.rpp-bak": {
+        "sha256": "f8339e89269a4720e526b7316f3bb728b985598860a09704b1dcdd7762e60e69",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/6/CQ649173/CQ649173W_R02.rpp.mid": {
+        "sha256": "da501c25e3466d84829bcbb0a787d2bc5f8a0006e4a5d53b2a342085b1e7254e",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ649527": {
+      "2026/6/CQ649527/CQ649527W_R02.rpp-bak": {
+        "sha256": "d0b287f03d5b3395e79cd71f8e21f89616b4d86966e249c93abeb79d2c25f571",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/6/CQ649527/CQ649527W_R02.rpp.mid": {
+        "sha256": "64fc996001ec8ab158ef8fce99b63fc4e0bcccbe229718afd61fb9818f73c7e7",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ649632": {
+      "2026/6/CQ649632/CQ649632W_R02.rpp-bak": {
+        "sha256": "d7f575e490450c381c8fc4eba7f124bb88d95d233a0cc8431679f0fd14d568e7",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/6/CQ649632/CQ649632W_R02.rpp.mid": {
+        "sha256": "e9da435a89f48e8c1db04c7dde12e0a749d6dfdf5ce425a3325e0e9e737ace8b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/6/CQ649632/CQ649632W_R02.rpp": {
+        "sha256": "0ecad30d3c2c517d2cfc31b94c2f849332e30d1f69a25bb7d7ae3c7dbb11d52b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/6/CQ649632/CQ649632W_R02.rpp-bak": {
+        "sha256": "674d1e11a868f6cc0858df9b24a51bbc37448da4e2b0eb42faacb8586ffe8e01",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ649745": {
+      "2026/6/CQ649745/CQ649745W_R02.rpp-bak": {
+        "sha256": "09a947187a5afc69951c7318e78eb96372708e0016e32cfc8dcbddf05a40e8fa",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/6/CQ649745/CQ649745W_R02.rpp.mid": {
+        "sha256": "8b7ed8e19e04ab025fff6ebbd90ae9f8e5d4079e3b5624afd32358c2b72bbdf2",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/6/CQ649745/CQ649745W_R02.rpp": {
+        "sha256": "86141e2164cbdeba707c3542d427f1cab3f76d35ceece973d0c44c3a2a25a941",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026(2)/6/CQ649745/CQ649745W_R02.rpp-bak": {
+        "sha256": "b66669d920c5d2a065922f51333d0ef146c7e281da257b661fa64067e5b6332a",
+        "nonempty_take_markers": 1,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ649976": {
+      "2026/6/CQ649976/CQ649976W_R02.rpp-bak": {
+        "sha256": "b01d6dbf9a14abddad174155e6d15ce4b1966dd095c70708d4de73c4a121e3f0",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/6/CQ649976/CQ649976W_R02.rpp.mid": {
+        "sha256": "c26e5703fc380e041623ebe44a52089e820820b1015a65dc8523704f05a1e5c7",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ662417": {
+      "2026/7/CQ662417/CQ662417W_R02.rpp-bak": {
+        "sha256": "e44b59b024701e1b386d0b161d0141cf3f682b1fe857d39cdefc791a014091d0",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/7/CQ662417/CQ662417W_R02.rpp.mid": {
+        "sha256": "f8d0f0045266cc071732eda569d6a0d760fafdc8efcbef05015620995d58dce7",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ662762": {
+      "2026/8/CQ662762/CQ662762W_R02.rpp-bak": {
+        "sha256": "3ce13969d8ec4d241c6195b512b40ffee37e61b087a5459f86eb871b5005726b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/8/CQ662762/CQ662762W_R02.rpp.mid": {
+        "sha256": "13d4777a4828c6700e537f5cfcf495d60cba097d95ca6291db565927d54c2342",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ662889": {
+      "2026/7/CQ662889/CQ662889W_R02.rpp-bak": {
+        "sha256": "2d418d3f8a3a0f2139d97513f946a05a7206fd23605afed5e52a313379e2bef1",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      },
+      "2026/7/CQ662889/CQ662889W_R02.rpp.mid": {
+        "sha256": "ef42b4a3d56bcc925e85791bf002a27db8d57b1436361f5c169d1fddc73b6062",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 1,
+        "scratch_track": false
+      }
+    },
+    "CQ662949": {
+      "2026/7/CQ662949/CQ662949W_R02.rpp-bak": {
+        "sha256": "f6288dc34db8c2aea9447198877fa2bf14e3fe61c570fe6c3d97e65c242e3807",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/7/CQ662949/CQ662949W_R02.rpp.mid": {
+        "sha256": "924ff6e10ec62bc94c8809011e1a1321974b1e3f7193405215f289d1f92e282f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ663092": {
+      "2026/7/CQ663092/CQ663092W_R02.rpp-bak": {
+        "sha256": "b26177a2f49f79cf4a83e6305bf4baf22807305d1b4de15eb497dcc70e74f05c",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/7/CQ663092/CQ663092W_R02.rpp.mid": {
+        "sha256": "67618e5d6f254ca2bc7dc65b52b3b44f7c8a9292b60ea67807ab29cf574900e0",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ663230": {
+      "2026/8/CQ663230/CQ663230W_R02.rpp-bak": {
+        "sha256": "4e57081fa3a3c2d59e13e41230fbff68b9aca0cc0d8e56c9b25793cb8f6e25b6",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/8/CQ663230/CQ663230W_R02.rpp.mid": {
+        "sha256": "960eb1f8f486d3a89435da21f2855fbee4934b9a2f53d66038a686de3817f786",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "CQ663302": {
+      "2026/8/CQ663302/CQ663302W_R02.rpp-bak": {
+        "sha256": "2ce2b2fc29ffe609f6c527b224ac70d9caa9874da58bc76feb3159ea0f80db84",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/8/CQ663302/CQ663302W_R02.rpp.mid": {
+        "sha256": "6f7e09ff97d0575a77b70d8c43e6570481b866715e1ad140b6a62fe92be197f0",
+        "nonempty_take_markers": 0,
+        "meter_changes": 2,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "JL796076": {
+      "2025/7/JL796076/JL796076.rpp-bak": {
+        "sha256": "da9f015061ff381d8f5a473d5c1d78c945ee3736306c614cb956b0f4f22c104f",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/7/JL796076/JL796076W_R02.rpp-bak": {
+        "sha256": "97d00b55e0951297788f86f847352075690e1b3fef91d4eb51353ece5fc25c10",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/7/JL796076/JL796076W_R02.rpp.mid": {
+        "sha256": "f51cfedd1936e8b4358535364216461afdb33b8a5718641955266ac24d2a4241",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "JL796096": {
+      "2025/9/JL796096/JL796096W_R02.rpp": {
+        "sha256": "73ea982ab4118846729418090ce821e5c64ae2d2e4a34db66f587b674fc566f6",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/9/JL796096/JL796096W_R02.rpp-bak": {
+        "sha256": "18e0c85ac17baa36f594def1389db9fa4bc9749fe0b53a39e5b90c6804ecd429",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2025/9/JL796096/JL796096W_R02.rpp.mid": {
+        "sha256": "1f2cc4bfab00d418529a9d9c1724b7ede9bb7c6bb8975ccf86fa0501a0f3a258",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "JL796146": {
+      "2026/2/JL796146/JL796146W_R02.rpp-bak": {
+        "sha256": "5c1a2ae14bba71cb2cf5494047f35dc28271e87fe4d6d95fd6345a0d398f36e0",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      },
+      "2026/2/JL796146/JL796146W_R02.rpp.mid": {
+        "sha256": "23b6591b5dfc0d760742f7bb358f6406cab7af5fed631966761a67bafe2ffc8b",
+        "nonempty_take_markers": 0,
+        "meter_changes": 0,
+        "special_then_four": 0,
+        "scratch_track": false
+      }
+    },
+    "SP12061": {
+      "2026/8/SP12061/SP12061_阳光彩虹小白马+-+大张伟.rpp-bak": {
+        "sha256": "49f5d0c82a87cbe0c309af1d0f621068847d7e68962c53a91ea40242f7db92fd",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": true
+      },
+      "2026/8/SP12061/SP12061_阳光彩虹小白马+-+大张伟.rpp.mid": {
+        "sha256": "cd8837e48c73e46cc8ebda46c6a01460338874656655e2a8fef8b50ee86dc802",
+        "nonempty_take_markers": 0,
+        "meter_changes": 4,
+        "special_then_four": 2,
+        "scratch_track": true
+      }
+    }
+  }
+}

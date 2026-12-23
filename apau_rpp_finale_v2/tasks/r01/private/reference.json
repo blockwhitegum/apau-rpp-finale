@@ -1,0 +1,566 @@
+{
+  "task": "r01",
+  "authority": "PREEXISTING_SESSION_EVENTS",
+  "audibility": "PENDING",
+  "targets": [
+    {
+      "id": "k6",
+      "roll": "a01",
+      "values": {
+        "time": 7.3416284
+      },
+      "source_rule": "原始 take 批注所在的素材位置，按条目位置和偏移换算。附相邻音符供核对。",
+      "witness": [
+        {
+          "type": "take",
+          "track": "B15-D.G L",
+          "text": "这把吉他高音有明显的保持音",
+          "item": 22895,
+          "kind": "MIDI",
+          "line": 22913,
+          "pos": 7.99999999984905,
+          "soffs": 0.0,
+          "source": 158.7969924812518,
+          "project": 166.79699248110086,
+          "t": 159.16162844287666
+        },
+        {
+          "type": "note",
+          "track": "B15-D.G L",
+          "line": 22918,
+          "end_line": 22923,
+          "item": 22895,
+          "pitch": 49,
+          "vel": 99,
+          "tick": 168960,
+          "qn": 364.0,
+          "on": 159.16162844,
+          "off": 159.38719235,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B15-D.G L",
+          "line": 22919,
+          "end_line": 22924,
+          "item": 22895,
+          "pitch": 57,
+          "vel": 99,
+          "tick": 168964,
+          "qn": 364.00833333,
+          "on": 159.16538784,
+          "off": 159.38719235,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B15-D.G L",
+          "line": 22920,
+          "end_line": 22925,
+          "item": 22895,
+          "pitch": 61,
+          "vel": 99,
+          "tick": 168968,
+          "qn": 364.01666667,
+          "on": 159.16914724,
+          "off": 159.38719235,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B15-D.G L",
+          "line": 22921,
+          "end_line": 22926,
+          "item": 22895,
+          "pitch": 64,
+          "vel": 99,
+          "tick": 168972,
+          "qn": 364.025,
+          "on": 159.17290664,
+          "off": 159.38719235,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B15-D.G L",
+          "line": 22922,
+          "end_line": 22927,
+          "item": 22895,
+          "pitch": 69,
+          "vel": 99,
+          "tick": 168976,
+          "qn": 364.03333333,
+          "on": 159.17666604,
+          "off": 159.38719235,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B15-D.G L",
+          "line": 22928,
+          "end_line": 22933,
+          "item": 22895,
+          "pitch": 49,
+          "vel": 94,
+          "tick": 169200,
+          "qn": 364.5,
+          "on": 159.38719235,
+          "off": 159.61275626,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B15-D.G L",
+          "line": 22929,
+          "end_line": 22934,
+          "item": 22895,
+          "pitch": 57,
+          "vel": 94,
+          "tick": 169204,
+          "qn": 364.50833333,
+          "on": 159.39095175,
+          "off": 159.61275626,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B15-D.G L",
+          "line": 22930,
+          "end_line": 22935,
+          "item": 22895,
+          "pitch": 61,
+          "vel": 94,
+          "tick": 169208,
+          "qn": 364.51666667,
+          "on": 159.39471115,
+          "off": 159.61275626,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B15-D.G L",
+          "line": 22931,
+          "end_line": 22936,
+          "item": 22895,
+          "pitch": 64,
+          "vel": 94,
+          "tick": 169212,
+          "qn": 364.525,
+          "on": 159.39847055,
+          "off": 159.61275626,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B15-D.G L",
+          "line": 22932,
+          "end_line": 22937,
+          "item": 22895,
+          "pitch": 69,
+          "vel": 94,
+          "tick": 169216,
+          "qn": 364.53333333,
+          "on": 159.40222995,
+          "off": 159.61275626,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B15-D.G L",
+          "line": 22938,
+          "end_line": 22943,
+          "item": 22895,
+          "pitch": 49,
+          "vel": 99,
+          "tick": 169440,
+          "qn": 365.0,
+          "on": 159.61275626,
+          "off": 159.83832017,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B15-D.G L",
+          "line": 22939,
+          "end_line": 22944,
+          "item": 22895,
+          "pitch": 57,
+          "vel": 99,
+          "tick": 169444,
+          "qn": 365.00833333,
+          "on": 159.61651566,
+          "off": 159.83832017,
+          "use": "on"
+        }
+      ]
+    },
+    {
+      "id": "k4",
+      "roll": "a02",
+      "values": {
+        "time": 13.3986703
+      },
+      "source_rule": "原始 take 批注所在的素材位置，按条目位置和偏移换算。附相邻音符供核对。",
+      "witness": [
+        {
+          "type": "take",
+          "track": "CQ640389",
+          "text": "conga",
+          "item": 150,
+          "kind": "MP3",
+          "line": 168,
+          "pos": 9.70840168153833,
+          "soffs": 0.0,
+          "source": 128.0386702919872,
+          "project": 137.74707197352552,
+          "t": 128.0386702919872
+        },
+        {
+          "type": "note",
+          "track": "A09  SUB DRUMS",
+          "line": 9752,
+          "end_line": 9755,
+          "item": 9693,
+          "pitch": 64,
+          "vel": 80,
+          "tick": 89280,
+          "qn": 190.0,
+          "on": 128.03867029,
+          "off": 128.12389756,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A09  SUB DRUMS",
+          "line": 9759,
+          "end_line": 9761,
+          "item": 9693,
+          "pitch": 64,
+          "vel": 80,
+          "tick": 89520,
+          "qn": 190.5,
+          "on": 128.37957938,
+          "off": 128.46480666,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A09  SUB DRUMS",
+          "line": 9766,
+          "end_line": 9769,
+          "item": 9693,
+          "pitch": 62,
+          "vel": 100,
+          "tick": 89760,
+          "qn": 191.0,
+          "on": 128.72048847,
+          "off": 128.80571575,
+          "use": "on"
+        }
+      ]
+    },
+    {
+      "id": "k3",
+      "roll": "a03",
+      "values": {
+        "time": 18.7041704
+      },
+      "source_rule": "原始 take 批注所在的素材位置，按条目位置和偏移换算。附相邻音符供核对。",
+      "witness": [
+        {
+          "type": "take",
+          "track": "A07  LEAD 1",
+          "text": "渐强",
+          "item": 16867,
+          "kind": "MIDI",
+          "line": 16885,
+          "pos": 3.5036496350365,
+          "soffs": 0.0,
+          "source": 35.03649635036496,
+          "project": 38.540145985401466,
+          "t": 35.0641703832196
+        },
+        {
+          "type": "note",
+          "track": "A07  LEAD 1",
+          "line": 16892,
+          "end_line": 16900,
+          "item": 16867,
+          "pitch": 48,
+          "vel": 100,
+          "tick": 19200,
+          "qn": 44.0,
+          "on": 35.06417038,
+          "off": 35.94008279,
+          "use": "on"
+        }
+      ]
+    },
+    {
+      "id": "k5",
+      "roll": "a03",
+      "values": {
+        "time": 4.6895718
+      },
+      "source_rule": "原始 take 批注所在的素材位置，按条目位置和偏移换算。附相邻音符供核对。",
+      "witness": [
+        {
+          "type": "take",
+          "track": "A10R DRUMS",
+          "text": "底鼓有分层，这里有更加硬的底鼓",
+          "item": 495,
+          "kind": "MIDI",
+          "line": 513,
+          "pos": 3.5036496350365,
+          "soffs": 0.0,
+          "source": 21.02189781021898,
+          "project": 24.52554744525548,
+          "t": 21.04957184307361
+        },
+        {
+          "type": "note",
+          "track": "A10R DRUMS",
+          "line": 736,
+          "end_line": 739,
+          "item": 495,
+          "pitch": 11,
+          "vel": 100,
+          "tick": 11520,
+          "qn": 28.0,
+          "on": 21.04957184,
+          "off": 21.06782002,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A10R DRUMS",
+          "line": 746,
+          "end_line": 749,
+          "item": 495,
+          "pitch": 11,
+          "vel": 100,
+          "tick": 11880,
+          "qn": 28.75,
+          "on": 21.70650615,
+          "off": 21.72475432,
+          "use": "on"
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "roll": "a04",
+      "values": {
+        "time": 13.1929066
+      },
+      "source_rule": "原始 take 批注所在的素材位置，按条目位置和偏移换算。附相邻音符供核对。",
+      "witness": [
+        {
+          "type": "take",
+          "track": "A02-SYN ST",
+          "text": "遗漏低音",
+          "item": 2687,
+          "kind": "MIDI",
+          "line": 2705,
+          "pos": 8.00000000000135,
+          "soffs": 0.00138888900415,
+          "source": 43.30965956561744,
+          "project": 51.30827067661464,
+          "t": 43.67290663839043
+        },
+        {
+          "type": "note",
+          "track": "A02-SYN ST",
+          "line": 2739,
+          "end_line": 2741,
+          "item": 2687,
+          "pitch": 44,
+          "vel": 106,
+          "tick": 46081,
+          "qn": 108.0,
+          "on": 43.67290664,
+          "off": 45.47741792,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A02-SYN ST",
+          "line": 2740,
+          "end_line": 2742,
+          "item": 2687,
+          "pitch": 32,
+          "vel": 106,
+          "tick": 46081,
+          "qn": 108.0,
+          "on": 43.67290664,
+          "off": 45.47741792,
+          "use": "on"
+        }
+      ]
+    },
+    {
+      "id": "k1",
+      "roll": "a05",
+      "values": {
+        "time": 9.8334638
+      },
+      "source_rule": "原始 take 批注所在的素材位置，按条目位置和偏移换算。附相邻音符供核对。",
+      "witness": [
+        {
+          "type": "take",
+          "track": "CQ637955",
+          "text": "双音",
+          "item": 248,
+          "kind": "MP3",
+          "line": 266,
+          "pos": 5.65378886251213,
+          "soffs": 0.0,
+          "source": 70.59346375324785,
+          "project": 76.24725261575998,
+          "t": 70.59346375324785
+        },
+        {
+          "type": "note",
+          "track": "A01  D.G SOLO",
+          "line": 19372,
+          "end_line": 19374,
+          "item": 19180,
+          "pitch": 64,
+          "vel": 120,
+          "tick": 68160,
+          "qn": 146.0,
+          "on": 70.53131171,
+          "off": 70.79536444,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A01  D.G SOLO",
+          "line": 19373,
+          "end_line": 19375,
+          "item": 19180,
+          "pitch": 69,
+          "vel": 120,
+          "tick": 68163,
+          "qn": 146.00625,
+          "on": 70.53461237,
+          "off": 70.79536444,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A01  D.G SOLO",
+          "line": 19376,
+          "end_line": 19378,
+          "item": 19180,
+          "pitch": 64,
+          "vel": 120,
+          "tick": 68400,
+          "qn": 146.5,
+          "on": 70.79536444,
+          "off": 70.9273908,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A01  D.G SOLO",
+          "line": 19377,
+          "end_line": 19379,
+          "item": 19180,
+          "pitch": 69,
+          "vel": 120,
+          "tick": 68403,
+          "qn": 146.50625,
+          "on": 70.7986651,
+          "off": 70.9273908,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A01  D.G SOLO",
+          "line": 19380,
+          "end_line": 19382,
+          "item": 19180,
+          "pitch": 69,
+          "vel": 120,
+          "tick": 68520,
+          "qn": 146.75,
+          "on": 70.9273908,
+          "off": 71.05941717,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A01  D.G SOLO",
+          "line": 19381,
+          "end_line": 19383,
+          "item": 19180,
+          "pitch": 64,
+          "vel": 120,
+          "tick": 68523,
+          "qn": 146.75625,
+          "on": 70.93069146,
+          "off": 71.05941717,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A01  D.G SOLO",
+          "line": 19384,
+          "end_line": 19390,
+          "item": 19180,
+          "pitch": 64,
+          "vel": 120,
+          "tick": 68640,
+          "qn": 147.0,
+          "on": 71.05941717,
+          "off": 71.3234699,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A01  D.G SOLO",
+          "line": 19385,
+          "end_line": 19391,
+          "item": 19180,
+          "pitch": 69,
+          "vel": 120,
+          "tick": 68643,
+          "qn": 147.00625,
+          "on": 71.06271783,
+          "off": 71.3234699,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A01  D.G SOLO",
+          "line": 19392,
+          "end_line": 19394,
+          "item": 19180,
+          "pitch": 66,
+          "vel": 120,
+          "tick": 68880,
+          "qn": 147.5,
+          "on": 71.3234699,
+          "off": 71.58752263,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A01  D.G SOLO",
+          "line": 19393,
+          "end_line": 19395,
+          "item": 19180,
+          "pitch": 71,
+          "vel": 120,
+          "tick": 68883,
+          "qn": 147.50625,
+          "on": 71.32677056,
+          "off": 71.58752263,
+          "use": "on"
+        }
+      ]
+    }
+  ],
+  "context": {}
+}

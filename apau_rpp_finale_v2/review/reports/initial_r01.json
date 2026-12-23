@@ -1,0 +1,698 @@
+{
+  "empty": {
+    "program_gross_norm": 0.0,
+    "items": [
+      {
+        "id": "k6",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k3",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k5",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k2",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "paper": {
+    "program_gross_norm": 5.0,
+    "items": [
+      {
+        "id": "k6",
+        "roll": "a01",
+        "credit": 0.15,
+        "decision": {
+          "card": "k6",
+          "roll": "a01",
+          "time": 10.5
+        },
+        "detail": {
+          "roll": 1,
+          "time": 0.0,
+          "delta_ms": 3158.372
+        }
+      },
+      {
+        "id": "k4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "card": "k4",
+          "roll": "a04",
+          "time": 10.5
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k3",
+        "roll": "a03",
+        "credit": 0.15,
+        "decision": {
+          "card": "k3",
+          "roll": "a03",
+          "time": 13.0
+        },
+        "detail": {
+          "roll": 1,
+          "time": 0.0,
+          "delta_ms": -5704.17
+        }
+      },
+      {
+        "id": "k5",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "card": "k5",
+          "roll": "a05",
+          "time": 10.5
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k2",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "card": "k2",
+          "roll": "a02",
+          "time": 10.5
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "card": "k1",
+          "roll": "a01",
+          "time": 10.5
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "novelty": {
+    "program_gross_norm": 2.5,
+    "items": [
+      {
+        "id": "k6",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "card": "k6",
+          "roll": "a04",
+          "time": 9.58
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "card": "k4",
+          "roll": "a04",
+          "time": 9.58
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k3",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "card": "k3",
+          "roll": "a04",
+          "time": 9.58
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k5",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "card": "k5",
+          "roll": "a04",
+          "time": 9.58
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k2",
+        "roll": "a04",
+        "credit": 0.15,
+        "decision": {
+          "card": "k2",
+          "roll": "a04",
+          "time": 9.58
+        },
+        "detail": {
+          "roll": 1,
+          "time": 0.0,
+          "delta_ms": -3612.907
+        }
+      },
+      {
+        "id": "k1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "card": "k1",
+          "roll": "a04",
+          "time": 9.58
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "rhythm": {
+    "program_gross_norm": 16.66667,
+    "items": [
+      {
+        "id": "k6",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "card": "k6",
+          "roll": "a04",
+          "time": 13.18
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k4",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "card": "k4",
+          "roll": "a04",
+          "time": 13.18
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k3",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "card": "k3",
+          "roll": "a04",
+          "time": 13.18
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k5",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "card": "k5",
+          "roll": "a04",
+          "time": 13.18
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k2",
+        "roll": "a04",
+        "credit": 1.0,
+        "decision": {
+          "card": "k2",
+          "roll": "a04",
+          "time": 13.18
+        },
+        "detail": {
+          "roll": 1,
+          "time": 1.0,
+          "delta_ms": -12.907
+        }
+      },
+      {
+        "id": "k1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "card": "k1",
+          "roll": "a04",
+          "time": 13.18
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "rise": {
+    "program_gross_norm": 2.5,
+    "items": [
+      {
+        "id": "k6",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "card": "k6",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k4",
+        "roll": "a02",
+        "credit": 0.15,
+        "decision": {
+          "card": "k4",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "roll": 1,
+          "time": 0.0,
+          "delta_ms": -2718.67
+        }
+      },
+      {
+        "id": "k3",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "card": "k3",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k5",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "card": "k5",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k2",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "card": "k2",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "card": "k1",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "timbre": {
+    "program_gross_norm": 2.5,
+    "items": [
+      {
+        "id": "k6",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "card": "k6",
+          "roll": "a03",
+          "time": 3.6
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k4",
+        "roll": "a02",
+        "credit": 0.15,
+        "decision": {
+          "card": "k4",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "roll": 1,
+          "time": 0.0,
+          "delta_ms": -2718.67
+        }
+      },
+      {
+        "id": "k3",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "card": "k3",
+          "roll": "a04",
+          "time": 12.6
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k5",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "card": "k5",
+          "roll": "a02",
+          "time": 10.66
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k2",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "card": "k2",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "card": "k1",
+          "roll": "a03",
+          "time": 8.86
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "timbre_context": {
+    "program_gross_norm": 2.5,
+    "items": [
+      {
+        "id": "k6",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "card": "k6",
+          "roll": "a02",
+          "time": 10.7
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k4",
+        "roll": "a02",
+        "credit": 0.15,
+        "decision": {
+          "card": "k4",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "roll": 1,
+          "time": 0.0,
+          "delta_ms": -2718.67
+        }
+      },
+      {
+        "id": "k3",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "card": "k3",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k5",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "card": "k5",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k2",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "card": "k2",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "card": "k1",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "separated": {
+    "program_gross_norm": 2.5,
+    "items": [
+      {
+        "id": "k6",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "card": "k6",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k4",
+        "roll": "a02",
+        "credit": 0.15,
+        "decision": {
+          "card": "k4",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "roll": 1,
+          "time": 0.0,
+          "delta_ms": -2718.67
+        }
+      },
+      {
+        "id": "k3",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "card": "k3",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k5",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "card": "k5",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k2",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "card": "k2",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "k1",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "card": "k1",
+          "roll": "a02",
+          "time": 10.68
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半"
+    ]
+  }
+}

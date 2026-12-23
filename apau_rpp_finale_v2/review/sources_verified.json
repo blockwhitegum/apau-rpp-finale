@@ -1,0 +1,74 @@
+{
+  "status": "PASS_SOURCE_CONSISTENCY",
+  "independent_human": false,
+  "projects": 33,
+  "files": 86,
+  "source_files": 35,
+  "overlaps": 0,
+  "legacy_transcription_game_hash_hits": 0,
+  "tasks": {
+    "r01": {
+      "reels": 5,
+      "targets": 6,
+      "note_or_marker_records": 36,
+      "negative_reels": 0,
+      "verified_files": 5,
+      "frames_inspected": 14502,
+      "max_abs_error": 2.016394641812802e-07
+    },
+    "r02": {
+      "reels": 11,
+      "targets": 8,
+      "note_or_marker_records": 502,
+      "negative_reels": 6,
+      "verified_files": 11,
+      "frames_inspected": 41159,
+      "max_abs_error": 2.0973205069885203e-07
+    },
+    "r03": {
+      "reels": 21,
+      "targets": 11,
+      "note_or_marker_records": 171,
+      "negative_reels": 10,
+      "verified_files": 21,
+      "frames_inspected": 56507,
+      "max_abs_error": 2.2729405732557773e-07
+    },
+    "r04": {
+      "reels": 6,
+      "targets": 12,
+      "note_or_marker_records": 254,
+      "negative_reels": 0,
+      "verified_files": 6,
+      "frames_inspected": 15013,
+      "max_abs_error": 2.0257949773228034e-07
+    },
+    "r05": {
+      "reels": 12,
+      "targets": 12,
+      "note_or_marker_records": 43,
+      "negative_reels": 0,
+      "verified_files": 12,
+      "frames_inspected": 34800,
+      "max_abs_error": 2.489066203703594e-07
+    },
+    "r06": {
+      "reels": 9,
+      "targets": 18,
+      "note_or_marker_records": 36,
+      "negative_reels": 0,
+      "verified_files": 27,
+      "frames_inspected": 97494,
+      "max_abs_error": 2.1999615290591024e-07
+    },
+    "r07": {
+      "reels": 4,
+      "targets": 4,
+      "note_or_marker_records": 112,
+      "negative_reels": 0,
+      "verified_files": 4,
+      "frames_inspected": 17516,
+      "max_abs_error": 2.229576591128435e-07
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "a01": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a01.wav"
+      },
+      {
+        "label": "工程切镜提示",
+        "path": "listen/a01_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  },
+  "a02": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a02.wav"
+      },
+      {
+        "label": "工程切镜提示",
+        "path": "listen/a02_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  },
+  "a03": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a03.wav"
+      },
+      {
+        "label": "工程切镜提示",
+        "path": "listen/a03_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  },
+  "a04": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a04.wav"
+      },
+      {
+        "label": "工程切镜提示",
+        "path": "listen/a04_preview.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {}
+  }
+}

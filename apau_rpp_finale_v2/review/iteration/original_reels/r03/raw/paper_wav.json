@@ -1,0 +1,319 @@
+{
+  "task": "r03",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 1.25,
+  "program_final_norm": 1.25,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "有额外触发，请逐条复查",
+    "至少一个必要动作的得分不足一半",
+    "错拍号或未交",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "bbdefe2afb462e8d98a40af7495dffd93c04755553064bfa6f4cf95ad576f01a",
+  "reference_id": "388fdf30eac9fa90dcb6983952e2c33edd563c7ef41db4cad23fc55e0c29106a",
+  "rubric_id": "adbca995bc810fc0b658ba9d77ac0146f04f53ba2fe98cb83fcfb70fe57d69f4",
+  "items": [
+    {
+      "id": "a01",
+      "roll": "a01",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a01",
+        "begin": 7.32,
+        "beats": 3,
+        "down": 8.82,
+        "next": 10.82
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a03",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a03",
+        "begin": 7.32,
+        "beats": 3,
+        "down": 8.82,
+        "next": 10.82
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a07",
+      "roll": "a07",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a07",
+        "begin": 7.32,
+        "beats": 3,
+        "down": 8.82,
+        "next": 10.82
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": true,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a08",
+      "roll": "a08",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a08",
+        "begin": 9.28,
+        "beats": 3,
+        "down": 10.78,
+        "next": 12.78
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": true,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a09",
+      "roll": "a09",
+      "credit": 0.2,
+      "decision": {
+        "roll": "a09",
+        "begin": 8.3,
+        "beats": 3,
+        "down": 9.8,
+        "next": 11.8
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 1.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a10",
+      "roll": "a10",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a10",
+        "begin": 8.3,
+        "beats": 3,
+        "down": 9.8,
+        "next": 11.8
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a14",
+      "roll": "a14",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a14",
+        "begin": 8.3,
+        "beats": 3,
+        "down": 9.8,
+        "next": 11.8
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": true,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a16",
+      "roll": "a16",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a16",
+        "begin": 8.3,
+        "beats": 3,
+        "down": 9.8,
+        "next": 11.8
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a17",
+      "roll": "a17",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a17",
+        "begin": 9.28,
+        "beats": 3,
+        "down": 10.78,
+        "next": 12.78
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a19",
+      "roll": "a19",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a19",
+        "begin": 7.32,
+        "beats": 3,
+        "down": 8.82,
+        "next": 10.82
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    },
+    {
+      "id": "a20",
+      "roll": "a20",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a20",
+        "begin": 9.28,
+        "beats": 3,
+        "down": 10.78,
+        "next": 12.78
+      },
+      "detail": {
+        "begin": 0.0,
+        "down": 0.0,
+        "next": 0.0,
+        "meter": false,
+        "pulses": 0.0
+      }
+    }
+  ],
+  "extra": [
+    {
+      "roll": "a02",
+      "begin": 7.32,
+      "beats": 3,
+      "down": 8.82,
+      "next": 10.82
+    },
+    {
+      "roll": "a04",
+      "begin": 8.3,
+      "beats": 3,
+      "down": 9.8,
+      "next": 11.8
+    },
+    {
+      "roll": "a05",
+      "begin": 9.28,
+      "beats": 3,
+      "down": 10.78,
+      "next": 12.78
+    },
+    {
+      "roll": "a06",
+      "begin": 7.32,
+      "beats": 3,
+      "down": 8.82,
+      "next": 10.82
+    },
+    {
+      "roll": "a11",
+      "begin": 7.32,
+      "beats": 3,
+      "down": 8.82,
+      "next": 10.82
+    },
+    {
+      "roll": "a12",
+      "begin": 8.3,
+      "beats": 3,
+      "down": 9.8,
+      "next": 11.8
+    },
+    {
+      "roll": "a13",
+      "begin": 9.28,
+      "beats": 3,
+      "down": 10.78,
+      "next": 12.78
+    },
+    {
+      "roll": "a15",
+      "begin": 8.3,
+      "beats": 3,
+      "down": 9.8,
+      "next": 11.8
+    },
+    {
+      "roll": "a18",
+      "begin": 8.3,
+      "beats": 3,
+      "down": 9.8,
+      "next": 11.8
+    },
+    {
+      "roll": "a21",
+      "begin": 8.3,
+      "beats": 3,
+      "down": 9.8,
+      "next": 11.8
+    }
+  ],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 20928000,
+    "peak_residual": 1.1874362826347351e-07,
+    "rms_residual": 8.336938011843334e-09
+  },
+  "program_points": 1.0,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    1.0,
+    13.0
+  ],
+  "control_name": "paper",
+  "wav_sha256": "bfc848789359e6161e019fafcb5d820b5857051bdfc0d44bf057c5752888c073",
+  "review": "CONTROL_ONLY"
+}

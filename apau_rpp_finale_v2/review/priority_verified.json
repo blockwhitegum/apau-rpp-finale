@@ -1,0 +1,115 @@
+{
+  "status": "PASS_PRIORITY_AUDIO",
+  "checked": [
+    {
+      "id": "a03",
+      "reel": "a03",
+      "task": "r03",
+      "clips": 3
+    },
+    {
+      "id": "a02s4",
+      "reel": "a02",
+      "task": "r04",
+      "clips": 2
+    },
+    {
+      "id": "k4",
+      "reel": "a02",
+      "task": "r01",
+      "clips": 1
+    },
+    {
+      "id": "k1",
+      "reel": "a05",
+      "task": "r01",
+      "clips": 1
+    },
+    {
+      "id": "a08",
+      "reel": "a08",
+      "task": "r03",
+      "clips": 3
+    },
+    {
+      "id": "a17",
+      "reel": "a17",
+      "task": "r03",
+      "clips": 3
+    },
+    {
+      "id": "a06s1",
+      "reel": "a06",
+      "task": "r04",
+      "clips": 1
+    },
+    {
+      "id": "a01v1",
+      "reel": "a01",
+      "task": "r02",
+      "clips": 4
+    },
+    {
+      "id": "a01v2",
+      "reel": "a01",
+      "task": "r02",
+      "clips": 4
+    },
+    {
+      "id": "a06v1",
+      "reel": "a06",
+      "task": "r02",
+      "clips": 4
+    },
+    {
+      "id": "a04v2",
+      "reel": "a04",
+      "task": "r02",
+      "clips": 4
+    },
+    {
+      "id": "a07v1",
+      "reel": "a07",
+      "task": "r02",
+      "clips": 4
+    },
+    {
+      "id": "m2",
+      "reel": "a01",
+      "task": "r05",
+      "clips": 2
+    },
+    {
+      "id": "m4",
+      "reel": "a03",
+      "task": "r05",
+      "clips": 2
+    },
+    {
+      "id": "h8",
+      "reel": "a04",
+      "task": "r06",
+      "clips": 5
+    },
+    {
+      "id": "h9",
+      "reel": "a05",
+      "task": "r06",
+      "clips": 5
+    },
+    {
+      "id": "h17",
+      "reel": "a09",
+      "task": "r06",
+      "clips": 5
+    }
+  ],
+  "source_choices": 53,
+  "original_clock": true,
+  "loop": true,
+  "desktop": true,
+  "mobile_width": true,
+  "errors": [],
+  "external": [],
+  "human": false
+}

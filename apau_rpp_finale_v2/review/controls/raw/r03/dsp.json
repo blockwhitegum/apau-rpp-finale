@@ -1,0 +1,152 @@
+{
+  "task": "r03",
+  "events": [
+    {
+      "roll": "a01",
+      "begin": 4.92,
+      "beats": 2,
+      "down": 6.32,
+      "next": 9.120000000000001
+    },
+    {
+      "roll": "a02",
+      "begin": 6.8,
+      "beats": 2,
+      "down": 7.56,
+      "next": 9.08
+    },
+    {
+      "roll": "a03",
+      "begin": 9.88,
+      "beats": 2,
+      "down": 11.96,
+      "next": 16.12
+    },
+    {
+      "roll": "a04",
+      "begin": 6.5600000000000005,
+      "beats": 2,
+      "down": 8.56,
+      "next": 12.56
+    },
+    {
+      "roll": "a05",
+      "begin": 2.5600000000000005,
+      "beats": 2,
+      "down": 4.48,
+      "next": 8.32
+    },
+    {
+      "roll": "a06",
+      "begin": 7.840000000000001,
+      "beats": 2,
+      "down": 8.64,
+      "next": 10.24
+    },
+    {
+      "roll": "a07",
+      "begin": 11.06,
+      "beats": 2,
+      "down": 12.38,
+      "next": 15.020000000000001
+    },
+    {
+      "roll": "a08",
+      "begin": 11.58,
+      "beats": 3,
+      "down": 13.74,
+      "next": 16.62
+    },
+    {
+      "roll": "a09",
+      "begin": 8.88,
+      "beats": 2,
+      "down": 9.96,
+      "next": 12.120000000000001
+    },
+    {
+      "roll": "a10",
+      "begin": 12.28,
+      "beats": 2,
+      "down": 14.28,
+      "next": 18.28
+    },
+    {
+      "roll": "a11",
+      "begin": 7.68,
+      "beats": 2,
+      "down": 9.08,
+      "next": 11.879999999999999
+    },
+    {
+      "roll": "a12",
+      "begin": 6.58,
+      "beats": 2,
+      "down": 7.54,
+      "next": 9.46
+    },
+    {
+      "roll": "a13",
+      "begin": 2.26,
+      "beats": 3,
+      "down": 4.42,
+      "next": 7.3
+    },
+    {
+      "roll": "a14",
+      "begin": 3.32,
+      "beats": 2,
+      "down": 4.8,
+      "next": 7.76
+    },
+    {
+      "roll": "a15",
+      "begin": 13.52,
+      "beats": 2,
+      "down": 14.56,
+      "next": 16.64
+    },
+    {
+      "roll": "a16",
+      "begin": 12.92,
+      "beats": 2,
+      "down": 13.8,
+      "next": 15.56
+    },
+    {
+      "roll": "a17",
+      "begin": 12.08,
+      "beats": 2,
+      "down": 12.76,
+      "next": 14.12
+    },
+    {
+      "roll": "a18",
+      "begin": 4.48,
+      "beats": 2,
+      "down": 5.12,
+      "next": 6.4
+    },
+    {
+      "roll": "a19",
+      "begin": 10.6,
+      "beats": 2,
+      "down": 11.4,
+      "next": 13.0
+    },
+    {
+      "roll": "a20",
+      "begin": 7.579999999999999,
+      "beats": 2,
+      "down": 8.54,
+      "next": 10.459999999999999
+    },
+    {
+      "roll": "a21",
+      "begin": 13.48,
+      "beats": 2,
+      "down": 14.56,
+      "next": 16.72
+    }
+  ]
+}

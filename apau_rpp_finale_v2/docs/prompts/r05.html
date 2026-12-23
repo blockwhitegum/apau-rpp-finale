@@ -1,0 +1,201 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>R05　双版锁画串剪 · APAU</title><style>*{box-sizing:border-box}
+:root{font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:#182e30;background:#f5f4ef;--fg:#183033;--soft:#627373;--border:#d4dcd7;--white:#fffefa;--lime:#d7ec9e;--teal:#116553;--orange:#e28c50;--mono:Consolas,"SFMono-Regular",monospace}
+body{margin:0;font-size:14px;line-height:1.7}main,.container{width:min(1230px,93%);margin:auto}a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}header{padding:17px 0;background:#183033;color:#f7f5ed}header .container,.flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.between{justify-content:space-between}.eyebrow,.code,code,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:600}header .eyebrow{color:var(--lime)}.brand{display:flex;align-items:center;gap:4px;margin-right:8px;height:24px}.brand i{display:block;border-radius:5px;width:3px;height:11px;background:var(--lime)}.brand i:nth-child(2){height:22px}.brand i:nth-child(3){height:17px}.brand i:nth-child(4){height:7px}.brand i:nth-child(5){height:16px}.spacer{flex:1}
+main{padding:30px 0 62px}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3vw,38px);line-height:1.32;font-weight:650;letter-spacing:-.035em;margin:8px 0 12px}h2{font-size:18px;line-height:1.4;font-weight:650}h3{font-size:15px}p+p{margin-top:9px}small,.muted{color:var(--soft);font-size:13px}.intro{font-size:15px;max-width:920px;color:#394e4f;white-space:pre-wrap}.headline{margin-bottom:22px}.pill{font-size:12px;display:inline-flex;background:#e0ecdd;border-radius:6px;color:#25583d;padding:3px 9px;align-items:center;gap:6px;font-weight:600}.hold{background:#f9e7d7;color:#874716}.box,details.block{background:var(--white);border:1px solid var(--border);border-radius:13px;padding:19px 22px;min-width:0}.box+.box,.box+details,details+.box,details+details{margin-top:15px}
+button,select,input,textarea,.filebutton{font:inherit;color:inherit;background:#fff;border:1px solid #c6d0cb;border-radius:7px;padding:8px 11px;max-width:100%;min-width:0;line-height:1.4}select{padding-right:20px}input[type=number]{font:14px var(--mono)}button,.filebutton{font-weight:550;cursor:pointer;transition:color .15s,background .15s,border-color .15s;white-space:nowrap}button:hover,.filebutton:hover{background:#e9f0ea;border-color:#91a79b}button:disabled{opacity:.48;cursor:default}.primary{background:var(--teal);color:white;border-color:var(--teal)}.primary:hover{background:#124c44;border-color:#124c44}.minor{padding:5px 9px;font-size:13px}.subtle{border-color:transparent;background:none;color:var(--teal)}button:focus-visible,summary:focus-visible,input:focus,textarea:focus,select:focus{outline:3px solid #d2a672;outline-offset:1px}textarea{display:block;width:100%;resize:vertical;background:#fff;line-height:1.65;min-height:70px;padding:10px;margin:9px 0}details summary{cursor:pointer;user-select:none;font-weight:600}details[open] summary{margin-bottom:11px}pre,.copy{white-space:pre-wrap;word-break:break-word;font:inherit;line-height:1.86}pre.mono{font-family:var(--mono);font-size:13px;background:#f0f2ed;border-radius:8px;padding:12px;overflow:auto;max-height:380px}.row{border-bottom:1px solid #e1e6e2;padding:11px 0}.row:last-child{border-bottom:0}.row .code,.accent{color:var(--teal);font-weight:650}.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(305px,1fr);gap:18px;align-items:start}.stack{min-width:0}.num{font-family:var(--mono);font-weight:500;letter-spacing:-.02em;font-size:25px}.note{border-left:3px solid #be9662;background:#faf1e5;padding:12px 16px;margin:16px 0;color:#594127;border-radius:0 7px 7px 0}hr{border:0;border-top:1px solid var(--border);margin:17px 0}footer{margin-top:28px;color:var(--soft);font-size:12px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left}th,td{vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--border);white-space:nowrap}th{background:#edf2eb;font-weight:500}td.wide{white-space:normal;min-width:170px}.space{height:12px}.checkline{display:flex;align-items:center;gap:8px}.checkline input{accent-color:var(--teal);width:17px;height:17px}
+#msg{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);padding:11px 19px;background:#173435;color:white;border-radius:9px;box-shadow:0 3px 20px #172a2930;max-width:85vw;z-index:4}#msg:empty{display:none}
+@media(max-width:900px){.grid{grid-template-columns:1fr}main{padding-top:18px}.box,details.block{padding:15px}.flex{gap:8px}.intro{font-size:14px}.num{font-size:22px}header{padding:11px 0}.widehide{display:none}}
+article{color:#203f41;background:#fffefb;border:1px solid #cddbd6;border-radius:18px;padding:clamp(16px,4.5vw,60px);max-width:100%;overflow-wrap:anywhere;line-height:1.88}main{max-width:1130px}h1{text-wrap:balance;font-size:clamp(26px,3.4vw,48px);letter-spacing:-.02em;line-height:1.26;margin:0 0 26px}h2{font-size:23px;margin:38px 0 15px;padding-top:21px;border-top:1px solid #d6dcd5;scroll-margin-top:12px}h3{font-size:18px;margin:23px 0 8px}li{margin:8px 0}p{margin:13px 0}ul,ol{padding-left:1.45em}strong{color:#144e46}a{font-weight:550;text-underline-offset:.22em}article a:hover{background:#e8f4df}article code{font: .91em var(--mono);padding:.12em .26em;background:#eaf1ed;border-radius:4px}article pre{border-radius:10px;background:#173b3c;padding:15px 19px;overflow-x:auto;line-height:1.7}article pre code{display:block;background:none;color:#fffefa;font-size:14px}.scroll{overflow-x:auto;margin:23px 0}table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.75}td,th{border-bottom:1px solid #dce4da;min-width:90px;vertical-align:top;padding:11px 12px}th{background:#e5efe8;text-align:left;white-space:nowrap;color:#144a44}tr:nth-child(even){background:#f4f7f1}nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}nav a,.jump{display:inline-block;border:1px solid #c7d6d2;border-radius:8px;color:#146354;background:#fffefa;padding:6px 12px;text-decoration:none;font-size:13px}header a{color:#fff}main .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:15px}img{max-width:100%}.warning{font-size:13px;color:#934310}@media(max-width:600px){header .eyebrow{font-size:10px}header .brand{display:none}h2{font-size:20px}td,th{min-width:113px}.jump{font-size:12px}article{font-size:15px}nav a{padding:5px 7px;font-size:12px}}@media print{nav,header,footer,.tools{display:none}article{padding:0;border:none}body{background:white}.scroll{overflow:visible}td,th{min-width:0;white-space:normal}pre{white-space:pre-wrap}h2,h3{break-after:avoid}tr{break-inside:avoid}}</style></head><body><header><div class="container"><span class="brand"><i></i><i></i><i></i><i></i><i></i></span><span class="eyebrow">APAU　/　RPP　02</span><span class="spacer"></span><a href="../../index.html">回到收官系列</a></div></header><main><div class="tools"><a class="jump" href="../../tasks/r05/input/index.html">打开答题工作台 ↗</a><a class="jump" href="../../guide.html">阅读总览</a><a class="jump" href="../../tasks/r05/input/prompt.md">原始 Markdown</a><span class="spacer"></span><span class="warning">保管人阅读　·　请单独分发答题包</span></div><nav><a href="#p1">接收的材料</a><a href="#p2">锁画表</a><a href="#p3">交付与回放</a><a href="#p4">怎么评分</a></nav><article><h1>R05　双版锁画串剪</h1>
+<p>给同一期音乐栏目剪两条 25 fps 的内审片。第一条做节目预告，第二条给乐器特写。每条六个镜头、40 秒。十二卷都要用，且各用一次。成品按先后在同一个文件中首尾相接，不加间隙。导演给的同步点在镜头<strong>内部</strong>。找到描述中的动作，让该音头落在指定帧。镜头直切，左右片段在各自内部做短进出淡化。保住起头与回应，检查是否吞字、切掉第二次呼应或截断尾韵。</p>
+<p>m1 至 m6 属于第一版，m7 至 m12 属于第二版。镜头表给出两版连续计时的绝对首帧及相对于该镜头的同步帧。首帧是 0。源入点按每声道采样帧填，从 0 起算。每画面帧对应 1920 个采样帧。严禁变速、叠层、重排镜头和插入静音填长。</p>
+<h2 id="p1">接收的材料</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>卷</th>
+<th>文件</th>
+<th align="right">秒</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>a01</td>
+<td><code>audio/a01.wav</code></td>
+<td align="right">22.000</td>
+</tr>
+<tr>
+<td>a02</td>
+<td><code>audio/a02.wav</code></td>
+<td align="right">22.000</td>
+</tr>
+<tr>
+<td>a03</td>
+<td><code>audio/a03.wav</code></td>
+<td align="right">22.000</td>
+</tr>
+<tr>
+<td>a04</td>
+<td><code>audio/a04.wav</code></td>
+<td align="right">22.000</td>
+</tr>
+<tr>
+<td>a05</td>
+<td><code>audio/a05.wav</code></td>
+<td align="right">22.000</td>
+</tr>
+<tr>
+<td>a06</td>
+<td><code>audio/a06.wav</code></td>
+<td align="right">22.000</td>
+</tr>
+<tr>
+<td>a07</td>
+<td><code>audio/a07.wav</code></td>
+<td align="right">22.000</td>
+</tr>
+<tr>
+<td>a08</td>
+<td><code>audio/a08.wav</code></td>
+<td align="right">22.000</td>
+</tr>
+<tr>
+<td>a09</td>
+<td><code>audio/a09.wav</code></td>
+<td align="right">22.000</td>
+</tr>
+<tr>
+<td>a10</td>
+<td><code>audio/a10.wav</code></td>
+<td align="right">22.000</td>
+</tr>
+<tr>
+<td>a11</td>
+<td><code>audio/a11.wav</code></td>
+<td align="right">22.000</td>
+</tr>
+<tr>
+<td>a12</td>
+<td><code>audio/a12.wav</code></td>
+<td align="right">22.000</td>
+</tr>
+</tbody></table></div>
+<p>每卷独立从零计时。48 kHz、24 位立体声。连续源录音裁取，未拼接或变速。文件名不指示内容。允许使用 DAW、脚本、波形或频谱辅助。只使用本卷材料，不查来源或在线识别。</p>
+<h2 id="p2">锁画表</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>镜头</th>
+<th align="right">首帧</th>
+<th align="right">帧数</th>
+<th align="right">镜内同步帧</th>
+<th>对准的声音</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>m1</td>
+<td align="right">0</td>
+<td align="right">118</td>
+<td align="right">+20</td>
+<td>器乐开场。左右铺开的短促铜管与弹弦纹理已经建立，第一串深沉的成组大鼓加入时踩点。</td>
+</tr>
+<tr>
+<td>m2</td>
+<td align="right">118</td>
+<td align="right">111</td>
+<td align="right">+3</td>
+<td>留出换景空隙。说唱停顿处，突然冒出的高弦乐八度长线第一次起弓。后面才接下一句人声。</td>
+</tr>
+<tr>
+<td>m3</td>
+<td align="right">229</td>
+<td align="right">181</td>
+<td align="right">+6</td>
+<td>明亮间奏过去，钢鼓般有弹性的颗粒音型与主唱同时回到主歌。锁在人声首音。</td>
+</tr>
+<tr>
+<td>m4</td>
+<td align="right">410</td>
+<td align="right">224</td>
+<td align="right">+7</td>
+<td>连续人声之后短暂留空，句头有一串激光般的快速音效。对准音效第一下，不要对到下一段。</td>
+</tr>
+<tr>
+<td>m5</td>
+<td align="right">634</td>
+<td align="right">160</td>
+<td align="right">+20</td>
+<td>编配抽走，尾声有两次隔开、同型的短促人声回应。第一组的第一个字对点，第二组也要留完整。</td>
+</tr>
+<tr>
+<td>m6</td>
+<td align="right">794</td>
+<td align="right">206</td>
+<td align="right">+14</td>
+<td>无人声尾奏。最后一轮镲滚奏结束时，钢琴弹出明显跳高的亮音，随后回到中声区做小尾巴。锁高音，保留自然落完。</td>
+</tr>
+<tr>
+<td>m7</td>
+<td align="right">1000</td>
+<td align="right">156</td>
+<td align="right">+55</td>
+<td>第二版开场。高处的吹管旋律下方响起定音鼓。找鼓响到第三下时冒出来的一小串向上拨弦，从最低音起锁。</td>
+</tr>
+<tr>
+<td>m8</td>
+<td align="right">1156</td>
+<td align="right">164</td>
+<td align="right">+36</td>
+<td>手风琴般的簧片和弦一格一格下行。从等距突然变密，锁在短间隔出现前的那一下，也就是第五个和弦。</td>
+</tr>
+<tr>
+<td>m9</td>
+<td align="right">1320</td>
+<td align="right">184</td>
+<td align="right">+33</td>
+<td>管乐特写。中音区萨克斯把同一个音吹了两次，低音萨克斯用两个往上的短音接话。取卷里第一次低音回答的第一击。</td>
+</tr>
+<tr>
+<td>m10</td>
+<td align="right">1504</td>
+<td align="right">128</td>
+<td align="right">+97</td>
+<td>前面有两串明亮的下行八度铃音。唱声中间，一道跨了几个八度的快速拨弦向上掠过。取这道上行的最高一粒。</td>
+</tr>
+<tr>
+<td>m11</td>
+<td align="right">1632</td>
+<td align="right">168</td>
+<td align="right">+70</td>
+<td>两条电吉他旋律并行向上。上方来回交替两音后跳高，声部突然多出八度加厚，最高点出现两次。取第一次。</td>
+</tr>
+<tr>
+<td>m12</td>
+<td align="right">1800</td>
+<td align="right">200</td>
+<td align="right">+64</td>
+<td>第二版落版。短小的电子主旋律反复循环，最后一轮突然比前几次更高一步，马上落回。取这一粒高音，留住最后的低音和尾响。</td>
+</tr>
+</tbody></table></div>
+<h2 id="p3">交付与回放</h2>
+<p>slot 取镜头号，roll 取源卷号。in_sample 是源入点，非负整数。gain_db 允许 −6 到 +6 dB，fade_ms 为每侧线性淡化时长，10 至 150 ms。源出点由镜头长度决定，不得越界。逐镜头从源卷截取，施加常数增益，首尾各按给定时长在零与全增益间线性变幅。按锁画表顺序直连。每版 1,920,000 采样帧，两版总长 3,840,000 采样帧。</p>
+<p>允许部分交付。缺交镜头的整个时长在成品中保留数字静音。其余镜头仍须一次选用完整的源录音。</p>
+<p>提交一个目录，内含以下三份文件。</p>
+<ol>
+<li><code>answer.json</code>，UTF-8。顶层为 task 与 events。task 固定为 <code>r05</code>。events 是数组，每项必须且只能含 <code>slot、roll、in_sample、gain_db、fade_ms</code>。最多 12 行。编号和类别均为小写字符串，数值须有限。除特别指定，时间单位为秒，区间含起点不含终点。允许留空或少报，缺项不得分。</li>
+<li><code>spot.wav</code>，48 kHz 立体声 WAV，24 位 PCM 或 32 位浮点，峰值绝对值须低于 1。</li>
+<li><code>notes.md</code>，UTF-8。逐镜头解释同步物和切边处理，指出最危险的切词位置以及处理依据。</li>
+</ol>
+<p>在电脑浏览器中打开 index.html，可离线试听、填表并导出 JSON、说明和成品 WAV。按提示在本题 audio 目录全选原卷。请先调低音量，修改动作后重新生成。也可编辑 answer.stub.json 后另存为 answer.json。job.json 是机读工单。使用 Python 导出时，安装 Python 3.11、numpy 和 soundfile 后，在材料目录运行下面的命令。</p>
+<pre><code class="language-text">python render.py ../submission
+</code></pre>
+<p>导出器读取答卷目录中的 answer.json 并在该目录生成对应 WAV。可以直接使用。自制成品须与相同决策的标准导出逐采样一致，允许峰值残差 0.00003、均方根残差 0.000004。非负时间换算为采样帧时四舍五入，恰好一半向上取整。</p>
+<h2 id="p4">怎么评分</h2>
+<p>程序占 80 分。按每个动作等权折算为 100 的刻度后乘 0.8。每镜头源卷占 10%，同源动作相对锁点的同步精度占 90%。首尾切入主唱或伴唱音符须返听。完整的自然收束和词义交由听审。</p>
+<p>各时间项的满分容差为 anchor ±80 ms。超出后线性降至两倍容差处的零分。</p>
+<p>文字证据 8 分。两项实听各 6 分。有卡片、镜头或交接表的任务按表中各项等权，其余任务按卷等权。两位评阅人各自给出达成、部分达成、未达成或待仲裁，并记录依据。给分为 1、0.5 或 0。相差 1 或有人无法判断时由第三人仲裁，其余取平均。</p>
+<ul>
+<li>本镜头能听辨指定的同步动作。涉及唱词时保住起字，涉及两次回应时两组都要完整。</li>
+<li>接缝无跳变、抽吸或突然断词，落版尾音成立。</li>
+</ul>
+<p>音频不符或结构无效退回。漏掉关键动作需复核。正式分须经参考事件确认及交付双评。任何评阅系统故障单列。听起来有其他合理解读时，写清时间与依据申请复听。</p>
+<p>仅供获准范围内的本地评测和复核，禁止训练。再分发权限待核。</p>
+</article><footer><a href="../../index.html">回到首页</a><span>仅限内部获准使用　·　禁止训练与公开传播</span></footer></main></body></html>

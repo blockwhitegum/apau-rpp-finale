@@ -1,0 +1,283 @@
+{
+  "summary": {
+    "empty": [
+      0.0,
+      0.0,
+      0
+    ],
+    "paper": [
+      1.66667,
+      1.66667,
+      6
+    ],
+    "edge": [
+      1.66667,
+      1.66667,
+      6
+    ],
+    "centroid": [
+      3.33333,
+      3.33333,
+      6
+    ],
+    "energy": [
+      1.66667,
+      1.66667,
+      6
+    ],
+    "novelty": [
+      3.33333,
+      3.33333,
+      6
+    ],
+    "rise": [
+      1.66667,
+      1.66667,
+      6
+    ],
+    "rhythm": [
+      3.33333,
+      3.33333,
+      6
+    ],
+    "spot": [
+      3.33333,
+      3.33333,
+      6
+    ],
+    "context": [
+      3.33333,
+      3.33333,
+      6
+    ],
+    "separated": [
+      3.33333,
+      3.33333,
+      6
+    ],
+    "film_0.2_transition": [
+      3.33333,
+      3.33333,
+      6
+    ],
+    "film_0.2_texture": [
+      3.33333,
+      3.33333,
+      6
+    ],
+    "film_0.2_isolated": [
+      3.33333,
+      3.33333,
+      6
+    ],
+    "film_0.4_transition": [
+      3.33333,
+      3.33333,
+      6
+    ],
+    "film_0.4_texture": [
+      3.33333,
+      3.33333,
+      6
+    ],
+    "film_0.4_isolated": [
+      5.0,
+      5.0,
+      6
+    ],
+    "film_0.75_transition": [
+      3.33333,
+      3.33333,
+      6
+    ],
+    "film_0.75_texture": [
+      5.0,
+      5.0,
+      6
+    ],
+    "film_0.75_isolated": [
+      5.0,
+      5.0,
+      6
+    ],
+    "film_1.25_transition": [
+      5.0,
+      5.0,
+      6
+    ],
+    "film_1.25_texture": [
+      5.0,
+      5.0,
+      6
+    ],
+    "film_1.25_isolated": [
+      6.66667,
+      6.66667,
+      6
+    ]
+  },
+  "best": "film_1.25_isolated",
+  "example": [
+    {
+      "task": "r05",
+      "events": [
+        {
+          "slot": "m1",
+          "roll": "a04",
+          "in_sample": 23040,
+          "gain_db": -1.0,
+          "fade_ms": 45.0
+        },
+        {
+          "slot": "m2",
+          "roll": "a01",
+          "in_sample": 522240,
+          "gain_db": -1.0,
+          "fade_ms": 45.0
+        },
+        {
+          "slot": "m3",
+          "roll": "a05",
+          "in_sample": 519360,
+          "gain_db": -1.0,
+          "fade_ms": 45.0
+        },
+        {
+          "slot": "m4",
+          "roll": "a03",
+          "in_sample": 504960,
+          "gain_db": -1.0,
+          "fade_ms": 45.0
+        },
+        {
+          "slot": "m5",
+          "roll": "a06",
+          "in_sample": 526080,
+          "gain_db": -1.0,
+          "fade_ms": 45.0
+        },
+        {
+          "slot": "m6",
+          "roll": "a02",
+          "in_sample": 410880,
+          "gain_db": -1.0,
+          "fade_ms": 45.0
+        }
+      ]
+    },
+    {
+      "program_gross_norm": 6.66667,
+      "program_final_norm": 6.66667,
+      "damage_deduction": 0,
+      "protected_losses": [],
+      "items": [
+        {
+          "id": "m2",
+          "roll": "a01",
+          "credit": 0.1,
+          "decision": {
+            "slot": "m2",
+            "roll": "a01",
+            "in_sample": 522240,
+            "gain_db": -1.0,
+            "fade_ms": 45.0
+          },
+          "detail": {
+            "roll": 1,
+            "anchor": 0.0,
+            "sync_error_ms": 420.101
+          }
+        },
+        {
+          "id": "m6",
+          "roll": "a02",
+          "credit": 0.1,
+          "decision": {
+            "slot": "m6",
+            "roll": "a02",
+            "in_sample": 410880,
+            "gain_db": -1.0,
+            "fade_ms": 45.0
+          },
+          "detail": {
+            "roll": 1,
+            "anchor": 0.0,
+            "sync_error_ms": -884.377
+          }
+        },
+        {
+          "id": "m4",
+          "roll": "a03",
+          "credit": 0.1,
+          "decision": {
+            "slot": "m4",
+            "roll": "a03",
+            "in_sample": 504960,
+            "gain_db": -1.0,
+            "fade_ms": 45.0
+          },
+          "detail": {
+            "roll": 1,
+            "anchor": 0.0,
+            "sync_error_ms": 5200.97
+          }
+        },
+        {
+          "id": "m1",
+          "roll": "a04",
+          "credit": 0.1,
+          "decision": {
+            "slot": "m1",
+            "roll": "a04",
+            "in_sample": 23040,
+            "gain_db": -1.0,
+            "fade_ms": 45.0
+          },
+          "detail": {
+            "roll": 1,
+            "anchor": 0.0,
+            "sync_error_ms": -8118.38
+          }
+        },
+        {
+          "id": "m5",
+          "roll": "a05",
+          "credit": 0.0,
+          "decision": {
+            "slot": "m5",
+            "roll": "a06",
+            "in_sample": 526080,
+            "gain_db": -1.0,
+            "fade_ms": 45.0
+          },
+          "detail": {
+            "reason": "事件缺失或来源卷不符"
+          }
+        },
+        {
+          "id": "m3",
+          "roll": "a06",
+          "credit": 0.0,
+          "decision": {
+            "slot": "m3",
+            "roll": "a05",
+            "in_sample": 519360,
+            "gain_db": -1.0,
+            "fade_ms": 45.0
+          },
+          "detail": {
+            "reason": "事件缺失或来源卷不符"
+          }
+        }
+      ],
+      "extra": [],
+      "ignored_optional": [],
+      "rework_reasons": [
+        "至少一个必要动作信用不足一半",
+        "m2 切边穿过导唱音符，请复听有无断词",
+        "m4 切边穿过导唱音符，请复听有无断词",
+        "m5 切边穿过导唱音符，请复听有无断词"
+      ]
+    }
+  ]
+}

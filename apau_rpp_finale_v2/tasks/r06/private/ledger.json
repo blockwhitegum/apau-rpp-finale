@@ -1,0 +1,1312 @@
+{
+  "projects": {
+    "a01": {
+      "start_s": 9.4,
+      "duration_s": 30,
+      "project": "2026/8/CL539058/CL539058W_R02.rpp-bak",
+      "rpp_sha256": "0680255bb5ee5cee41c34e7c7dcd5137b333a1f820b4cb1445ac4ddf30dbdcdf",
+      "media": "2026/8/CL539058/CL539058.mp3",
+      "audio_sha256": "d3ae94c102b0ae2285bc843c31602952524103a9c14a7470216fa84ddb138721",
+      "mapping": {
+        "file": "CL539058.mp3",
+        "track": "CL539058",
+        "pos": 0.07680250174819,
+        "length": 307.75,
+        "soffs": 0.0,
+        "line": 163,
+        "pos_line": 145,
+        "off_line": 158,
+        "rate_line": 159
+      },
+      "media_offset": 0.07680250174819,
+      "tempo": [
+        {
+          "line": 92,
+          "sec": 0.0,
+          "bpm": 120.0,
+          "qn": 0.0,
+          "num": 4,
+          "den": 4
+        },
+        {
+          "line": 93,
+          "sec": 2.0,
+          "bpm": 124.0,
+          "qn": 4.0,
+          "num": 2,
+          "den": 4
+        },
+        {
+          "line": 94,
+          "sec": 2.967741935484,
+          "bpm": 124.0,
+          "qn": 6.0000000000002665,
+          "num": 4,
+          "den": 4
+        }
+      ],
+      "markers": [
+        {
+          "line": 96,
+          "t": 1.92319749825181,
+          "qn": 4.0,
+          "name": "Intro"
+        },
+        {
+          "line": 97,
+          "t": 33.858681369219546,
+          "qn": 69.99999999999999,
+          "name": "A"
+        },
+        {
+          "line": 98,
+          "t": 57.08448782083246,
+          "qn": 118.00000000000001,
+          "name": "B"
+        },
+        {
+          "line": 99,
+          "t": 95.7941652401873,
+          "qn": 197.99999999999997,
+          "name": "C"
+        },
+        {
+          "line": 100,
+          "t": 134.50384265954216,
+          "qn": 278.00000000000006,
+          "name": "D"
+        },
+        {
+          "line": 101,
+          "t": 165.47158459502597,
+          "qn": 341.99999999999994,
+          "name": "E"
+        },
+        {
+          "line": 102,
+          "t": 227.40706846599372,
+          "qn": 469.99999999999994,
+          "name": "C1"
+        },
+        {
+          "line": 103,
+          "t": 266.11674588534856,
+          "qn": 549.9999999999999,
+          "name": "D1"
+        }
+      ],
+      "warnings": []
+    },
+    "a02": {
+      "start_s": 68.38,
+      "duration_s": 30,
+      "project": "2026/8/CL539058/CL539058W_R02.rpp-bak",
+      "rpp_sha256": "0680255bb5ee5cee41c34e7c7dcd5137b333a1f820b4cb1445ac4ddf30dbdcdf",
+      "media": "2026/8/CL539058/CL539058.mp3",
+      "audio_sha256": "d3ae94c102b0ae2285bc843c31602952524103a9c14a7470216fa84ddb138721",
+      "mapping": {
+        "file": "CL539058.mp3",
+        "track": "CL539058",
+        "pos": 0.07680250174819,
+        "length": 307.75,
+        "soffs": 0.0,
+        "line": 163,
+        "pos_line": 145,
+        "off_line": 158,
+        "rate_line": 159
+      },
+      "media_offset": 0.07680250174819,
+      "tempo": [
+        {
+          "line": 92,
+          "sec": 0.0,
+          "bpm": 120.0,
+          "qn": 0.0,
+          "num": 4,
+          "den": 4
+        },
+        {
+          "line": 93,
+          "sec": 2.0,
+          "bpm": 124.0,
+          "qn": 4.0,
+          "num": 2,
+          "den": 4
+        },
+        {
+          "line": 94,
+          "sec": 2.967741935484,
+          "bpm": 124.0,
+          "qn": 6.0000000000002665,
+          "num": 4,
+          "den": 4
+        }
+      ],
+      "markers": [
+        {
+          "line": 96,
+          "t": 1.92319749825181,
+          "qn": 4.0,
+          "name": "Intro"
+        },
+        {
+          "line": 97,
+          "t": 33.858681369219546,
+          "qn": 69.99999999999999,
+          "name": "A"
+        },
+        {
+          "line": 98,
+          "t": 57.08448782083246,
+          "qn": 118.00000000000001,
+          "name": "B"
+        },
+        {
+          "line": 99,
+          "t": 95.7941652401873,
+          "qn": 197.99999999999997,
+          "name": "C"
+        },
+        {
+          "line": 100,
+          "t": 134.50384265954216,
+          "qn": 278.00000000000006,
+          "name": "D"
+        },
+        {
+          "line": 101,
+          "t": 165.47158459502597,
+          "qn": 341.99999999999994,
+          "name": "E"
+        },
+        {
+          "line": 102,
+          "t": 227.40706846599372,
+          "qn": 469.99999999999994,
+          "name": "C1"
+        },
+        {
+          "line": 103,
+          "t": 266.11674588534856,
+          "qn": 549.9999999999999,
+          "name": "D1"
+        }
+      ],
+      "warnings": []
+    },
+    "a03": {
+      "start_s": 177.1,
+      "duration_s": 30,
+      "project": "2026/8/CL539058/CL539058W_R02.rpp-bak",
+      "rpp_sha256": "0680255bb5ee5cee41c34e7c7dcd5137b333a1f820b4cb1445ac4ddf30dbdcdf",
+      "media": "2026/8/CL539058/CL539058.mp3",
+      "audio_sha256": "d3ae94c102b0ae2285bc843c31602952524103a9c14a7470216fa84ddb138721",
+      "mapping": {
+        "file": "CL539058.mp3",
+        "track": "CL539058",
+        "pos": 0.07680250174819,
+        "length": 307.75,
+        "soffs": 0.0,
+        "line": 163,
+        "pos_line": 145,
+        "off_line": 158,
+        "rate_line": 159
+      },
+      "media_offset": 0.07680250174819,
+      "tempo": [
+        {
+          "line": 92,
+          "sec": 0.0,
+          "bpm": 120.0,
+          "qn": 0.0,
+          "num": 4,
+          "den": 4
+        },
+        {
+          "line": 93,
+          "sec": 2.0,
+          "bpm": 124.0,
+          "qn": 4.0,
+          "num": 2,
+          "den": 4
+        },
+        {
+          "line": 94,
+          "sec": 2.967741935484,
+          "bpm": 124.0,
+          "qn": 6.0000000000002665,
+          "num": 4,
+          "den": 4
+        }
+      ],
+      "markers": [
+        {
+          "line": 96,
+          "t": 1.92319749825181,
+          "qn": 4.0,
+          "name": "Intro"
+        },
+        {
+          "line": 97,
+          "t": 33.858681369219546,
+          "qn": 69.99999999999999,
+          "name": "A"
+        },
+        {
+          "line": 98,
+          "t": 57.08448782083246,
+          "qn": 118.00000000000001,
+          "name": "B"
+        },
+        {
+          "line": 99,
+          "t": 95.7941652401873,
+          "qn": 197.99999999999997,
+          "name": "C"
+        },
+        {
+          "line": 100,
+          "t": 134.50384265954216,
+          "qn": 278.00000000000006,
+          "name": "D"
+        },
+        {
+          "line": 101,
+          "t": 165.47158459502597,
+          "qn": 341.99999999999994,
+          "name": "E"
+        },
+        {
+          "line": 102,
+          "t": 227.40706846599372,
+          "qn": 469.99999999999994,
+          "name": "C1"
+        },
+        {
+          "line": 103,
+          "t": 266.11674588534856,
+          "qn": 549.9999999999999,
+          "name": "D1"
+        }
+      ],
+      "warnings": []
+    },
+    "a04": {
+      "start_s": 209.22,
+      "duration_s": 30,
+      "project": "2026/8/CL539058/CL539058W_R02.rpp-bak",
+      "rpp_sha256": "0680255bb5ee5cee41c34e7c7dcd5137b333a1f820b4cb1445ac4ddf30dbdcdf",
+      "media": "2026/8/CL539058/CL539058.mp3",
+      "audio_sha256": "d3ae94c102b0ae2285bc843c31602952524103a9c14a7470216fa84ddb138721",
+      "mapping": {
+        "file": "CL539058.mp3",
+        "track": "CL539058",
+        "pos": 0.07680250174819,
+        "length": 307.75,
+        "soffs": 0.0,
+        "line": 163,
+        "pos_line": 145,
+        "off_line": 158,
+        "rate_line": 159
+      },
+      "media_offset": 0.07680250174819,
+      "tempo": [
+        {
+          "line": 92,
+          "sec": 0.0,
+          "bpm": 120.0,
+          "qn": 0.0,
+          "num": 4,
+          "den": 4
+        },
+        {
+          "line": 93,
+          "sec": 2.0,
+          "bpm": 124.0,
+          "qn": 4.0,
+          "num": 2,
+          "den": 4
+        },
+        {
+          "line": 94,
+          "sec": 2.967741935484,
+          "bpm": 124.0,
+          "qn": 6.0000000000002665,
+          "num": 4,
+          "den": 4
+        }
+      ],
+      "markers": [
+        {
+          "line": 96,
+          "t": 1.92319749825181,
+          "qn": 4.0,
+          "name": "Intro"
+        },
+        {
+          "line": 97,
+          "t": 33.858681369219546,
+          "qn": 69.99999999999999,
+          "name": "A"
+        },
+        {
+          "line": 98,
+          "t": 57.08448782083246,
+          "qn": 118.00000000000001,
+          "name": "B"
+        },
+        {
+          "line": 99,
+          "t": 95.7941652401873,
+          "qn": 197.99999999999997,
+          "name": "C"
+        },
+        {
+          "line": 100,
+          "t": 134.50384265954216,
+          "qn": 278.00000000000006,
+          "name": "D"
+        },
+        {
+          "line": 101,
+          "t": 165.47158459502597,
+          "qn": 341.99999999999994,
+          "name": "E"
+        },
+        {
+          "line": 102,
+          "t": 227.40706846599372,
+          "qn": 469.99999999999994,
+          "name": "C1"
+        },
+        {
+          "line": 103,
+          "t": 266.11674588534856,
+          "qn": 549.9999999999999,
+          "name": "D1"
+        }
+      ],
+      "warnings": []
+    },
+    "a05": {
+      "start_s": 274.94,
+      "duration_s": 30,
+      "project": "2026/8/CL539058/CL539058W_R02.rpp-bak",
+      "rpp_sha256": "0680255bb5ee5cee41c34e7c7dcd5137b333a1f820b4cb1445ac4ddf30dbdcdf",
+      "media": "2026/8/CL539058/CL539058.mp3",
+      "audio_sha256": "d3ae94c102b0ae2285bc843c31602952524103a9c14a7470216fa84ddb138721",
+      "mapping": {
+        "file": "CL539058.mp3",
+        "track": "CL539058",
+        "pos": 0.07680250174819,
+        "length": 307.75,
+        "soffs": 0.0,
+        "line": 163,
+        "pos_line": 145,
+        "off_line": 158,
+        "rate_line": 159
+      },
+      "media_offset": 0.07680250174819,
+      "tempo": [
+        {
+          "line": 92,
+          "sec": 0.0,
+          "bpm": 120.0,
+          "qn": 0.0,
+          "num": 4,
+          "den": 4
+        },
+        {
+          "line": 93,
+          "sec": 2.0,
+          "bpm": 124.0,
+          "qn": 4.0,
+          "num": 2,
+          "den": 4
+        },
+        {
+          "line": 94,
+          "sec": 2.967741935484,
+          "bpm": 124.0,
+          "qn": 6.0000000000002665,
+          "num": 4,
+          "den": 4
+        }
+      ],
+      "markers": [
+        {
+          "line": 96,
+          "t": 1.92319749825181,
+          "qn": 4.0,
+          "name": "Intro"
+        },
+        {
+          "line": 97,
+          "t": 33.858681369219546,
+          "qn": 69.99999999999999,
+          "name": "A"
+        },
+        {
+          "line": 98,
+          "t": 57.08448782083246,
+          "qn": 118.00000000000001,
+          "name": "B"
+        },
+        {
+          "line": 99,
+          "t": 95.7941652401873,
+          "qn": 197.99999999999997,
+          "name": "C"
+        },
+        {
+          "line": 100,
+          "t": 134.50384265954216,
+          "qn": 278.00000000000006,
+          "name": "D"
+        },
+        {
+          "line": 101,
+          "t": 165.47158459502597,
+          "qn": 341.99999999999994,
+          "name": "E"
+        },
+        {
+          "line": 102,
+          "t": 227.40706846599372,
+          "qn": 469.99999999999994,
+          "name": "C1"
+        },
+        {
+          "line": 103,
+          "t": 266.11674588534856,
+          "qn": 549.9999999999999,
+          "name": "D1"
+        }
+      ],
+      "warnings": []
+    },
+    "a06": {
+      "start_s": 101.56,
+      "duration_s": 30,
+      "project": "2026/8/CL539058/CL539058W_R02.rpp-bak",
+      "rpp_sha256": "0680255bb5ee5cee41c34e7c7dcd5137b333a1f820b4cb1445ac4ddf30dbdcdf",
+      "media": "2026/8/CL539058/CL539058.mp3",
+      "audio_sha256": "d3ae94c102b0ae2285bc843c31602952524103a9c14a7470216fa84ddb138721",
+      "mapping": {
+        "file": "CL539058.mp3",
+        "track": "CL539058",
+        "pos": 0.07680250174819,
+        "length": 307.75,
+        "soffs": 0.0,
+        "line": 163,
+        "pos_line": 145,
+        "off_line": 158,
+        "rate_line": 159
+      },
+      "media_offset": 0.07680250174819,
+      "tempo": [
+        {
+          "line": 92,
+          "sec": 0.0,
+          "bpm": 120.0,
+          "qn": 0.0,
+          "num": 4,
+          "den": 4
+        },
+        {
+          "line": 93,
+          "sec": 2.0,
+          "bpm": 124.0,
+          "qn": 4.0,
+          "num": 2,
+          "den": 4
+        },
+        {
+          "line": 94,
+          "sec": 2.967741935484,
+          "bpm": 124.0,
+          "qn": 6.0000000000002665,
+          "num": 4,
+          "den": 4
+        }
+      ],
+      "markers": [
+        {
+          "line": 96,
+          "t": 1.92319749825181,
+          "qn": 4.0,
+          "name": "Intro"
+        },
+        {
+          "line": 97,
+          "t": 33.858681369219546,
+          "qn": 69.99999999999999,
+          "name": "A"
+        },
+        {
+          "line": 98,
+          "t": 57.08448782083246,
+          "qn": 118.00000000000001,
+          "name": "B"
+        },
+        {
+          "line": 99,
+          "t": 95.7941652401873,
+          "qn": 197.99999999999997,
+          "name": "C"
+        },
+        {
+          "line": 100,
+          "t": 134.50384265954216,
+          "qn": 278.00000000000006,
+          "name": "D"
+        },
+        {
+          "line": 101,
+          "t": 165.47158459502597,
+          "qn": 341.99999999999994,
+          "name": "E"
+        },
+        {
+          "line": 102,
+          "t": 227.40706846599372,
+          "qn": 469.99999999999994,
+          "name": "C1"
+        },
+        {
+          "line": 103,
+          "t": 266.11674588534856,
+          "qn": 549.9999999999999,
+          "name": "D1"
+        }
+      ],
+      "warnings": []
+    },
+    "a07": {
+      "start_s": 132.14,
+      "duration_s": 30,
+      "project": "2026/8/CL539058/CL539058W_R02.rpp-bak",
+      "rpp_sha256": "0680255bb5ee5cee41c34e7c7dcd5137b333a1f820b4cb1445ac4ddf30dbdcdf",
+      "media": "2026/8/CL539058/CL539058.mp3",
+      "audio_sha256": "d3ae94c102b0ae2285bc843c31602952524103a9c14a7470216fa84ddb138721",
+      "mapping": {
+        "file": "CL539058.mp3",
+        "track": "CL539058",
+        "pos": 0.07680250174819,
+        "length": 307.75,
+        "soffs": 0.0,
+        "line": 163,
+        "pos_line": 145,
+        "off_line": 158,
+        "rate_line": 159
+      },
+      "media_offset": 0.07680250174819,
+      "tempo": [
+        {
+          "line": 92,
+          "sec": 0.0,
+          "bpm": 120.0,
+          "qn": 0.0,
+          "num": 4,
+          "den": 4
+        },
+        {
+          "line": 93,
+          "sec": 2.0,
+          "bpm": 124.0,
+          "qn": 4.0,
+          "num": 2,
+          "den": 4
+        },
+        {
+          "line": 94,
+          "sec": 2.967741935484,
+          "bpm": 124.0,
+          "qn": 6.0000000000002665,
+          "num": 4,
+          "den": 4
+        }
+      ],
+      "markers": [
+        {
+          "line": 96,
+          "t": 1.92319749825181,
+          "qn": 4.0,
+          "name": "Intro"
+        },
+        {
+          "line": 97,
+          "t": 33.858681369219546,
+          "qn": 69.99999999999999,
+          "name": "A"
+        },
+        {
+          "line": 98,
+          "t": 57.08448782083246,
+          "qn": 118.00000000000001,
+          "name": "B"
+        },
+        {
+          "line": 99,
+          "t": 95.7941652401873,
+          "qn": 197.99999999999997,
+          "name": "C"
+        },
+        {
+          "line": 100,
+          "t": 134.50384265954216,
+          "qn": 278.00000000000006,
+          "name": "D"
+        },
+        {
+          "line": 101,
+          "t": 165.47158459502597,
+          "qn": 341.99999999999994,
+          "name": "E"
+        },
+        {
+          "line": 102,
+          "t": 227.40706846599372,
+          "qn": 469.99999999999994,
+          "name": "C1"
+        },
+        {
+          "line": 103,
+          "t": 266.11674588534856,
+          "qn": 549.9999999999999,
+          "name": "D1"
+        }
+      ],
+      "warnings": []
+    },
+    "a08": {
+      "start_s": 239.44,
+      "duration_s": 30,
+      "project": "2026/8/CL539058/CL539058W_R02.rpp-bak",
+      "rpp_sha256": "0680255bb5ee5cee41c34e7c7dcd5137b333a1f820b4cb1445ac4ddf30dbdcdf",
+      "media": "2026/8/CL539058/CL539058.mp3",
+      "audio_sha256": "d3ae94c102b0ae2285bc843c31602952524103a9c14a7470216fa84ddb138721",
+      "mapping": {
+        "file": "CL539058.mp3",
+        "track": "CL539058",
+        "pos": 0.07680250174819,
+        "length": 307.75,
+        "soffs": 0.0,
+        "line": 163,
+        "pos_line": 145,
+        "off_line": 158,
+        "rate_line": 159
+      },
+      "media_offset": 0.07680250174819,
+      "tempo": [
+        {
+          "line": 92,
+          "sec": 0.0,
+          "bpm": 120.0,
+          "qn": 0.0,
+          "num": 4,
+          "den": 4
+        },
+        {
+          "line": 93,
+          "sec": 2.0,
+          "bpm": 124.0,
+          "qn": 4.0,
+          "num": 2,
+          "den": 4
+        },
+        {
+          "line": 94,
+          "sec": 2.967741935484,
+          "bpm": 124.0,
+          "qn": 6.0000000000002665,
+          "num": 4,
+          "den": 4
+        }
+      ],
+      "markers": [
+        {
+          "line": 96,
+          "t": 1.92319749825181,
+          "qn": 4.0,
+          "name": "Intro"
+        },
+        {
+          "line": 97,
+          "t": 33.858681369219546,
+          "qn": 69.99999999999999,
+          "name": "A"
+        },
+        {
+          "line": 98,
+          "t": 57.08448782083246,
+          "qn": 118.00000000000001,
+          "name": "B"
+        },
+        {
+          "line": 99,
+          "t": 95.7941652401873,
+          "qn": 197.99999999999997,
+          "name": "C"
+        },
+        {
+          "line": 100,
+          "t": 134.50384265954216,
+          "qn": 278.00000000000006,
+          "name": "D"
+        },
+        {
+          "line": 101,
+          "t": 165.47158459502597,
+          "qn": 341.99999999999994,
+          "name": "E"
+        },
+        {
+          "line": 102,
+          "t": 227.40706846599372,
+          "qn": 469.99999999999994,
+          "name": "C1"
+        },
+        {
+          "line": 103,
+          "t": 266.11674588534856,
+          "qn": 549.9999999999999,
+          "name": "D1"
+        }
+      ],
+      "warnings": []
+    },
+    "a09": {
+      "start_s": 40.5,
+      "duration_s": 25,
+      "project": "2026/8/CL539058/CL539058W_R02.rpp-bak",
+      "rpp_sha256": "0680255bb5ee5cee41c34e7c7dcd5137b333a1f820b4cb1445ac4ddf30dbdcdf",
+      "media": "2026/8/CL539058/CL539058.mp3",
+      "audio_sha256": "d3ae94c102b0ae2285bc843c31602952524103a9c14a7470216fa84ddb138721",
+      "mapping": {
+        "file": "CL539058.mp3",
+        "track": "CL539058",
+        "pos": 0.07680250174819,
+        "length": 307.75,
+        "soffs": 0.0,
+        "line": 163,
+        "pos_line": 145,
+        "off_line": 158,
+        "rate_line": 159
+      },
+      "media_offset": 0.07680250174819,
+      "tempo": [
+        {
+          "line": 92,
+          "sec": 0.0,
+          "bpm": 120.0,
+          "qn": 0.0,
+          "num": 4,
+          "den": 4
+        },
+        {
+          "line": 93,
+          "sec": 2.0,
+          "bpm": 124.0,
+          "qn": 4.0,
+          "num": 2,
+          "den": 4
+        },
+        {
+          "line": 94,
+          "sec": 2.967741935484,
+          "bpm": 124.0,
+          "qn": 6.0000000000002665,
+          "num": 4,
+          "den": 4
+        }
+      ],
+      "markers": [
+        {
+          "line": 96,
+          "t": 1.92319749825181,
+          "qn": 4.0,
+          "name": "Intro"
+        },
+        {
+          "line": 97,
+          "t": 33.858681369219546,
+          "qn": 69.99999999999999,
+          "name": "A"
+        },
+        {
+          "line": 98,
+          "t": 57.08448782083246,
+          "qn": 118.00000000000001,
+          "name": "B"
+        },
+        {
+          "line": 99,
+          "t": 95.7941652401873,
+          "qn": 197.99999999999997,
+          "name": "C"
+        },
+        {
+          "line": 100,
+          "t": 134.50384265954216,
+          "qn": 278.00000000000006,
+          "name": "D"
+        },
+        {
+          "line": 101,
+          "t": 165.47158459502597,
+          "qn": 341.99999999999994,
+          "name": "E"
+        },
+        {
+          "line": 102,
+          "t": 227.40706846599372,
+          "qn": 469.99999999999994,
+          "name": "C1"
+        },
+        {
+          "line": 103,
+          "t": 266.11674588534856,
+          "qn": 549.9999999999999,
+          "name": "D1"
+        }
+      ],
+      "warnings": []
+    }
+  },
+  "audio": [
+    {
+      "task": "r06",
+      "roll": "a01",
+      "output": "a01_s1.wav",
+      "original": "2026/8/CL539058/CL539058_other.wav",
+      "source_sha256": "805b98b8eddd4238999ea1e6c571327a942d50f9d098d0db6eef941b918f4b17",
+      "start_sample": 414540,
+      "end_sample": 1737540,
+      "source_rate": 44100,
+      "role": "other",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "a4318042f77e71d67d92f7f7fd3ba4c8bb3a0fdb2c61a6053bcdb465fcc464c2",
+      "rms_db": -23.0651,
+      "peak": 0.3716062009334564
+    },
+    {
+      "task": "r06",
+      "roll": "a01",
+      "output": "a01_s2.wav",
+      "original": "2026/8/CL539058/CL539058_guitar.wav",
+      "source_sha256": "6e2101ab40062060fed77e69b18f959b8b9e35e4163e353b31fe942f799e65a1",
+      "start_sample": 414540,
+      "end_sample": 1737540,
+      "source_rate": 44100,
+      "role": "guitar",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "fec818a9f3776d259c67616a703ca89389b696de7671831649ab0fca073167eb",
+      "rms_db": -22.0307,
+      "peak": 0.4893364906311035
+    },
+    {
+      "task": "r06",
+      "roll": "a01",
+      "output": "a01_s3.wav",
+      "original": "2026/8/CL539058/CL539058_piano.wav",
+      "source_sha256": "131aa44a86e29c35d6abb38a5baec94341c73155426a1e84b8a618ba1cfa4bc9",
+      "start_sample": 414540,
+      "end_sample": 1737540,
+      "source_rate": 44100,
+      "role": "piano",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "0abfa96e87c169eaba9eb44a76b68143a16bdf9814002741b47828d516d77371",
+      "rms_db": -27.7669,
+      "peak": 0.37603268027305603
+    },
+    {
+      "task": "r06",
+      "roll": "a02",
+      "output": "a02_s1.wav",
+      "original": "2026/8/CL539058/CL539058_piano.wav",
+      "source_sha256": "131aa44a86e29c35d6abb38a5baec94341c73155426a1e84b8a618ba1cfa4bc9",
+      "start_sample": 3015558,
+      "end_sample": 4338558,
+      "source_rate": 44100,
+      "role": "piano",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "b620945daeb9aa64585a02db0ecde8ede09abf44d4031348dbb97f4fd9b1cd01",
+      "rms_db": -28.4864,
+      "peak": 0.396104097366333
+    },
+    {
+      "task": "r06",
+      "roll": "a02",
+      "output": "a02_s2.wav",
+      "original": "2026/8/CL539058/CL539058_other.wav",
+      "source_sha256": "805b98b8eddd4238999ea1e6c571327a942d50f9d098d0db6eef941b918f4b17",
+      "start_sample": 3015558,
+      "end_sample": 4338558,
+      "source_rate": 44100,
+      "role": "other",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "76f5676169e1ba11078b528f079a194b988eef1157add534ffd3d26fe94a9cf3",
+      "rms_db": -28.0163,
+      "peak": 0.25958412885665894
+    },
+    {
+      "task": "r06",
+      "roll": "a02",
+      "output": "a02_s3.wav",
+      "original": "2026/8/CL539058/CL539058_guitar.wav",
+      "source_sha256": "6e2101ab40062060fed77e69b18f959b8b9e35e4163e353b31fe942f799e65a1",
+      "start_sample": 3015558,
+      "end_sample": 4338558,
+      "source_rate": 44100,
+      "role": "guitar",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "f00ba615a4e0f04e21473599cd349cb9d37b70247892a2b76a1383b3f9013049",
+      "rms_db": -23.437,
+      "peak": 0.4349002540111542
+    },
+    {
+      "task": "r06",
+      "roll": "a03",
+      "output": "a03_s1.wav",
+      "original": "2026/8/CL539058/CL539058_guitar.wav",
+      "source_sha256": "6e2101ab40062060fed77e69b18f959b8b9e35e4163e353b31fe942f799e65a1",
+      "start_sample": 7810110,
+      "end_sample": 9133110,
+      "source_rate": 44100,
+      "role": "guitar",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "de3c6eec12c30ed1d01b8197cdd2e44736c4a920602fbd6b6c5d502df12b1213",
+      "rms_db": -20.2039,
+      "peak": 0.5417683720588684
+    },
+    {
+      "task": "r06",
+      "roll": "a03",
+      "output": "a03_s2.wav",
+      "original": "2026/8/CL539058/CL539058_piano.wav",
+      "source_sha256": "131aa44a86e29c35d6abb38a5baec94341c73155426a1e84b8a618ba1cfa4bc9",
+      "start_sample": 7810110,
+      "end_sample": 9133110,
+      "source_rate": 44100,
+      "role": "piano",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "2bb5a56ba995d131a790ccc9c97bdd9beacc0d061925f8f86b3a4334d1f0e419",
+      "rms_db": -33.0416,
+      "peak": 0.3248566687107086
+    },
+    {
+      "task": "r06",
+      "roll": "a03",
+      "output": "a03_s3.wav",
+      "original": "2026/8/CL539058/CL539058_other.wav",
+      "source_sha256": "805b98b8eddd4238999ea1e6c571327a942d50f9d098d0db6eef941b918f4b17",
+      "start_sample": 7810110,
+      "end_sample": 9133110,
+      "source_rate": 44100,
+      "role": "other",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "f9c1d6f2f207fe3ac0ae384e36e2f69e05bb85d26c3775aaffb85236353b0401",
+      "rms_db": -56.7108,
+      "peak": 0.022906051948666573
+    },
+    {
+      "task": "r06",
+      "roll": "a04",
+      "output": "a04_s1.wav",
+      "original": "2026/8/CL539058/CL539058_piano.wav",
+      "source_sha256": "131aa44a86e29c35d6abb38a5baec94341c73155426a1e84b8a618ba1cfa4bc9",
+      "start_sample": 9226602,
+      "end_sample": 10549602,
+      "source_rate": 44100,
+      "role": "piano",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "83f6f54820419233c2ae9bd7eebffbe1af3b01e32f076ffb8801c39e2cf48b54",
+      "rms_db": -31.8336,
+      "peak": 0.2568987011909485
+    },
+    {
+      "task": "r06",
+      "roll": "a04",
+      "output": "a04_s2.wav",
+      "original": "2026/8/CL539058/CL539058_guitar.wav",
+      "source_sha256": "6e2101ab40062060fed77e69b18f959b8b9e35e4163e353b31fe942f799e65a1",
+      "start_sample": 9226602,
+      "end_sample": 10549602,
+      "source_rate": 44100,
+      "role": "guitar",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "d078e6c6e10972ae3320cc7e86e2eb211b4f21a33867ddd7dbf5be2ad61f7b98",
+      "rms_db": -19.417,
+      "peak": 0.5214993953704834
+    },
+    {
+      "task": "r06",
+      "roll": "a04",
+      "output": "a04_s3.wav",
+      "original": "2026/8/CL539058/CL539058_other.wav",
+      "source_sha256": "805b98b8eddd4238999ea1e6c571327a942d50f9d098d0db6eef941b918f4b17",
+      "start_sample": 9226602,
+      "end_sample": 10549602,
+      "source_rate": 44100,
+      "role": "other",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "bde5d921aa7be2146ab91f9f2bc726c6a31045ede96c4763cd2f2f177a52e1a7",
+      "rms_db": -42.0093,
+      "peak": 0.10314655303955078
+    },
+    {
+      "task": "r06",
+      "roll": "a05",
+      "output": "a05_s1.wav",
+      "original": "2026/8/CL539058/CL539058_guitar.wav",
+      "source_sha256": "6e2101ab40062060fed77e69b18f959b8b9e35e4163e353b31fe942f799e65a1",
+      "start_sample": 12124854,
+      "end_sample": 13447854,
+      "source_rate": 44100,
+      "role": "guitar",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "e1b4550e48102ba72700d0aebcd78a0780102042477bcfb7cfec6b87d6f99fb9",
+      "rms_db": -19.8683,
+      "peak": 0.5513962507247925
+    },
+    {
+      "task": "r06",
+      "roll": "a05",
+      "output": "a05_s2.wav",
+      "original": "2026/8/CL539058/CL539058_other.wav",
+      "source_sha256": "805b98b8eddd4238999ea1e6c571327a942d50f9d098d0db6eef941b918f4b17",
+      "start_sample": 12124854,
+      "end_sample": 13447854,
+      "source_rate": 44100,
+      "role": "other",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "357c9d687f82b0454d8b141af2f6da65193c3605f28ee9afe2a7bb7f7825ba0d",
+      "rms_db": -26.8801,
+      "peak": 0.25598686933517456
+    },
+    {
+      "task": "r06",
+      "roll": "a05",
+      "output": "a05_s3.wav",
+      "original": "2026/8/CL539058/CL539058_piano.wav",
+      "source_sha256": "131aa44a86e29c35d6abb38a5baec94341c73155426a1e84b8a618ba1cfa4bc9",
+      "start_sample": 12124854,
+      "end_sample": 13447854,
+      "source_rate": 44100,
+      "role": "piano",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "d351baa42083ef49e81ac8818d3f316eebca5b7b39f4383c5f86164b94c6b5f0",
+      "rms_db": -31.0252,
+      "peak": 0.28532838821411133
+    },
+    {
+      "task": "r06",
+      "roll": "a06",
+      "output": "a06_s1.wav",
+      "original": "2026/8/CL539058/CL539058_other.wav",
+      "source_sha256": "805b98b8eddd4238999ea1e6c571327a942d50f9d098d0db6eef941b918f4b17",
+      "start_sample": 4478796,
+      "end_sample": 5801796,
+      "source_rate": 44100,
+      "role": "other",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "a6b2f1e7ca88881fdd024161d51918b3ce6ed17f13e5feeee1148f15360c1439",
+      "rms_db": -49.582,
+      "peak": 0.03226116672158241
+    },
+    {
+      "task": "r06",
+      "roll": "a06",
+      "output": "a06_s2.wav",
+      "original": "2026/8/CL539058/CL539058_piano.wav",
+      "source_sha256": "131aa44a86e29c35d6abb38a5baec94341c73155426a1e84b8a618ba1cfa4bc9",
+      "start_sample": 4478796,
+      "end_sample": 5801796,
+      "source_rate": 44100,
+      "role": "piano",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "9b59ab7967f2687f7a0d4cb6277dc435ff42cfe5cbe98d5b36137714a2d455d1",
+      "rms_db": -26.4127,
+      "peak": 0.4147641956806183
+    },
+    {
+      "task": "r06",
+      "roll": "a06",
+      "output": "a06_s3.wav",
+      "original": "2026/8/CL539058/CL539058_guitar.wav",
+      "source_sha256": "6e2101ab40062060fed77e69b18f959b8b9e35e4163e353b31fe942f799e65a1",
+      "start_sample": 4478796,
+      "end_sample": 5801796,
+      "source_rate": 44100,
+      "role": "guitar",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "78863d254ab0274dce66b6abc3609b23e2198ce13cd8f1039ce6bf4e4710f583",
+      "rms_db": -23.2343,
+      "peak": 0.35340172052383423
+    },
+    {
+      "task": "r06",
+      "roll": "a07",
+      "output": "a07_s1.wav",
+      "original": "2026/8/CL539058/CL539058_guitar.wav",
+      "source_sha256": "6e2101ab40062060fed77e69b18f959b8b9e35e4163e353b31fe942f799e65a1",
+      "start_sample": 5827374,
+      "end_sample": 7150374,
+      "source_rate": 44100,
+      "role": "guitar",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "32550246c85b873b689f5992fb4175dce9de7a38fbf528f5ba1a47b2bd0f8f03",
+      "rms_db": -20.391,
+      "peak": 0.5231390595436096
+    },
+    {
+      "task": "r06",
+      "roll": "a07",
+      "output": "a07_s2.wav",
+      "original": "2026/8/CL539058/CL539058_other.wav",
+      "source_sha256": "805b98b8eddd4238999ea1e6c571327a942d50f9d098d0db6eef941b918f4b17",
+      "start_sample": 5827374,
+      "end_sample": 7150374,
+      "source_rate": 44100,
+      "role": "other",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "164be0e7064c8084d59540032cfa2949d1b15ab149e28b5b121bda458656c281",
+      "rms_db": -25.8063,
+      "peak": 0.29970744252204895
+    },
+    {
+      "task": "r06",
+      "roll": "a07",
+      "output": "a07_s3.wav",
+      "original": "2026/8/CL539058/CL539058_piano.wav",
+      "source_sha256": "131aa44a86e29c35d6abb38a5baec94341c73155426a1e84b8a618ba1cfa4bc9",
+      "start_sample": 5827374,
+      "end_sample": 7150374,
+      "source_rate": 44100,
+      "role": "piano",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "9fe354572680b35e70492c25b191c1be01cccaabb9a7b35e84c54e576b7dd02f",
+      "rms_db": -26.634,
+      "peak": 0.34241431951522827
+    },
+    {
+      "task": "r06",
+      "roll": "a08",
+      "output": "a08_s1.wav",
+      "original": "2026/8/CL539058/CL539058_piano.wav",
+      "source_sha256": "131aa44a86e29c35d6abb38a5baec94341c73155426a1e84b8a618ba1cfa4bc9",
+      "start_sample": 10559304,
+      "end_sample": 11882304,
+      "source_rate": 44100,
+      "role": "piano",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "26dccea112e85a65dd75adba14953b6955730f9bed453a3507a917a66f7538f0",
+      "rms_db": -29.6528,
+      "peak": 0.34466180205345154
+    },
+    {
+      "task": "r06",
+      "roll": "a08",
+      "output": "a08_s2.wav",
+      "original": "2026/8/CL539058/CL539058_guitar.wav",
+      "source_sha256": "6e2101ab40062060fed77e69b18f959b8b9e35e4163e353b31fe942f799e65a1",
+      "start_sample": 10559304,
+      "end_sample": 11882304,
+      "source_rate": 44100,
+      "role": "guitar",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "c1f15a45dea9237da87b01fa24bea719a663fc9b4ddfefc0e4b7d8a9e46f6a7c",
+      "rms_db": -19.4821,
+      "peak": 0.5023516416549683
+    },
+    {
+      "task": "r06",
+      "roll": "a08",
+      "output": "a08_s3.wav",
+      "original": "2026/8/CL539058/CL539058_other.wav",
+      "source_sha256": "805b98b8eddd4238999ea1e6c571327a942d50f9d098d0db6eef941b918f4b17",
+      "start_sample": 10559304,
+      "end_sample": 11882304,
+      "source_rate": 44100,
+      "role": "other",
+      "gain": 0.68,
+      "frames": 1440000,
+      "sha256": "d65ad75d7b015b67f70d46b30b725f77c414683c3dafa4a476b9f8ed8443363e",
+      "rms_db": -37.7189,
+      "peak": 0.19541510939598083
+    },
+    {
+      "task": "r06",
+      "roll": "a09",
+      "output": "a09_s1.wav",
+      "original": "2026/8/CL539058/CL539058_other.wav",
+      "source_sha256": "805b98b8eddd4238999ea1e6c571327a942d50f9d098d0db6eef941b918f4b17",
+      "start_sample": 1786050,
+      "end_sample": 2888550,
+      "source_rate": 44100,
+      "role": "other",
+      "gain": 0.68,
+      "frames": 1200000,
+      "sha256": "847d83823209cdff4c570673caf186bfa3dcefcbeaf3cd86d9bb0168ed581b08",
+      "rms_db": -31.2278,
+      "peak": 0.29347848892211914
+    },
+    {
+      "task": "r06",
+      "roll": "a09",
+      "output": "a09_s2.wav",
+      "original": "2026/8/CL539058/CL539058_piano.wav",
+      "source_sha256": "131aa44a86e29c35d6abb38a5baec94341c73155426a1e84b8a618ba1cfa4bc9",
+      "start_sample": 1786050,
+      "end_sample": 2888550,
+      "source_rate": 44100,
+      "role": "piano",
+      "gain": 0.68,
+      "frames": 1200000,
+      "sha256": "5985911785a05eca327fb645e39956bb479be432423b6b207789973e36a1124c",
+      "rms_db": -27.3744,
+      "peak": 0.36290958523750305
+    },
+    {
+      "task": "r06",
+      "roll": "a09",
+      "output": "a09_s3.wav",
+      "original": "2026/8/CL539058/CL539058_guitar.wav",
+      "source_sha256": "6e2101ab40062060fed77e69b18f959b8b9e35e4163e353b31fe942f799e65a1",
+      "start_sample": 1786050,
+      "end_sample": 2888550,
+      "source_rate": 44100,
+      "role": "guitar",
+      "gain": 0.68,
+      "frames": 1200000,
+      "sha256": "e98a5ed05bb617ba5ab899e979c9b67bb3395ad5bdec0a85ec9c0e3b3ad73671",
+      "rms_db": -29.3887,
+      "peak": 0.28070470690727234
+    }
+  ],
+  "method": "Sinc polyphase → 48k. Symmetric 193-tap FIR at 19.5 kHz, delay compensated. Whole-reel gain and 8 ms edge fades."
+}

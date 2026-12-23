@@ -1,0 +1,82 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>@@TITLE@@</title><style>@@CSS@@
+#audio{display:block;width:100%;margin-top:13px;height:40px}.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.tabs button{padding:7px 11px}.tabs .on,.on{background:#116553;color:#fff}.sticky{position:sticky;top:10px;z-index:1}.ev{margin:13px 0}.ev .muted{overflow-wrap:anywhere}.event{padding:17px 18px;margin-bottom:12px;border:1px solid var(--border);border-radius:12px;background:var(--white)}.path{overflow-wrap:anywhere}.reading{max-height:325px;overflow-y:auto}.two{grid-template-columns:minmax(365px,1fr) minmax(0,1.1fr)}#source{margin-top:11px}#tracks button{font-size:13px}#proof{margin-top:16px}#assembly{width:100%}#pos{font-size:16px}details{margin:12px 0}summary{color:var(--teal)}.box details:last-child{margin-bottom:0}.in{margin:8px 0 12px}.guide{line-height:1.7;white-space:pre-wrap}#focus{background:#f9efde;padding:13px;border-radius:7px;margin:14px 0}button.on:hover{background:#0a5345}#step{font-size:12px}
+@media(max-width:900px){.two{grid-template-columns:1fr}.sticky{position:static}}
+</style></head><body>
+<header><div class="container"><span class="brand"><i></i><i></i><i></i><i></i><i></i></span><span class="eyebrow">APAU　/　SOURCE REVIEW</span><span class="spacer"></span>含参考位置　·　仅供首听封存后使用</div></header>
+<main><section class="headline"><div class="eyebrow accent" id="tag"></div><h1 id="title"></h1><p class="intro" id="intro"></p></section>
+<div class="grid two"><div class="stack sticky">
+<section class="box"><div class="flex between"><h2>分卷复听</h2><span class="pill hold">待独立听审</span></div>
+<div class="tabs" id="tabs"></div><hr><div class="flex" id="tracks"></div>
+<audio id="audio" controls preload="metadata"></audio>
+<div class="space"></div><div class="flex"><button class="minor" id="prev">−1 s</button><button class="minor" id="next">+1 s</button><select id="speed" aria-label="回放速度"><option value="1">1.00 ×</option><option value=".75">0.75 ×</option><option value=".5">0.50 ×</option></select><span class="spacer"></span><span class="mono" id="pos"></span></div>
+<div id="focus"></div><div id="source" class="muted path"></div><details><summary>来源与测量记录</summary><div id="detail"></div></details>
+<div id="assemblybox" hidden><hr><h3>按工程事件回放的拼接示例</h3><audio id="assembly" controls preload="metadata"></audio><small>只检查取材、时间和程序导出。不可用于人审打分。</small></div></section>
+<div class="box"><h2>评阅顺序</h2><p style="margin-top:9px">先核对首听记录。点击右侧时间，提前一小段回放。再切换同卷对照，播放位置会保留。对有分歧的地方填入核定表。</p><p class="muted">单位为卷内秒。原卷为答题音频，辅助监听文件为 24 kHz 预览。工程事件能证明记谱和编配，听觉显著性需要独立判断。</p></div></div>
+<div class="stack"><div class="flex between"><h2 id="eid"></h2><a href="../input/prompt.md">完整题面</a></div><div id="proof"></div>
+<details class="block"><summary>查看原工程摘行</summary><div class="reading"><pre id="raw" class="mono"></pre></div></details>
+<details class="block"><summary>人工复核标准</summary><div class="copy" id="checks"></div></details>
+</div></div><footer>授权范围内内部复核　·　不作训练　·　有争议的事件请先回听，必要时改题并重新封存</footer></main>
+<script>const D=@@PAYLOAD@@;
+const j=D.job,$=id=>document.getElementById(id),player=$('audio'),t=j.task;
+function add(p,s,cls='',tag='div'){let e=document.createElement(tag);e.textContent=s;e.className=cls;p.append(e);return e}
+function button(p,s,f,cls='minor'){const b=add(p,s,cls,'button');b.onclick=f;return b}
+function play(){player.play().catch(()=>{})}
+function at(s){player.currentTime=Math.min(player.duration||1e4,Math.max(0,s));$('pos').textContent=player.currentTime.toFixed(3)+' s'}
+function render(a){
+  const rid=a.id;
+  const m=D.clips[rid],source=D.source[rid],rows=D.refs.filter(h=>h.roll===rid),items=$('proof');
+  $('eid').textContent=rid+'　/　'+(rows.length?rows.length+' 组记录':'对照卷');
+  $('source').textContent=source.project+'　·　原素材起点 '+source.start_s.toFixed(3)+' s';
+  $('detail').replaceChildren();add($('detail'),JSON.stringify({project:source.project,rpp_sha256:source.rpp_sha256,media:source.media,audio_sha256:source.audio_sha256,media_offset:source.media_offset,...m.measurements},null,2),'mono','pre');
+  $('focus').textContent=(D.alerts[rid]||D.general);
+  $('raw').textContent=Object.entries(D.lines[rid]).map(([k,v])=>k+'　'+v).join('\n');
+  for(let b of $('tabs').children)b.classList.toggle('on',b.textContent===rid);
+  $('tracks').replaceChildren();
+  function change(clip,el,keep=true){
+    let pos=keep?player.currentTime:0,go=keep&&!player.paused;
+    player.pause();player.src=clip.path;player.currentTime=pos;player.playbackRate=Number($('speed').value);
+    if(go)play();for(let b of $('tracks').children)b.classList.toggle('on',b===el)
+  }
+  m.clips.forEach((clip,i)=>{let b=button($('tracks'),clip.label,()=>change(clip,b));if(!i)change(clip,b,false)});
+  items.replaceChildren();
+  if(!rows.length){
+    let box=add(items,'','event');
+    add(box,t==='r03'?'工程在这一卷内持续为四拍。':'原谱在这一卷没有符合全部条件的持续分声部段落。','accent');
+    if(t==='r03')add(box,j.cues[j.reels.indexOf(a)],'in');
+    else add(box,'独立核对齐唱、八度、合成器和实际分声部。若听到另一种合理解释请记录卷内秒数。','in');
+    if(m.negative)for(let h of m.negative)button(box,h.name+'　'+h.time.toFixed(3)+' s',()=>{at(h.time-1.2);play()});
+  }
+  for(const row of rows){
+    const box=add(items,'','event'),bar=add(box,'','flex between');
+    add(bar,row.id,'code accent','h2');
+    add(bar,row.optional?'可选 · 不计漏报':'拟计分 · 待听审',row.optional?'pill hold':'pill');
+    add(box,row.description,'in guide');
+    if(row.optional_reason)add(box,row.optional_reason,'note');
+    const pins=add(box,'','flex in');
+    for(let [name,val]of row.times)button(pins,name+'　'+val.toFixed(3)+' s',()=>{at(val-1.25);play()});
+    if(row.extra)add(box,row.extra,'muted');
+    const detail=add(box,'','','details');add(detail,'参考依据与测量','','summary');
+    add(detail,row.source_rule,'in');add(detail,JSON.stringify({values:row.values,measurements:m.signals[row.id]||{}},null,2),'mono','pre');
+    const notes=add(box,'','','details');add(notes,'工程记录　'+row.witness.length+' 条','','summary');
+    const read=add(notes,'','reading');
+    for(let w of row.witness){
+      const item=add(read,'','row');
+      let time=(w.on??w.t??(w.sec-source.media_offset))-source.start_s;
+      const desc=w.type==='note'?w.track+'　MIDI '+w.pitch+'　'+w.line+'–'+w.end_line+' 行':w.type==='take'?'原批注「'+w.text+'」　'+w.line+' 行':w.num+'/'+w.den+'　'+w.bpm+' BPM　'+w.line+' 行';
+      button(item,time.toFixed(3),()=>{at(time-.80);play()});add(item,'　'+desc,'muted','span');
+    }
+  }
+}
+$('checks').textContent=j.review.join('\n\n');
+$('title').textContent=j.title;
+$('intro').textContent=D.general;
+$('tag').textContent=t.toUpperCase()+'　·　'+j.reels.length+' 卷　/　'+D.refs.filter(z=>!z.optional).length+' 个拟计分动作';
+for(let a of j.reels)button($('tabs'),a.id,()=>render(a));
+$('speed').onchange=()=>player.playbackRate=Number($('speed').value);
+$('prev').onclick=()=>at(player.currentTime-1);$('next').onclick=()=>at(player.currentTime+1);
+player.ontimeupdate=()=>{$('pos').textContent=player.currentTime.toFixed(3)+' s'};
+player.onloadedmetadata=()=>player.playbackRate=Number($('speed').value);
+if(D.assembly){$('assemblybox').hidden=false;$('assembly').src='listen/assembly.wav';$('assembly').onplay=()=>player.pause();player.onplay=()=>$('assembly').pause()}
+function go(){const id=new URLSearchParams(location.hash.slice(1)).get('go');render(j.reels.find(v=>v.id===id)||j.reels[0])}
+window.addEventListener('hashchange',go);go();
+</script></body></html>

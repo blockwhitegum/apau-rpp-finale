@@ -1,0 +1,318 @@
+{
+  "task": "r02",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 0.0,
+  "program_final_norm": 0.0,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "有额外触发，请逐条复查",
+    "至少一个必要动作的得分不足一半",
+    "伴唱定音有缺漏，请核对进退提示",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "76966ac5ef18a07dc4cf5897bf52ca270a902b9f310664d14bdc60a0fd47242f",
+  "reference_id": "8dc5c61b4edef0a5f90f6c236e9dfbf77b2d4a00f5e9ab981284427dc52ff176",
+  "rubric_id": "6bf8f321ccc17cc186859cc9bb785f322694769d7cc641272d5ecdcb83096f4b",
+  "items": [
+    {
+      "id": "a01v1",
+      "roll": "a01",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a03v1",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a04v1",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a04v2",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a06v1",
+      "roll": "a06",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a07v2",
+      "roll": "a07",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "roll": "a01",
+      "start": 4.18,
+      "end": 5.779999999999999,
+      "last": 5.56,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a01",
+      "start": 15.180000000000001,
+      "end": 16.78,
+      "last": 16.560000000000002,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a02",
+      "start": 7.6,
+      "end": 9.2,
+      "last": 8.979999999999999,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a02",
+      "start": 27.6,
+      "end": 29.200000000000003,
+      "last": 28.980000000000004,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a03",
+      "start": 6.84,
+      "end": 8.44,
+      "last": 8.219999999999999,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a03",
+      "start": 24.840000000000003,
+      "end": 26.440000000000005,
+      "last": 26.220000000000006,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a04",
+      "start": 9.120000000000001,
+      "end": 10.72,
+      "last": 10.5,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a04",
+      "start": 33.120000000000005,
+      "end": 34.720000000000006,
+      "last": 34.50000000000001,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a05",
+      "start": 4.37,
+      "end": 5.970000000000001,
+      "last": 5.750000000000001,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a05",
+      "start": 15.870000000000001,
+      "end": 17.470000000000002,
+      "last": 17.250000000000004,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a06",
+      "start": 4.37,
+      "end": 5.970000000000001,
+      "last": 5.750000000000001,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a06",
+      "start": 15.870000000000001,
+      "end": 17.470000000000002,
+      "last": 17.250000000000004,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a07",
+      "start": 5.7,
+      "end": 7.300000000000001,
+      "last": 7.080000000000001,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a07",
+      "start": 20.700000000000003,
+      "end": 22.300000000000004,
+      "last": 22.080000000000005,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a08",
+      "start": 3.8,
+      "end": 5.4,
+      "last": 5.180000000000001,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    },
+    {
+      "roll": "a08",
+      "start": 13.8,
+      "end": 15.4,
+      "last": 15.18,
+      "lead": [
+        0,
+        0
+      ],
+      "harmony": [
+        7,
+        7
+      ]
+    }
+  ],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 11952000,
+    "peak_residual": 1.189691829495132e-07,
+    "rms_residual": 3.244715029228451e-08
+  },
+  "program_points": 0.0,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    0.0,
+    12.0
+  ],
+  "control_name": "paper",
+  "wav_sha256": "5aa55d89262ec2d924d7d27805a283f959bff4b6d93b1e52a7b26ca52b59b0c8",
+  "review": "CONTROL_ONLY"
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "filename": "APAU-R01-input.zip",
+    "task": "r01",
+    "role": "input",
+    "title": "把六张审听批注放回原带",
+    "source": "dist/input/r01.zip",
+    "bytes": 31762529,
+    "sha256": "d59ca1be918b6a16f46816d2ba113aac940c91af468cd31d63070442f0b0f6bd",
+    "files": 12
+  },
+  {
+    "filename": "APAU-R01-listener.zip",
+    "task": "r01",
+    "role": "listener",
+    "title": "把六张审听批注放回原带",
+    "source": "dist/listener/r01.zip",
+    "bytes": 31752213,
+    "sha256": "f739e73d8d3e1e1ac69be28976293363e7ab2c27015c487d52941d227c331b33",
+    "files": 7
+  },
+  {
+    "filename": "APAU-R01-evaluator.zip",
+    "task": "r01",
+    "role": "evaluator",
+    "title": "把六张审听批注放回原带",
+    "source": "dist/evaluator/r01.zip",
+    "bytes": 66188888,
+    "sha256": "9857c0619e9b4b3eb7fb5fec87bb5cc8a60050b39b9e9f044b3fd62855df8cf5",
+    "files": 73
+  },
+  {
+    "filename": "APAU-R02-input.zip",
+    "task": "r02",
+    "role": "input",
+    "title": "和声歌手的换线返送",
+    "source": "dist/input/r02.zip",
+    "bytes": 97826201,
+    "sha256": "93fdbbfc42c864d41cb2de1bf35d7956af157545f769d5af7118bc20ee580515",
+    "files": 18
+  },
+  {
+    "filename": "APAU-R02-listener.zip",
+    "task": "r02",
+    "role": "listener",
+    "title": "和声歌手的换线返送",
+    "source": "dist/listener/r02.zip",
+    "bytes": 97814206,
+    "sha256": "2830125a9a918339eee1eafc6b675d1093b0ae361543d70496d1440a7d9bece9",
+    "files": 13
+  },
+  {
+    "filename": "APAU-R02-evaluator.zip",
+    "task": "r02",
+    "role": "evaluator",
+    "title": "和声歌手的换线返送",
+    "source": "dist/evaluator/r02.zip",
+    "bytes": 293682446,
+    "sha256": "bdbba9e33da3d5a45ee82fb8a492d533146a097a0bb4aa041f0f8369e93cc6b4",
+    "files": 125
+  },
+  {
+    "filename": "APAU-R03-input.zip",
+    "task": "r03",
+    "role": "input",
+    "title": "多一拍，少一拍",
+    "source": "dist/input/r03.zip",
+    "bytes": 120040075,
+    "sha256": "3f5d1ce4cb0b4d5bbc25970460ab8500ab69e8d1e6027b85ca225c83a5037625",
+    "files": 28
+  },
+  {
+    "filename": "APAU-R03-listener.zip",
+    "task": "r03",
+    "role": "listener",
+    "title": "多一拍，少一拍",
+    "source": "dist/listener/r03.zip",
+    "bytes": 120027081,
+    "sha256": "556558974569f6394f58bb52f372c9f948c88c84d85bf4fda913457b530465f6",
+    "files": 23
+  },
+  {
+    "filename": "APAU-R03-evaluator.zip",
+    "task": "r03",
+    "role": "evaluator",
+    "title": "多一拍，少一拍",
+    "source": "dist/evaluator/r03.zip",
+    "bytes": 280293909,
+    "sha256": "fbc4eaa5458408e97ab6943efea7ccc71ecd4e4866feb8276d84e7f973ec7601",
+    "files": 116
+  },
+  {
+    "filename": "APAU-R04-input.zip",
+    "task": "r04",
+    "role": "input",
+    "title": "去杂音之前，先保护搓碟",
+    "source": "dist/input/r04.zip",
+    "bytes": 30897443,
+    "sha256": "356a526e1942dd16c01d0fbfae8e3b194d275d62676ac3047705c0f412295170",
+    "files": 13
+  },
+  {
+    "filename": "APAU-R04-listener.zip",
+    "task": "r04",
+    "role": "listener",
+    "title": "去杂音之前，先保护搓碟",
+    "source": "dist/listener/r04.zip",
+    "bytes": 30887131,
+    "sha256": "5c86b696761963ee1843cbef3bbfb71f40531070a33a9d0e16cd5ae5457b52ae",
+    "files": 8
+  },
+  {
+    "filename": "APAU-R04-evaluator.zip",
+    "task": "r04",
+    "role": "evaluator",
+    "title": "去杂音之前，先保护搓碟",
+    "source": "dist/evaluator/r04.zip",
+    "bytes": 65215067,
+    "sha256": "bc14a24ff28ff41cce696e34b10e971263db5f2cfeff839536dff45ae4c66823",
+    "files": 78
+  },
+  {
+    "filename": "APAU-R05-input.zip",
+    "task": "r05",
+    "role": "input",
+    "title": "双版锁画串剪",
+    "source": "dist/input/r05.zip",
+    "bytes": 76185718,
+    "sha256": "3e677d230c466108dd1dfccc175e10440ff4fb4d7eb75ef5d03582d8ea5d15a3",
+    "files": 19
+  },
+  {
+    "filename": "APAU-R05-listener.zip",
+    "task": "r05",
+    "role": "listener",
+    "title": "双版锁画串剪",
+    "source": "dist/listener/r05.zip",
+    "bytes": 76173646,
+    "sha256": "8256bb97c419df05142974bde9d99557141338b17319b989f80c2b5dd0ed0147",
+    "files": 14
+  },
+  {
+    "filename": "APAU-R05-evaluator.zip",
+    "task": "r05",
+    "role": "evaluator",
+    "title": "双版锁画串剪",
+    "source": "dist/evaluator/r05.zip",
+    "bytes": 160372625,
+    "sha256": "8066aade5f8ddc2e3f8e6805673e2fba26ae7c706a46d178ddfb51b0c21b73e5",
+    "files": 86
+  },
+  {
+    "filename": "APAU-R06-input.zip",
+    "task": "r06",
+    "role": "input",
+    "title": "三路伴奏的现场交接",
+    "source": "dist/input/r06.zip",
+    "bytes": 229309555,
+    "sha256": "0acc2732e50a3b91593dbd95d0370136603b728f1a385f19b6073d801df30677",
+    "files": 34
+  },
+  {
+    "filename": "APAU-R06-listener.zip",
+    "task": "r06",
+    "role": "listener",
+    "title": "三路伴奏的现场交接",
+    "source": "dist/listener/r06.zip",
+    "bytes": 229296961,
+    "sha256": "f98009d46e8a2f86a434557b01469e6d4232a18237a57c95808886d91a8dfd24",
+    "files": 29
+  },
+  {
+    "filename": "APAU-R06-evaluator.zip",
+    "task": "r06",
+    "role": "evaluator",
+    "title": "三路伴奏的现场交接",
+    "source": "dist/evaluator/r06.zip",
+    "bytes": 509711180,
+    "sha256": "b833fc3ee399f2d6f255d79fc5d431a936655d1af7d9eff682eff4bd2a58ce0e",
+    "files": 106
+  }
+]

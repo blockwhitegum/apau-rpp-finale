@@ -1,0 +1,47 @@
+{
+  "task": "r05",
+  "events": [
+    {
+      "slot": "m1",
+      "roll": "a04",
+      "in_sample": 120000,
+      "gain_db": 0.0,
+      "fade_ms": 28.0
+    },
+    {
+      "slot": "m2",
+      "roll": "a03",
+      "in_sample": 214080,
+      "gain_db": 0.0,
+      "fade_ms": 28.0
+    },
+    {
+      "slot": "m3",
+      "roll": "a06",
+      "in_sample": 556800,
+      "gain_db": 0.0,
+      "fade_ms": 28.0
+    },
+    {
+      "slot": "m4",
+      "roll": "a05",
+      "in_sample": 572160,
+      "gain_db": 0.0,
+      "fade_ms": 28.0
+    },
+    {
+      "slot": "m5",
+      "roll": "a01",
+      "in_sample": 468480,
+      "gain_db": 0.0,
+      "fade_ms": 28.0
+    },
+    {
+      "slot": "m6",
+      "roll": "a02",
+      "in_sample": 569280,
+      "gain_db": 0.0,
+      "fade_ms": 28.0
+    }
+  ]
+}

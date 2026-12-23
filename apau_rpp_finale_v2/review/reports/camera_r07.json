@@ -1,0 +1,4442 @@
+{
+  "summary": {
+    "empty": [
+      0.0,
+      0.0,
+      0
+    ],
+    "paper": [
+      0.0,
+      0.0,
+      4
+    ],
+    "rel": [
+      15.22494,
+      15.22494,
+      4
+    ],
+    "rel_tight": [
+      13.75,
+      13.75,
+      4
+    ],
+    "rel_loose": [
+      17.80037,
+      17.80037,
+      4
+    ],
+    "changes": [
+      15.0,
+      15.0,
+      4
+    ],
+    "valley": [
+      11.25,
+      11.25,
+      4
+    ],
+    "split8": [
+      16.25,
+      16.25,
+      4
+    ],
+    "split12": [
+      20.0,
+      20.0,
+      4
+    ],
+    "split17": [
+      17.5,
+      17.5,
+      4
+    ],
+    "split22": [
+      19.28474,
+      19.28474,
+      4
+    ],
+    "stem_peaks": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack6_peak74_novelty": [
+      10.86881,
+      10.86881,
+      4
+    ],
+    "end_attack6_peak74_lyrics": [
+      12.35973,
+      12.35973,
+      4
+    ],
+    "end_attack6_peak74_libretto": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_attack6_peak74_phrases": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_attack6_peak74_stem": [
+      7.11881,
+      7.11881,
+      4
+    ],
+    "end_attack6_peak88_novelty": [
+      10.86881,
+      10.86881,
+      4
+    ],
+    "end_attack6_peak88_lyrics": [
+      12.35973,
+      12.35973,
+      4
+    ],
+    "end_attack6_peak88_libretto": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_attack6_peak88_phrases": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_attack6_peak88_stem": [
+      7.11881,
+      7.11881,
+      4
+    ],
+    "end_attack6_peak95_novelty": [
+      17.11881,
+      17.11881,
+      4
+    ],
+    "end_attack6_peak95_lyrics": [
+      18.60972,
+      18.60972,
+      4
+    ],
+    "end_attack6_peak95_libretto": [
+      20.86881,
+      20.86881,
+      4
+    ],
+    "end_attack6_peak95_phrases": [
+      24.61881,
+      24.61881,
+      4
+    ],
+    "end_attack6_peak95_stem": [
+      17.11881,
+      17.11881,
+      4
+    ],
+    "end_attack6_peak98_novelty": [
+      17.11881,
+      17.11881,
+      4
+    ],
+    "end_attack6_peak98_lyrics": [
+      18.60972,
+      18.60972,
+      4
+    ],
+    "end_attack6_peak98_libretto": [
+      17.11881,
+      17.11881,
+      4
+    ],
+    "end_attack6_peak98_phrases": [
+      17.11881,
+      17.11881,
+      4
+    ],
+    "end_attack6_peak98_stem": [
+      13.36881,
+      13.36881,
+      4
+    ],
+    "end_attack6_fade6_novelty": [
+      10.86881,
+      10.86881,
+      4
+    ],
+    "end_attack6_fade6_lyrics": [
+      16.10973,
+      16.10973,
+      4
+    ],
+    "end_attack6_fade6_libretto": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_attack6_fade6_phrases": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_attack6_fade6_stem": [
+      10.86881,
+      10.86881,
+      4
+    ],
+    "end_attack6_fade12_novelty": [
+      10.86881,
+      10.86881,
+      4
+    ],
+    "end_attack6_fade12_lyrics": [
+      12.35973,
+      12.35973,
+      4
+    ],
+    "end_attack6_fade12_libretto": [
+      10.86881,
+      10.86881,
+      4
+    ],
+    "end_attack6_fade12_phrases": [
+      10.86881,
+      10.86881,
+      4
+    ],
+    "end_attack6_fade12_stem": [
+      7.11881,
+      7.11881,
+      4
+    ],
+    "end_attack6_fade20_novelty": [
+      10.86881,
+      10.86881,
+      4
+    ],
+    "end_attack6_fade20_lyrics": [
+      12.35973,
+      12.35973,
+      4
+    ],
+    "end_attack6_fade20_libretto": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_attack6_fade20_phrases": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_attack6_fade20_stem": [
+      7.11881,
+      7.11881,
+      4
+    ],
+    "end_attack9_peak74_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack9_peak74_lyrics": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_attack9_peak74_libretto": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack9_peak74_phrases": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack9_peak74_stem": [
+      10.0,
+      10.0,
+      4
+    ],
+    "end_attack9_peak88_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack9_peak88_lyrics": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_attack9_peak88_libretto": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack9_peak88_phrases": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack9_peak88_stem": [
+      10.0,
+      10.0,
+      4
+    ],
+    "end_attack9_peak95_novelty": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_attack9_peak95_lyrics": [
+      21.49091,
+      21.49091,
+      4
+    ],
+    "end_attack9_peak95_libretto": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_attack9_peak95_phrases": [
+      23.75,
+      23.75,
+      4
+    ],
+    "end_attack9_peak95_stem": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_attack9_peak98_novelty": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_attack9_peak98_lyrics": [
+      21.49091,
+      21.49091,
+      4
+    ],
+    "end_attack9_peak98_libretto": [
+      16.25,
+      16.25,
+      4
+    ],
+    "end_attack9_peak98_phrases": [
+      16.25,
+      16.25,
+      4
+    ],
+    "end_attack9_peak98_stem": [
+      16.25,
+      16.25,
+      4
+    ],
+    "end_attack9_fade6_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack9_fade6_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_attack9_fade6_libretto": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack9_fade6_phrases": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack9_fade6_stem": [
+      10.0,
+      10.0,
+      4
+    ],
+    "end_attack9_fade12_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack9_fade12_lyrics": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_attack9_fade12_libretto": [
+      10.0,
+      10.0,
+      4
+    ],
+    "end_attack9_fade12_phrases": [
+      10.0,
+      10.0,
+      4
+    ],
+    "end_attack9_fade12_stem": [
+      10.0,
+      10.0,
+      4
+    ],
+    "end_attack9_fade20_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack9_fade20_lyrics": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_attack9_fade20_libretto": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack9_fade20_phrases": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack9_fade20_stem": [
+      10.0,
+      10.0,
+      4
+    ],
+    "end_attack12_peak74_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack12_peak74_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_attack12_peak74_libretto": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_attack12_peak74_phrases": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_attack12_peak74_stem": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack12_peak88_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack12_peak88_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_attack12_peak88_libretto": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_attack12_peak88_phrases": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_attack12_peak88_stem": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack12_peak95_novelty": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_attack12_peak95_lyrics": [
+      25.24091,
+      25.24091,
+      4
+    ],
+    "end_attack12_peak95_libretto": [
+      23.75,
+      23.75,
+      4
+    ],
+    "end_attack12_peak95_phrases": [
+      27.5,
+      27.5,
+      4
+    ],
+    "end_attack12_peak95_stem": [
+      23.75,
+      23.75,
+      4
+    ],
+    "end_attack12_peak98_novelty": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_attack12_peak98_lyrics": [
+      25.24091,
+      25.24091,
+      4
+    ],
+    "end_attack12_peak98_libretto": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_attack12_peak98_phrases": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_attack12_peak98_stem": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_attack12_fade6_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack12_fade6_lyrics": [
+      22.74091,
+      22.74091,
+      4
+    ],
+    "end_attack12_fade6_libretto": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_attack12_fade6_phrases": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_attack12_fade6_stem": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack12_fade12_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack12_fade12_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_attack12_fade12_libretto": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack12_fade12_phrases": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack12_fade12_stem": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack12_fade20_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack12_fade20_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_attack12_fade20_libretto": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_attack12_fade20_phrases": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_attack12_fade20_stem": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_attack15_peak74_novelty": [
+      17.1917,
+      17.1917,
+      4
+    ],
+    "end_attack15_peak74_lyrics": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_attack15_peak74_libretto": [
+      17.54861,
+      17.54861,
+      4
+    ],
+    "end_attack15_peak74_phrases": [
+      17.54861,
+      17.54861,
+      4
+    ],
+    "end_attack15_peak74_stem": [
+      13.79861,
+      13.79861,
+      4
+    ],
+    "end_attack15_peak88_novelty": [
+      17.1917,
+      17.1917,
+      4
+    ],
+    "end_attack15_peak88_lyrics": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_attack15_peak88_libretto": [
+      17.54861,
+      17.54861,
+      4
+    ],
+    "end_attack15_peak88_phrases": [
+      17.54861,
+      17.54861,
+      4
+    ],
+    "end_attack15_peak88_stem": [
+      13.79861,
+      13.79861,
+      4
+    ],
+    "end_attack15_peak95_novelty": [
+      23.4417,
+      23.4417,
+      4
+    ],
+    "end_attack15_peak95_lyrics": [
+      25.28952,
+      25.28952,
+      4
+    ],
+    "end_attack15_peak95_libretto": [
+      23.79861,
+      23.79861,
+      4
+    ],
+    "end_attack15_peak95_phrases": [
+      27.54861,
+      27.54861,
+      4
+    ],
+    "end_attack15_peak95_stem": [
+      23.79861,
+      23.79861,
+      4
+    ],
+    "end_attack15_peak98_novelty": [
+      23.4417,
+      23.4417,
+      4
+    ],
+    "end_attack15_peak98_lyrics": [
+      25.28952,
+      25.28952,
+      4
+    ],
+    "end_attack15_peak98_libretto": [
+      20.04861,
+      20.04861,
+      4
+    ],
+    "end_attack15_peak98_phrases": [
+      20.04861,
+      20.04861,
+      4
+    ],
+    "end_attack15_peak98_stem": [
+      20.04861,
+      20.04861,
+      4
+    ],
+    "end_attack15_fade6_novelty": [
+      17.1917,
+      17.1917,
+      4
+    ],
+    "end_attack15_fade6_lyrics": [
+      22.78952,
+      22.78952,
+      4
+    ],
+    "end_attack15_fade6_libretto": [
+      17.54861,
+      17.54861,
+      4
+    ],
+    "end_attack15_fade6_phrases": [
+      17.54861,
+      17.54861,
+      4
+    ],
+    "end_attack15_fade6_stem": [
+      13.79861,
+      13.79861,
+      4
+    ],
+    "end_attack15_fade12_novelty": [
+      17.1917,
+      17.1917,
+      4
+    ],
+    "end_attack15_fade12_lyrics": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_attack15_fade12_libretto": [
+      13.79861,
+      13.79861,
+      4
+    ],
+    "end_attack15_fade12_phrases": [
+      13.79861,
+      13.79861,
+      4
+    ],
+    "end_attack15_fade12_stem": [
+      13.79861,
+      13.79861,
+      4
+    ],
+    "end_attack15_fade20_novelty": [
+      17.1917,
+      17.1917,
+      4
+    ],
+    "end_attack15_fade20_lyrics": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_attack15_fade20_libretto": [
+      17.54861,
+      17.54861,
+      4
+    ],
+    "end_attack15_fade20_phrases": [
+      17.54861,
+      17.54861,
+      4
+    ],
+    "end_attack15_fade20_stem": [
+      13.79861,
+      13.79861,
+      4
+    ],
+    "end_attack18_peak74_novelty": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_attack18_peak74_lyrics": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_attack18_peak74_libretto": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_attack18_peak74_phrases": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_attack18_peak74_stem": [
+      15.90798,
+      15.90798,
+      4
+    ],
+    "end_attack18_peak88_novelty": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_attack18_peak88_lyrics": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_attack18_peak88_libretto": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_attack18_peak88_phrases": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_attack18_peak88_stem": [
+      15.90798,
+      15.90798,
+      4
+    ],
+    "end_attack18_peak95_novelty": [
+      25.90798,
+      25.90798,
+      4
+    ],
+    "end_attack18_peak95_lyrics": [
+      27.3989,
+      27.3989,
+      4
+    ],
+    "end_attack18_peak95_libretto": [
+      25.90798,
+      25.90798,
+      4
+    ],
+    "end_attack18_peak95_phrases": [
+      29.65798,
+      29.65798,
+      4
+    ],
+    "end_attack18_peak95_stem": [
+      25.90798,
+      25.90798,
+      4
+    ],
+    "end_attack18_peak98_novelty": [
+      25.90798,
+      25.90798,
+      4
+    ],
+    "end_attack18_peak98_lyrics": [
+      27.3989,
+      27.3989,
+      4
+    ],
+    "end_attack18_peak98_libretto": [
+      22.15798,
+      22.15798,
+      4
+    ],
+    "end_attack18_peak98_phrases": [
+      22.15798,
+      22.15798,
+      4
+    ],
+    "end_attack18_peak98_stem": [
+      22.15798,
+      22.15798,
+      4
+    ],
+    "end_attack18_fade6_novelty": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_attack18_fade6_lyrics": [
+      24.8989,
+      24.8989,
+      4
+    ],
+    "end_attack18_fade6_libretto": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_attack18_fade6_phrases": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_attack18_fade6_stem": [
+      15.90798,
+      15.90798,
+      4
+    ],
+    "end_attack18_fade12_novelty": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_attack18_fade12_lyrics": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_attack18_fade12_libretto": [
+      15.90798,
+      15.90798,
+      4
+    ],
+    "end_attack18_fade12_phrases": [
+      15.90798,
+      15.90798,
+      4
+    ],
+    "end_attack18_fade12_stem": [
+      15.90798,
+      15.90798,
+      4
+    ],
+    "end_attack18_fade20_novelty": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_attack18_fade20_lyrics": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_attack18_fade20_libretto": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_attack18_fade20_phrases": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_attack18_fade20_stem": [
+      15.90798,
+      15.90798,
+      4
+    ],
+    "end_attack24_peak74_novelty": [
+      19.28474,
+      19.28474,
+      4
+    ],
+    "end_attack24_peak74_lyrics": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_attack24_peak74_libretto": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_attack24_peak74_phrases": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_attack24_peak74_stem": [
+      15.53474,
+      15.53474,
+      4
+    ],
+    "end_attack24_peak88_novelty": [
+      19.28474,
+      19.28474,
+      4
+    ],
+    "end_attack24_peak88_lyrics": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_attack24_peak88_libretto": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_attack24_peak88_phrases": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_attack24_peak88_stem": [
+      15.53474,
+      15.53474,
+      4
+    ],
+    "end_attack24_peak95_novelty": [
+      25.53474,
+      25.53474,
+      4
+    ],
+    "end_attack24_peak95_lyrics": [
+      27.02566,
+      27.02566,
+      4
+    ],
+    "end_attack24_peak95_libretto": [
+      24.52566,
+      24.52566,
+      4
+    ],
+    "end_attack24_peak95_phrases": [
+      28.27566,
+      28.27566,
+      4
+    ],
+    "end_attack24_peak95_stem": [
+      23.03474,
+      23.03474,
+      4
+    ],
+    "end_attack24_peak98_novelty": [
+      25.53474,
+      25.53474,
+      4
+    ],
+    "end_attack24_peak98_lyrics": [
+      27.02566,
+      27.02566,
+      4
+    ],
+    "end_attack24_peak98_libretto": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_attack24_peak98_phrases": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_attack24_peak98_stem": [
+      19.28474,
+      19.28474,
+      4
+    ],
+    "end_attack24_fade6_novelty": [
+      21.78474,
+      21.78474,
+      4
+    ],
+    "end_attack24_fade6_lyrics": [
+      23.27566,
+      23.27566,
+      4
+    ],
+    "end_attack24_fade6_libretto": [
+      17.02566,
+      17.02566,
+      4
+    ],
+    "end_attack24_fade6_phrases": [
+      17.02566,
+      17.02566,
+      4
+    ],
+    "end_attack24_fade6_stem": [
+      15.53474,
+      15.53474,
+      4
+    ],
+    "end_attack24_fade12_novelty": [
+      21.78474,
+      21.78474,
+      4
+    ],
+    "end_attack24_fade12_lyrics": [
+      23.27566,
+      23.27566,
+      4
+    ],
+    "end_attack24_fade12_libretto": [
+      17.02566,
+      17.02566,
+      4
+    ],
+    "end_attack24_fade12_phrases": [
+      17.02566,
+      17.02566,
+      4
+    ],
+    "end_attack24_fade12_stem": [
+      15.53474,
+      15.53474,
+      4
+    ],
+    "end_attack24_fade20_novelty": [
+      19.28474,
+      19.28474,
+      4
+    ],
+    "end_attack24_fade20_lyrics": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_attack24_fade20_libretto": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_attack24_fade20_phrases": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_attack24_fade20_stem": [
+      15.53474,
+      15.53474,
+      4
+    ],
+    "end_pitch6_peak74_novelty": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_pitch6_peak74_lyrics": [
+      16.10973,
+      16.10973,
+      4
+    ],
+    "end_pitch6_peak74_libretto": [
+      23.60973,
+      23.60973,
+      4
+    ],
+    "end_pitch6_peak74_phrases": [
+      23.60973,
+      23.60973,
+      4
+    ],
+    "end_pitch6_peak74_stem": [
+      18.36881,
+      18.36881,
+      4
+    ],
+    "end_pitch6_peak88_novelty": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_pitch6_peak88_lyrics": [
+      16.10973,
+      16.10973,
+      4
+    ],
+    "end_pitch6_peak88_libretto": [
+      23.60973,
+      23.60973,
+      4
+    ],
+    "end_pitch6_peak88_phrases": [
+      23.60973,
+      23.60973,
+      4
+    ],
+    "end_pitch6_peak88_stem": [
+      18.36881,
+      18.36881,
+      4
+    ],
+    "end_pitch6_peak95_novelty": [
+      20.86881,
+      20.86881,
+      4
+    ],
+    "end_pitch6_peak95_lyrics": [
+      22.35973,
+      22.35973,
+      4
+    ],
+    "end_pitch6_peak95_libretto": [
+      29.85973,
+      29.85973,
+      4
+    ],
+    "end_pitch6_peak95_phrases": [
+      33.60973,
+      33.60973,
+      4
+    ],
+    "end_pitch6_peak95_stem": [
+      28.36881,
+      28.36881,
+      4
+    ],
+    "end_pitch6_peak98_novelty": [
+      20.86881,
+      20.86881,
+      4
+    ],
+    "end_pitch6_peak98_lyrics": [
+      22.35973,
+      22.35973,
+      4
+    ],
+    "end_pitch6_peak98_libretto": [
+      29.85973,
+      29.85973,
+      4
+    ],
+    "end_pitch6_peak98_phrases": [
+      29.85973,
+      29.85973,
+      4
+    ],
+    "end_pitch6_peak98_stem": [
+      24.61881,
+      24.61881,
+      4
+    ],
+    "end_pitch6_fade6_novelty": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_pitch6_fade6_lyrics": [
+      19.85973,
+      19.85973,
+      4
+    ],
+    "end_pitch6_fade6_libretto": [
+      27.35973,
+      27.35973,
+      4
+    ],
+    "end_pitch6_fade6_phrases": [
+      27.35973,
+      27.35973,
+      4
+    ],
+    "end_pitch6_fade6_stem": [
+      18.36881,
+      18.36881,
+      4
+    ],
+    "end_pitch6_fade12_novelty": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_pitch6_fade12_lyrics": [
+      16.10973,
+      16.10973,
+      4
+    ],
+    "end_pitch6_fade12_libretto": [
+      23.60973,
+      23.60973,
+      4
+    ],
+    "end_pitch6_fade12_phrases": [
+      23.60973,
+      23.60973,
+      4
+    ],
+    "end_pitch6_fade12_stem": [
+      18.36881,
+      18.36881,
+      4
+    ],
+    "end_pitch6_fade20_novelty": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_pitch6_fade20_lyrics": [
+      16.10973,
+      16.10973,
+      4
+    ],
+    "end_pitch6_fade20_libretto": [
+      23.60973,
+      23.60973,
+      4
+    ],
+    "end_pitch6_fade20_phrases": [
+      23.60973,
+      23.60973,
+      4
+    ],
+    "end_pitch6_fade20_stem": [
+      18.36881,
+      18.36881,
+      4
+    ],
+    "end_pitch9_peak74_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_pitch9_peak74_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_pitch9_peak74_libretto": [
+      26.49091,
+      26.49091,
+      4
+    ],
+    "end_pitch9_peak74_phrases": [
+      26.49091,
+      26.49091,
+      4
+    ],
+    "end_pitch9_peak74_stem": [
+      21.25,
+      21.25,
+      4
+    ],
+    "end_pitch9_peak88_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_pitch9_peak88_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_pitch9_peak88_libretto": [
+      26.49091,
+      26.49091,
+      4
+    ],
+    "end_pitch9_peak88_phrases": [
+      26.49091,
+      26.49091,
+      4
+    ],
+    "end_pitch9_peak88_stem": [
+      21.25,
+      21.25,
+      4
+    ],
+    "end_pitch9_peak95_novelty": [
+      23.75,
+      23.75,
+      4
+    ],
+    "end_pitch9_peak95_lyrics": [
+      25.24091,
+      25.24091,
+      4
+    ],
+    "end_pitch9_peak95_libretto": [
+      32.74091,
+      32.74091,
+      4
+    ],
+    "end_pitch9_peak95_phrases": [
+      36.49091,
+      36.49091,
+      4
+    ],
+    "end_pitch9_peak95_stem": [
+      31.25,
+      31.25,
+      4
+    ],
+    "end_pitch9_peak98_novelty": [
+      23.75,
+      23.75,
+      4
+    ],
+    "end_pitch9_peak98_lyrics": [
+      25.24091,
+      25.24091,
+      4
+    ],
+    "end_pitch9_peak98_libretto": [
+      32.74091,
+      32.74091,
+      4
+    ],
+    "end_pitch9_peak98_phrases": [
+      32.74091,
+      32.74091,
+      4
+    ],
+    "end_pitch9_peak98_stem": [
+      27.5,
+      27.5,
+      4
+    ],
+    "end_pitch9_fade6_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_pitch9_fade6_lyrics": [
+      22.74091,
+      22.74091,
+      4
+    ],
+    "end_pitch9_fade6_libretto": [
+      30.24091,
+      30.24091,
+      4
+    ],
+    "end_pitch9_fade6_phrases": [
+      30.24091,
+      30.24091,
+      4
+    ],
+    "end_pitch9_fade6_stem": [
+      21.25,
+      21.25,
+      4
+    ],
+    "end_pitch9_fade12_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_pitch9_fade12_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_pitch9_fade12_libretto": [
+      26.49091,
+      26.49091,
+      4
+    ],
+    "end_pitch9_fade12_phrases": [
+      26.49091,
+      26.49091,
+      4
+    ],
+    "end_pitch9_fade12_stem": [
+      21.25,
+      21.25,
+      4
+    ],
+    "end_pitch9_fade20_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_pitch9_fade20_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_pitch9_fade20_libretto": [
+      26.49091,
+      26.49091,
+      4
+    ],
+    "end_pitch9_fade20_phrases": [
+      26.49091,
+      26.49091,
+      4
+    ],
+    "end_pitch9_fade20_stem": [
+      21.25,
+      21.25,
+      4
+    ],
+    "end_pitch12_peak74_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_pitch12_peak74_lyrics": [
+      22.74091,
+      22.74091,
+      4
+    ],
+    "end_pitch12_peak74_libretto": [
+      30.24091,
+      30.24091,
+      4
+    ],
+    "end_pitch12_peak74_phrases": [
+      30.24091,
+      30.24091,
+      4
+    ],
+    "end_pitch12_peak74_stem": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_pitch12_peak88_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_pitch12_peak88_lyrics": [
+      22.74091,
+      22.74091,
+      4
+    ],
+    "end_pitch12_peak88_libretto": [
+      30.24091,
+      30.24091,
+      4
+    ],
+    "end_pitch12_peak88_phrases": [
+      30.24091,
+      30.24091,
+      4
+    ],
+    "end_pitch12_peak88_stem": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_pitch12_peak95_novelty": [
+      23.75,
+      23.75,
+      4
+    ],
+    "end_pitch12_peak95_lyrics": [
+      28.99091,
+      28.99091,
+      4
+    ],
+    "end_pitch12_peak95_libretto": [
+      36.49091,
+      36.49091,
+      4
+    ],
+    "end_pitch12_peak95_phrases": [
+      40.24091,
+      40.24091,
+      4
+    ],
+    "end_pitch12_peak95_stem": [
+      35.0,
+      35.0,
+      4
+    ],
+    "end_pitch12_peak98_novelty": [
+      23.75,
+      23.75,
+      4
+    ],
+    "end_pitch12_peak98_lyrics": [
+      28.99091,
+      28.99091,
+      4
+    ],
+    "end_pitch12_peak98_libretto": [
+      36.49091,
+      36.49091,
+      4
+    ],
+    "end_pitch12_peak98_phrases": [
+      36.49091,
+      36.49091,
+      4
+    ],
+    "end_pitch12_peak98_stem": [
+      31.25,
+      31.25,
+      4
+    ],
+    "end_pitch12_fade6_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_pitch12_fade6_lyrics": [
+      26.49091,
+      26.49091,
+      4
+    ],
+    "end_pitch12_fade6_libretto": [
+      33.99091,
+      33.99091,
+      4
+    ],
+    "end_pitch12_fade6_phrases": [
+      33.99091,
+      33.99091,
+      4
+    ],
+    "end_pitch12_fade6_stem": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_pitch12_fade12_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_pitch12_fade12_lyrics": [
+      22.74091,
+      22.74091,
+      4
+    ],
+    "end_pitch12_fade12_libretto": [
+      30.24091,
+      30.24091,
+      4
+    ],
+    "end_pitch12_fade12_phrases": [
+      30.24091,
+      30.24091,
+      4
+    ],
+    "end_pitch12_fade12_stem": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_pitch12_fade20_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_pitch12_fade20_lyrics": [
+      22.74091,
+      22.74091,
+      4
+    ],
+    "end_pitch12_fade20_libretto": [
+      30.24091,
+      30.24091,
+      4
+    ],
+    "end_pitch12_fade20_phrases": [
+      30.24091,
+      30.24091,
+      4
+    ],
+    "end_pitch12_fade20_stem": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_pitch15_peak74_novelty": [
+      20.9417,
+      20.9417,
+      4
+    ],
+    "end_pitch15_peak74_lyrics": [
+      22.78952,
+      22.78952,
+      4
+    ],
+    "end_pitch15_peak74_libretto": [
+      30.28952,
+      30.28952,
+      4
+    ],
+    "end_pitch15_peak74_phrases": [
+      30.28952,
+      30.28952,
+      4
+    ],
+    "end_pitch15_peak74_stem": [
+      25.04861,
+      25.04861,
+      4
+    ],
+    "end_pitch15_peak88_novelty": [
+      20.9417,
+      20.9417,
+      4
+    ],
+    "end_pitch15_peak88_lyrics": [
+      22.78952,
+      22.78952,
+      4
+    ],
+    "end_pitch15_peak88_libretto": [
+      30.28952,
+      30.28952,
+      4
+    ],
+    "end_pitch15_peak88_phrases": [
+      30.28952,
+      30.28952,
+      4
+    ],
+    "end_pitch15_peak88_stem": [
+      25.04861,
+      25.04861,
+      4
+    ],
+    "end_pitch15_peak95_novelty": [
+      27.1917,
+      27.1917,
+      4
+    ],
+    "end_pitch15_peak95_lyrics": [
+      29.03952,
+      29.03952,
+      4
+    ],
+    "end_pitch15_peak95_libretto": [
+      36.53952,
+      36.53952,
+      4
+    ],
+    "end_pitch15_peak95_phrases": [
+      40.28952,
+      40.28952,
+      4
+    ],
+    "end_pitch15_peak95_stem": [
+      35.04861,
+      35.04861,
+      4
+    ],
+    "end_pitch15_peak98_novelty": [
+      27.1917,
+      27.1917,
+      4
+    ],
+    "end_pitch15_peak98_lyrics": [
+      29.03952,
+      29.03952,
+      4
+    ],
+    "end_pitch15_peak98_libretto": [
+      36.53952,
+      36.53952,
+      4
+    ],
+    "end_pitch15_peak98_phrases": [
+      36.53952,
+      36.53952,
+      4
+    ],
+    "end_pitch15_peak98_stem": [
+      31.29861,
+      31.29861,
+      4
+    ],
+    "end_pitch15_fade6_novelty": [
+      20.9417,
+      20.9417,
+      4
+    ],
+    "end_pitch15_fade6_lyrics": [
+      26.53952,
+      26.53952,
+      4
+    ],
+    "end_pitch15_fade6_libretto": [
+      34.03952,
+      34.03952,
+      4
+    ],
+    "end_pitch15_fade6_phrases": [
+      34.03952,
+      34.03952,
+      4
+    ],
+    "end_pitch15_fade6_stem": [
+      25.04861,
+      25.04861,
+      4
+    ],
+    "end_pitch15_fade12_novelty": [
+      20.9417,
+      20.9417,
+      4
+    ],
+    "end_pitch15_fade12_lyrics": [
+      22.78952,
+      22.78952,
+      4
+    ],
+    "end_pitch15_fade12_libretto": [
+      30.28952,
+      30.28952,
+      4
+    ],
+    "end_pitch15_fade12_phrases": [
+      30.28952,
+      30.28952,
+      4
+    ],
+    "end_pitch15_fade12_stem": [
+      25.04861,
+      25.04861,
+      4
+    ],
+    "end_pitch15_fade20_novelty": [
+      20.9417,
+      20.9417,
+      4
+    ],
+    "end_pitch15_fade20_lyrics": [
+      22.78952,
+      22.78952,
+      4
+    ],
+    "end_pitch15_fade20_libretto": [
+      30.28952,
+      30.28952,
+      4
+    ],
+    "end_pitch15_fade20_phrases": [
+      30.28952,
+      30.28952,
+      4
+    ],
+    "end_pitch15_fade20_stem": [
+      25.04861,
+      25.04861,
+      4
+    ],
+    "end_pitch18_peak74_novelty": [
+      23.40798,
+      23.40798,
+      4
+    ],
+    "end_pitch18_peak74_lyrics": [
+      24.8989,
+      24.8989,
+      4
+    ],
+    "end_pitch18_peak74_libretto": [
+      32.3989,
+      32.3989,
+      4
+    ],
+    "end_pitch18_peak74_phrases": [
+      32.3989,
+      32.3989,
+      4
+    ],
+    "end_pitch18_peak74_stem": [
+      27.15798,
+      27.15798,
+      4
+    ],
+    "end_pitch18_peak88_novelty": [
+      23.40798,
+      23.40798,
+      4
+    ],
+    "end_pitch18_peak88_lyrics": [
+      24.8989,
+      24.8989,
+      4
+    ],
+    "end_pitch18_peak88_libretto": [
+      32.3989,
+      32.3989,
+      4
+    ],
+    "end_pitch18_peak88_phrases": [
+      32.3989,
+      32.3989,
+      4
+    ],
+    "end_pitch18_peak88_stem": [
+      27.15798,
+      27.15798,
+      4
+    ],
+    "end_pitch18_peak95_novelty": [
+      29.65798,
+      29.65798,
+      4
+    ],
+    "end_pitch18_peak95_lyrics": [
+      31.1489,
+      31.1489,
+      4
+    ],
+    "end_pitch18_peak95_libretto": [
+      38.6489,
+      38.6489,
+      4
+    ],
+    "end_pitch18_peak95_phrases": [
+      42.3989,
+      42.3989,
+      4
+    ],
+    "end_pitch18_peak95_stem": [
+      37.15798,
+      37.15798,
+      4
+    ],
+    "end_pitch18_peak98_novelty": [
+      29.65798,
+      29.65798,
+      4
+    ],
+    "end_pitch18_peak98_lyrics": [
+      31.1489,
+      31.1489,
+      4
+    ],
+    "end_pitch18_peak98_libretto": [
+      38.6489,
+      38.6489,
+      4
+    ],
+    "end_pitch18_peak98_phrases": [
+      38.6489,
+      38.6489,
+      4
+    ],
+    "end_pitch18_peak98_stem": [
+      33.40798,
+      33.40798,
+      4
+    ],
+    "end_pitch18_fade6_novelty": [
+      23.40798,
+      23.40798,
+      4
+    ],
+    "end_pitch18_fade6_lyrics": [
+      28.6489,
+      28.6489,
+      4
+    ],
+    "end_pitch18_fade6_libretto": [
+      36.1489,
+      36.1489,
+      4
+    ],
+    "end_pitch18_fade6_phrases": [
+      36.1489,
+      36.1489,
+      4
+    ],
+    "end_pitch18_fade6_stem": [
+      27.15798,
+      27.15798,
+      4
+    ],
+    "end_pitch18_fade12_novelty": [
+      23.40798,
+      23.40798,
+      4
+    ],
+    "end_pitch18_fade12_lyrics": [
+      24.8989,
+      24.8989,
+      4
+    ],
+    "end_pitch18_fade12_libretto": [
+      32.3989,
+      32.3989,
+      4
+    ],
+    "end_pitch18_fade12_phrases": [
+      32.3989,
+      32.3989,
+      4
+    ],
+    "end_pitch18_fade12_stem": [
+      27.15798,
+      27.15798,
+      4
+    ],
+    "end_pitch18_fade20_novelty": [
+      23.40798,
+      23.40798,
+      4
+    ],
+    "end_pitch18_fade20_lyrics": [
+      24.8989,
+      24.8989,
+      4
+    ],
+    "end_pitch18_fade20_libretto": [
+      32.3989,
+      32.3989,
+      4
+    ],
+    "end_pitch18_fade20_phrases": [
+      32.3989,
+      32.3989,
+      4
+    ],
+    "end_pitch18_fade20_stem": [
+      27.15798,
+      27.15798,
+      4
+    ],
+    "end_pitch24_peak74_novelty": [
+      23.03474,
+      23.03474,
+      4
+    ],
+    "end_pitch24_peak74_lyrics": [
+      24.52566,
+      24.52566,
+      4
+    ],
+    "end_pitch24_peak74_libretto": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_pitch24_peak74_phrases": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_pitch24_peak74_stem": [
+      26.78474,
+      26.78474,
+      4
+    ],
+    "end_pitch24_peak88_novelty": [
+      23.03474,
+      23.03474,
+      4
+    ],
+    "end_pitch24_peak88_lyrics": [
+      24.52566,
+      24.52566,
+      4
+    ],
+    "end_pitch24_peak88_libretto": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_pitch24_peak88_phrases": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_pitch24_peak88_stem": [
+      26.78474,
+      26.78474,
+      4
+    ],
+    "end_pitch24_peak95_novelty": [
+      29.28474,
+      29.28474,
+      4
+    ],
+    "end_pitch24_peak95_lyrics": [
+      30.77566,
+      30.77566,
+      4
+    ],
+    "end_pitch24_peak95_libretto": [
+      35.77566,
+      35.77566,
+      4
+    ],
+    "end_pitch24_peak95_phrases": [
+      39.52566,
+      39.52566,
+      4
+    ],
+    "end_pitch24_peak95_stem": [
+      34.28474,
+      34.28474,
+      4
+    ],
+    "end_pitch24_peak98_novelty": [
+      29.28474,
+      29.28474,
+      4
+    ],
+    "end_pitch24_peak98_lyrics": [
+      30.77566,
+      30.77566,
+      4
+    ],
+    "end_pitch24_peak98_libretto": [
+      35.77566,
+      35.77566,
+      4
+    ],
+    "end_pitch24_peak98_phrases": [
+      35.77566,
+      35.77566,
+      4
+    ],
+    "end_pitch24_peak98_stem": [
+      30.53474,
+      30.53474,
+      4
+    ],
+    "end_pitch24_fade6_novelty": [
+      25.53474,
+      25.53474,
+      4
+    ],
+    "end_pitch24_fade6_lyrics": [
+      27.02566,
+      27.02566,
+      4
+    ],
+    "end_pitch24_fade6_libretto": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_pitch24_fade6_phrases": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_pitch24_fade6_stem": [
+      26.78474,
+      26.78474,
+      4
+    ],
+    "end_pitch24_fade12_novelty": [
+      25.53474,
+      25.53474,
+      4
+    ],
+    "end_pitch24_fade12_lyrics": [
+      27.02566,
+      27.02566,
+      4
+    ],
+    "end_pitch24_fade12_libretto": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_pitch24_fade12_phrases": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_pitch24_fade12_stem": [
+      26.78474,
+      26.78474,
+      4
+    ],
+    "end_pitch24_fade20_novelty": [
+      23.03474,
+      23.03474,
+      4
+    ],
+    "end_pitch24_fade20_lyrics": [
+      24.52566,
+      24.52566,
+      4
+    ],
+    "end_pitch24_fade20_libretto": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_pitch24_fade20_phrases": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_pitch24_fade20_stem": [
+      26.78474,
+      26.78474,
+      4
+    ],
+    "end_backtrace6_peak74_novelty": [
+      10.86881,
+      10.86881,
+      4
+    ],
+    "end_backtrace6_peak74_lyrics": [
+      12.35973,
+      12.35973,
+      4
+    ],
+    "end_backtrace6_peak74_libretto": [
+      12.35972,
+      12.35972,
+      4
+    ],
+    "end_backtrace6_peak74_phrases": [
+      12.35972,
+      12.35972,
+      4
+    ],
+    "end_backtrace6_peak74_stem": [
+      7.11881,
+      7.11881,
+      4
+    ],
+    "end_backtrace6_peak88_novelty": [
+      10.86881,
+      10.86881,
+      4
+    ],
+    "end_backtrace6_peak88_lyrics": [
+      12.35973,
+      12.35973,
+      4
+    ],
+    "end_backtrace6_peak88_libretto": [
+      12.35972,
+      12.35972,
+      4
+    ],
+    "end_backtrace6_peak88_phrases": [
+      12.35972,
+      12.35972,
+      4
+    ],
+    "end_backtrace6_peak88_stem": [
+      7.11881,
+      7.11881,
+      4
+    ],
+    "end_backtrace6_peak95_novelty": [
+      17.11881,
+      17.11881,
+      4
+    ],
+    "end_backtrace6_peak95_lyrics": [
+      18.60972,
+      18.60972,
+      4
+    ],
+    "end_backtrace6_peak95_libretto": [
+      18.60972,
+      18.60972,
+      4
+    ],
+    "end_backtrace6_peak95_phrases": [
+      18.60972,
+      18.60972,
+      4
+    ],
+    "end_backtrace6_peak95_stem": [
+      17.11881,
+      17.11881,
+      4
+    ],
+    "end_backtrace6_peak98_novelty": [
+      17.11881,
+      17.11881,
+      4
+    ],
+    "end_backtrace6_peak98_lyrics": [
+      18.60972,
+      18.60972,
+      4
+    ],
+    "end_backtrace6_peak98_libretto": [
+      14.85973,
+      14.85973,
+      4
+    ],
+    "end_backtrace6_peak98_phrases": [
+      14.85973,
+      14.85973,
+      4
+    ],
+    "end_backtrace6_peak98_stem": [
+      13.36881,
+      13.36881,
+      4
+    ],
+    "end_backtrace6_fade6_novelty": [
+      10.86881,
+      10.86881,
+      4
+    ],
+    "end_backtrace6_fade6_lyrics": [
+      16.10973,
+      16.10973,
+      4
+    ],
+    "end_backtrace6_fade6_libretto": [
+      12.35972,
+      12.35972,
+      4
+    ],
+    "end_backtrace6_fade6_phrases": [
+      12.35972,
+      12.35972,
+      4
+    ],
+    "end_backtrace6_fade6_stem": [
+      7.11881,
+      7.11881,
+      4
+    ],
+    "end_backtrace6_fade12_novelty": [
+      10.86881,
+      10.86881,
+      4
+    ],
+    "end_backtrace6_fade12_lyrics": [
+      12.35973,
+      12.35973,
+      4
+    ],
+    "end_backtrace6_fade12_libretto": [
+      8.60972,
+      8.60972,
+      4
+    ],
+    "end_backtrace6_fade12_phrases": [
+      8.60972,
+      8.60972,
+      4
+    ],
+    "end_backtrace6_fade12_stem": [
+      7.11881,
+      7.11881,
+      4
+    ],
+    "end_backtrace6_fade20_novelty": [
+      10.86881,
+      10.86881,
+      4
+    ],
+    "end_backtrace6_fade20_lyrics": [
+      12.35973,
+      12.35973,
+      4
+    ],
+    "end_backtrace6_fade20_libretto": [
+      12.35972,
+      12.35972,
+      4
+    ],
+    "end_backtrace6_fade20_phrases": [
+      12.35972,
+      12.35972,
+      4
+    ],
+    "end_backtrace6_fade20_stem": [
+      7.11881,
+      7.11881,
+      4
+    ],
+    "end_backtrace9_peak74_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace9_peak74_lyrics": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace9_peak74_libretto": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace9_peak74_phrases": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace9_peak74_stem": [
+      10.0,
+      10.0,
+      4
+    ],
+    "end_backtrace9_peak88_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace9_peak88_lyrics": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace9_peak88_libretto": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace9_peak88_phrases": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace9_peak88_stem": [
+      10.0,
+      10.0,
+      4
+    ],
+    "end_backtrace9_peak95_novelty": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_backtrace9_peak95_lyrics": [
+      21.49091,
+      21.49091,
+      4
+    ],
+    "end_backtrace9_peak95_libretto": [
+      21.49091,
+      21.49091,
+      4
+    ],
+    "end_backtrace9_peak95_phrases": [
+      21.49091,
+      21.49091,
+      4
+    ],
+    "end_backtrace9_peak95_stem": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_backtrace9_peak98_novelty": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_backtrace9_peak98_lyrics": [
+      21.49091,
+      21.49091,
+      4
+    ],
+    "end_backtrace9_peak98_libretto": [
+      17.74091,
+      17.74091,
+      4
+    ],
+    "end_backtrace9_peak98_phrases": [
+      17.74091,
+      17.74091,
+      4
+    ],
+    "end_backtrace9_peak98_stem": [
+      16.25,
+      16.25,
+      4
+    ],
+    "end_backtrace9_fade6_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace9_fade6_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_backtrace9_fade6_libretto": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace9_fade6_phrases": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace9_fade6_stem": [
+      10.0,
+      10.0,
+      4
+    ],
+    "end_backtrace9_fade12_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace9_fade12_lyrics": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace9_fade12_libretto": [
+      11.49091,
+      11.49091,
+      4
+    ],
+    "end_backtrace9_fade12_phrases": [
+      11.49091,
+      11.49091,
+      4
+    ],
+    "end_backtrace9_fade12_stem": [
+      10.0,
+      10.0,
+      4
+    ],
+    "end_backtrace9_fade20_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace9_fade20_lyrics": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace9_fade20_libretto": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace9_fade20_phrases": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace9_fade20_stem": [
+      10.0,
+      10.0,
+      4
+    ],
+    "end_backtrace12_peak74_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace12_peak74_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_backtrace12_peak74_libretto": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_backtrace12_peak74_phrases": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_backtrace12_peak74_stem": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace12_peak88_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace12_peak88_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_backtrace12_peak88_libretto": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_backtrace12_peak88_phrases": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_backtrace12_peak88_stem": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace12_peak95_novelty": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_backtrace12_peak95_lyrics": [
+      25.24091,
+      25.24091,
+      4
+    ],
+    "end_backtrace12_peak95_libretto": [
+      25.24091,
+      25.24091,
+      4
+    ],
+    "end_backtrace12_peak95_phrases": [
+      25.24091,
+      25.24091,
+      4
+    ],
+    "end_backtrace12_peak95_stem": [
+      23.75,
+      23.75,
+      4
+    ],
+    "end_backtrace12_peak98_novelty": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_backtrace12_peak98_lyrics": [
+      25.24091,
+      25.24091,
+      4
+    ],
+    "end_backtrace12_peak98_libretto": [
+      21.49091,
+      21.49091,
+      4
+    ],
+    "end_backtrace12_peak98_phrases": [
+      21.49091,
+      21.49091,
+      4
+    ],
+    "end_backtrace12_peak98_stem": [
+      20.0,
+      20.0,
+      4
+    ],
+    "end_backtrace12_fade6_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace12_fade6_lyrics": [
+      22.74091,
+      22.74091,
+      4
+    ],
+    "end_backtrace12_fade6_libretto": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_backtrace12_fade6_phrases": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_backtrace12_fade6_stem": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace12_fade12_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace12_fade12_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_backtrace12_fade12_libretto": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace12_fade12_phrases": [
+      15.24091,
+      15.24091,
+      4
+    ],
+    "end_backtrace12_fade12_stem": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace12_fade20_novelty": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace12_fade20_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_backtrace12_fade20_libretto": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_backtrace12_fade20_phrases": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_backtrace12_fade20_stem": [
+      13.75,
+      13.75,
+      4
+    ],
+    "end_backtrace15_peak74_novelty": [
+      17.1917,
+      17.1917,
+      4
+    ],
+    "end_backtrace15_peak74_lyrics": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_backtrace15_peak74_libretto": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_backtrace15_peak74_phrases": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_backtrace15_peak74_stem": [
+      13.79861,
+      13.79861,
+      4
+    ],
+    "end_backtrace15_peak88_novelty": [
+      17.1917,
+      17.1917,
+      4
+    ],
+    "end_backtrace15_peak88_lyrics": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_backtrace15_peak88_libretto": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_backtrace15_peak88_phrases": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_backtrace15_peak88_stem": [
+      13.79861,
+      13.79861,
+      4
+    ],
+    "end_backtrace15_peak95_novelty": [
+      23.4417,
+      23.4417,
+      4
+    ],
+    "end_backtrace15_peak95_lyrics": [
+      25.28952,
+      25.28952,
+      4
+    ],
+    "end_backtrace15_peak95_libretto": [
+      25.28952,
+      25.28952,
+      4
+    ],
+    "end_backtrace15_peak95_phrases": [
+      25.28952,
+      25.28952,
+      4
+    ],
+    "end_backtrace15_peak95_stem": [
+      23.79861,
+      23.79861,
+      4
+    ],
+    "end_backtrace15_peak98_novelty": [
+      23.4417,
+      23.4417,
+      4
+    ],
+    "end_backtrace15_peak98_lyrics": [
+      25.28952,
+      25.28952,
+      4
+    ],
+    "end_backtrace15_peak98_libretto": [
+      21.53952,
+      21.53952,
+      4
+    ],
+    "end_backtrace15_peak98_phrases": [
+      21.53952,
+      21.53952,
+      4
+    ],
+    "end_backtrace15_peak98_stem": [
+      20.04861,
+      20.04861,
+      4
+    ],
+    "end_backtrace15_fade6_novelty": [
+      17.1917,
+      17.1917,
+      4
+    ],
+    "end_backtrace15_fade6_lyrics": [
+      22.78952,
+      22.78952,
+      4
+    ],
+    "end_backtrace15_fade6_libretto": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_backtrace15_fade6_phrases": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_backtrace15_fade6_stem": [
+      13.79861,
+      13.79861,
+      4
+    ],
+    "end_backtrace15_fade12_novelty": [
+      17.1917,
+      17.1917,
+      4
+    ],
+    "end_backtrace15_fade12_lyrics": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_backtrace15_fade12_libretto": [
+      15.28952,
+      15.28952,
+      4
+    ],
+    "end_backtrace15_fade12_phrases": [
+      15.28952,
+      15.28952,
+      4
+    ],
+    "end_backtrace15_fade12_stem": [
+      13.79861,
+      13.79861,
+      4
+    ],
+    "end_backtrace15_fade20_novelty": [
+      17.1917,
+      17.1917,
+      4
+    ],
+    "end_backtrace15_fade20_lyrics": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_backtrace15_fade20_libretto": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_backtrace15_fade20_phrases": [
+      19.03952,
+      19.03952,
+      4
+    ],
+    "end_backtrace15_fade20_stem": [
+      13.79861,
+      13.79861,
+      4
+    ],
+    "end_backtrace18_peak74_novelty": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_backtrace18_peak74_lyrics": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_backtrace18_peak74_libretto": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_backtrace18_peak74_phrases": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_backtrace18_peak74_stem": [
+      15.90798,
+      15.90798,
+      4
+    ],
+    "end_backtrace18_peak88_novelty": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_backtrace18_peak88_lyrics": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_backtrace18_peak88_libretto": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_backtrace18_peak88_phrases": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_backtrace18_peak88_stem": [
+      15.90798,
+      15.90798,
+      4
+    ],
+    "end_backtrace18_peak95_novelty": [
+      25.90798,
+      25.90798,
+      4
+    ],
+    "end_backtrace18_peak95_lyrics": [
+      27.3989,
+      27.3989,
+      4
+    ],
+    "end_backtrace18_peak95_libretto": [
+      27.3989,
+      27.3989,
+      4
+    ],
+    "end_backtrace18_peak95_phrases": [
+      27.3989,
+      27.3989,
+      4
+    ],
+    "end_backtrace18_peak95_stem": [
+      25.90798,
+      25.90798,
+      4
+    ],
+    "end_backtrace18_peak98_novelty": [
+      25.90798,
+      25.90798,
+      4
+    ],
+    "end_backtrace18_peak98_lyrics": [
+      27.3989,
+      27.3989,
+      4
+    ],
+    "end_backtrace18_peak98_libretto": [
+      23.6489,
+      23.6489,
+      4
+    ],
+    "end_backtrace18_peak98_phrases": [
+      23.6489,
+      23.6489,
+      4
+    ],
+    "end_backtrace18_peak98_stem": [
+      22.15798,
+      22.15798,
+      4
+    ],
+    "end_backtrace18_fade6_novelty": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_backtrace18_fade6_lyrics": [
+      24.8989,
+      24.8989,
+      4
+    ],
+    "end_backtrace18_fade6_libretto": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_backtrace18_fade6_phrases": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_backtrace18_fade6_stem": [
+      15.90798,
+      15.90798,
+      4
+    ],
+    "end_backtrace18_fade12_novelty": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_backtrace18_fade12_lyrics": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_backtrace18_fade12_libretto": [
+      17.3989,
+      17.3989,
+      4
+    ],
+    "end_backtrace18_fade12_phrases": [
+      17.3989,
+      17.3989,
+      4
+    ],
+    "end_backtrace18_fade12_stem": [
+      15.90798,
+      15.90798,
+      4
+    ],
+    "end_backtrace18_fade20_novelty": [
+      19.65798,
+      19.65798,
+      4
+    ],
+    "end_backtrace18_fade20_lyrics": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_backtrace18_fade20_libretto": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_backtrace18_fade20_phrases": [
+      21.1489,
+      21.1489,
+      4
+    ],
+    "end_backtrace18_fade20_stem": [
+      15.90798,
+      15.90798,
+      4
+    ],
+    "end_backtrace24_peak74_novelty": [
+      19.28474,
+      19.28474,
+      4
+    ],
+    "end_backtrace24_peak74_lyrics": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_backtrace24_peak74_libretto": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_backtrace24_peak74_phrases": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_backtrace24_peak74_stem": [
+      19.28474,
+      19.28474,
+      4
+    ],
+    "end_backtrace24_peak88_novelty": [
+      19.28474,
+      19.28474,
+      4
+    ],
+    "end_backtrace24_peak88_lyrics": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_backtrace24_peak88_libretto": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_backtrace24_peak88_phrases": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_backtrace24_peak88_stem": [
+      19.28474,
+      19.28474,
+      4
+    ],
+    "end_backtrace24_peak95_novelty": [
+      25.53474,
+      25.53474,
+      4
+    ],
+    "end_backtrace24_peak95_lyrics": [
+      27.02566,
+      27.02566,
+      4
+    ],
+    "end_backtrace24_peak95_libretto": [
+      24.52566,
+      24.52566,
+      4
+    ],
+    "end_backtrace24_peak95_phrases": [
+      24.52566,
+      24.52566,
+      4
+    ],
+    "end_backtrace24_peak95_stem": [
+      23.03474,
+      23.03474,
+      4
+    ],
+    "end_backtrace24_peak98_novelty": [
+      25.53474,
+      25.53474,
+      4
+    ],
+    "end_backtrace24_peak98_lyrics": [
+      27.02566,
+      27.02566,
+      4
+    ],
+    "end_backtrace24_peak98_libretto": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_backtrace24_peak98_phrases": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_backtrace24_peak98_stem": [
+      19.28474,
+      19.28474,
+      4
+    ],
+    "end_backtrace24_fade6_novelty": [
+      21.78474,
+      21.78474,
+      4
+    ],
+    "end_backtrace24_fade6_lyrics": [
+      23.27566,
+      23.27566,
+      4
+    ],
+    "end_backtrace24_fade6_libretto": [
+      17.02566,
+      17.02566,
+      4
+    ],
+    "end_backtrace24_fade6_phrases": [
+      17.02566,
+      17.02566,
+      4
+    ],
+    "end_backtrace24_fade6_stem": [
+      15.53474,
+      15.53474,
+      4
+    ],
+    "end_backtrace24_fade12_novelty": [
+      21.78474,
+      21.78474,
+      4
+    ],
+    "end_backtrace24_fade12_lyrics": [
+      23.27566,
+      23.27566,
+      4
+    ],
+    "end_backtrace24_fade12_libretto": [
+      17.02566,
+      17.02566,
+      4
+    ],
+    "end_backtrace24_fade12_phrases": [
+      17.02566,
+      17.02566,
+      4
+    ],
+    "end_backtrace24_fade12_stem": [
+      15.53474,
+      15.53474,
+      4
+    ],
+    "end_backtrace24_fade20_novelty": [
+      19.28474,
+      19.28474,
+      4
+    ],
+    "end_backtrace24_fade20_lyrics": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_backtrace24_fade20_libretto": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_backtrace24_fade20_phrases": [
+      20.77566,
+      20.77566,
+      4
+    ],
+    "end_backtrace24_fade20_stem": [
+      15.53474,
+      15.53474,
+      4
+    ],
+    "end_single6_peak74_novelty": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_single6_peak74_lyrics": [
+      16.10973,
+      16.10973,
+      4
+    ],
+    "end_single6_peak74_libretto": [
+      22.11881,
+      22.11881,
+      4
+    ],
+    "end_single6_peak74_phrases": [
+      22.11881,
+      22.11881,
+      4
+    ],
+    "end_single6_peak74_stem": [
+      18.36881,
+      18.36881,
+      4
+    ],
+    "end_single6_peak88_novelty": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_single6_peak88_lyrics": [
+      16.10973,
+      16.10973,
+      4
+    ],
+    "end_single6_peak88_libretto": [
+      22.11881,
+      22.11881,
+      4
+    ],
+    "end_single6_peak88_phrases": [
+      22.11881,
+      22.11881,
+      4
+    ],
+    "end_single6_peak88_stem": [
+      18.36881,
+      18.36881,
+      4
+    ],
+    "end_single6_peak95_novelty": [
+      20.86881,
+      20.86881,
+      4
+    ],
+    "end_single6_peak95_lyrics": [
+      22.35973,
+      22.35973,
+      4
+    ],
+    "end_single6_peak95_libretto": [
+      28.36881,
+      28.36881,
+      4
+    ],
+    "end_single6_peak95_phrases": [
+      32.11881,
+      32.11881,
+      4
+    ],
+    "end_single6_peak95_stem": [
+      28.36881,
+      28.36881,
+      4
+    ],
+    "end_single6_peak98_novelty": [
+      20.86881,
+      20.86881,
+      4
+    ],
+    "end_single6_peak98_lyrics": [
+      22.35973,
+      22.35973,
+      4
+    ],
+    "end_single6_peak98_libretto": [
+      28.36881,
+      28.36881,
+      4
+    ],
+    "end_single6_peak98_phrases": [
+      28.36881,
+      28.36881,
+      4
+    ],
+    "end_single6_peak98_stem": [
+      24.61881,
+      24.61881,
+      4
+    ],
+    "end_single6_fade6_novelty": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_single6_fade6_lyrics": [
+      19.85973,
+      19.85973,
+      4
+    ],
+    "end_single6_fade6_libretto": [
+      25.86881,
+      25.86881,
+      4
+    ],
+    "end_single6_fade6_phrases": [
+      25.86881,
+      25.86881,
+      4
+    ],
+    "end_single6_fade6_stem": [
+      18.36881,
+      18.36881,
+      4
+    ],
+    "end_single6_fade12_novelty": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_single6_fade12_lyrics": [
+      16.10973,
+      16.10973,
+      4
+    ],
+    "end_single6_fade12_libretto": [
+      22.11881,
+      22.11881,
+      4
+    ],
+    "end_single6_fade12_phrases": [
+      22.11881,
+      22.11881,
+      4
+    ],
+    "end_single6_fade12_stem": [
+      18.36881,
+      18.36881,
+      4
+    ],
+    "end_single6_fade20_novelty": [
+      14.61881,
+      14.61881,
+      4
+    ],
+    "end_single6_fade20_lyrics": [
+      16.10973,
+      16.10973,
+      4
+    ],
+    "end_single6_fade20_libretto": [
+      22.11881,
+      22.11881,
+      4
+    ],
+    "end_single6_fade20_phrases": [
+      22.11881,
+      22.11881,
+      4
+    ],
+    "end_single6_fade20_stem": [
+      18.36881,
+      18.36881,
+      4
+    ],
+    "end_single9_peak74_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_single9_peak74_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_single9_peak74_libretto": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_single9_peak74_phrases": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_single9_peak74_stem": [
+      21.25,
+      21.25,
+      4
+    ],
+    "end_single9_peak88_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_single9_peak88_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_single9_peak88_libretto": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_single9_peak88_phrases": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_single9_peak88_stem": [
+      21.25,
+      21.25,
+      4
+    ],
+    "end_single9_peak95_novelty": [
+      23.75,
+      23.75,
+      4
+    ],
+    "end_single9_peak95_lyrics": [
+      25.24091,
+      25.24091,
+      4
+    ],
+    "end_single9_peak95_libretto": [
+      31.25,
+      31.25,
+      4
+    ],
+    "end_single9_peak95_phrases": [
+      35.0,
+      35.0,
+      4
+    ],
+    "end_single9_peak95_stem": [
+      31.25,
+      31.25,
+      4
+    ],
+    "end_single9_peak98_novelty": [
+      23.75,
+      23.75,
+      4
+    ],
+    "end_single9_peak98_lyrics": [
+      25.24091,
+      25.24091,
+      4
+    ],
+    "end_single9_peak98_libretto": [
+      31.25,
+      31.25,
+      4
+    ],
+    "end_single9_peak98_phrases": [
+      31.25,
+      31.25,
+      4
+    ],
+    "end_single9_peak98_stem": [
+      27.5,
+      27.5,
+      4
+    ],
+    "end_single9_fade6_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_single9_fade6_lyrics": [
+      22.74091,
+      22.74091,
+      4
+    ],
+    "end_single9_fade6_libretto": [
+      28.75,
+      28.75,
+      4
+    ],
+    "end_single9_fade6_phrases": [
+      28.75,
+      28.75,
+      4
+    ],
+    "end_single9_fade6_stem": [
+      21.25,
+      21.25,
+      4
+    ],
+    "end_single9_fade12_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_single9_fade12_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_single9_fade12_libretto": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_single9_fade12_phrases": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_single9_fade12_stem": [
+      21.25,
+      21.25,
+      4
+    ],
+    "end_single9_fade20_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_single9_fade20_lyrics": [
+      18.99091,
+      18.99091,
+      4
+    ],
+    "end_single9_fade20_libretto": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_single9_fade20_phrases": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_single9_fade20_stem": [
+      21.25,
+      21.25,
+      4
+    ],
+    "end_single12_peak74_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_single12_peak74_lyrics": [
+      22.74091,
+      22.74091,
+      4
+    ],
+    "end_single12_peak74_libretto": [
+      28.75,
+      28.75,
+      4
+    ],
+    "end_single12_peak74_phrases": [
+      28.75,
+      28.75,
+      4
+    ],
+    "end_single12_peak74_stem": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_single12_peak88_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_single12_peak88_lyrics": [
+      22.74091,
+      22.74091,
+      4
+    ],
+    "end_single12_peak88_libretto": [
+      28.75,
+      28.75,
+      4
+    ],
+    "end_single12_peak88_phrases": [
+      28.75,
+      28.75,
+      4
+    ],
+    "end_single12_peak88_stem": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_single12_peak95_novelty": [
+      23.75,
+      23.75,
+      4
+    ],
+    "end_single12_peak95_lyrics": [
+      28.99091,
+      28.99091,
+      4
+    ],
+    "end_single12_peak95_libretto": [
+      35.0,
+      35.0,
+      4
+    ],
+    "end_single12_peak95_phrases": [
+      38.75,
+      38.75,
+      4
+    ],
+    "end_single12_peak95_stem": [
+      35.0,
+      35.0,
+      4
+    ],
+    "end_single12_peak98_novelty": [
+      23.75,
+      23.75,
+      4
+    ],
+    "end_single12_peak98_lyrics": [
+      28.99091,
+      28.99091,
+      4
+    ],
+    "end_single12_peak98_libretto": [
+      35.0,
+      35.0,
+      4
+    ],
+    "end_single12_peak98_phrases": [
+      35.0,
+      35.0,
+      4
+    ],
+    "end_single12_peak98_stem": [
+      31.25,
+      31.25,
+      4
+    ],
+    "end_single12_fade6_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_single12_fade6_lyrics": [
+      26.49091,
+      26.49091,
+      4
+    ],
+    "end_single12_fade6_libretto": [
+      32.5,
+      32.5,
+      4
+    ],
+    "end_single12_fade6_phrases": [
+      32.5,
+      32.5,
+      4
+    ],
+    "end_single12_fade6_stem": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_single12_fade12_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_single12_fade12_lyrics": [
+      22.74091,
+      22.74091,
+      4
+    ],
+    "end_single12_fade12_libretto": [
+      28.75,
+      28.75,
+      4
+    ],
+    "end_single12_fade12_phrases": [
+      28.75,
+      28.75,
+      4
+    ],
+    "end_single12_fade12_stem": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_single12_fade20_novelty": [
+      17.5,
+      17.5,
+      4
+    ],
+    "end_single12_fade20_lyrics": [
+      22.74091,
+      22.74091,
+      4
+    ],
+    "end_single12_fade20_libretto": [
+      28.75,
+      28.75,
+      4
+    ],
+    "end_single12_fade20_phrases": [
+      28.75,
+      28.75,
+      4
+    ],
+    "end_single12_fade20_stem": [
+      25.0,
+      25.0,
+      4
+    ],
+    "end_single15_peak74_novelty": [
+      20.9417,
+      20.9417,
+      4
+    ],
+    "end_single15_peak74_lyrics": [
+      22.78952,
+      22.78952,
+      4
+    ],
+    "end_single15_peak74_libretto": [
+      28.79861,
+      28.79861,
+      4
+    ],
+    "end_single15_peak74_phrases": [
+      28.79861,
+      28.79861,
+      4
+    ],
+    "end_single15_peak74_stem": [
+      25.04861,
+      25.04861,
+      4
+    ],
+    "end_single15_peak88_novelty": [
+      20.9417,
+      20.9417,
+      4
+    ],
+    "end_single15_peak88_lyrics": [
+      22.78952,
+      22.78952,
+      4
+    ],
+    "end_single15_peak88_libretto": [
+      28.79861,
+      28.79861,
+      4
+    ],
+    "end_single15_peak88_phrases": [
+      28.79861,
+      28.79861,
+      4
+    ],
+    "end_single15_peak88_stem": [
+      25.04861,
+      25.04861,
+      4
+    ],
+    "end_single15_peak95_novelty": [
+      27.1917,
+      27.1917,
+      4
+    ],
+    "end_single15_peak95_lyrics": [
+      29.03952,
+      29.03952,
+      4
+    ],
+    "end_single15_peak95_libretto": [
+      35.04861,
+      35.04861,
+      4
+    ],
+    "end_single15_peak95_phrases": [
+      38.79861,
+      38.79861,
+      4
+    ],
+    "end_single15_peak95_stem": [
+      35.04861,
+      35.04861,
+      4
+    ],
+    "end_single15_peak98_novelty": [
+      27.1917,
+      27.1917,
+      4
+    ],
+    "end_single15_peak98_lyrics": [
+      29.03952,
+      29.03952,
+      4
+    ],
+    "end_single15_peak98_libretto": [
+      35.04861,
+      35.04861,
+      4
+    ],
+    "end_single15_peak98_phrases": [
+      35.04861,
+      35.04861,
+      4
+    ],
+    "end_single15_peak98_stem": [
+      31.29861,
+      31.29861,
+      4
+    ],
+    "end_single15_fade6_novelty": [
+      20.9417,
+      20.9417,
+      4
+    ],
+    "end_single15_fade6_lyrics": [
+      26.53952,
+      26.53952,
+      4
+    ],
+    "end_single15_fade6_libretto": [
+      32.54861,
+      32.54861,
+      4
+    ],
+    "end_single15_fade6_phrases": [
+      32.54861,
+      32.54861,
+      4
+    ],
+    "end_single15_fade6_stem": [
+      25.04861,
+      25.04861,
+      4
+    ],
+    "end_single15_fade12_novelty": [
+      20.9417,
+      20.9417,
+      4
+    ],
+    "end_single15_fade12_lyrics": [
+      22.78952,
+      22.78952,
+      4
+    ],
+    "end_single15_fade12_libretto": [
+      28.79861,
+      28.79861,
+      4
+    ],
+    "end_single15_fade12_phrases": [
+      28.79861,
+      28.79861,
+      4
+    ],
+    "end_single15_fade12_stem": [
+      25.04861,
+      25.04861,
+      4
+    ],
+    "end_single15_fade20_novelty": [
+      20.9417,
+      20.9417,
+      4
+    ],
+    "end_single15_fade20_lyrics": [
+      22.78952,
+      22.78952,
+      4
+    ],
+    "end_single15_fade20_libretto": [
+      28.79861,
+      28.79861,
+      4
+    ],
+    "end_single15_fade20_phrases": [
+      28.79861,
+      28.79861,
+      4
+    ],
+    "end_single15_fade20_stem": [
+      25.04861,
+      25.04861,
+      4
+    ],
+    "end_single18_peak74_novelty": [
+      23.40798,
+      23.40798,
+      4
+    ],
+    "end_single18_peak74_lyrics": [
+      24.8989,
+      24.8989,
+      4
+    ],
+    "end_single18_peak74_libretto": [
+      30.90798,
+      30.90798,
+      4
+    ],
+    "end_single18_peak74_phrases": [
+      30.90798,
+      30.90798,
+      4
+    ],
+    "end_single18_peak74_stem": [
+      27.15798,
+      27.15798,
+      4
+    ],
+    "end_single18_peak88_novelty": [
+      23.40798,
+      23.40798,
+      4
+    ],
+    "end_single18_peak88_lyrics": [
+      24.8989,
+      24.8989,
+      4
+    ],
+    "end_single18_peak88_libretto": [
+      30.90798,
+      30.90798,
+      4
+    ],
+    "end_single18_peak88_phrases": [
+      30.90798,
+      30.90798,
+      4
+    ],
+    "end_single18_peak88_stem": [
+      27.15798,
+      27.15798,
+      4
+    ],
+    "end_single18_peak95_novelty": [
+      29.65798,
+      29.65798,
+      4
+    ],
+    "end_single18_peak95_lyrics": [
+      31.1489,
+      31.1489,
+      4
+    ],
+    "end_single18_peak95_libretto": [
+      37.15798,
+      37.15798,
+      4
+    ],
+    "end_single18_peak95_phrases": [
+      40.90798,
+      40.90798,
+      4
+    ],
+    "end_single18_peak95_stem": [
+      37.15798,
+      37.15798,
+      4
+    ],
+    "end_single18_peak98_novelty": [
+      29.65798,
+      29.65798,
+      4
+    ],
+    "end_single18_peak98_lyrics": [
+      31.1489,
+      31.1489,
+      4
+    ],
+    "end_single18_peak98_libretto": [
+      37.15798,
+      37.15798,
+      4
+    ],
+    "end_single18_peak98_phrases": [
+      37.15798,
+      37.15798,
+      4
+    ],
+    "end_single18_peak98_stem": [
+      33.40798,
+      33.40798,
+      4
+    ],
+    "end_single18_fade6_novelty": [
+      23.40798,
+      23.40798,
+      4
+    ],
+    "end_single18_fade6_lyrics": [
+      28.6489,
+      28.6489,
+      4
+    ],
+    "end_single18_fade6_libretto": [
+      34.65798,
+      34.65798,
+      4
+    ],
+    "end_single18_fade6_phrases": [
+      34.65798,
+      34.65798,
+      4
+    ],
+    "end_single18_fade6_stem": [
+      27.15798,
+      27.15798,
+      4
+    ],
+    "end_single18_fade12_novelty": [
+      23.40798,
+      23.40798,
+      4
+    ],
+    "end_single18_fade12_lyrics": [
+      24.8989,
+      24.8989,
+      4
+    ],
+    "end_single18_fade12_libretto": [
+      30.90798,
+      30.90798,
+      4
+    ],
+    "end_single18_fade12_phrases": [
+      30.90798,
+      30.90798,
+      4
+    ],
+    "end_single18_fade12_stem": [
+      27.15798,
+      27.15798,
+      4
+    ],
+    "end_single18_fade20_novelty": [
+      23.40798,
+      23.40798,
+      4
+    ],
+    "end_single18_fade20_lyrics": [
+      24.8989,
+      24.8989,
+      4
+    ],
+    "end_single18_fade20_libretto": [
+      30.90798,
+      30.90798,
+      4
+    ],
+    "end_single18_fade20_phrases": [
+      30.90798,
+      30.90798,
+      4
+    ],
+    "end_single18_fade20_stem": [
+      27.15798,
+      27.15798,
+      4
+    ],
+    "end_single24_peak74_novelty": [
+      23.03474,
+      23.03474,
+      4
+    ],
+    "end_single24_peak74_lyrics": [
+      24.52566,
+      24.52566,
+      4
+    ],
+    "end_single24_peak74_libretto": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_single24_peak74_phrases": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_single24_peak74_stem": [
+      26.78474,
+      26.78474,
+      4
+    ],
+    "end_single24_peak88_novelty": [
+      23.03474,
+      23.03474,
+      4
+    ],
+    "end_single24_peak88_lyrics": [
+      24.52566,
+      24.52566,
+      4
+    ],
+    "end_single24_peak88_libretto": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_single24_peak88_phrases": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_single24_peak88_stem": [
+      26.78474,
+      26.78474,
+      4
+    ],
+    "end_single24_peak95_novelty": [
+      29.28474,
+      29.28474,
+      4
+    ],
+    "end_single24_peak95_lyrics": [
+      30.77566,
+      30.77566,
+      4
+    ],
+    "end_single24_peak95_libretto": [
+      35.77566,
+      35.77566,
+      4
+    ],
+    "end_single24_peak95_phrases": [
+      39.52566,
+      39.52566,
+      4
+    ],
+    "end_single24_peak95_stem": [
+      34.28474,
+      34.28474,
+      4
+    ],
+    "end_single24_peak98_novelty": [
+      29.28474,
+      29.28474,
+      4
+    ],
+    "end_single24_peak98_lyrics": [
+      30.77566,
+      30.77566,
+      4
+    ],
+    "end_single24_peak98_libretto": [
+      35.77566,
+      35.77566,
+      4
+    ],
+    "end_single24_peak98_phrases": [
+      35.77566,
+      35.77566,
+      4
+    ],
+    "end_single24_peak98_stem": [
+      30.53474,
+      30.53474,
+      4
+    ],
+    "end_single24_fade6_novelty": [
+      25.53474,
+      25.53474,
+      4
+    ],
+    "end_single24_fade6_lyrics": [
+      27.02566,
+      27.02566,
+      4
+    ],
+    "end_single24_fade6_libretto": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_single24_fade6_phrases": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_single24_fade6_stem": [
+      26.78474,
+      26.78474,
+      4
+    ],
+    "end_single24_fade12_novelty": [
+      25.53474,
+      25.53474,
+      4
+    ],
+    "end_single24_fade12_lyrics": [
+      27.02566,
+      27.02566,
+      4
+    ],
+    "end_single24_fade12_libretto": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_single24_fade12_phrases": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_single24_fade12_stem": [
+      26.78474,
+      26.78474,
+      4
+    ],
+    "end_single24_fade20_novelty": [
+      23.03474,
+      23.03474,
+      4
+    ],
+    "end_single24_fade20_lyrics": [
+      24.52566,
+      24.52566,
+      4
+    ],
+    "end_single24_fade20_libretto": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_single24_fade20_phrases": [
+      32.02566,
+      32.02566,
+      4
+    ],
+    "end_single24_fade20_stem": [
+      26.78474,
+      26.78474,
+      4
+    ]
+  },
+  "best": "end_pitch18_peak95_phrases",
+  "example": [
+    {
+      "task": "r07",
+      "events": [
+        {
+          "roll": "a01",
+          "cut1": 14.32,
+          "cut2": 27.28,
+          "cut3": 27.41,
+          "cut4": 29.26,
+          "release": 30.96,
+          "coda": 30.2,
+          "host": 31.759999999999998
+        },
+        {
+          "roll": "a02",
+          "cut1": 1.92,
+          "cut2": 4.24,
+          "cut3": 18.68,
+          "cut4": 18.81,
+          "release": 10.52,
+          "coda": 22.34,
+          "host": 22.86
+        },
+        {
+          "roll": "a03",
+          "cut1": 4.5,
+          "cut2": 8.16,
+          "cut3": 14.66,
+          "cut4": 24.46,
+          "release": 28.58,
+          "coda": 16.36,
+          "host": 29.379999999999995
+        },
+        {
+          "roll": "a04",
+          "cut1": 0.06,
+          "cut2": 13.6,
+          "cut3": 19.16,
+          "cut4": 21.18,
+          "release": 27.56,
+          "coda": 23.14,
+          "host": 28.359999999999996
+        }
+      ]
+    },
+    {
+      "program_gross_norm": 42.3989,
+      "program_final_norm": 42.3989,
+      "damage_deduction": 0,
+      "protected_losses": [],
+      "items": [
+        {
+          "id": "a01",
+          "roll": "a01",
+          "credit": 0.45,
+          "decision": {
+            "roll": "a01",
+            "cut1": 14.32,
+            "cut2": 27.28,
+            "cut3": 27.41,
+            "cut4": 29.26,
+            "release": 30.96,
+            "coda": 30.2,
+            "host": 31.759999999999998
+          },
+          "detail": {
+            "cut1": 0.0,
+            "cut2": 0.0,
+            "cut3": 1.0,
+            "cut4": 1.0,
+            "release": 1.0,
+            "coda": 0.0,
+            "host": 0.0,
+            "allow": [
+              32.90571,
+              33.70571
+            ],
+            "early": true
+          }
+        },
+        {
+          "id": "a02",
+          "roll": "a02",
+          "credit": 0.39595582,
+          "decision": {
+            "roll": "a02",
+            "cut1": 1.92,
+            "cut2": 4.24,
+            "cut3": 18.68,
+            "cut4": 18.81,
+            "release": 10.52,
+            "coda": 22.34,
+            "host": 22.86
+          },
+          "detail": {
+            "cut1": 0.39757722222222114,
+            "cut2": 0.0,
+            "cut3": 0.0,
+            "cut4": 0.0,
+            "release": 0.5754615624999997,
+            "coda": 1.0,
+            "host": 1.0,
+            "allow": [
+              22.40661,
+              23.20661
+            ],
+            "early": false
+          }
+        },
+        {
+          "id": "a03",
+          "roll": "a03",
+          "credit": 0.15,
+          "decision": {
+            "roll": "a03",
+            "cut1": 4.5,
+            "cut2": 8.16,
+            "cut3": 14.66,
+            "cut4": 24.46,
+            "release": 28.58,
+            "coda": 16.36,
+            "host": 29.379999999999995
+          },
+          "detail": {
+            "cut1": 0.0,
+            "cut2": 0.0,
+            "cut3": 0.0,
+            "cut4": 1.0,
+            "release": 0.0,
+            "coda": 0.0,
+            "host": 0.0,
+            "allow": [
+              29.6677,
+              30.4677
+            ],
+            "early": true
+          }
+        },
+        {
+          "id": "a04",
+          "roll": "a04",
+          "credit": 0.7,
+          "decision": {
+            "roll": "a04",
+            "cut1": 0.06,
+            "cut2": 13.6,
+            "cut3": 19.16,
+            "cut4": 21.18,
+            "release": 27.56,
+            "coda": 23.14,
+            "host": 28.359999999999996
+          },
+          "detail": {
+            "cut1": 0.0,
+            "cut2": 0.0,
+            "cut3": 1.0,
+            "cut4": 1.0,
+            "release": 1.0,
+            "coda": 1.0,
+            "host": 1.0,
+            "allow": [
+              27.9253,
+              28.7253
+            ],
+            "early": false
+          }
+        }
+      ],
+      "extra": [],
+      "ignored_optional": [],
+      "rework_reasons": [
+        "至少一个必要动作信用不足一半",
+        "话筒抢入"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "task": "r07",
+  "mode": "raw",
+  "public_archive": "afc2adfbf71810d7d01e947318f35176c4b5fb990d0b095bb06de020093ee6f1",
+  "proposals": {
+    "empty": 1,
+    "paper": 1,
+    "dsp": 5,
+    "random": 1000
+  },
+  "seed": 20261223,
+  "different_dsp_solutions": 5,
+  "distribution": {
+    "mean": 3.3615,
+    "median": 3.02118,
+    "p95": 10.0,
+    "max": 17.65111,
+    "n": 1000
+  },
+  "best": {
+    "empty": {
+      "name": "empty",
+      "type": "empty",
+      "events": 0,
+      "gross": 0.0,
+      "final": 0.0,
+      "decision": "22b418a92ce2f7c110b17c0feaa3162b8e2043134afef4b44afc422d05cfdabf"
+    },
+    "paper": {
+      "name": "paper",
+      "type": "paper",
+      "events": 4,
+      "gross": 0.0,
+      "final": 0.0,
+      "decision": "8e4781ad97274e3ecb203446e885a294be7b05331e8fd47196b41e55e86fb70e"
+    },
+    "dsp": {
+      "name": "rel_loose",
+      "type": "dsp",
+      "events": 4,
+      "gross": 17.80037,
+      "final": 17.80037,
+      "decision": "2a0fc924b082f2554eb17097d4ace84edf3b9d2ef850399ccf9096b30cc19a0d"
+    },
+    "random": {
+      "name": "paper_0062",
+      "type": "random",
+      "events": 4,
+      "gross": 17.65111,
+      "final": 17.65111,
+      "decision": "9295a5fe8668f6d22f29db396ecab0f880d250a5de6d04854aae30b34e1e6cf8"
+    }
+  },
+  "dsp_exceed": 0,
+  "dsp_gate": "PASSED_MEASURED_ONLY",
+  "end_to_end": {
+    "empty": {
+      "name": "empty",
+      "sha256": "4cf6abeeaae326a2f346be606c37345be93fca7eacabfa3a6b86a782bcce2433",
+      "frames": 7344000,
+      "gross": 0.0,
+      "final": 0.0
+    },
+    "paper": {
+      "name": "paper",
+      "sha256": "7d4910029640c561f90c0011e70151baed19ccd761e5991120d2b74812b8c6a6",
+      "frames": 7344000,
+      "gross": 0.0,
+      "final": 0.0
+    },
+    "dsp": {
+      "name": "rel_loose",
+      "sha256": "6f6e82bb507602d4ecbb1c05d9bdfc435675e9fdbe48f90a5cb48958c093fd76",
+      "frames": 7344000,
+      "gross": 17.80037,
+      "final": 17.80037
+    },
+    "random": {
+      "name": "paper_0062",
+      "sha256": "dd4ef834730727d72f825791c29e4c1ef2661e5b96465cf230a3f8af2fbf8cf9",
+      "frames": 7344000,
+      "gross": 17.65111,
+      "final": 17.65111
+    }
+  }
+}

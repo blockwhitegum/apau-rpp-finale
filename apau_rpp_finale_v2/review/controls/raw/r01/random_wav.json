@@ -1,0 +1,123 @@
+{
+  "task": "r01",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 24.16667,
+  "program_final_norm": 24.16667,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "至少一个必要动作的得分不足一半",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "17f00b282125b477339b8850c3c6cc9f2a4d4da146c8b6abfb9f78a89310fe15",
+  "reference_id": "3f6512ff8ca865818f6233112d6741183b203c06a1a7aa790cb64e025ffa7018",
+  "rubric_id": "62e9ec0c27b3fb8c904402db95bef148d96d8c724894708ddccb7179caae862d",
+  "items": [
+    {
+      "id": "k6",
+      "roll": "a01",
+      "credit": 1.0,
+      "decision": {
+        "card": "k6",
+        "roll": "a01",
+        "time": 7.480526543211592
+      },
+      "detail": {
+        "roll": 1,
+        "time": 1.0,
+        "delta_ms": 138.898
+      }
+    },
+    {
+      "id": "k4",
+      "roll": "a02",
+      "credit": 0.0,
+      "decision": {
+        "card": "k4",
+        "roll": "a01",
+        "time": 14.245702156220124
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "k3",
+      "roll": "a03",
+      "credit": 0.15,
+      "decision": {
+        "card": "k3",
+        "roll": "a03",
+        "time": 5.345285176478502
+      },
+      "detail": {
+        "roll": 1,
+        "time": 0.0,
+        "delta_ms": -13358.885
+      }
+    },
+    {
+      "id": "k5",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": {
+        "card": "k5",
+        "roll": "a05",
+        "time": 8.628978880356888
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "k2",
+      "roll": "a04",
+      "credit": 0.15,
+      "decision": {
+        "card": "k2",
+        "roll": "a04",
+        "time": 4.504875974863552
+      },
+      "detail": {
+        "roll": 1,
+        "time": 0.0,
+        "delta_ms": -8688.031
+      }
+    },
+    {
+      "id": "k1",
+      "roll": "a05",
+      "credit": 0.15,
+      "decision": {
+        "card": "k1",
+        "roll": "a05",
+        "time": 13.669565309829315
+      },
+      "detail": {
+        "roll": 1,
+        "time": 0.0,
+        "delta_ms": 3836.102
+      }
+    }
+  ],
+  "extra": [],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 1236000,
+    "peak_residual": 0.0,
+    "rms_residual": 0.0
+  },
+  "program_points": 19.33334,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    19.33334,
+    31.33334
+  ],
+  "control_name": "paper_0046",
+  "wav_sha256": "69ea91d08239dc2481d2da089864b64ad432fa581a6d380a33b2f6f672f77bd3",
+  "review": "CONTROL_ONLY"
+}

@@ -1,0 +1,44 @@
+{
+  "tasks": [
+    "r01",
+    "r02",
+    "r03",
+    "r04",
+    "r05",
+    "r06"
+  ],
+  "inputs": "48 kHz stereo from the actual public ZIP. R06 is an equal sum divided by 3. Extra tracks are separate diagnostics.",
+  "score": "Decimal reconstruction of unmuted note starts and releases from the selected archived project. No answer key.",
+  "onset": {
+    "frame_step_ms": 5,
+    "frame_length_ms": 40,
+    "smoothing_sigma_ms": 12,
+    "search_ms": 500,
+    "near_ms": 75,
+    "flag_if_near_peak_abs_over_ms": 40,
+    "flag_if_wide_peak_abs_over_ms": 75,
+    "flag_if_half_gap_above_ms": 60
+  },
+  "pitch": {
+    "frame_step_ms": 20,
+    "frame_length_ms": 160,
+    "search_ms": 500,
+    "minimum_note": 32,
+    "maximum_note": 95,
+    "flag_if_peak_abs_over_ms": 100,
+    "excluded_track_patterns": "DRUM|KICK|NOISE|HI[ -]?HAT|S[.]E(?:\\s|$)|[- ]SN(?:\\s|$)|B[.]D|CONCERT BD|SCRATCH|METRONOME|CYM|CLAP|GUN|PERCUSS|CUTOFF|ROLL|GUIDEMELO|CHIMES|SNARE|(?:^|[- ])TOM\\b|STICK|BONGO|CONGA|TRIANGLE|TIMBALE|MARACA|SHAKER|SFX"
+  },
+  "minimum_onset_bins": 12,
+  "minimum_pitch_frames": 50,
+  "caveat": "Flags prioritize re-listening only. Periodic musical patterns may favour adjacent notes or beats. No score or label adjustment.",
+  "source_archives": {
+    "r01": "d59ca1be918b6a16f46816d2ba113aac940c91af468cd31d63070442f0b0f6bd",
+    "r02": "93fdbbfc42c864d41cb2de1bf35d7956af157545f769d5af7118bc20ee580515",
+    "r03": "3f5d1ce4cb0b4d5bbc25970460ab8500ab69e8d1e6027b85ca225c83a5037625",
+    "r04": "356a526e1942dd16c01d0fbfae8e3b194d275d62676ac3047705c0f412295170",
+    "r05": "3e677d230c466108dd1dfccc175e10440ff4fb4d7eb75ef5d03582d8ea5d15a3",
+    "r06": "0acc2732e50a3b91593dbd95d0370136603b728f1a385f19b6073d801df30677"
+  },
+  "script_sha256": "54fe831883fe15b8697354b6a1177813e6e6b7446f89f60f951fbed97823a5bf",
+  "reader_sha256": "fb7723382ce765a44e33da09bd82f0f28257c39139da6c6660ac1a2b18275f1c"
+}

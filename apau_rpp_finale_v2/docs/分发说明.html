@@ -1,0 +1,73 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>分包清单 · APAU</title><style>*{box-sizing:border-box}
+:root{font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:#182e30;background:#f5f4ef;--fg:#183033;--soft:#627373;--border:#d4dcd7;--white:#fffefa;--lime:#d7ec9e;--teal:#116553;--orange:#e28c50;--mono:Consolas,"SFMono-Regular",monospace}
+body{margin:0;font-size:14px;line-height:1.7}main,.container{width:min(1230px,93%);margin:auto}a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}header{padding:17px 0;background:#183033;color:#f7f5ed}header .container,.flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.between{justify-content:space-between}.eyebrow,.code,code,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:600}header .eyebrow{color:var(--lime)}.brand{display:flex;align-items:center;gap:4px;margin-right:8px;height:24px}.brand i{display:block;border-radius:5px;width:3px;height:11px;background:var(--lime)}.brand i:nth-child(2){height:22px}.brand i:nth-child(3){height:17px}.brand i:nth-child(4){height:7px}.brand i:nth-child(5){height:16px}.spacer{flex:1}
+main{padding:30px 0 62px}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3vw,38px);line-height:1.32;font-weight:650;letter-spacing:-.035em;margin:8px 0 12px}h2{font-size:18px;line-height:1.4;font-weight:650}h3{font-size:15px}p+p{margin-top:9px}small,.muted{color:var(--soft);font-size:13px}.intro{font-size:15px;max-width:920px;color:#394e4f;white-space:pre-wrap}.headline{margin-bottom:22px}.pill{font-size:12px;display:inline-flex;background:#e0ecdd;border-radius:6px;color:#25583d;padding:3px 9px;align-items:center;gap:6px;font-weight:600}.hold{background:#f9e7d7;color:#874716}.box,details.block{background:var(--white);border:1px solid var(--border);border-radius:13px;padding:19px 22px;min-width:0}.box+.box,.box+details,details+.box,details+details{margin-top:15px}
+button,select,input,textarea,.filebutton{font:inherit;color:inherit;background:#fff;border:1px solid #c6d0cb;border-radius:7px;padding:8px 11px;max-width:100%;min-width:0;line-height:1.4}select{padding-right:20px}input[type=number]{font:14px var(--mono)}button,.filebutton{font-weight:550;cursor:pointer;transition:color .15s,background .15s,border-color .15s;white-space:nowrap}button:hover,.filebutton:hover{background:#e9f0ea;border-color:#91a79b}button:disabled{opacity:.48;cursor:default}.primary{background:var(--teal);color:white;border-color:var(--teal)}.primary:hover{background:#124c44;border-color:#124c44}.minor{padding:5px 9px;font-size:13px}.subtle{border-color:transparent;background:none;color:var(--teal)}button:focus-visible,summary:focus-visible,input:focus,textarea:focus,select:focus{outline:3px solid #d2a672;outline-offset:1px}textarea{display:block;width:100%;resize:vertical;background:#fff;line-height:1.65;min-height:70px;padding:10px;margin:9px 0}details summary{cursor:pointer;user-select:none;font-weight:600}details[open] summary{margin-bottom:11px}pre,.copy{white-space:pre-wrap;word-break:break-word;font:inherit;line-height:1.86}pre.mono{font-family:var(--mono);font-size:13px;background:#f0f2ed;border-radius:8px;padding:12px;overflow:auto;max-height:380px}.row{border-bottom:1px solid #e1e6e2;padding:11px 0}.row:last-child{border-bottom:0}.row .code,.accent{color:var(--teal);font-weight:650}.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(305px,1fr);gap:18px;align-items:start}.stack{min-width:0}.num{font-family:var(--mono);font-weight:500;letter-spacing:-.02em;font-size:25px}.note{border-left:3px solid #be9662;background:#faf1e5;padding:12px 16px;margin:16px 0;color:#594127;border-radius:0 7px 7px 0}hr{border:0;border-top:1px solid var(--border);margin:17px 0}footer{margin-top:28px;color:var(--soft);font-size:12px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left}th,td{vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--border);white-space:nowrap}th{background:#edf2eb;font-weight:500}td.wide{white-space:normal;min-width:170px}.space{height:12px}.checkline{display:flex;align-items:center;gap:8px}.checkline input{accent-color:var(--teal);width:17px;height:17px}
+#msg{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);padding:11px 19px;background:#173435;color:white;border-radius:9px;box-shadow:0 3px 20px #172a2930;max-width:85vw;z-index:4}#msg:empty{display:none}
+@media(max-width:900px){.grid{grid-template-columns:1fr}main{padding-top:18px}.box,details.block{padding:15px}.flex{gap:8px}.intro{font-size:14px}.num{font-size:22px}header{padding:11px 0}.widehide{display:none}}
+article{color:#203f41;background:#fffefb;border:1px solid #cddbd6;border-radius:18px;padding:clamp(16px,4.5vw,60px);max-width:100%;overflow-wrap:anywhere;line-height:1.88}main{max-width:1130px}h1{text-wrap:balance;font-size:clamp(26px,3.4vw,48px);letter-spacing:-.02em;line-height:1.26;margin:0 0 26px}h2{font-size:23px;margin:38px 0 15px;padding-top:21px;border-top:1px solid #d6dcd5;scroll-margin-top:12px}h3{font-size:18px;margin:23px 0 8px}li{margin:8px 0}p{margin:13px 0}ul,ol{padding-left:1.45em}strong{color:#144e46}a{font-weight:550;text-underline-offset:.22em}article a:hover{background:#e8f4df}article code{font: .91em var(--mono);padding:.12em .26em;background:#eaf1ed;border-radius:4px}article pre{border-radius:10px;background:#173b3c;padding:15px 19px;overflow-x:auto;line-height:1.7}article pre code{display:block;background:none;color:#fffefa;font-size:14px}.scroll{overflow-x:auto;margin:23px 0}table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.75}td,th{border-bottom:1px solid #dce4da;min-width:90px;vertical-align:top;padding:11px 12px}th{background:#e5efe8;text-align:left;white-space:nowrap;color:#144a44}tr:nth-child(even){background:#f4f7f1}nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}nav a,.jump{display:inline-block;border:1px solid #c7d6d2;border-radius:8px;color:#146354;background:#fffefa;padding:6px 12px;text-decoration:none;font-size:13px}header a{color:#fff}main .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:15px}img{max-width:100%}.warning{font-size:13px;color:#934310}@media(max-width:600px){header .eyebrow{font-size:10px}header .brand{display:none}h2{font-size:20px}td,th{min-width:113px}.jump{font-size:12px}article{font-size:15px}nav a{padding:5px 7px;font-size:12px}}@media print{nav,header,footer,.tools{display:none}article{padding:0;border:none}body{background:white}.scroll{overflow:visible}td,th{min-width:0;white-space:normal}pre{white-space:pre-wrap}h2,h3{break-after:avoid}tr{break-inside:avoid}}</style></head><body><header><div class="container"><span class="brand"><i></i><i></i><i></i><i></i><i></i></span><span class="eyebrow">APAU　/　RPP　02</span><span class="spacer"></span><a href="../index.html">回到收官系列</a></div></header><main><div class="tools"><a class="jump" href="../review/priority.html">争议复听 ↗</a><a class="jump" href="../guide.html">阅读总览</a><a class="jump" href="../dist/README.md">原始 Markdown</a><span class="spacer"></span><span class="warning">保管人阅读　·　内含评阅线索</span></div><nav><a href="#p1">按题号和角色取包</a><a href="#p2">交接时要注意什么</a><a href="#p3">检查文件有没有变化</a></nav><article><h1>分包清单</h1>
+<p>仅限获准的内部评测与复核。独立首听、正式核定和公开授权待完成。禁止训练或公开转发。</p>
+<h2 id="p1">按题号和角色取包</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>题</th>
+<th>答题者</th>
+<th>独立首听人</th>
+<th>保管人专用完整包</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R01 审听索引</td>
+<td><a href="../dist/input/r01.zip">答题</a></td>
+<td><a href="../dist/listener/r01.zip">首听</a></td>
+<td><a href="../dist/evaluator/r01.zip">评阅</a></td>
+</tr>
+<tr>
+<td>R02 和声返送</td>
+<td><a href="../dist/input/r02.zip">答题</a></td>
+<td><a href="../dist/listener/r02.zip">首听</a></td>
+<td><a href="../dist/evaluator/r02.zip">评阅</a></td>
+</tr>
+<tr>
+<td>R03 变拍耳返</td>
+<td><a href="../dist/input/r03.zip">答题</a></td>
+<td><a href="../dist/listener/r03.zip">首听</a></td>
+<td><a href="../dist/evaluator/r03.zip">评阅</a></td>
+</tr>
+<tr>
+<td>R04 搓碟保护</td>
+<td><a href="../dist/input/r04.zip">答题</a></td>
+<td><a href="../dist/listener/r04.zip">首听</a></td>
+<td><a href="../dist/evaluator/r04.zip">评阅</a></td>
+</tr>
+<tr>
+<td>R05 双版串剪</td>
+<td><a href="../dist/input/r05.zip">答题</a></td>
+<td><a href="../dist/listener/r05.zip">首听</a></td>
+<td><a href="../dist/evaluator/r05.zip">评阅</a></td>
+</tr>
+<tr>
+<td>R06 三路交接</td>
+<td><a href="../dist/input/r06.zip">答题</a></td>
+<td><a href="../dist/listener/r06.zip">首听</a></td>
+<td><a href="../dist/evaluator/r06.zip">评阅</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="p2">交接时要注意什么</h2>
+<ol>
+<li>按人和用途单独发放。三个目录使用相同的题号文件名，复制时请保持目录区分。完整包每题独立可用，内附首听 ZIP 和完整答题目录，不要再把整个项目打成一份发给参与者。</li>
+<li>答题与首听均先解压，再打开 index.html。首听包不包含评分表、定位答案或示范成品。评阅包根目录的 README.md 有核定、双评、仲裁和离线自测方法。</li>
+<li>同一题只使用同一批次材料。用 <a href="../dist/SHA256SUMS.txt">SHA256SUMS.txt</a>、<a href="../dist/manifest.json">manifest.json</a> 或每包旁的 .sha256 检查。完整包内 release_status.json 还记录对应答题包与首听包的哈希。</li>
+<li><a href="撤题留档.html">撤题留档</a> 内是撤题留档，禁止混入候选分发。授权信息见各题使用说明。录音、分谱和批注归相应权利人所有。</li>
+</ol>
+<h2 id="p3">检查文件有没有变化</h2>
+<p>在 dist 目录下可用 PowerShell 校验全部 ZIP。输出失败时请暂停分发。</p>
+<pre><code class="language-powershell">$rows = Get-Content -LiteralPath .\manifest.json -Raw -Encoding utf8 | ConvertFrom-Json
+foreach ($row in $rows) {
+    $digest = Get-FileHash -LiteralPath $row.path -Algorithm SHA256
+    if ($digest.Hash -ne $row.sha256) { throw $row.path }
+}
+Write-Output &quot;已核对 $($rows.Count) 个压缩包&quot;
+</code></pre>
+</article><footer><a href="../index.html">回到首页</a><span>仅限内部获准使用　·　禁止训练与公开传播</span></footer></main></body></html>

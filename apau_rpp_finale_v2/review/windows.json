@@ -1,0 +1,1905 @@
+{
+  "status": "PASS_TIMING_WINDOWS",
+  "tasks": {
+    "r01": {
+      "status": "PASS",
+      "comparisons": [
+        {
+          "pair": "time",
+          "first": "k3",
+          "second": "k5",
+          "spacing_ms": 14014.5986,
+          "gap_full_ms": 13554.5986,
+          "gap_nonzero_ms": 13094.5986
+        }
+      ],
+      "closest": {
+        "pair": "time",
+        "first": "k3",
+        "second": "k5",
+        "spacing_ms": 14014.5986,
+        "gap_full_ms": 13554.5986,
+        "gap_nonzero_ms": 13094.5986
+      },
+      "interpolation": [],
+      "shared_across_stems": [],
+      "clip_edges": [],
+      "within_event_constraints": [],
+      "scope": "Nearby alternative events in same reel and field. Release, last onset, and cross-channel handoffs are separate fields. Contract constraints still apply."
+    },
+    "r02": {
+      "status": "PASS",
+      "comparisons": [
+        {
+          "pair": "start",
+          "first": "a01v1",
+          "second": "a01v2",
+          "spacing_ms": 3692.3076,
+          "gap_full_ms": 3442.3076,
+          "gap_nonzero_ms": 3192.3076
+        },
+        {
+          "pair": "last",
+          "first": "a01v1",
+          "second": "a01v2",
+          "spacing_ms": 6307.6923,
+          "gap_full_ms": 6067.6923,
+          "gap_nonzero_ms": 5827.6923
+        },
+        {
+          "pair": "end",
+          "first": "a01v1",
+          "second": "a01v2",
+          "spacing_ms": 6384.6154,
+          "gap_full_ms": 6004.6154,
+          "gap_nonzero_ms": 5624.6154
+        },
+        {
+          "pair": "inter-group",
+          "first": "a01v1",
+          "second": "a01v2",
+          "spacing_ms": 1153.8461,
+          "gap_full_ms": 838.8461,
+          "gap_nonzero_ms": 523.8461
+        },
+        {
+          "pair": "start",
+          "first": "a04v1",
+          "second": "a04v2",
+          "spacing_ms": 23233.0827,
+          "gap_full_ms": 22983.0827,
+          "gap_nonzero_ms": 22733.0827
+        },
+        {
+          "pair": "last",
+          "first": "a04v1",
+          "second": "a04v2",
+          "spacing_ms": 10827.0677,
+          "gap_full_ms": 10587.0677,
+          "gap_nonzero_ms": 10347.0677
+        },
+        {
+          "pair": "end",
+          "first": "a04v1",
+          "second": "a04v2",
+          "spacing_ms": 12180.4511,
+          "gap_full_ms": 11800.4511,
+          "gap_nonzero_ms": 11420.4511
+        },
+        {
+          "pair": "inter-group",
+          "first": "a04v1",
+          "second": "a04v2",
+          "spacing_ms": 1804.5112,
+          "gap_full_ms": 1489.5112,
+          "gap_nonzero_ms": 1174.5112
+        },
+        {
+          "pair": "start",
+          "first": "a07v1",
+          "second": "a07v2",
+          "spacing_ms": 10846.1538,
+          "gap_full_ms": 10596.1538,
+          "gap_nonzero_ms": 10346.1538
+        },
+        {
+          "pair": "last",
+          "first": "a07v1",
+          "second": "a07v2",
+          "spacing_ms": 10384.6154,
+          "gap_full_ms": 10144.6154,
+          "gap_nonzero_ms": 9904.6154
+        },
+        {
+          "pair": "end",
+          "first": "a07v1",
+          "second": "a07v2",
+          "spacing_ms": 10615.3846,
+          "gap_full_ms": 10235.3846,
+          "gap_nonzero_ms": 9855.3846
+        },
+        {
+          "pair": "inter-group",
+          "first": "a07v1",
+          "second": "a07v2",
+          "spacing_ms": 6923.0769,
+          "gap_full_ms": 6608.0769,
+          "gap_nonzero_ms": 6293.0769
+        }
+      ],
+      "closest": {
+        "pair": "inter-group",
+        "first": "a01v1",
+        "second": "a01v2",
+        "spacing_ms": 1153.8461,
+        "gap_full_ms": 838.8461,
+        "gap_nonzero_ms": 523.8461
+      },
+      "interpolation": [],
+      "shared_across_stems": [],
+      "clip_edges": [],
+      "within_event_constraints": [
+        {
+          "id": "a01v1",
+          "why": "last_and_release_distinct_fields",
+          "last_note_ms": 76.9231
+        },
+        {
+          "id": "a01v2",
+          "why": "last_and_release_distinct_fields",
+          "last_note_ms": 153.8462
+        },
+        {
+          "id": "a06v1",
+          "why": "last_and_release_distinct_fields",
+          "last_note_ms": 324.3243
+        },
+        {
+          "id": "a07v1",
+          "why": "last_and_release_distinct_fields",
+          "last_note_ms": 230.7692
+        }
+      ],
+      "scope": "Nearby alternative events in same reel and field. Release, last onset, and cross-channel handoffs are separate fields. Contract constraints still apply."
+    },
+    "r03": {
+      "status": "PASS",
+      "comparisons": [
+        {
+          "pair": "pulse",
+          "first": "a01_0",
+          "second": "a01_1",
+          "spacing_ms": 350.8772,
+          "gap_full_ms": 180.8772,
+          "gap_nonzero_ms": 10.8772
+        },
+        {
+          "pair": "pulse",
+          "first": "a01_1",
+          "second": "a01_2",
+          "spacing_ms": 350.8772,
+          "gap_full_ms": 180.8772,
+          "gap_nonzero_ms": 10.8772
+        },
+        {
+          "pair": "pulse",
+          "first": "a01_2",
+          "second": "a01_3",
+          "spacing_ms": 350.8772,
+          "gap_full_ms": 180.8772,
+          "gap_nonzero_ms": 10.8772
+        },
+        {
+          "pair": "pulse",
+          "first": "a01_3",
+          "second": "a01_4",
+          "spacing_ms": 350.8772,
+          "gap_full_ms": 180.8772,
+          "gap_nonzero_ms": 10.8772
+        },
+        {
+          "pair": "pulse",
+          "first": "a01_4",
+          "second": "a01_5",
+          "spacing_ms": 350.8772,
+          "gap_full_ms": 180.8772,
+          "gap_nonzero_ms": 10.8772
+        },
+        {
+          "pair": "pulse",
+          "first": "a01_5",
+          "second": "a01_6",
+          "spacing_ms": 350.8772,
+          "gap_full_ms": 180.8772,
+          "gap_nonzero_ms": 10.8772
+        },
+        {
+          "pair": "pulse",
+          "first": "a01_6",
+          "second": "a01_7",
+          "spacing_ms": 350.8772,
+          "gap_full_ms": 180.8772,
+          "gap_nonzero_ms": 10.8772
+        },
+        {
+          "pair": "pulse",
+          "first": "a01_7",
+          "second": "a01_8",
+          "spacing_ms": 350.8772,
+          "gap_full_ms": 180.8772,
+          "gap_nonzero_ms": 10.8772
+        },
+        {
+          "pair": "pulse",
+          "first": "a01_8",
+          "second": "a01_9",
+          "spacing_ms": 350.8772,
+          "gap_full_ms": 180.8772,
+          "gap_nonzero_ms": 10.8772
+        },
+        {
+          "pair": "anchors",
+          "first": "a01_begin",
+          "second": "a01_down",
+          "spacing_ms": 1754.386,
+          "gap_full_ms": 1584.386,
+          "gap_nonzero_ms": 1414.386
+        },
+        {
+          "pair": "anchors",
+          "first": "a01_down",
+          "second": "a01_next",
+          "spacing_ms": 1403.5088,
+          "gap_full_ms": 1228.5088,
+          "gap_nonzero_ms": 1053.5088
+        },
+        {
+          "pair": "pulse",
+          "first": "a03_0",
+          "second": "a03_1",
+          "spacing_ms": 521.7391,
+          "gap_full_ms": 351.7391,
+          "gap_nonzero_ms": 181.7391
+        },
+        {
+          "pair": "pulse",
+          "first": "a03_1",
+          "second": "a03_2",
+          "spacing_ms": 521.7391,
+          "gap_full_ms": 351.7391,
+          "gap_nonzero_ms": 181.7391
+        },
+        {
+          "pair": "pulse",
+          "first": "a03_2",
+          "second": "a03_3",
+          "spacing_ms": 518.2567,
+          "gap_full_ms": 348.2567,
+          "gap_nonzero_ms": 178.2567
+        },
+        {
+          "pair": "pulse",
+          "first": "a03_3",
+          "second": "a03_4",
+          "spacing_ms": 518.2567,
+          "gap_full_ms": 348.2567,
+          "gap_nonzero_ms": 178.2567
+        },
+        {
+          "pair": "pulse",
+          "first": "a03_4",
+          "second": "a03_5",
+          "spacing_ms": 518.2566,
+          "gap_full_ms": 348.2566,
+          "gap_nonzero_ms": 178.2566
+        },
+        {
+          "pair": "pulse",
+          "first": "a03_5",
+          "second": "a03_6",
+          "spacing_ms": 518.2567,
+          "gap_full_ms": 348.2567,
+          "gap_nonzero_ms": 178.2567
+        },
+        {
+          "pair": "anchors",
+          "first": "a03_begin",
+          "second": "a03_down",
+          "spacing_ms": 1043.4782,
+          "gap_full_ms": 873.4782,
+          "gap_nonzero_ms": 703.4782
+        },
+        {
+          "pair": "anchors",
+          "first": "a03_down",
+          "second": "a03_next",
+          "spacing_ms": 2073.0267,
+          "gap_full_ms": 1898.0267,
+          "gap_nonzero_ms": 1723.0267
+        },
+        {
+          "pair": "pulse",
+          "first": "a07_0",
+          "second": "a07_1",
+          "spacing_ms": 648.6487,
+          "gap_full_ms": 478.6487,
+          "gap_nonzero_ms": 308.6487
+        },
+        {
+          "pair": "pulse",
+          "first": "a07_1",
+          "second": "a07_2",
+          "spacing_ms": 648.6486,
+          "gap_full_ms": 478.6486,
+          "gap_nonzero_ms": 308.6486
+        },
+        {
+          "pair": "pulse",
+          "first": "a07_2",
+          "second": "a07_3",
+          "spacing_ms": 648.6487,
+          "gap_full_ms": 478.6487,
+          "gap_nonzero_ms": 308.6487
+        },
+        {
+          "pair": "pulse",
+          "first": "a07_3",
+          "second": "a07_4",
+          "spacing_ms": 649.9368,
+          "gap_full_ms": 479.9368,
+          "gap_nonzero_ms": 309.9368
+        },
+        {
+          "pair": "pulse",
+          "first": "a07_4",
+          "second": "a07_5",
+          "spacing_ms": 649.9369,
+          "gap_full_ms": 479.9369,
+          "gap_nonzero_ms": 309.9369
+        },
+        {
+          "pair": "pulse",
+          "first": "a07_5",
+          "second": "a07_6",
+          "spacing_ms": 649.9368,
+          "gap_full_ms": 479.9368,
+          "gap_nonzero_ms": 309.9368
+        },
+        {
+          "pair": "pulse",
+          "first": "a07_6",
+          "second": "a07_7",
+          "spacing_ms": 649.9369,
+          "gap_full_ms": 479.9369,
+          "gap_nonzero_ms": 309.9369
+        },
+        {
+          "pair": "anchors",
+          "first": "a07_begin",
+          "second": "a07_down",
+          "spacing_ms": 1945.946,
+          "gap_full_ms": 1775.946,
+          "gap_nonzero_ms": 1605.946
+        },
+        {
+          "pair": "anchors",
+          "first": "a07_down",
+          "second": "a07_next",
+          "spacing_ms": 2599.7474,
+          "gap_full_ms": 2424.7474,
+          "gap_nonzero_ms": 2249.7474
+        },
+        {
+          "pair": "pulse",
+          "first": "a08_0",
+          "second": "a08_1",
+          "spacing_ms": 727.2728,
+          "gap_full_ms": 557.2728,
+          "gap_nonzero_ms": 387.2728
+        },
+        {
+          "pair": "pulse",
+          "first": "a08_1",
+          "second": "a08_2",
+          "spacing_ms": 727.2727,
+          "gap_full_ms": 557.2727,
+          "gap_nonzero_ms": 387.2727
+        },
+        {
+          "pair": "pulse",
+          "first": "a08_2",
+          "second": "a08_3",
+          "spacing_ms": 727.2727,
+          "gap_full_ms": 557.2727,
+          "gap_nonzero_ms": 387.2727
+        },
+        {
+          "pair": "pulse",
+          "first": "a08_3",
+          "second": "a08_4",
+          "spacing_ms": 363.6364,
+          "gap_full_ms": 193.6364,
+          "gap_nonzero_ms": 23.6364
+        },
+        {
+          "pair": "pulse",
+          "first": "a08_4",
+          "second": "a08_5",
+          "spacing_ms": 363.6363,
+          "gap_full_ms": 193.6363,
+          "gap_nonzero_ms": 23.6363
+        },
+        {
+          "pair": "pulse",
+          "first": "a08_5",
+          "second": "a08_6",
+          "spacing_ms": 363.6364,
+          "gap_full_ms": 193.6364,
+          "gap_nonzero_ms": 23.6364
+        },
+        {
+          "pair": "pulse",
+          "first": "a08_6",
+          "second": "a08_7",
+          "spacing_ms": 363.6364,
+          "gap_full_ms": 193.6364,
+          "gap_nonzero_ms": 23.6364
+        },
+        {
+          "pair": "anchors",
+          "first": "a08_begin",
+          "second": "a08_down",
+          "spacing_ms": 2181.8182,
+          "gap_full_ms": 2011.8182,
+          "gap_nonzero_ms": 1841.8182
+        },
+        {
+          "pair": "anchors",
+          "first": "a08_down",
+          "second": "a08_next",
+          "spacing_ms": 1454.5455,
+          "gap_full_ms": 1279.5455,
+          "gap_nonzero_ms": 1104.5455
+        },
+        {
+          "pair": "pulse",
+          "first": "a09_0",
+          "second": "a09_1",
+          "spacing_ms": 545.4545,
+          "gap_full_ms": 375.4545,
+          "gap_nonzero_ms": 205.4545
+        },
+        {
+          "pair": "pulse",
+          "first": "a09_1",
+          "second": "a09_2",
+          "spacing_ms": 545.4546,
+          "gap_full_ms": 375.4546,
+          "gap_nonzero_ms": 205.4546
+        },
+        {
+          "pair": "pulse",
+          "first": "a09_2",
+          "second": "a09_3",
+          "spacing_ms": 545.4545,
+          "gap_full_ms": 375.4545,
+          "gap_nonzero_ms": 205.4545
+        },
+        {
+          "pair": "pulse",
+          "first": "a09_3",
+          "second": "a09_4",
+          "spacing_ms": 545.4545,
+          "gap_full_ms": 375.4545,
+          "gap_nonzero_ms": 205.4545
+        },
+        {
+          "pair": "pulse",
+          "first": "a09_4",
+          "second": "a09_5",
+          "spacing_ms": 545.4546,
+          "gap_full_ms": 375.4546,
+          "gap_nonzero_ms": 205.4546
+        },
+        {
+          "pair": "pulse",
+          "first": "a09_5",
+          "second": "a09_6",
+          "spacing_ms": 545.4545,
+          "gap_full_ms": 375.4545,
+          "gap_nonzero_ms": 205.4545
+        },
+        {
+          "pair": "pulse",
+          "first": "a09_6",
+          "second": "a09_7",
+          "spacing_ms": 545.4546,
+          "gap_full_ms": 375.4546,
+          "gap_nonzero_ms": 205.4546
+        },
+        {
+          "pair": "pulse",
+          "first": "a09_7",
+          "second": "a09_8",
+          "spacing_ms": 545.4545,
+          "gap_full_ms": 375.4545,
+          "gap_nonzero_ms": 205.4545
+        },
+        {
+          "pair": "pulse",
+          "first": "a09_8",
+          "second": "a09_9",
+          "spacing_ms": 545.4546,
+          "gap_full_ms": 375.4546,
+          "gap_nonzero_ms": 205.4546
+        },
+        {
+          "pair": "pulse",
+          "first": "a09_9",
+          "second": "a09_10",
+          "spacing_ms": 545.4545,
+          "gap_full_ms": 375.4545,
+          "gap_nonzero_ms": 205.4545
+        },
+        {
+          "pair": "anchors",
+          "first": "a09_begin",
+          "second": "a09_down",
+          "spacing_ms": 3272.7272,
+          "gap_full_ms": 3102.7272,
+          "gap_nonzero_ms": 2932.7272
+        },
+        {
+          "pair": "anchors",
+          "first": "a09_down",
+          "second": "a09_next",
+          "spacing_ms": 2181.8182,
+          "gap_full_ms": 2006.8182,
+          "gap_nonzero_ms": 1831.8182
+        },
+        {
+          "pair": "pulse",
+          "first": "a10_0",
+          "second": "a10_1",
+          "spacing_ms": 500.0,
+          "gap_full_ms": 330.0,
+          "gap_nonzero_ms": 160.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a10_1",
+          "second": "a10_2",
+          "spacing_ms": 500.0,
+          "gap_full_ms": 330.0,
+          "gap_nonzero_ms": 160.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a10_2",
+          "second": "a10_3",
+          "spacing_ms": 500.0,
+          "gap_full_ms": 330.0,
+          "gap_nonzero_ms": 160.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a10_3",
+          "second": "a10_4",
+          "spacing_ms": 500.0,
+          "gap_full_ms": 330.0,
+          "gap_nonzero_ms": 160.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a10_4",
+          "second": "a10_5",
+          "spacing_ms": 500.0,
+          "gap_full_ms": 330.0,
+          "gap_nonzero_ms": 160.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a10_5",
+          "second": "a10_6",
+          "spacing_ms": 500.0,
+          "gap_full_ms": 330.0,
+          "gap_nonzero_ms": 160.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a10_6",
+          "second": "a10_7",
+          "spacing_ms": 500.0,
+          "gap_full_ms": 330.0,
+          "gap_nonzero_ms": 160.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a10_7",
+          "second": "a10_8",
+          "spacing_ms": 500.0,
+          "gap_full_ms": 330.0,
+          "gap_nonzero_ms": 160.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a10_8",
+          "second": "a10_9",
+          "spacing_ms": 500.0,
+          "gap_full_ms": 330.0,
+          "gap_nonzero_ms": 160.0
+        },
+        {
+          "pair": "anchors",
+          "first": "a10_begin",
+          "second": "a10_down",
+          "spacing_ms": 2500.0,
+          "gap_full_ms": 2330.0,
+          "gap_nonzero_ms": 2160.0
+        },
+        {
+          "pair": "anchors",
+          "first": "a10_down",
+          "second": "a10_next",
+          "spacing_ms": 2000.0,
+          "gap_full_ms": 1825.0,
+          "gap_nonzero_ms": 1650.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a14_0",
+          "second": "a14_1",
+          "spacing_ms": 750.0,
+          "gap_full_ms": 580.0,
+          "gap_nonzero_ms": 410.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a14_1",
+          "second": "a14_2",
+          "spacing_ms": 750.0,
+          "gap_full_ms": 580.0,
+          "gap_nonzero_ms": 410.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a14_2",
+          "second": "a14_3",
+          "spacing_ms": 750.0,
+          "gap_full_ms": 580.0,
+          "gap_nonzero_ms": 410.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a14_3",
+          "second": "a14_4",
+          "spacing_ms": 750.0,
+          "gap_full_ms": 580.0,
+          "gap_nonzero_ms": 410.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a14_4",
+          "second": "a14_5",
+          "spacing_ms": 750.0,
+          "gap_full_ms": 580.0,
+          "gap_nonzero_ms": 410.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a14_5",
+          "second": "a14_6",
+          "spacing_ms": 750.0,
+          "gap_full_ms": 580.0,
+          "gap_nonzero_ms": 410.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a14_6",
+          "second": "a14_7",
+          "spacing_ms": 750.0,
+          "gap_full_ms": 580.0,
+          "gap_nonzero_ms": 410.0
+        },
+        {
+          "pair": "anchors",
+          "first": "a14_begin",
+          "second": "a14_down",
+          "spacing_ms": 2250.0,
+          "gap_full_ms": 2080.0,
+          "gap_nonzero_ms": 1910.0
+        },
+        {
+          "pair": "anchors",
+          "first": "a14_down",
+          "second": "a14_next",
+          "spacing_ms": 3000.0,
+          "gap_full_ms": 2825.0,
+          "gap_nonzero_ms": 2650.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a16_0",
+          "second": "a16_1",
+          "spacing_ms": 937.5,
+          "gap_full_ms": 767.5,
+          "gap_nonzero_ms": 597.5
+        },
+        {
+          "pair": "pulse",
+          "first": "a16_1",
+          "second": "a16_2",
+          "spacing_ms": 937.5,
+          "gap_full_ms": 767.5,
+          "gap_nonzero_ms": 597.5
+        },
+        {
+          "pair": "pulse",
+          "first": "a16_2",
+          "second": "a16_3",
+          "spacing_ms": 1004.0938,
+          "gap_full_ms": 834.0938,
+          "gap_nonzero_ms": 664.0938
+        },
+        {
+          "pair": "pulse",
+          "first": "a16_3",
+          "second": "a16_4",
+          "spacing_ms": 1004.0939,
+          "gap_full_ms": 834.0939,
+          "gap_nonzero_ms": 664.0939
+        },
+        {
+          "pair": "pulse",
+          "first": "a16_4",
+          "second": "a16_5",
+          "spacing_ms": 1004.0938,
+          "gap_full_ms": 834.0938,
+          "gap_nonzero_ms": 664.0938
+        },
+        {
+          "pair": "pulse",
+          "first": "a16_5",
+          "second": "a16_6",
+          "spacing_ms": 1004.0939,
+          "gap_full_ms": 834.0939,
+          "gap_nonzero_ms": 664.0939
+        },
+        {
+          "pair": "anchors",
+          "first": "a16_begin",
+          "second": "a16_down",
+          "spacing_ms": 1875.0,
+          "gap_full_ms": 1705.0,
+          "gap_nonzero_ms": 1535.0
+        },
+        {
+          "pair": "anchors",
+          "first": "a16_down",
+          "second": "a16_next",
+          "spacing_ms": 4016.3754,
+          "gap_full_ms": 3841.3754,
+          "gap_nonzero_ms": 3666.3754
+        },
+        {
+          "pair": "pulse",
+          "first": "a17_0",
+          "second": "a17_1",
+          "spacing_ms": 645.2237,
+          "gap_full_ms": 475.2237,
+          "gap_nonzero_ms": 305.2237
+        },
+        {
+          "pair": "pulse",
+          "first": "a17_1",
+          "second": "a17_2",
+          "spacing_ms": 645.2238,
+          "gap_full_ms": 475.2238,
+          "gap_nonzero_ms": 305.2238
+        },
+        {
+          "pair": "pulse",
+          "first": "a17_2",
+          "second": "a17_3",
+          "spacing_ms": 645.2237,
+          "gap_full_ms": 475.2237,
+          "gap_nonzero_ms": 305.2237
+        },
+        {
+          "pair": "pulse",
+          "first": "a17_3",
+          "second": "a17_4",
+          "spacing_ms": 645.2237,
+          "gap_full_ms": 475.2237,
+          "gap_nonzero_ms": 305.2237
+        },
+        {
+          "pair": "pulse",
+          "first": "a17_4",
+          "second": "a17_5",
+          "spacing_ms": 645.2237,
+          "gap_full_ms": 475.2237,
+          "gap_nonzero_ms": 305.2237
+        },
+        {
+          "pair": "pulse",
+          "first": "a17_5",
+          "second": "a17_6",
+          "spacing_ms": 685.414,
+          "gap_full_ms": 515.414,
+          "gap_nonzero_ms": 345.414
+        },
+        {
+          "pair": "pulse",
+          "first": "a17_6",
+          "second": "a17_7",
+          "spacing_ms": 685.4139,
+          "gap_full_ms": 515.4139,
+          "gap_nonzero_ms": 345.4139
+        },
+        {
+          "pair": "pulse",
+          "first": "a17_7",
+          "second": "a17_8",
+          "spacing_ms": 685.4139,
+          "gap_full_ms": 515.4139,
+          "gap_nonzero_ms": 345.4139
+        },
+        {
+          "pair": "pulse",
+          "first": "a17_8",
+          "second": "a17_9",
+          "spacing_ms": 685.4139,
+          "gap_full_ms": 515.4139,
+          "gap_nonzero_ms": 345.4139
+        },
+        {
+          "pair": "anchors",
+          "first": "a17_begin",
+          "second": "a17_down",
+          "spacing_ms": 3226.1186,
+          "gap_full_ms": 3056.1186,
+          "gap_nonzero_ms": 2886.1186
+        },
+        {
+          "pair": "anchors",
+          "first": "a17_down",
+          "second": "a17_next",
+          "spacing_ms": 2741.6557,
+          "gap_full_ms": 2566.6557,
+          "gap_nonzero_ms": 2391.6557
+        },
+        {
+          "pair": "pulse",
+          "first": "a19_0",
+          "second": "a19_1",
+          "spacing_ms": 800.0,
+          "gap_full_ms": 630.0,
+          "gap_nonzero_ms": 460.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a19_1",
+          "second": "a19_2",
+          "spacing_ms": 800.0,
+          "gap_full_ms": 630.0,
+          "gap_nonzero_ms": 460.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a19_2",
+          "second": "a19_3",
+          "spacing_ms": 800.0,
+          "gap_full_ms": 630.0,
+          "gap_nonzero_ms": 460.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a19_3",
+          "second": "a19_4",
+          "spacing_ms": 800.0,
+          "gap_full_ms": 630.0,
+          "gap_nonzero_ms": 460.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a19_4",
+          "second": "a19_5",
+          "spacing_ms": 800.0,
+          "gap_full_ms": 630.0,
+          "gap_nonzero_ms": 460.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a19_5",
+          "second": "a19_6",
+          "spacing_ms": 800.0,
+          "gap_full_ms": 630.0,
+          "gap_nonzero_ms": 460.0
+        },
+        {
+          "pair": "anchors",
+          "first": "a19_begin",
+          "second": "a19_down",
+          "spacing_ms": 1600.0,
+          "gap_full_ms": 1430.0,
+          "gap_nonzero_ms": 1260.0
+        },
+        {
+          "pair": "anchors",
+          "first": "a19_down",
+          "second": "a19_next",
+          "spacing_ms": 3200.0,
+          "gap_full_ms": 3025.0,
+          "gap_nonzero_ms": 2850.0
+        },
+        {
+          "pair": "pulse",
+          "first": "a20_0",
+          "second": "a20_1",
+          "spacing_ms": 638.2978,
+          "gap_full_ms": 468.2978,
+          "gap_nonzero_ms": 298.2978
+        },
+        {
+          "pair": "pulse",
+          "first": "a20_1",
+          "second": "a20_2",
+          "spacing_ms": 638.2979,
+          "gap_full_ms": 468.2979,
+          "gap_nonzero_ms": 298.2979
+        },
+        {
+          "pair": "pulse",
+          "first": "a20_2",
+          "second": "a20_3",
+          "spacing_ms": 638.2979,
+          "gap_full_ms": 468.2979,
+          "gap_nonzero_ms": 298.2979
+        },
+        {
+          "pair": "pulse",
+          "first": "a20_3",
+          "second": "a20_4",
+          "spacing_ms": 638.2979,
+          "gap_full_ms": 468.2979,
+          "gap_nonzero_ms": 298.2979
+        },
+        {
+          "pair": "pulse",
+          "first": "a20_4",
+          "second": "a20_5",
+          "spacing_ms": 638.2978,
+          "gap_full_ms": 468.2978,
+          "gap_nonzero_ms": 298.2978
+        },
+        {
+          "pair": "pulse",
+          "first": "a20_5",
+          "second": "a20_6",
+          "spacing_ms": 638.2979,
+          "gap_full_ms": 468.2979,
+          "gap_nonzero_ms": 298.2979
+        },
+        {
+          "pair": "pulse",
+          "first": "a20_6",
+          "second": "a20_7",
+          "spacing_ms": 638.2979,
+          "gap_full_ms": 468.2979,
+          "gap_nonzero_ms": 298.2979
+        },
+        {
+          "pair": "pulse",
+          "first": "a20_7",
+          "second": "a20_8",
+          "spacing_ms": 638.2979,
+          "gap_full_ms": 468.2979,
+          "gap_nonzero_ms": 298.2979
+        },
+        {
+          "pair": "pulse",
+          "first": "a20_8",
+          "second": "a20_9",
+          "spacing_ms": 638.2978,
+          "gap_full_ms": 468.2978,
+          "gap_nonzero_ms": 298.2978
+        },
+        {
+          "pair": "pulse",
+          "first": "a20_9",
+          "second": "a20_10",
+          "spacing_ms": 638.2979,
+          "gap_full_ms": 468.2979,
+          "gap_nonzero_ms": 298.2979
+        },
+        {
+          "pair": "anchors",
+          "first": "a20_begin",
+          "second": "a20_down",
+          "spacing_ms": 3829.7872,
+          "gap_full_ms": 3659.7872,
+          "gap_nonzero_ms": 3489.7872
+        },
+        {
+          "pair": "anchors",
+          "first": "a20_down",
+          "second": "a20_next",
+          "spacing_ms": 2553.1915,
+          "gap_full_ms": 2378.1915,
+          "gap_nonzero_ms": 2203.1915
+        }
+      ],
+      "closest": {
+        "pair": "pulse",
+        "first": "a01_0",
+        "second": "a01_1",
+        "spacing_ms": 350.8772,
+        "gap_full_ms": 180.8772,
+        "gap_nonzero_ms": 10.8772
+      },
+      "interpolation": [
+        {
+          "id": "a01",
+          "linear_approximation_error_ms": 0.0,
+          "min_beat_ms": 350.8772
+        },
+        {
+          "id": "a03",
+          "linear_approximation_error_ms": 5e-05,
+          "min_beat_ms": 518.2566
+        },
+        {
+          "id": "a07",
+          "linear_approximation_error_ms": 5e-05,
+          "min_beat_ms": 648.6486
+        },
+        {
+          "id": "a08",
+          "linear_approximation_error_ms": 7e-05,
+          "min_beat_ms": 363.6363
+        },
+        {
+          "id": "a09",
+          "linear_approximation_error_ms": 5e-05,
+          "min_beat_ms": 545.4545
+        },
+        {
+          "id": "a10",
+          "linear_approximation_error_ms": 0.0,
+          "min_beat_ms": 500.0
+        },
+        {
+          "id": "a14",
+          "linear_approximation_error_ms": 0.0,
+          "min_beat_ms": 750.0
+        },
+        {
+          "id": "a16",
+          "linear_approximation_error_ms": 5e-05,
+          "min_beat_ms": 937.5
+        },
+        {
+          "id": "a17",
+          "linear_approximation_error_ms": 8e-05,
+          "min_beat_ms": 645.2237
+        },
+        {
+          "id": "a19",
+          "linear_approximation_error_ms": 0.0,
+          "min_beat_ms": 800.0
+        },
+        {
+          "id": "a20",
+          "linear_approximation_error_ms": 7e-05,
+          "min_beat_ms": 638.2978
+        }
+      ],
+      "shared_across_stems": [],
+      "clip_edges": [],
+      "within_event_constraints": [],
+      "scope": "Nearby alternative events in same reel and field. Release, last onset, and cross-channel handoffs are separate fields. Contract constraints still apply."
+    },
+    "r04": {
+      "status": "PASS",
+      "comparisons": [
+        {
+          "pair": "start",
+          "first": "a02s1",
+          "second": "a02s2",
+          "spacing_ms": 2800.0,
+          "gap_full_ms": 2520.0,
+          "gap_nonzero_ms": 2240.0
+        },
+        {
+          "pair": "end",
+          "first": "a02s1",
+          "second": "a02s2",
+          "spacing_ms": 3022.5,
+          "gap_full_ms": 2662.5,
+          "gap_nonzero_ms": 2302.5
+        },
+        {
+          "pair": "inter-group",
+          "first": "a02s1",
+          "second": "a02s2",
+          "spacing_ms": 1022.5,
+          "gap_full_ms": 702.5,
+          "gap_nonzero_ms": 382.5
+        },
+        {
+          "pair": "start",
+          "first": "a02s1",
+          "second": "a02s3",
+          "spacing_ms": 6400.0,
+          "gap_full_ms": 6120.0,
+          "gap_nonzero_ms": 5840.0
+        },
+        {
+          "pair": "end",
+          "first": "a02s1",
+          "second": "a02s3",
+          "spacing_ms": 6400.0,
+          "gap_full_ms": 6040.0,
+          "gap_nonzero_ms": 5680.0
+        },
+        {
+          "pair": "inter-group",
+          "first": "a02s1",
+          "second": "a02s3",
+          "spacing_ms": 4622.5,
+          "gap_full_ms": 4302.5,
+          "gap_nonzero_ms": 3982.5
+        },
+        {
+          "pair": "start",
+          "first": "a02s1",
+          "second": "a02s4",
+          "spacing_ms": 9200.0,
+          "gap_full_ms": 8920.0,
+          "gap_nonzero_ms": 8640.0
+        },
+        {
+          "pair": "end",
+          "first": "a02s1",
+          "second": "a02s4",
+          "spacing_ms": 9422.5,
+          "gap_full_ms": 9062.5,
+          "gap_nonzero_ms": 8702.5
+        },
+        {
+          "pair": "inter-group",
+          "first": "a02s1",
+          "second": "a02s4",
+          "spacing_ms": 7422.5,
+          "gap_full_ms": 7102.5,
+          "gap_nonzero_ms": 6782.5
+        },
+        {
+          "pair": "start",
+          "first": "a02s2",
+          "second": "a02s3",
+          "spacing_ms": 3600.0,
+          "gap_full_ms": 3320.0,
+          "gap_nonzero_ms": 3040.0
+        },
+        {
+          "pair": "end",
+          "first": "a02s2",
+          "second": "a02s3",
+          "spacing_ms": 3377.5,
+          "gap_full_ms": 3017.5,
+          "gap_nonzero_ms": 2657.5
+        },
+        {
+          "pair": "inter-group",
+          "first": "a02s2",
+          "second": "a02s3",
+          "spacing_ms": 1600.0,
+          "gap_full_ms": 1280.0,
+          "gap_nonzero_ms": 960.0
+        },
+        {
+          "pair": "start",
+          "first": "a02s2",
+          "second": "a02s4",
+          "spacing_ms": 6400.0,
+          "gap_full_ms": 6120.0,
+          "gap_nonzero_ms": 5840.0
+        },
+        {
+          "pair": "end",
+          "first": "a02s2",
+          "second": "a02s4",
+          "spacing_ms": 6400.0,
+          "gap_full_ms": 6040.0,
+          "gap_nonzero_ms": 5680.0
+        },
+        {
+          "pair": "inter-group",
+          "first": "a02s2",
+          "second": "a02s4",
+          "spacing_ms": 4400.0,
+          "gap_full_ms": 4080.0,
+          "gap_nonzero_ms": 3760.0
+        },
+        {
+          "pair": "start",
+          "first": "a02s3",
+          "second": "a02s4",
+          "spacing_ms": 2800.0,
+          "gap_full_ms": 2520.0,
+          "gap_nonzero_ms": 2240.0
+        },
+        {
+          "pair": "end",
+          "first": "a02s3",
+          "second": "a02s4",
+          "spacing_ms": 3022.5,
+          "gap_full_ms": 2662.5,
+          "gap_nonzero_ms": 2302.5
+        },
+        {
+          "pair": "inter-group",
+          "first": "a02s3",
+          "second": "a02s4",
+          "spacing_ms": 1022.5,
+          "gap_full_ms": 702.5,
+          "gap_nonzero_ms": 382.5
+        },
+        {
+          "pair": "start",
+          "first": "a03s1",
+          "second": "a03s2",
+          "spacing_ms": 3934.4263,
+          "gap_full_ms": 3654.4263,
+          "gap_nonzero_ms": 3374.4263
+        },
+        {
+          "pair": "end",
+          "first": "a03s1",
+          "second": "a03s2",
+          "spacing_ms": 4795.082,
+          "gap_full_ms": 4435.082,
+          "gap_nonzero_ms": 4075.082
+        },
+        {
+          "pair": "inter-group",
+          "first": "a03s1",
+          "second": "a03s2",
+          "spacing_ms": 860.6558,
+          "gap_full_ms": 540.6558,
+          "gap_nonzero_ms": 220.6558
+        },
+        {
+          "pair": "start",
+          "first": "a05s1",
+          "second": "a05s2",
+          "spacing_ms": 3200.0,
+          "gap_full_ms": 2920.0,
+          "gap_nonzero_ms": 2640.0
+        },
+        {
+          "pair": "end",
+          "first": "a05s1",
+          "second": "a05s2",
+          "spacing_ms": 4000.0,
+          "gap_full_ms": 3640.0,
+          "gap_nonzero_ms": 3280.0
+        },
+        {
+          "pair": "inter-group",
+          "first": "a05s1",
+          "second": "a05s2",
+          "spacing_ms": 1900.0,
+          "gap_full_ms": 1580.0,
+          "gap_nonzero_ms": 1260.0
+        },
+        {
+          "pair": "start",
+          "first": "a05s1",
+          "second": "a05s3",
+          "spacing_ms": 6400.0,
+          "gap_full_ms": 6120.0,
+          "gap_nonzero_ms": 5840.0
+        },
+        {
+          "pair": "end",
+          "first": "a05s1",
+          "second": "a05s3",
+          "spacing_ms": 6400.0,
+          "gap_full_ms": 6040.0,
+          "gap_nonzero_ms": 5680.0
+        },
+        {
+          "pair": "inter-group",
+          "first": "a05s1",
+          "second": "a05s3",
+          "spacing_ms": 5100.0,
+          "gap_full_ms": 4780.0,
+          "gap_nonzero_ms": 4460.0
+        },
+        {
+          "pair": "start",
+          "first": "a05s2",
+          "second": "a05s3",
+          "spacing_ms": 3200.0,
+          "gap_full_ms": 2920.0,
+          "gap_nonzero_ms": 2640.0
+        },
+        {
+          "pair": "end",
+          "first": "a05s2",
+          "second": "a05s3",
+          "spacing_ms": 2400.0,
+          "gap_full_ms": 2040.0,
+          "gap_nonzero_ms": 1680.0
+        },
+        {
+          "pair": "inter-group",
+          "first": "a05s2",
+          "second": "a05s3",
+          "spacing_ms": 1100.0,
+          "gap_full_ms": 780.0,
+          "gap_nonzero_ms": 460.0
+        }
+      ],
+      "closest": {
+        "pair": "inter-group",
+        "first": "a03s1",
+        "second": "a03s2",
+        "spacing_ms": 860.6558,
+        "gap_full_ms": 540.6558,
+        "gap_nonzero_ms": 220.6558
+      },
+      "interpolation": [],
+      "shared_across_stems": [],
+      "clip_edges": [],
+      "within_event_constraints": [
+        {
+          "id": "a06s1",
+          "why": "duration_constraint",
+          "span": 0.6153846000000005,
+          "minimum": 0.3
+        }
+      ],
+      "scope": "Nearby alternative events in same reel and field. Release, last onset, and cross-channel handoffs are separate fields. Contract constraints still apply."
+    },
+    "r05": {
+      "status": "PASS",
+      "comparisons": [],
+      "closest": null,
+      "interpolation": [],
+      "shared_across_stems": [],
+      "clip_edges": [
+        {
+          "id": "m2",
+          "side": "in",
+          "nearest_s": 0.14087,
+          "full_margin_s": 0.06087,
+          "partial_may_cross": true
+        },
+        {
+          "id": "m2",
+          "side": "out",
+          "nearest_s": 0.37565,
+          "full_margin_s": 0.29565,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m11",
+          "side": "in",
+          "nearest_s": 7.04962,
+          "full_margin_s": 6.96962,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m11",
+          "side": "out",
+          "nearest_s": 0.32962,
+          "full_margin_s": 0.24962,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m4",
+          "side": "in",
+          "nearest_s": 0.24174,
+          "full_margin_s": 0.16174,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m4",
+          "side": "out",
+          "nearest_s": 0.18957,
+          "full_margin_s": 0.10957,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m1",
+          "side": "in",
+          "nearest_s": 9.18983,
+          "full_margin_s": 9.10983,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m1",
+          "side": "out",
+          "nearest_s": 4.46983,
+          "full_margin_s": 4.38983,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m7",
+          "side": "in",
+          "nearest_s": 10.26844,
+          "full_margin_s": 10.18844,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m7",
+          "side": "out",
+          "nearest_s": 4.02844,
+          "full_margin_s": 3.94844,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m9",
+          "side": "in",
+          "nearest_s": 0.24522,
+          "full_margin_s": 0.16522,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m9",
+          "side": "out",
+          "nearest_s": 0.21391,
+          "full_margin_s": 0.13391,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m6",
+          "side": "in",
+          "nearest_s": 19.28962,
+          "full_margin_s": 19.20962,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m6",
+          "side": "out",
+          "nearest_s": 27.52962,
+          "full_margin_s": 27.44962,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m8",
+          "side": "in",
+          "nearest_s": 0.16112,
+          "full_margin_s": 0.08112,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m8",
+          "side": "out",
+          "nearest_s": 6.72112,
+          "full_margin_s": 6.64112,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m3",
+          "side": "in",
+          "nearest_s": 0.24,
+          "full_margin_s": 0.16,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m3",
+          "side": "out",
+          "nearest_s": 0.21805,
+          "full_margin_s": 0.13805,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m12",
+          "side": "in",
+          "nearest_s": 9.15875,
+          "full_margin_s": 9.07875,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m12",
+          "side": "out",
+          "nearest_s": 17.15875,
+          "full_margin_s": 17.07875,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m5",
+          "side": "in",
+          "nearest_s": 0.8,
+          "full_margin_s": 0.72,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m5",
+          "side": "out",
+          "nearest_s": 0.38261,
+          "full_margin_s": 0.30261,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m10",
+          "side": "in",
+          "nearest_s": 0.51453,
+          "full_margin_s": 0.43453,
+          "partial_may_cross": false
+        },
+        {
+          "id": "m10",
+          "side": "out",
+          "nearest_s": 0.22484,
+          "full_margin_s": 0.14484,
+          "partial_may_cross": false
+        }
+      ],
+      "within_event_constraints": [],
+      "scope": "Nearby alternative events in same reel and field. Release, last onset, and cross-channel handoffs are separate fields. Contract constraints still apply."
+    },
+    "r06": {
+      "status": "PASS",
+      "comparisons": [
+        {
+          "pair": "start",
+          "first": "h1",
+          "second": "h2",
+          "spacing_ms": 6774.1935,
+          "gap_full_ms": 6474.1935,
+          "gap_nonzero_ms": 6174.1935
+        },
+        {
+          "pair": "end",
+          "first": "h1",
+          "second": "h2",
+          "spacing_ms": 8709.6775,
+          "gap_full_ms": 8409.6775,
+          "gap_nonzero_ms": 8109.6775
+        },
+        {
+          "pair": "start",
+          "first": "h3",
+          "second": "h4",
+          "spacing_ms": 4354.8387,
+          "gap_full_ms": 4054.8387,
+          "gap_nonzero_ms": 3754.8387
+        },
+        {
+          "pair": "end",
+          "first": "h3",
+          "second": "h4",
+          "spacing_ms": 3870.9678,
+          "gap_full_ms": 3570.9678,
+          "gap_nonzero_ms": 3270.9678
+        },
+        {
+          "pair": "start",
+          "first": "h5",
+          "second": "h6",
+          "spacing_ms": 12580.6451,
+          "gap_full_ms": 12280.6451,
+          "gap_nonzero_ms": 11980.6451
+        },
+        {
+          "pair": "end",
+          "first": "h5",
+          "second": "h6",
+          "spacing_ms": 7741.9355,
+          "gap_full_ms": 7441.9355,
+          "gap_nonzero_ms": 7141.9355
+        },
+        {
+          "pair": "start",
+          "first": "h7",
+          "second": "h8",
+          "spacing_ms": 3870.9677,
+          "gap_full_ms": 3570.9677,
+          "gap_nonzero_ms": 3270.9677
+        },
+        {
+          "pair": "end",
+          "first": "h7",
+          "second": "h8",
+          "spacing_ms": 11612.9033,
+          "gap_full_ms": 11312.9033,
+          "gap_nonzero_ms": 11012.9033
+        },
+        {
+          "pair": "start",
+          "first": "h9",
+          "second": "h10",
+          "spacing_ms": 11612.9032,
+          "gap_full_ms": 11312.9032,
+          "gap_nonzero_ms": 11012.9032
+        },
+        {
+          "pair": "end",
+          "first": "h9",
+          "second": "h10",
+          "spacing_ms": 3991.9355,
+          "gap_full_ms": 3691.9355,
+          "gap_nonzero_ms": 3391.9355
+        },
+        {
+          "pair": "start",
+          "first": "h11",
+          "second": "h12",
+          "spacing_ms": 3870.9677,
+          "gap_full_ms": 3570.9677,
+          "gap_nonzero_ms": 3270.9677
+        },
+        {
+          "pair": "end",
+          "first": "h11",
+          "second": "h12",
+          "spacing_ms": 10645.1613,
+          "gap_full_ms": 10345.1613,
+          "gap_nonzero_ms": 10045.1613
+        },
+        {
+          "pair": "start",
+          "first": "h13",
+          "second": "h14",
+          "spacing_ms": 1935.4839,
+          "gap_full_ms": 1635.4839,
+          "gap_nonzero_ms": 1335.4839
+        },
+        {
+          "pair": "end",
+          "first": "h13",
+          "second": "h14",
+          "spacing_ms": 9677.4193,
+          "gap_full_ms": 9377.4193,
+          "gap_nonzero_ms": 9077.4193
+        },
+        {
+          "pair": "start",
+          "first": "h15",
+          "second": "h16",
+          "spacing_ms": 6774.1935,
+          "gap_full_ms": 6474.1935,
+          "gap_nonzero_ms": 6174.1935
+        },
+        {
+          "pair": "end",
+          "first": "h15",
+          "second": "h16",
+          "spacing_ms": 12580.6452,
+          "gap_full_ms": 12280.6452,
+          "gap_nonzero_ms": 11980.6452
+        },
+        {
+          "pair": "start",
+          "first": "h17",
+          "second": "h18",
+          "spacing_ms": 3870.9678,
+          "gap_full_ms": 3570.9678,
+          "gap_nonzero_ms": 3270.9678
+        },
+        {
+          "pair": "end",
+          "first": "h17",
+          "second": "h18",
+          "spacing_ms": 3870.9677,
+          "gap_full_ms": 3570.9677,
+          "gap_nonzero_ms": 3270.9677
+        }
+      ],
+      "closest": {
+        "pair": "start",
+        "first": "h13",
+        "second": "h14",
+        "spacing_ms": 1935.4839,
+        "gap_full_ms": 1635.4839,
+        "gap_nonzero_ms": 1335.4839
+      },
+      "interpolation": [],
+      "shared_across_stems": [
+        {
+          "roll": "a01",
+          "end": "h1",
+          "start": "h2",
+          "stems": [
+            "s2",
+            "s3"
+          ],
+          "time": 15.7490039
+        },
+        {
+          "roll": "a03",
+          "end": "h5",
+          "start": "h6",
+          "stems": [
+            "s2",
+            "s1"
+          ],
+          "time": 19.3393265
+        },
+        {
+          "roll": "a04",
+          "end": "h7",
+          "start": "h8",
+          "stems": [
+            "s2",
+            "s1"
+          ],
+          "time": 6.5741652
+        },
+        {
+          "roll": "a05",
+          "end": "h9",
+          "start": "h10",
+          "stems": [
+            "s3",
+            "s1"
+          ],
+          "time": 18.2735201
+        },
+        {
+          "roll": "a06",
+          "end": "h11",
+          "start": "h12",
+          "stems": [
+            "s3",
+            "s2"
+          ],
+          "time": 9.7180362
+        },
+        {
+          "roll": "a07",
+          "end": "h13",
+          "start": "h14",
+          "stems": [
+            "s3",
+            "s1"
+          ],
+          "time": 8.1702943
+        },
+        {
+          "roll": "a08",
+          "end": "h15",
+          "start": "h16",
+          "stems": [
+            "s2",
+            "s1"
+          ],
+          "time": 14.0961007
+        },
+        {
+          "roll": "a09",
+          "end": "h17",
+          "start": "h18",
+          "stems": [
+            "s3",
+            "s2"
+          ],
+          "time": 12.7135201
+        }
+      ],
+      "clip_edges": [],
+      "within_event_constraints": [],
+      "scope": "Nearby alternative events in same reel and field. Release, last onset, and cross-channel handoffs are separate fields. Contract constraints still apply."
+    },
+    "r07": {
+      "status": "PASS",
+      "comparisons": [
+        {
+          "pair": "cut",
+          "first": "a01cut1",
+          "second": "a01cut2",
+          "spacing_ms": 11186.2647,
+          "gap_full_ms": 10826.2647,
+          "gap_nonzero_ms": 10466.2647
+        },
+        {
+          "pair": "cut",
+          "first": "a01cut2",
+          "second": "a01cut3",
+          "spacing_ms": 6020.8865,
+          "gap_full_ms": 5660.8865,
+          "gap_nonzero_ms": 5300.8865
+        },
+        {
+          "pair": "cut",
+          "first": "a01cut3",
+          "second": "a01cut4",
+          "spacing_ms": 1956.5218,
+          "gap_full_ms": 1596.5218,
+          "gap_nonzero_ms": 1236.5218
+        },
+        {
+          "pair": "cut",
+          "first": "a02cut1",
+          "second": "a02cut2",
+          "spacing_ms": 6436.073,
+          "gap_full_ms": 6076.073,
+          "gap_nonzero_ms": 5716.073
+        },
+        {
+          "pair": "cut",
+          "first": "a02cut2",
+          "second": "a02cut3",
+          "spacing_ms": 3705.6382,
+          "gap_full_ms": 3345.6382,
+          "gap_nonzero_ms": 2985.6382
+        },
+        {
+          "pair": "cut",
+          "first": "a02cut3",
+          "second": "a02cut4",
+          "spacing_ms": 3613.2607,
+          "gap_full_ms": 3253.2607,
+          "gap_nonzero_ms": 2893.2607
+        },
+        {
+          "pair": "cut",
+          "first": "a03cut1",
+          "second": "a03cut2",
+          "spacing_ms": 6254.0109,
+          "gap_full_ms": 5894.0109,
+          "gap_nonzero_ms": 5534.0109
+        },
+        {
+          "pair": "cut",
+          "first": "a03cut2",
+          "second": "a03cut3",
+          "spacing_ms": 7928.7523,
+          "gap_full_ms": 7568.7523,
+          "gap_nonzero_ms": 7208.7523
+        },
+        {
+          "pair": "cut",
+          "first": "a03cut3",
+          "second": "a03cut4",
+          "spacing_ms": 2181.8182,
+          "gap_full_ms": 1821.8182,
+          "gap_nonzero_ms": 1461.8182
+        },
+        {
+          "pair": "cut",
+          "first": "a04cut1",
+          "second": "a04cut2",
+          "spacing_ms": 9778.2081,
+          "gap_full_ms": 9418.2081,
+          "gap_nonzero_ms": 9058.2081
+        },
+        {
+          "pair": "cut",
+          "first": "a04cut2",
+          "second": "a04cut3",
+          "spacing_ms": 3960.4594,
+          "gap_full_ms": 3600.4594,
+          "gap_nonzero_ms": 3240.4594
+        },
+        {
+          "pair": "cut",
+          "first": "a04cut3",
+          "second": "a04cut4",
+          "spacing_ms": 2006.9032,
+          "gap_full_ms": 1646.9032,
+          "gap_nonzero_ms": 1286.9032
+        }
+      ],
+      "closest": {
+        "pair": "cut",
+        "first": "a01cut3",
+        "second": "a01cut4",
+        "spacing_ms": 1956.5218,
+        "gap_full_ms": 1596.5218,
+        "gap_nonzero_ms": 1236.5218
+      },
+      "interpolation": [],
+      "shared_across_stems": [],
+      "clip_edges": [],
+      "within_event_constraints": [],
+      "scope": "Nearby alternative events in same reel and field. Release, last onset, and cross-channel handoffs are separate fields. Contract constraints still apply."
+    }
+  }
+}

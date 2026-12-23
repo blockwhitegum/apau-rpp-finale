@@ -1,0 +1,1014 @@
+{
+  "task": "r02",
+  "authority": "PREEXISTING_SESSION_EVENTS",
+  "audibility": "PENDING",
+  "targets": [
+    {
+      "id": "a01g1",
+      "roll": "a01",
+      "values": {
+        "start": 7.166879,
+        "end": 8.5514944
+      },
+      "source_rule": "主唱或说唱主线的 Note Off 到下一个 Note On。对齐伴奏后检查空档中心与两肩的差异电平。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24346,
+          "end_line": 24347,
+          "item": 23764,
+          "pitch": 61,
+          "vel": 100,
+          "tick": 81120,
+          "qn": 181.0,
+          "on": 78.4561098,
+          "off": 78.68687903,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24348,
+          "end_line": 24349,
+          "item": 23764,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 82800,
+          "qn": 184.5,
+          "on": 80.07149442,
+          "off": 80.30226365,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -14.71,
+        -23.85,
+        -16.73
+      ]
+    },
+    {
+      "id": "a01g2",
+      "roll": "a01",
+      "values": {
+        "start": 12.7053406,
+        "end": 13.6284175
+      },
+      "source_rule": "主唱或说唱主线的 Note Off 到下一个 Note On。对齐伴奏后检查空档中心与两肩的差异电平。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24382,
+          "end_line": 24383,
+          "item": 23764,
+          "pitch": 54,
+          "vel": 100,
+          "tick": 86880,
+          "qn": 193.0,
+          "on": 83.99457134,
+          "off": 84.22534057,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24384,
+          "end_line": 24385,
+          "item": 23764,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 88080,
+          "qn": 195.5,
+          "on": 85.14841749,
+          "off": 85.37918673,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -16.46,
+        -23.88,
+        -13.0
+      ]
+    },
+    {
+      "id": "a01g3",
+      "roll": "a01",
+      "values": {
+        "start": 20.7822636,
+        "end": 36.0130329
+      },
+      "source_rule": "主唱或说唱主线的 Note Off 到下一个 Note On。对齐伴奏后检查空档中心与两肩的差异电平。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24432,
+          "end_line": 24433,
+          "item": 23764,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 95280,
+          "qn": 210.5,
+          "on": 92.07149442,
+          "off": 92.30226365,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24434,
+          "end_line": 24435,
+          "item": 23764,
+          "pitch": 65,
+          "vel": 100,
+          "tick": 111360,
+          "qn": 244.0,
+          "on": 107.53303288,
+          "off": 107.99457134,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -11.77,
+        -26.47,
+        -14.13
+      ]
+    },
+    {
+      "id": "a02g1",
+      "roll": "a02",
+      "values": {
+        "start": 1.5593103,
+        "end": 2.3868966
+      },
+      "source_rule": "主唱或说唱主线的 Note Off 到下一个 Note On。对齐伴奏后检查空档中心与两肩的差异电平。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24063,
+          "end_line": 24064,
+          "item": 23988,
+          "pitch": 63,
+          "vel": 100,
+          "tick": 19920,
+          "qn": 53.5,
+          "on": 17.17241379,
+          "off": 17.37931034,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24065,
+          "end_line": 24066,
+          "item": 23988,
+          "pitch": 63,
+          "vel": 100,
+          "tick": 21120,
+          "qn": 56.0,
+          "on": 18.20689655,
+          "off": 18.4137931,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -13.73,
+        -29.37,
+        -14.69
+      ]
+    },
+    {
+      "id": "a02g2",
+      "roll": "a02",
+      "values": {
+        "start": 4.8696552,
+        "end": 5.6972414
+      },
+      "source_rule": "主唱或说唱主线的 Note Off 到下一个 Note On。对齐伴奏后检查空档中心与两肩的差异电平。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24081,
+          "end_line": 24082,
+          "item": 23988,
+          "pitch": 63,
+          "vel": 100,
+          "tick": 23760,
+          "qn": 61.5,
+          "on": 20.48275862,
+          "off": 20.68965517,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24083,
+          "end_line": 24084,
+          "item": 23988,
+          "pitch": 68,
+          "vel": 100,
+          "tick": 24960,
+          "qn": 64.0,
+          "on": 21.51724138,
+          "off": 21.62068966,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -13.57,
+        -28.21,
+        -13.91
+      ]
+    },
+    {
+      "id": "a03g1",
+      "roll": "a03",
+      "values": {
+        "start": 8.9201802,
+        "end": 10.2174775
+      },
+      "source_rule": "主唱或说唱主线的 Note Off 到下一个 Note On。对齐伴奏后检查空档中心与两肩的差异电平。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 35950,
+          "end_line": 35951,
+          "item": 35643,
+          "pitch": 65,
+          "vel": 100,
+          "tick": 61200,
+          "qn": 139.5,
+          "on": 42.01801802,
+          "off": 42.18018018,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 35953,
+          "end_line": 35954,
+          "item": 35643,
+          "pitch": 70,
+          "vel": 100,
+          "tick": 63360,
+          "qn": 144.0,
+          "on": 43.47747748,
+          "off": 43.63963964,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -17.06,
+        -31.7,
+        -14.23
+      ]
+    },
+    {
+      "id": "a04g1",
+      "roll": "a04",
+      "values": {
+        "start": 5.5732209,
+        "end": 19.0426087
+      },
+      "source_rule": "主唱或说唱主线的 Note Off 到下一个 Note On。对齐伴奏后检查空档中心与两肩的差异电平。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 37723,
+          "end_line": 37724,
+          "item": 37525,
+          "pitch": 64,
+          "vel": 100,
+          "tick": 47040,
+          "qn": 110.0,
+          "on": 40.43505768,
+          "off": 40.84322095,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 37726,
+          "end_line": 37727,
+          "item": 37525,
+          "pitch": 64,
+          "vel": 100,
+          "tick": 63360,
+          "qn": 144.0,
+          "on": 54.3126087,
+          "off": 54.51669034,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -14.63,
+        -20.78,
+        -13.85
+      ]
+    },
+    {
+      "id": "a05g1",
+      "roll": "a05",
+      "values": {
+        "start": 3.0654317,
+        "end": 4.3654317
+      },
+      "source_rule": "主唱或说唱主线的 Note Off 到下一个 Note On。对齐伴奏后检查空档中心与两肩的差异电平。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY RAP",
+          "line": 30743,
+          "end_line": 30744,
+          "item": 30717,
+          "pitch": 60,
+          "vel": 100,
+          "tick": 10080,
+          "qn": 33.0,
+          "on": 3.42543174,
+          "off": 3.72543174,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY RAP",
+          "line": 30745,
+          "end_line": 30746,
+          "item": 30717,
+          "pitch": 60,
+          "vel": 100,
+          "tick": 12000,
+          "qn": 37.0,
+          "on": 5.02543174,
+          "off": 5.32543174,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -19.44,
+        -32.14,
+        -16.86
+      ]
+    },
+    {
+      "id": "a05g2",
+      "roll": "a05",
+      "values": {
+        "start": 6.2654317,
+        "end": 6.9654317
+      },
+      "source_rule": "主唱或说唱主线的 Note Off 到下一个 Note On。对齐伴奏后检查空档中心与两肩的差异电平。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY RAP",
+          "line": 30749,
+          "end_line": 30750,
+          "item": 30717,
+          "pitch": 60,
+          "vel": 100,
+          "tick": 13920,
+          "qn": 41.0,
+          "on": 6.62543174,
+          "off": 6.92543174,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY RAP",
+          "line": 30751,
+          "end_line": 30752,
+          "item": 30717,
+          "pitch": 60,
+          "vel": 100,
+          "tick": 15120,
+          "qn": 43.5,
+          "on": 7.62543174,
+          "off": 7.72543174,
+          "use": "on"
+        }
+      ],
+      "optional": true,
+      "contrast_db": [
+        -14.76,
+        -32.39,
+        -20.66
+      ]
+    },
+    {
+      "id": "a05g3",
+      "roll": "a05",
+      "values": {
+        "start": 7.1654317,
+        "end": 10.3654317
+      },
+      "source_rule": "主唱或说唱主线的 Note Off 到下一个 Note On。对齐伴奏后检查空档中心与两肩的差异电平。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY RAP",
+          "line": 30753,
+          "end_line": 30754,
+          "item": 30717,
+          "pitch": 60,
+          "vel": 100,
+          "tick": 15240,
+          "qn": 43.75,
+          "on": 7.72543174,
+          "off": 7.82543174,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY RAP",
+          "line": 30755,
+          "end_line": 30756,
+          "item": 30717,
+          "pitch": 53,
+          "vel": 100,
+          "tick": 19200,
+          "qn": 52.0,
+          "on": 11.02543174,
+          "off": 11.22543174,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -18.49,
+        -36.23,
+        -18.11
+      ]
+    }
+  ],
+  "context": {
+    "a01": {
+      "calibration": {
+        "file": "2026(2)/8/379596-20260801-27/379596-20260801-27_inst.mp3",
+        "sha256": "ec6f53cfd8f97e9b0936f386324d2fa075b1bc5285ed91248588094b4b94c912",
+        "delay_samples": 0,
+        "delay_ms": 0.0,
+        "valid_s": [
+          0.0,
+          152.3076875
+        ],
+        "projection_gain": 5.261136316162435,
+        "windows": [
+          {
+            "start": 2,
+            "samples": 0,
+            "corr": 0.927566
+          },
+          {
+            "start": 10,
+            "samples": 0,
+            "corr": 0.812872
+          },
+          {
+            "start": 18,
+            "samples": 0,
+            "corr": 0.854002
+          },
+          {
+            "start": 26,
+            "samples": 0,
+            "corr": 0.801406
+          },
+          {
+            "start": 34,
+            "samples": 0,
+            "corr": 0.804434
+          },
+          {
+            "start": 42,
+            "samples": 0,
+            "corr": 0.870937
+          },
+          {
+            "start": 50,
+            "samples": 0,
+            "corr": 0.916021
+          },
+          {
+            "start": 58,
+            "samples": 0,
+            "corr": 0.906649
+          },
+          {
+            "start": 66,
+            "samples": 0,
+            "corr": 0.875082
+          },
+          {
+            "start": 74,
+            "samples": 0,
+            "corr": 0.877071
+          },
+          {
+            "start": 82,
+            "samples": 0,
+            "corr": 0.733257
+          },
+          {
+            "start": 90,
+            "samples": 0,
+            "corr": 0.930384
+          },
+          {
+            "start": 98,
+            "samples": 0,
+            "corr": 0.995677
+          },
+          {
+            "start": 106,
+            "samples": 0,
+            "corr": 0.949089
+          },
+          {
+            "start": 114,
+            "samples": 0,
+            "corr": 0.99602
+          },
+          {
+            "start": 122,
+            "samples": 0,
+            "corr": 0.781205
+          },
+          {
+            "start": 130,
+            "samples": 0,
+            "corr": 0.809936
+          },
+          {
+            "start": 138,
+            "samples": 0,
+            "corr": 0.840809
+          }
+        ]
+      },
+      "project_delta": 0.0
+    },
+    "a02": {
+      "calibration": {
+        "file": "2026/2/二次元EDM/372904-20260201-34_inst.mp3",
+        "sha256": "344b4bb00de449c4daa2150367a369964eff1b595d703c3dddd3872f5b7783c4",
+        "delay_samples": 0,
+        "delay_ms": 0.0,
+        "valid_s": [
+          0.0,
+          143.173125
+        ],
+        "projection_gain": 0.9879046634906652,
+        "windows": [
+          {
+            "start": 2,
+            "samples": 0,
+            "corr": 0.788678
+          },
+          {
+            "start": 10,
+            "samples": 0,
+            "corr": 0.894889
+          },
+          {
+            "start": 18,
+            "samples": 0,
+            "corr": 0.846523
+          },
+          {
+            "start": 26,
+            "samples": 0,
+            "corr": 0.776898
+          },
+          {
+            "start": 34,
+            "samples": 0,
+            "corr": 0.787674
+          },
+          {
+            "start": 42,
+            "samples": 0,
+            "corr": 0.744374
+          },
+          {
+            "start": 50,
+            "samples": 0,
+            "corr": 0.756229
+          },
+          {
+            "start": 58,
+            "samples": 0,
+            "corr": 0.815264
+          },
+          {
+            "start": 66,
+            "samples": 0,
+            "corr": 0.787351
+          },
+          {
+            "start": 74,
+            "samples": 0,
+            "corr": 0.900164
+          },
+          {
+            "start": 82,
+            "samples": 0,
+            "corr": 0.99158
+          },
+          {
+            "start": 90,
+            "samples": 0,
+            "corr": 0.917519
+          },
+          {
+            "start": 98,
+            "samples": 0,
+            "corr": 0.857854
+          },
+          {
+            "start": 106,
+            "samples": 0,
+            "corr": 0.83367
+          },
+          {
+            "start": 114,
+            "samples": 0,
+            "corr": 0.754965
+          },
+          {
+            "start": 122,
+            "samples": 0,
+            "corr": 0.757869
+          },
+          {
+            "start": 130,
+            "samples": 0,
+            "corr": 0.903571
+          }
+        ]
+      },
+      "project_delta": -1.2429968165861283e-10
+    },
+    "a03": {
+      "calibration": {
+        "file": "2026(2)/9/380754-20260901-32/380754/380754-20260901-32_inst.mp3",
+        "sha256": "cefaee24f3f77a3fcbea908c221cadd1e731518b93e4c76875fe616b7bd10462",
+        "delay_samples": 0,
+        "delay_ms": 0.0,
+        "valid_s": [
+          0.0,
+          140.9189375
+        ],
+        "projection_gain": 0.946019146977322,
+        "windows": [
+          {
+            "start": 2,
+            "samples": 0,
+            "corr": 0.882457
+          },
+          {
+            "start": 10,
+            "samples": 0,
+            "corr": 0.916618
+          },
+          {
+            "start": 18,
+            "samples": 0,
+            "corr": 0.901914
+          },
+          {
+            "start": 26,
+            "samples": 0,
+            "corr": 0.858887
+          },
+          {
+            "start": 34,
+            "samples": 0,
+            "corr": 0.898215
+          },
+          {
+            "start": 42,
+            "samples": 0,
+            "corr": 0.874479
+          },
+          {
+            "start": 50,
+            "samples": 0,
+            "corr": 0.872151
+          },
+          {
+            "start": 58,
+            "samples": 0,
+            "corr": 0.892224
+          },
+          {
+            "start": 66,
+            "samples": 0,
+            "corr": 0.903518
+          },
+          {
+            "start": 74,
+            "samples": 0,
+            "corr": 0.761394
+          },
+          {
+            "start": 82,
+            "samples": 0,
+            "corr": 0.764238
+          },
+          {
+            "start": 90,
+            "samples": 0,
+            "corr": 0.819586
+          },
+          {
+            "start": 98,
+            "samples": 0,
+            "corr": 0.8727
+          },
+          {
+            "start": 106,
+            "samples": 0,
+            "corr": 0.881451
+          },
+          {
+            "start": 114,
+            "samples": 0,
+            "corr": 0.906688
+          },
+          {
+            "start": 122,
+            "samples": 0,
+            "corr": 0.908721
+          },
+          {
+            "start": 130,
+            "samples": 0,
+            "corr": 0.945472
+          }
+        ]
+      },
+      "project_delta": 0.0
+    },
+    "a04": {
+      "calibration": {
+        "file": "2025/10/368909-20251002-25爱豆/368909-20251002-25_inst.mp3",
+        "sha256": "3e1701e8a4a49f9f2f84002f60eff149f14165d5999e6dcb554754bf04c23abb",
+        "delay_samples": 8131,
+        "delay_ms": 169.39583333333334,
+        "valid_s": [
+          0.16939583333333333,
+          167.16
+        ],
+        "projection_gain": 0.9140306585757885,
+        "windows": [
+          {
+            "start": 2,
+            "samples": 8131,
+            "corr": 0.964992
+          },
+          {
+            "start": 10,
+            "samples": 8131,
+            "corr": 0.93307
+          },
+          {
+            "start": 18,
+            "samples": 8131,
+            "corr": 0.820907
+          },
+          {
+            "start": 26,
+            "samples": 8131,
+            "corr": 0.839148
+          },
+          {
+            "start": 34,
+            "samples": 8131,
+            "corr": 0.820772
+          },
+          {
+            "start": 42,
+            "samples": 8131,
+            "corr": 0.958827
+          },
+          {
+            "start": 50,
+            "samples": 8131,
+            "corr": 0.923656
+          },
+          {
+            "start": 58,
+            "samples": 8131,
+            "corr": 0.823218
+          },
+          {
+            "start": 66,
+            "samples": 8131,
+            "corr": 0.831879
+          },
+          {
+            "start": 74,
+            "samples": 8131,
+            "corr": 0.818726
+          },
+          {
+            "start": 82,
+            "samples": 8131,
+            "corr": 0.952984
+          },
+          {
+            "start": 90,
+            "samples": 8131,
+            "corr": 0.891032
+          },
+          {
+            "start": 98,
+            "samples": 8131,
+            "corr": 0.812384
+          },
+          {
+            "start": 106,
+            "samples": 8131,
+            "corr": 0.852515
+          },
+          {
+            "start": 114,
+            "samples": 8131,
+            "corr": 0.846573
+          },
+          {
+            "start": 122,
+            "samples": 8131,
+            "corr": 0.808528
+          },
+          {
+            "start": 130,
+            "samples": 8131,
+            "corr": 0.863673
+          },
+          {
+            "start": 138,
+            "samples": 8131,
+            "corr": 0.802561
+          },
+          {
+            "start": 146,
+            "samples": 8131,
+            "corr": 0.946875
+          },
+          {
+            "start": 154,
+            "samples": 8131,
+            "corr": 0.95946
+          }
+        ]
+      },
+      "project_delta": 0.16939278755346
+    },
+    "a05": {
+      "calibration": {
+        "file": "2026/6/377199-20260601-34/377199-20260601-34_inst.mp3",
+        "sha256": "ad2b7d29dee5dd10f572bef3f06089094d9e169c49a384158a34fd84d4b93d2f",
+        "delay_samples": 477,
+        "delay_ms": 9.9375,
+        "valid_s": [
+          0.0099375,
+          192.4899375
+        ],
+        "projection_gain": 0.9430948305724756,
+        "windows": [
+          {
+            "start": 2,
+            "samples": 477,
+            "corr": 0.957536
+          },
+          {
+            "start": 10,
+            "samples": 477,
+            "corr": 0.870916
+          },
+          {
+            "start": 18,
+            "samples": 477,
+            "corr": 0.858924
+          },
+          {
+            "start": 26,
+            "samples": 477,
+            "corr": 0.840335
+          },
+          {
+            "start": 34,
+            "samples": 477,
+            "corr": 0.850991
+          },
+          {
+            "start": 42,
+            "samples": 477,
+            "corr": 0.84649
+          },
+          {
+            "start": 50,
+            "samples": 477,
+            "corr": 0.879564
+          },
+          {
+            "start": 58,
+            "samples": 477,
+            "corr": 0.862275
+          },
+          {
+            "start": 66,
+            "samples": 477,
+            "corr": 0.88064
+          },
+          {
+            "start": 74,
+            "samples": 477,
+            "corr": 0.872104
+          },
+          {
+            "start": 82,
+            "samples": 477,
+            "corr": 0.884206
+          },
+          {
+            "start": 90,
+            "samples": 477,
+            "corr": 0.814483
+          },
+          {
+            "start": 98,
+            "samples": 477,
+            "corr": 0.748422
+          },
+          {
+            "start": 106,
+            "samples": 477,
+            "corr": 0.808782
+          },
+          {
+            "start": 114,
+            "samples": 477,
+            "corr": 0.748652
+          },
+          {
+            "start": 122,
+            "samples": 477,
+            "corr": 0.80971
+          },
+          {
+            "start": 130,
+            "samples": 477,
+            "corr": 0.875025
+          },
+          {
+            "start": 138,
+            "samples": 477,
+            "corr": 0.871147
+          },
+          {
+            "start": 146,
+            "samples": 477,
+            "corr": 0.866971
+          },
+          {
+            "start": 154,
+            "samples": 477,
+            "corr": 0.864712
+          },
+          {
+            "start": 162,
+            "samples": 477,
+            "corr": 0.886388
+          },
+          {
+            "start": 170,
+            "samples": 477,
+            "corr": 0.903793
+          },
+          {
+            "start": 178,
+            "samples": 477,
+            "corr": 0.962061
+          }
+        ]
+      },
+      "project_delta": 0.0053116706319009666
+    }
+  }
+}

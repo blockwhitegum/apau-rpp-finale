@@ -1,0 +1,169 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>复听前，先把程序没法确认的地方挑出来 · APAU</title><style>*{box-sizing:border-box}
+:root{font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:#182e30;background:#f5f4ef;--fg:#183033;--soft:#627373;--border:#d4dcd7;--white:#fffefa;--lime:#d7ec9e;--teal:#116553;--orange:#e28c50;--mono:Consolas,"SFMono-Regular",monospace}
+body{margin:0;font-size:14px;line-height:1.7}main,.container{width:min(1230px,93%);margin:auto}a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}header{padding:17px 0;background:#183033;color:#f7f5ed}header .container,.flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.between{justify-content:space-between}.eyebrow,.code,code,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:600}header .eyebrow{color:var(--lime)}.brand{display:flex;align-items:center;gap:4px;margin-right:8px;height:24px}.brand i{display:block;border-radius:5px;width:3px;height:11px;background:var(--lime)}.brand i:nth-child(2){height:22px}.brand i:nth-child(3){height:17px}.brand i:nth-child(4){height:7px}.brand i:nth-child(5){height:16px}.spacer{flex:1}
+main{padding:30px 0 62px}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3vw,38px);line-height:1.32;font-weight:650;letter-spacing:-.035em;margin:8px 0 12px}h2{font-size:18px;line-height:1.4;font-weight:650}h3{font-size:15px}p+p{margin-top:9px}small,.muted{color:var(--soft);font-size:13px}.intro{font-size:15px;max-width:920px;color:#394e4f;white-space:pre-wrap}.headline{margin-bottom:22px}.pill{font-size:12px;display:inline-flex;background:#e0ecdd;border-radius:6px;color:#25583d;padding:3px 9px;align-items:center;gap:6px;font-weight:600}.hold{background:#f9e7d7;color:#874716}.box,details.block{background:var(--white);border:1px solid var(--border);border-radius:13px;padding:19px 22px;min-width:0}.box+.box,.box+details,details+.box,details+details{margin-top:15px}
+button,select,input,textarea,.filebutton{font:inherit;color:inherit;background:#fff;border:1px solid #c6d0cb;border-radius:7px;padding:8px 11px;max-width:100%;min-width:0;line-height:1.4}select{padding-right:20px}input[type=number]{font:14px var(--mono)}button,.filebutton{font-weight:550;cursor:pointer;transition:color .15s,background .15s,border-color .15s;white-space:nowrap}button:hover,.filebutton:hover{background:#e9f0ea;border-color:#91a79b}button:disabled{opacity:.48;cursor:default}.primary{background:var(--teal);color:white;border-color:var(--teal)}.primary:hover{background:#124c44;border-color:#124c44}.minor{padding:5px 9px;font-size:13px}.subtle{border-color:transparent;background:none;color:var(--teal)}button:focus-visible,summary:focus-visible,input:focus,textarea:focus,select:focus{outline:3px solid #d2a672;outline-offset:1px}textarea{display:block;width:100%;resize:vertical;background:#fff;line-height:1.65;min-height:70px;padding:10px;margin:9px 0}details summary{cursor:pointer;user-select:none;font-weight:600}details[open] summary{margin-bottom:11px}pre,.copy{white-space:pre-wrap;word-break:break-word;font:inherit;line-height:1.86}pre.mono{font-family:var(--mono);font-size:13px;background:#f0f2ed;border-radius:8px;padding:12px;overflow:auto;max-height:380px}.row{border-bottom:1px solid #e1e6e2;padding:11px 0}.row:last-child{border-bottom:0}.row .code,.accent{color:var(--teal);font-weight:650}.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(305px,1fr);gap:18px;align-items:start}.stack{min-width:0}.num{font-family:var(--mono);font-weight:500;letter-spacing:-.02em;font-size:25px}.note{border-left:3px solid #be9662;background:#faf1e5;padding:12px 16px;margin:16px 0;color:#594127;border-radius:0 7px 7px 0}hr{border:0;border-top:1px solid var(--border);margin:17px 0}footer{margin-top:28px;color:var(--soft);font-size:12px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left}th,td{vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--border);white-space:nowrap}th{background:#edf2eb;font-weight:500}td.wide{white-space:normal;min-width:170px}.space{height:12px}.checkline{display:flex;align-items:center;gap:8px}.checkline input{accent-color:var(--teal);width:17px;height:17px}
+#msg{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);padding:11px 19px;background:#173435;color:white;border-radius:9px;box-shadow:0 3px 20px #172a2930;max-width:85vw;z-index:4}#msg:empty{display:none}
+@media(max-width:900px){.grid{grid-template-columns:1fr}main{padding-top:18px}.box,details.block{padding:15px}.flex{gap:8px}.intro{font-size:14px}.num{font-size:22px}header{padding:11px 0}.widehide{display:none}}
+article{color:#203f41;background:#fffefb;border:1px solid #cddbd6;border-radius:18px;padding:clamp(16px,4.5vw,60px);max-width:100%;overflow-wrap:anywhere;line-height:1.88}main{max-width:1130px}h1{text-wrap:balance;font-size:clamp(26px,3.4vw,48px);letter-spacing:-.02em;line-height:1.26;margin:0 0 26px}h2{font-size:23px;margin:38px 0 15px;padding-top:21px;border-top:1px solid #d6dcd5;scroll-margin-top:12px}h3{font-size:18px;margin:23px 0 8px}li{margin:8px 0}p{margin:13px 0}ul,ol{padding-left:1.45em}strong{color:#144e46}a{font-weight:550;text-underline-offset:.22em}article a:hover{background:#e8f4df}article code{font: .91em var(--mono);padding:.12em .26em;background:#eaf1ed;border-radius:4px}article pre{border-radius:10px;background:#173b3c;padding:15px 19px;overflow-x:auto;line-height:1.7}article pre code{display:block;background:none;color:#fffefa;font-size:14px}.scroll{overflow-x:auto;margin:23px 0}table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.75}td,th{border-bottom:1px solid #dce4da;min-width:90px;vertical-align:top;padding:11px 12px}th{background:#e5efe8;text-align:left;white-space:nowrap;color:#144a44}tr:nth-child(even){background:#f4f7f1}nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}nav a,.jump{display:inline-block;border:1px solid #c7d6d2;border-radius:8px;color:#146354;background:#fffefa;padding:6px 12px;text-decoration:none;font-size:13px}header a{color:#fff}main .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:15px}img{max-width:100%}.warning{font-size:13px;color:#934310}@media(max-width:600px){header .eyebrow{font-size:10px}header .brand{display:none}h2{font-size:20px}td,th{min-width:113px}.jump{font-size:12px}article{font-size:15px}nav a{padding:5px 7px;font-size:12px}}@media print{nav,header,footer,.tools{display:none}article{padding:0;border:none}body{background:white}.scroll{overflow:visible}td,th{min-width:0;white-space:normal}pre{white-space:pre-wrap}h2,h3{break-after:avoid}tr{break-inside:avoid}}</style></head><body><header><div class="container"><span class="brand"><i></i><i></i><i></i><i></i><i></i></span><span class="eyebrow">APAU　/　RPP　02</span><span class="spacer"></span><a href="../index.html">回到收官系列</a></div></header><main><div class="tools"><a class="jump" href="../review/priority.html">争议复听 ↗</a><a class="jump" href="../guide.html">阅读总览</a><a class="jump" href="复听清单.md">原始 Markdown</a><span class="spacer"></span><span class="warning">保管人阅读　·　内含评阅线索</span></div><nav><a href="#p1">建议先听这三处</a><a href="#p2">另外三题需要确认哪些操作</a><a href="#p3">核定时请打开所列的那个工程版本</a></nav><article><h1>复听前，先把程序没法确认的地方挑出来</h1>
+<p><a href="../review/priority.html">打开 17 处原位复听</a>　<a href="../review/timing/index.html">按原卷对时</a>　<a href="../index.html">全题首页</a>　<a href="../dist/listener/">独立首听包</a>　<a href="签核操作.html">核定操作</a></p>
+<p><strong>含参考位置，限保管人和核定人使用。</strong> 以下片段是优先检查的风险点。正式核定时还需通听原卷。工作台保留原卷的时间轴和波形。选择第二组搓碟、校时伴奏、差值、加点击版本或试拼时，按同一个声响位置对齐。声音响度不同，请先调低音量。试听不留投票记录，决定请写入核定表。</p>
+<h2 id="p1">建议先听这三处</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th>要听什么</th>
+<th>换一种听法后会影响什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../review/priority.html#r03-a03">R03 · 两拍后归位</a></td>
+<td>先跟着原声数，接着听工程点击。6.748 秒开始数两拍，7.791 秒回四拍，9.864 秒到下一小节</td>
+<td>从头按四拍等距数会改变此后的强拍位置。再听 <a href="../review/priority.html#r03-a08">慢三转快四</a> 和 <a href="../review/priority.html#r03-a17">延音首拍</a></td>
+</tr>
+<tr>
+<td><a href="../review/priority.html#r04-a02s4">R04 · 被漏掉的一组</a></td>
+<td>同卷 7.079 秒和 13.479 秒处，各有一组 36 音。切换时刻相差 6.4 秒</td>
+<td>若两处听起来成立，就都应保护。若其中一组听不稳，优先调查声音遮蔽，不能直接写成应清除的噪声</td>
+</tr>
+<tr>
+<td><a href="../review/priority.html#r01-k4">R01 · 历史批注</a></td>
+<td>13.399 秒附近找手鼓。对照原始批注、分谱和实际声音。再听 <a href="../review/priority.html#r01-k1">双音</a></td>
+<td>旧批注能证明原位置。现在是否仍有同一问题、检索语是否唯一，要用原录音另行判断</td>
+</tr>
+</tbody></table></div>
+<p>另有<a href="录音与分谱对时.html">九卷对时疑点</a>。<a href="../review/timing/index.html#r03-a20">R03 · 六拍过门</a>的两个频谱起音峰相隔 480 毫秒，<a href="../review/timing/index.html#r05-a11">R05 · 两次回应</a>的起音与音级结果也不一样。请按原声和完整乐句判断，勿按峰值给答案整体平移。</p>
+<p>R03 的三处片段还可切到“定向脚本 · 实测”。点击声从本版最高分交付的 WAV 取出，和工程对照使用相同混合比例。a03 找到了接回点，前后都慢了一倍。a17 五拍报成两拍。a08 的快慢转换和三个位置都在满分窗内。这里同时保留了成功和失败的样例。<a href="../review/examples/script.json">提取与核对记录</a></p>
+<p>R04 的 a02 卷四个成组动作按顺序为 24、36、24、36 音。按相对起音 tick、音高及力度排序，两对分谱各自相同。直接对齐原混音中第二和第四组，双声道去均值后的相关系数为 0.749，4.5–14 kHz 带通后为 0.705。同一段伴奏的重复也会提高相关性，不能把这两个数字当成听出了搓碟。另请听 <a href="../review/priority.html#r04-a06s1">最短一组</a>。</p>
+<h2 id="p2">另外三题需要确认哪些操作</h2>
+<h3>R02　听到异音级与持续跟唱是两件事</h3>
+<ul>
+<li><a href="../review/priority.html#r02-a01v1">a01 第一段</a> 最后一下只有约 77 ms。能否反复听到两条线同时重起，是首个风险点。<a href="../review/priority.html#r02-a01v2">a01 第二段末击</a> 与 <a href="../review/priority.html#r02-a07v1">a07 第一段起唱</a> 在校平差值里的异音级支持弱，整段已列为豁免。</li>
+<li><a href="../review/priority.html#r02-a06v1">a06 第 25 击</a> 落在 14.447 秒。原分谱记录 88 次连续跟唱，但这里的第二个音级在差值中比局部最强音级低约 19.34 dB。若实际听到断组，前后段的首末音都需要重判。应先修订、增加可接受解或撤卷，再重新核定。</li>
+<li><a href="../review/priority.html#r02-a04v2">a04 第二段</a> 末击持续约 2.03 秒。开头证据比中段弱。先判断是否同起，再核对保持音。主唱尾音的颤动不另计。</li>
+<li>工程共给出 251 对同起音，其中 201 对在六段拟计分段内。数据表逐击保存原卷、时间、谱面音级和原行。每次取主伴唱重叠部分中央至多 160 ms，分别检查单声道和左右差信号里目标音级与最强音级的相对强度，保留两者中支持较强的一项。差值依赖伴奏的时间对齐与全段增益。谐波、伴奏、编码、尾响及其他音级都会影响数值。此检查只决定复听顺序。</li>
+<li><a href="../review/harmony_hits.csv">逐击记录</a>　<a href="../review/harmony_phrases.csv">分段摘要</a>　<a href="../tasks/r02/private/index.html">原唱与伴奏逐卷复核</a>　<a href="../tasks/r02/private/optional_events.csv">豁免清单</a></li>
+</ul>
+<h4>校时依据</h4>
+<p>配套伴奏和原唱均按 48 kHz 解码，先合并声道，从第 2 秒起每隔 8 秒取一个 6 秒窗做互相关。取相关系数高于 0.25 的窗口的延迟中位数，按有效重叠部分估计整段增益。正延迟表示同一内容在原唱中出现得更晚。下表以毫秒为单位，最后一列以 48 kHz 采样帧计。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>作品号</th>
+<th>卷</th>
+<th align="right">工程摆位差</th>
+<th align="right">实测延迟</th>
+<th align="right">窗口数</th>
+<th align="right">单窗距中位数最大差</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>379596</td>
+<td>a01、a07、a09</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">18</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>368909</td>
+<td>a02</td>
+<td align="right">169.393</td>
+<td align="right">169.396</td>
+<td align="right">20</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>380754</td>
+<td>a03、a06</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">17</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>366868</td>
+<td>a04、a10、a11</td>
+<td align="right">483.076</td>
+<td align="right">488.521</td>
+<td align="right">36</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td>377199</td>
+<td>a05</td>
+<td align="right">5.312</td>
+<td align="right">9.938</td>
+<td align="right">23</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>372904</td>
+<td>a08</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">17</td>
+<td align="right">0</td>
+</tr>
+</tbody></table></div>
+<p>实测值用于对照音频、投影和差值。事件本身仍按原唱所在条目、原分谱和速度图定位。即便峰值对齐，差值中仍可能有乐器声。所有 131 个窗口的数据保存在<a href="../review/calibration/">校时记录</a>，可用<a href="../tools/pairs.py">原声校时脚本</a>复核。</p>
+<h3>R05　对齐音头后，听一遍实际出入点</h3>
+<p><a href="../review/priority.html#r05-m2">高弦 m2</a> 的入口距离最近的声部音符约 141 ms，是 24 个切边里最小的一处。<a href="../review/priority.html#r05-m4">激光 m4</a> 可在原出点和修订出点之间跳转。切到试拼后听下一个镜头是否抢入。镜头表是新拟条件，当前评测的是根据帧表交付音频的能力，没有真实视频和历史批准成片。和画面情绪是否合拍不作为有凭据的程序结论。</p>
+<h3>R06　单听明确后再合听</h3>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th align="right">按约定减 9 dB 后的区间总电平变化</th>
+<th>复听重点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../review/priority.html#r06-h8">h8 · a04</a></td>
+<td align="right">−0.32 dB</td>
+<td>吉他同音串转为长音，检查钢琴是否确实让位</td>
+</tr>
+<tr>
+<td><a href="../review/priority.html#r06-h9">h9 · a05</a></td>
+<td align="right">−0.45 dB</td>
+<td>双线进入到高点，听钢琴和吉他是否容易混在一起</td>
+</tr>
+<tr>
+<td><a href="../review/priority.html#r06-h17">h17 · a09</a></td>
+<td align="right">−0.46 dB</td>
+<td>检查五音分解在哪一路，能否把吉他与同拍钢琴区分开</td>
+</tr>
+</tbody></table></div>
+<p>按三路之和除以三，目标路的区间内做首尾各 60 ms 的线性幅度淡化。表中变化是整个区间立体声 RMS 的差。相同总响度下可以有显著的音色变化，不能据数字判断是否听见。把原版三路相加与配套全曲分窗比较，53 个五秒窗口的互相关峰值都在零采样，归一化相关系数约为 0.275–0.982。只能证明这些窗口能对齐，没有证明三路加起来能还原全部内容。</p>
+<p><a href="../review/stem_actions.csv">十八次动作及三种衰减测量</a>　<a href="../review/listen_checks.json">原始检查结果</a>　<a href="../tools/ear_checks.py">检查脚本</a></p>
+<h2 id="p3">核定时请打开所列的那个工程版本</h2>
+<p>31 个工程中，有 28 个在原目录还存在其他保存版本。按文件哈希去重后共检查 38 个其他版本。同目录名尾带 .rpp.mid 的文件以文件头确认，有些是工程文本。整套证据匹配标准为同名媒体换算后的起止误差小于 2 微秒，音符还须声部名、音高和力度相同，批注须同轨同文，拍号事件须拍号与当时速度都相同。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>67 个动作与其他版本的比较</th>
+<th align="right">数量</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>所有其他版本都含有整套引用记录</td>
+<td align="right">46</td>
+</tr>
+<tr>
+<td>部分其他版本含有整套引用记录</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>只有选定版本完整满足上述条件</td>
+<td align="right">16</td>
+</tr>
+<tr>
+<td>没有其他可比版本</td>
+<td align="right">4</td>
+</tr>
+</tbody></table></div>
+<p>严格条件对改轨名、改力度和修订时值都很敏感。例如 R04 的 a05 三组在另一个存档里从 A14-SCRATCH 变为 A07-SCRATCH，24 个同音高起音都能在 10 ms 内找到。R02 的 a04、a11 在另版中也有对应的同起合唱音，但轨名不同。R01 的 conga 要查 CQ640389W_R02.rpp-bak，旁边 .rpp 里没有这条批注。两份存档可能属于同一人、同一轮编辑，不能当成两次独立签名。</p>
+<p><a href="../review/versions.csv">按动作对照</a>　<a href="../review/versions.json">逐行匹配和近邻</a>　<a href="../tools/archive_compare.py">比对脚本</a></p>
+<p>核定时，优先记录独立听者具体的不同判断。若听者一致给出另一处可执行位置，或两人都没听出某个拟计分动作，先暂停使用该判据。该结论需要允许修订，不能拿自动生成的示范音反证听者有错。</p>
+</article><footer><a href="../index.html">回到首页</a><span>仅限内部获准使用　·　禁止训练与公开传播</span></footer></main></body></html>

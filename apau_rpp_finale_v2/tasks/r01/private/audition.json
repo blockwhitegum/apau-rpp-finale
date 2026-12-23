@@ -1,0 +1,81 @@
+{
+  "a01": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a01.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "k6": {
+        "memo": "这把吉他高音有明显的保持音",
+        "supporting_note_delta_ms": -0.0
+      }
+    }
+  },
+  "a02": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a02.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "k4": {
+        "memo": "conga",
+        "supporting_note_delta_ms": -0.0
+      }
+    }
+  },
+  "a03": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a03.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "k3": {
+        "memo": "渐强",
+        "supporting_note_delta_ms": -0.0
+      },
+      "k5": {
+        "memo": "底鼓有分层，这里有更加硬的底鼓",
+        "supporting_note_delta_ms": -0.0
+      }
+    }
+  },
+  "a04": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a04.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "k2": {
+        "memo": "遗漏低音",
+        "supporting_note_delta_ms": 0.0
+      }
+    }
+  },
+  "a05": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a05.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "k1": {
+        "memo": "双音",
+        "supporting_note_delta_ms": -62.152
+      }
+    }
+  }
+}

@@ -1,0 +1,10240 @@
+{
+  "summary": {
+    "empty": [
+      0.0,
+      0.0,
+      0
+    ],
+    "paper": [
+      0.0,
+      0.0,
+      22
+    ],
+    "spread1": [
+      0.0,
+      0.0,
+      11
+    ],
+    "spread2": [
+      0.1385,
+      0.0,
+      22
+    ],
+    "level_0.12_flux_harmonics_all": [
+      0.90909,
+      0.0,
+      7
+    ],
+    "level_0.23_flux_harmonics_all": [
+      6.29091,
+      0.0,
+      18
+    ],
+    "level_0.38_flux_harmonics_all": [
+      7.648,
+      0.0,
+      20
+    ],
+    "mid_0.12_flux_harmonics_all": [
+      7.81333,
+      3.81333,
+      11
+    ],
+    "mid_0.23_flux_harmonics_all": [
+      11.67645,
+      0.0,
+      21
+    ],
+    "mid_0.38_flux_harmonics_all": [
+      9.38128,
+      0.0,
+      20
+    ],
+    "presence_0.12_flux_harmonics_all": [
+      0.0,
+      0.0,
+      11
+    ],
+    "presence_0.23_flux_harmonics_all": [
+      0.45455,
+      0.0,
+      18
+    ],
+    "presence_0.38_flux_harmonics_all": [
+      0.43478,
+      0.0,
+      19
+    ],
+    "center_0.12_flux_harmonics_all": [
+      0.0,
+      0.0,
+      10
+    ],
+    "center_0.23_flux_harmonics_all": [
+      8.31071,
+      0.0,
+      21
+    ],
+    "center_0.38_flux_harmonics_all": [
+      9.02805,
+      0.0,
+      21
+    ],
+    "voice_0.12_flux_harmonics_all": [
+      8.2334,
+      4.2334,
+      10
+    ],
+    "voice_0.23_flux_harmonics_all": [
+      8.70907,
+      0.0,
+      21
+    ],
+    "voice_0.38_flux_harmonics_all": [
+      6.23636,
+      0.0,
+      18
+    ],
+    "clear_0.12_flux_harmonics_all": [
+      3.16197,
+      0.0,
+      9
+    ],
+    "clear_0.23_flux_harmonics_all": [
+      7.18584,
+      0.0,
+      22
+    ],
+    "clear_0.38_flux_harmonics_all": [
+      6.75833,
+      0.0,
+      20
+    ],
+    "fore_0.12_flux_harmonics_all": [
+      8.95451,
+      8.95451,
+      11
+    ],
+    "fore_0.23_flux_harmonics_all": [
+      9.35946,
+      9.35946,
+      20
+    ],
+    "fore_0.38_flux_harmonics_all": [
+      12.1221,
+      0.1221,
+      20
+    ],
+    "focus_0.12_flux_harmonics_all": [
+      10.33213,
+      10.33213,
+      10
+    ],
+    "focus_0.23_flux_harmonics_all": [
+      9.95322,
+      5.95322,
+      18
+    ],
+    "focus_0.38_flux_harmonics_all": [
+      5.96522,
+      0.0,
+      19
+    ],
+    "vocals_7_singer_harmonics_all": [
+      15.89386,
+      3.89386,
+      22
+    ],
+    "vocals_7_singer_harmonics_all_min70": [
+      17.21835,
+      5.21835,
+      20
+    ],
+    "vocals_7_singer_harmonics_all_min75": [
+      18.78366,
+      6.78366,
+      18
+    ],
+    "vocals_7_singer_harmonics_all_min80": [
+      19.67812,
+      11.67812,
+      16
+    ],
+    "vocals_7_singer_harmonics_all_min90": [
+      16.07417,
+      8.07417,
+      11
+    ],
+    "vocals_7_singer_harmonics_contrast": [
+      11.70789,
+      7.70789,
+      6
+    ],
+    "vocals_7_singer_harmonics_contrast_min70": [
+      11.70789,
+      7.70789,
+      6
+    ],
+    "vocals_7_singer_harmonics_contrast_min75": [
+      11.70789,
+      7.70789,
+      6
+    ],
+    "vocals_7_singer_harmonics_contrast_min80": [
+      11.70789,
+      7.70789,
+      6
+    ],
+    "vocals_7_singer_harmonics_contrast_min90": [
+      12.87868,
+      8.87868,
+      5
+    ],
+    "vocals_7_singer_harmonics_change": [
+      16.07417,
+      8.07417,
+      11
+    ],
+    "vocals_7_singer_harmonics_change_min70": [
+      17.14578,
+      9.14578,
+      10
+    ],
+    "vocals_7_singer_harmonics_change_min75": [
+      18.37048,
+      14.37048,
+      9
+    ],
+    "vocals_7_singer_harmonics_change_min80": [
+      18.37048,
+      14.37048,
+      9
+    ],
+    "vocals_7_singer_harmonics_change_min90": [
+      21.43223,
+      17.43223,
+      7
+    ],
+    "vocals_7_singer_harmonics_wide": [
+      10.0,
+      6.0,
+      5
+    ],
+    "vocals_7_singer_harmonics_wide_min70": [
+      11.11111,
+      7.11111,
+      4
+    ],
+    "vocals_7_singer_harmonics_wide_min75": [
+      11.11111,
+      7.11111,
+      4
+    ],
+    "vocals_7_singer_harmonics_wide_min80": [
+      11.11111,
+      7.11111,
+      4
+    ],
+    "vocals_7_singer_harmonics_wide_min90": [
+      11.11111,
+      7.11111,
+      4
+    ],
+    "vocals_7_singer_out3_all": [
+      15.3554,
+      3.3554,
+      22
+    ],
+    "vocals_7_singer_out3_all_min70": [
+      16.63502,
+      4.63502,
+      20
+    ],
+    "vocals_7_singer_out3_all_min75": [
+      18.14729,
+      6.14729,
+      18
+    ],
+    "vocals_7_singer_out3_all_min80": [
+      19.01145,
+      11.01145,
+      16
+    ],
+    "vocals_7_singer_out3_all_min90": [
+      15.19917,
+      7.19917,
+      11
+    ],
+    "vocals_7_singer_out3_contrast": [
+      11.70789,
+      7.70789,
+      6
+    ],
+    "vocals_7_singer_out3_contrast_min70": [
+      11.70789,
+      7.70789,
+      6
+    ],
+    "vocals_7_singer_out3_contrast_min75": [
+      11.70789,
+      7.70789,
+      6
+    ],
+    "vocals_7_singer_out3_contrast_min80": [
+      11.70789,
+      7.70789,
+      6
+    ],
+    "vocals_7_singer_out3_contrast_min90": [
+      12.87868,
+      8.87868,
+      5
+    ],
+    "vocals_7_singer_out3_change": [
+      15.19917,
+      7.19917,
+      11
+    ],
+    "vocals_7_singer_out3_change_min70": [
+      16.21245,
+      8.21245,
+      10
+    ],
+    "vocals_7_singer_out3_change_min75": [
+      17.37048,
+      13.37048,
+      9
+    ],
+    "vocals_7_singer_out3_change_min80": [
+      17.37048,
+      13.37048,
+      9
+    ],
+    "vocals_7_singer_out3_change_min90": [
+      20.26556,
+      16.26556,
+      7
+    ],
+    "vocals_7_singer_out3_wide": [
+      10.0,
+      6.0,
+      5
+    ],
+    "vocals_7_singer_out3_wide_min70": [
+      11.11111,
+      7.11111,
+      4
+    ],
+    "vocals_7_singer_out3_wide_min75": [
+      11.11111,
+      7.11111,
+      4
+    ],
+    "vocals_7_singer_out3_wide_min80": [
+      11.11111,
+      7.11111,
+      4
+    ],
+    "vocals_7_singer_out3_wide_min90": [
+      11.11111,
+      7.11111,
+      4
+    ],
+    "vocals_7_singer_in3_all": [
+      17.87271,
+      5.87271,
+      22
+    ],
+    "vocals_7_singer_in3_all_min70": [
+      19.3621,
+      7.3621,
+      20
+    ],
+    "vocals_7_singer_in3_all_min75": [
+      21.12229,
+      9.12229,
+      18
+    ],
+    "vocals_7_singer_in3_all_min80": [
+      22.12812,
+      14.12812,
+      16
+    ],
+    "vocals_7_singer_in3_all_min90": [
+      18.57417,
+      10.57417,
+      11
+    ],
+    "vocals_7_singer_in3_contrast": [
+      15.34425,
+      11.34425,
+      6
+    ],
+    "vocals_7_singer_in3_contrast_min70": [
+      15.34425,
+      11.34425,
+      6
+    ],
+    "vocals_7_singer_in3_contrast_min75": [
+      15.34425,
+      11.34425,
+      6
+    ],
+    "vocals_7_singer_in3_contrast_min80": [
+      15.34425,
+      11.34425,
+      6
+    ],
+    "vocals_7_singer_in3_contrast_min90": [
+      16.87868,
+      12.87868,
+      5
+    ],
+    "vocals_7_singer_in3_change": [
+      18.57417,
+      10.57417,
+      11
+    ],
+    "vocals_7_singer_in3_change_min70": [
+      19.81245,
+      11.81245,
+      10
+    ],
+    "vocals_7_singer_in3_change_min75": [
+      21.22763,
+      17.22763,
+      9
+    ],
+    "vocals_7_singer_in3_change_min80": [
+      21.22763,
+      17.22763,
+      9
+    ],
+    "vocals_7_singer_in3_change_min90": [
+      24.76556,
+      20.76556,
+      7
+    ],
+    "vocals_7_singer_in3_wide": [
+      14.0,
+      10.0,
+      5
+    ],
+    "vocals_7_singer_in3_wide_min70": [
+      15.55556,
+      11.55556,
+      4
+    ],
+    "vocals_7_singer_in3_wide_min75": [
+      15.55556,
+      11.55556,
+      4
+    ],
+    "vocals_7_singer_in3_wide_min80": [
+      15.55556,
+      11.55556,
+      4
+    ],
+    "vocals_7_singer_in3_wide_min90": [
+      15.55556,
+      11.55556,
+      4
+    ],
+    "vocals_7_singer_third_all": [
+      16.89386,
+      4.89386,
+      22
+    ],
+    "vocals_7_singer_third_all_min70": [
+      18.30169,
+      6.30169,
+      20
+    ],
+    "vocals_7_singer_third_all_min75": [
+      19.96548,
+      7.96548,
+      18
+    ],
+    "vocals_7_singer_third_all_min80": [
+      20.91621,
+      12.91621,
+      16
+    ],
+    "vocals_7_singer_third_all_min90": [
+      17.69917,
+      9.69917,
+      11
+    ],
+    "vocals_7_singer_third_contrast": [
+      11.70789,
+      7.70789,
+      6
+    ],
+    "vocals_7_singer_third_contrast_min70": [
+      11.70789,
+      7.70789,
+      6
+    ],
+    "vocals_7_singer_third_contrast_min75": [
+      11.70789,
+      7.70789,
+      6
+    ],
+    "vocals_7_singer_third_contrast_min80": [
+      11.70789,
+      7.70789,
+      6
+    ],
+    "vocals_7_singer_third_contrast_min90": [
+      12.87868,
+      8.87868,
+      5
+    ],
+    "vocals_7_singer_third_change": [
+      17.69917,
+      9.69917,
+      11
+    ],
+    "vocals_7_singer_third_change_min70": [
+      18.87912,
+      10.87912,
+      10
+    ],
+    "vocals_7_singer_third_change_min75": [
+      20.22763,
+      16.22763,
+      9
+    ],
+    "vocals_7_singer_third_change_min80": [
+      20.22763,
+      16.22763,
+      9
+    ],
+    "vocals_7_singer_third_change_min90": [
+      23.5989,
+      19.5989,
+      7
+    ],
+    "vocals_7_singer_third_wide": [
+      10.0,
+      6.0,
+      5
+    ],
+    "vocals_7_singer_third_wide_min70": [
+      11.11111,
+      7.11111,
+      4
+    ],
+    "vocals_7_singer_third_wide_min75": [
+      11.11111,
+      7.11111,
+      4
+    ],
+    "vocals_7_singer_third_wide_min80": [
+      11.11111,
+      7.11111,
+      4
+    ],
+    "vocals_7_singer_third_wide_min90": [
+      11.11111,
+      7.11111,
+      4
+    ],
+    "vocals_7_even_harmonics_all": [
+      19.03048,
+      7.03048,
+      22
+    ],
+    "vocals_7_even_harmonics_all_min70": [
+      20.61636,
+      8.61636,
+      20
+    ],
+    "vocals_7_even_harmonics_all_min75": [
+      22.49057,
+      10.49057,
+      18
+    ],
+    "vocals_7_even_harmonics_all_min80": [
+      23.56155,
+      15.56155,
+      16
+    ],
+    "vocals_7_even_harmonics_all_min90": [
+      16.64954,
+      8.64954,
+      11
+    ],
+    "vocals_7_even_harmonics_contrast": [
+      9.5,
+      5.5,
+      7
+    ],
+    "vocals_7_even_harmonics_contrast_min70": [
+      10.36364,
+      6.36364,
+      6
+    ],
+    "vocals_7_even_harmonics_contrast_min75": [
+      10.36364,
+      6.36364,
+      6
+    ],
+    "vocals_7_even_harmonics_contrast_min80": [
+      10.36364,
+      6.36364,
+      6
+    ],
+    "vocals_7_even_harmonics_contrast_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_7_even_harmonics_change": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocals_7_even_harmonics_change_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocals_7_even_harmonics_change_min75": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_7_even_harmonics_change_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_7_even_harmonics_change_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_7_even_harmonics_wide": [
+      11.44,
+      11.44,
+      5
+    ],
+    "vocals_7_even_harmonics_wide_min70": [
+      12.71111,
+      12.71111,
+      4
+    ],
+    "vocals_7_even_harmonics_wide_min75": [
+      12.71111,
+      12.71111,
+      4
+    ],
+    "vocals_7_even_harmonics_wide_min80": [
+      12.71111,
+      12.71111,
+      4
+    ],
+    "vocals_7_even_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocals_7_even_out3_all": [
+      18.49202,
+      6.49202,
+      22
+    ],
+    "vocals_7_even_out3_all_min70": [
+      20.03302,
+      8.03302,
+      20
+    ],
+    "vocals_7_even_out3_all_min75": [
+      21.85421,
+      9.85421,
+      18
+    ],
+    "vocals_7_even_out3_all_min80": [
+      22.89488,
+      14.89488,
+      16
+    ],
+    "vocals_7_even_out3_all_min90": [
+      15.77454,
+      7.77454,
+      11
+    ],
+    "vocals_7_even_out3_contrast": [
+      8.33333,
+      4.33333,
+      7
+    ],
+    "vocals_7_even_out3_contrast_min70": [
+      9.09091,
+      5.09091,
+      6
+    ],
+    "vocals_7_even_out3_contrast_min75": [
+      9.09091,
+      5.09091,
+      6
+    ],
+    "vocals_7_even_out3_contrast_min80": [
+      9.09091,
+      5.09091,
+      6
+    ],
+    "vocals_7_even_out3_contrast_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_7_even_out3_change": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocals_7_even_out3_change_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocals_7_even_out3_change_min75": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_7_even_out3_change_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_7_even_out3_change_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_7_even_out3_wide": [
+      12.84,
+      12.84,
+      5
+    ],
+    "vocals_7_even_out3_wide_min70": [
+      14.26667,
+      14.26667,
+      4
+    ],
+    "vocals_7_even_out3_wide_min75": [
+      14.26667,
+      14.26667,
+      4
+    ],
+    "vocals_7_even_out3_wide_min80": [
+      14.26667,
+      14.26667,
+      4
+    ],
+    "vocals_7_even_out3_wide_min90": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocals_7_even_in3_all": [
+      20.56895,
+      8.56895,
+      22
+    ],
+    "vocals_7_even_in3_all_min70": [
+      22.28302,
+      10.28302,
+      20
+    ],
+    "vocals_7_even_in3_all_min75": [
+      24.30875,
+      12.30875,
+      18
+    ],
+    "vocals_7_even_in3_all_min80": [
+      25.46631,
+      17.46631,
+      16
+    ],
+    "vocals_7_even_in3_all_min90": [
+      19.14954,
+      11.14954,
+      11
+    ],
+    "vocals_7_even_in3_contrast": [
+      9.5,
+      5.5,
+      7
+    ],
+    "vocals_7_even_in3_contrast_min70": [
+      10.36364,
+      6.36364,
+      6
+    ],
+    "vocals_7_even_in3_contrast_min75": [
+      10.36364,
+      6.36364,
+      6
+    ],
+    "vocals_7_even_in3_contrast_min80": [
+      10.36364,
+      6.36364,
+      6
+    ],
+    "vocals_7_even_in3_contrast_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_7_even_in3_change": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocals_7_even_in3_change_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocals_7_even_in3_change_min75": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_7_even_in3_change_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_7_even_in3_change_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_7_even_in3_wide": [
+      11.44,
+      11.44,
+      5
+    ],
+    "vocals_7_even_in3_wide_min70": [
+      12.71111,
+      12.71111,
+      4
+    ],
+    "vocals_7_even_in3_wide_min75": [
+      12.71111,
+      12.71111,
+      4
+    ],
+    "vocals_7_even_in3_wide_min80": [
+      12.71111,
+      12.71111,
+      4
+    ],
+    "vocals_7_even_in3_wide_min90": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocals_7_even_third_all": [
+      20.03048,
+      8.03048,
+      22
+    ],
+    "vocals_7_even_third_all_min70": [
+      21.69969,
+      9.69969,
+      20
+    ],
+    "vocals_7_even_third_all_min75": [
+      23.67239,
+      11.67239,
+      18
+    ],
+    "vocals_7_even_third_all_min80": [
+      24.79965,
+      16.79965,
+      16
+    ],
+    "vocals_7_even_third_all_min90": [
+      16.64954,
+      8.64954,
+      11
+    ],
+    "vocals_7_even_third_contrast": [
+      11.66667,
+      7.66667,
+      7
+    ],
+    "vocals_7_even_third_contrast_min70": [
+      12.72727,
+      8.72727,
+      6
+    ],
+    "vocals_7_even_third_contrast_min75": [
+      12.72727,
+      8.72727,
+      6
+    ],
+    "vocals_7_even_third_contrast_min80": [
+      12.72727,
+      8.72727,
+      6
+    ],
+    "vocals_7_even_third_contrast_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_7_even_third_change": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocals_7_even_third_change_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocals_7_even_third_change_min75": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_7_even_third_change_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_7_even_third_change_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_7_even_third_wide": [
+      11.44,
+      11.44,
+      5
+    ],
+    "vocals_7_even_third_wide_min70": [
+      12.71111,
+      12.71111,
+      4
+    ],
+    "vocals_7_even_third_wide_min75": [
+      12.71111,
+      12.71111,
+      4
+    ],
+    "vocals_7_even_third_wide_min80": [
+      12.71111,
+      12.71111,
+      4
+    ],
+    "vocals_7_even_third_wide_min90": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocals_7_flux_harmonics_all": [
+      17.66429,
+      5.66429,
+      22
+    ],
+    "vocals_7_flux_harmonics_all_min70": [
+      19.13632,
+      7.13632,
+      20
+    ],
+    "vocals_7_flux_harmonics_all_min75": [
+      20.87598,
+      8.87598,
+      18
+    ],
+    "vocals_7_flux_harmonics_all_min80": [
+      21.87007,
+      13.87007,
+      16
+    ],
+    "vocals_7_flux_harmonics_all_min90": [
+      17.06011,
+      9.06011,
+      11
+    ],
+    "vocals_7_flux_harmonics_contrast": [
+      8.48511,
+      0.0,
+      11
+    ],
+    "vocals_7_flux_harmonics_contrast_min70": [
+      8.48511,
+      0.0,
+      11
+    ],
+    "vocals_7_flux_harmonics_contrast_min75": [
+      9.05078,
+      1.05078,
+      10
+    ],
+    "vocals_7_flux_harmonics_contrast_min80": [
+      9.69727,
+      5.69727,
+      9
+    ],
+    "vocals_7_flux_harmonics_contrast_min90": [
+      12.34198,
+      8.34198,
+      6
+    ],
+    "vocals_7_flux_harmonics_change": [
+      7.98599,
+      0.0,
+      12
+    ],
+    "vocals_7_flux_harmonics_change_min70": [
+      8.48511,
+      0.0,
+      11
+    ],
+    "vocals_7_flux_harmonics_change_min75": [
+      9.05078,
+      1.05078,
+      10
+    ],
+    "vocals_7_flux_harmonics_change_min80": [
+      9.69727,
+      5.69727,
+      9
+    ],
+    "vocals_7_flux_harmonics_change_min90": [
+      12.34198,
+      8.34198,
+      6
+    ],
+    "vocals_7_flux_harmonics_wide": [
+      21.64436,
+      13.64436,
+      11
+    ],
+    "vocals_7_flux_harmonics_wide_min70": [
+      23.08732,
+      15.08732,
+      10
+    ],
+    "vocals_7_flux_harmonics_wide_min75": [
+      24.73641,
+      20.73641,
+      9
+    ],
+    "vocals_7_flux_harmonics_wide_min80": [
+      24.73641,
+      20.73641,
+      9
+    ],
+    "vocals_7_flux_harmonics_wide_min90": [
+      23.72,
+      19.72,
+      5
+    ],
+    "vocals_7_flux_out3_all": [
+      18.20275,
+      6.20275,
+      22
+    ],
+    "vocals_7_flux_out3_all_min70": [
+      19.71965,
+      7.71965,
+      20
+    ],
+    "vocals_7_flux_out3_all_min75": [
+      21.51234,
+      9.51234,
+      18
+    ],
+    "vocals_7_flux_out3_all_min80": [
+      22.53674,
+      14.53674,
+      16
+    ],
+    "vocals_7_flux_out3_all_min90": [
+      17.06011,
+      9.06011,
+      11
+    ],
+    "vocals_7_flux_out3_contrast": [
+      8.48511,
+      0.0,
+      11
+    ],
+    "vocals_7_flux_out3_contrast_min70": [
+      8.48511,
+      0.0,
+      11
+    ],
+    "vocals_7_flux_out3_contrast_min75": [
+      9.05078,
+      1.05078,
+      10
+    ],
+    "vocals_7_flux_out3_contrast_min80": [
+      9.69727,
+      5.69727,
+      9
+    ],
+    "vocals_7_flux_out3_contrast_min90": [
+      12.34198,
+      8.34198,
+      6
+    ],
+    "vocals_7_flux_out3_change": [
+      7.98599,
+      0.0,
+      12
+    ],
+    "vocals_7_flux_out3_change_min70": [
+      8.48511,
+      0.0,
+      11
+    ],
+    "vocals_7_flux_out3_change_min75": [
+      9.05078,
+      1.05078,
+      10
+    ],
+    "vocals_7_flux_out3_change_min80": [
+      9.69727,
+      5.69727,
+      9
+    ],
+    "vocals_7_flux_out3_change_min90": [
+      12.34198,
+      8.34198,
+      6
+    ],
+    "vocals_7_flux_out3_wide": [
+      22.51936,
+      14.51936,
+      11
+    ],
+    "vocals_7_flux_out3_wide_min70": [
+      24.02065,
+      16.02065,
+      10
+    ],
+    "vocals_7_flux_out3_wide_min75": [
+      25.73641,
+      21.73641,
+      9
+    ],
+    "vocals_7_flux_out3_wide_min80": [
+      25.73641,
+      21.73641,
+      9
+    ],
+    "vocals_7_flux_out3_wide_min90": [
+      23.72,
+      19.72,
+      5
+    ],
+    "vocals_7_flux_in3_all": [
+      20.27968,
+      8.27968,
+      22
+    ],
+    "vocals_7_flux_in3_all_min70": [
+      21.96965,
+      9.96965,
+      20
+    ],
+    "vocals_7_flux_in3_all_min75": [
+      23.96689,
+      11.96689,
+      18
+    ],
+    "vocals_7_flux_in3_all_min80": [
+      25.10817,
+      17.10817,
+      16
+    ],
+    "vocals_7_flux_in3_all_min90": [
+      20.43511,
+      12.43511,
+      11
+    ],
+    "vocals_7_flux_in3_contrast": [
+      10.98511,
+      0.0,
+      11
+    ],
+    "vocals_7_flux_in3_contrast_min70": [
+      10.98511,
+      0.0,
+      11
+    ],
+    "vocals_7_flux_in3_contrast_min75": [
+      11.71745,
+      3.71745,
+      10
+    ],
+    "vocals_7_flux_in3_contrast_min80": [
+      12.55441,
+      8.55441,
+      9
+    ],
+    "vocals_7_flux_in3_contrast_min90": [
+      15.97834,
+      11.97834,
+      6
+    ],
+    "vocals_7_flux_in3_change": [
+      10.33893,
+      0.0,
+      12
+    ],
+    "vocals_7_flux_in3_change_min70": [
+      10.98511,
+      0.0,
+      11
+    ],
+    "vocals_7_flux_in3_change_min75": [
+      11.71745,
+      3.71745,
+      10
+    ],
+    "vocals_7_flux_in3_change_min80": [
+      12.55441,
+      8.55441,
+      9
+    ],
+    "vocals_7_flux_in3_change_min90": [
+      15.97834,
+      11.97834,
+      6
+    ],
+    "vocals_7_flux_in3_wide": [
+      25.01936,
+      17.01936,
+      11
+    ],
+    "vocals_7_flux_in3_wide_min70": [
+      26.68732,
+      18.68732,
+      10
+    ],
+    "vocals_7_flux_in3_wide_min75": [
+      28.59356,
+      24.59356,
+      9
+    ],
+    "vocals_7_flux_in3_wide_min80": [
+      28.59356,
+      24.59356,
+      9
+    ],
+    "vocals_7_flux_in3_wide_min90": [
+      29.12,
+      25.12,
+      5
+    ],
+    "vocals_7_flux_third_all": [
+      17.66429,
+      5.66429,
+      22
+    ],
+    "vocals_7_flux_third_all_min70": [
+      19.13632,
+      7.13632,
+      20
+    ],
+    "vocals_7_flux_third_all_min75": [
+      20.87598,
+      8.87598,
+      18
+    ],
+    "vocals_7_flux_third_all_min80": [
+      21.87007,
+      13.87007,
+      16
+    ],
+    "vocals_7_flux_third_all_min90": [
+      17.06011,
+      9.06011,
+      11
+    ],
+    "vocals_7_flux_third_contrast": [
+      8.48511,
+      0.0,
+      11
+    ],
+    "vocals_7_flux_third_contrast_min70": [
+      8.48511,
+      0.0,
+      11
+    ],
+    "vocals_7_flux_third_contrast_min75": [
+      9.05078,
+      1.05078,
+      10
+    ],
+    "vocals_7_flux_third_contrast_min80": [
+      9.69727,
+      5.69727,
+      9
+    ],
+    "vocals_7_flux_third_contrast_min90": [
+      12.34198,
+      8.34198,
+      6
+    ],
+    "vocals_7_flux_third_change": [
+      7.98599,
+      0.0,
+      12
+    ],
+    "vocals_7_flux_third_change_min70": [
+      8.48511,
+      0.0,
+      11
+    ],
+    "vocals_7_flux_third_change_min75": [
+      9.05078,
+      1.05078,
+      10
+    ],
+    "vocals_7_flux_third_change_min80": [
+      9.69727,
+      5.69727,
+      9
+    ],
+    "vocals_7_flux_third_change_min90": [
+      12.34198,
+      8.34198,
+      6
+    ],
+    "vocals_7_flux_third_wide": [
+      21.64436,
+      13.64436,
+      11
+    ],
+    "vocals_7_flux_third_wide_min70": [
+      23.08732,
+      15.08732,
+      10
+    ],
+    "vocals_7_flux_third_wide_min75": [
+      24.73641,
+      20.73641,
+      9
+    ],
+    "vocals_7_flux_third_wide_min80": [
+      24.73641,
+      20.73641,
+      9
+    ],
+    "vocals_7_flux_third_wide_min90": [
+      23.72,
+      19.72,
+      5
+    ],
+    "vocals_11_singer_harmonics_all": [
+      17.40123,
+      9.40123,
+      22
+    ],
+    "vocals_11_singer_harmonics_all_min70": [
+      22.89635,
+      18.89635,
+      15
+    ],
+    "vocals_11_singer_harmonics_all_min75": [
+      27.18942,
+      27.18942,
+      11
+    ],
+    "vocals_11_singer_harmonics_all_min80": [
+      22.33538,
+      22.33538,
+      10
+    ],
+    "vocals_11_singer_harmonics_all_min90": [
+      22.09129,
+      22.09129,
+      8
+    ],
+    "vocals_11_singer_harmonics_contrast": [
+      14.43516,
+      10.43516,
+      7
+    ],
+    "vocals_11_singer_harmonics_contrast_min70": [
+      17.64297,
+      13.64297,
+      4
+    ],
+    "vocals_11_singer_harmonics_contrast_min75": [
+      19.84835,
+      19.84835,
+      3
+    ],
+    "vocals_11_singer_harmonics_contrast_min80": [
+      19.84835,
+      19.84835,
+      3
+    ],
+    "vocals_11_singer_harmonics_contrast_min90": [
+      19.84835,
+      19.84835,
+      3
+    ],
+    "vocals_11_singer_harmonics_change": [
+      22.09129,
+      18.09129,
+      9
+    ],
+    "vocals_11_singer_harmonics_change_min70": [
+      23.93223,
+      19.93223,
+      7
+    ],
+    "vocals_11_singer_harmonics_change_min75": [
+      28.71868,
+      28.71868,
+      5
+    ],
+    "vocals_11_singer_harmonics_change_min80": [
+      28.71868,
+      28.71868,
+      5
+    ],
+    "vocals_11_singer_harmonics_change_min90": [
+      31.90964,
+      31.90964,
+      4
+    ],
+    "vocals_11_singer_harmonics_wide": [
+      10.0,
+      10.0,
+      6
+    ],
+    "vocals_11_singer_harmonics_wide_min70": [
+      12.5,
+      12.5,
+      3
+    ],
+    "vocals_11_singer_harmonics_wide_min75": [
+      12.5,
+      12.5,
+      3
+    ],
+    "vocals_11_singer_harmonics_wide_min80": [
+      12.5,
+      12.5,
+      3
+    ],
+    "vocals_11_singer_harmonics_wide_min90": [
+      12.5,
+      12.5,
+      3
+    ],
+    "vocals_11_singer_out3_all": [
+      16.84123,
+      8.84123,
+      22
+    ],
+    "vocals_11_singer_out3_all_min70": [
+      22.15951,
+      18.15951,
+      15
+    ],
+    "vocals_11_singer_out3_all_min75": [
+      26.31442,
+      26.31442,
+      11
+    ],
+    "vocals_11_singer_out3_all_min80": [
+      21.40204,
+      21.40204,
+      10
+    ],
+    "vocals_11_singer_out3_all_min90": [
+      21.01437,
+      21.01437,
+      8
+    ],
+    "vocals_11_singer_out3_contrast": [
+      14.43516,
+      10.43516,
+      7
+    ],
+    "vocals_11_singer_out3_contrast_min70": [
+      17.64297,
+      13.64297,
+      4
+    ],
+    "vocals_11_singer_out3_contrast_min75": [
+      19.84835,
+      19.84835,
+      3
+    ],
+    "vocals_11_singer_out3_contrast_min80": [
+      19.84835,
+      19.84835,
+      3
+    ],
+    "vocals_11_singer_out3_contrast_min90": [
+      19.84835,
+      19.84835,
+      3
+    ],
+    "vocals_11_singer_out3_change": [
+      21.01437,
+      17.01437,
+      9
+    ],
+    "vocals_11_singer_out3_change_min70": [
+      22.76556,
+      18.76556,
+      7
+    ],
+    "vocals_11_singer_out3_change_min75": [
+      27.31868,
+      27.31868,
+      5
+    ],
+    "vocals_11_singer_out3_change_min80": [
+      27.31868,
+      27.31868,
+      5
+    ],
+    "vocals_11_singer_out3_change_min90": [
+      30.35409,
+      30.35409,
+      4
+    ],
+    "vocals_11_singer_out3_wide": [
+      10.0,
+      10.0,
+      6
+    ],
+    "vocals_11_singer_out3_wide_min70": [
+      12.5,
+      12.5,
+      3
+    ],
+    "vocals_11_singer_out3_wide_min75": [
+      12.5,
+      12.5,
+      3
+    ],
+    "vocals_11_singer_out3_wide_min80": [
+      12.5,
+      12.5,
+      3
+    ],
+    "vocals_11_singer_out3_wide_min90": [
+      12.5,
+      12.5,
+      3
+    ],
+    "vocals_11_singer_in3_all": [
+      19.45923,
+      11.45923,
+      22
+    ],
+    "vocals_11_singer_in3_all_min70": [
+      25.60425,
+      21.60425,
+      15
+    ],
+    "vocals_11_singer_in3_all_min75": [
+      30.40504,
+      30.40504,
+      11
+    ],
+    "vocals_11_singer_in3_all_min80": [
+      24.83205,
+      24.83205,
+      10
+    ],
+    "vocals_11_singer_in3_all_min90": [
+      25.16821,
+      25.16821,
+      8
+    ],
+    "vocals_11_singer_in3_contrast": [
+      18.07152,
+      14.07152,
+      7
+    ],
+    "vocals_11_singer_in3_contrast_min70": [
+      22.08742,
+      18.08742,
+      4
+    ],
+    "vocals_11_singer_in3_contrast_min75": [
+      24.84835,
+      24.84835,
+      3
+    ],
+    "vocals_11_singer_in3_contrast_min80": [
+      24.84835,
+      24.84835,
+      3
+    ],
+    "vocals_11_singer_in3_contrast_min90": [
+      24.84835,
+      24.84835,
+      3
+    ],
+    "vocals_11_singer_in3_change": [
+      25.16821,
+      21.16821,
+      9
+    ],
+    "vocals_11_singer_in3_change_min70": [
+      27.26556,
+      23.26556,
+      7
+    ],
+    "vocals_11_singer_in3_change_min75": [
+      32.71868,
+      32.71868,
+      5
+    ],
+    "vocals_11_singer_in3_change_min80": [
+      32.71868,
+      32.71868,
+      5
+    ],
+    "vocals_11_singer_in3_change_min90": [
+      36.35409,
+      36.35409,
+      4
+    ],
+    "vocals_11_singer_in3_wide": [
+      14.0,
+      14.0,
+      6
+    ],
+    "vocals_11_singer_in3_wide_min70": [
+      17.5,
+      17.5,
+      3
+    ],
+    "vocals_11_singer_in3_wide_min75": [
+      17.5,
+      17.5,
+      3
+    ],
+    "vocals_11_singer_in3_wide_min80": [
+      17.5,
+      17.5,
+      3
+    ],
+    "vocals_11_singer_in3_wide_min90": [
+      17.5,
+      17.5,
+      3
+    ],
+    "vocals_11_singer_third_all": [
+      18.44123,
+      10.44123,
+      22
+    ],
+    "vocals_11_singer_third_all_min70": [
+      24.26477,
+      20.26477,
+      15
+    ],
+    "vocals_11_singer_third_all_min75": [
+      28.81442,
+      28.81442,
+      11
+    ],
+    "vocals_11_singer_third_all_min80": [
+      24.06871,
+      24.06871,
+      10
+    ],
+    "vocals_11_singer_third_all_min90": [
+      24.09129,
+      24.09129,
+      8
+    ],
+    "vocals_11_singer_third_contrast": [
+      14.43516,
+      10.43516,
+      7
+    ],
+    "vocals_11_singer_third_contrast_min70": [
+      17.64297,
+      13.64297,
+      4
+    ],
+    "vocals_11_singer_third_contrast_min75": [
+      19.84835,
+      19.84835,
+      3
+    ],
+    "vocals_11_singer_third_contrast_min80": [
+      19.84835,
+      19.84835,
+      3
+    ],
+    "vocals_11_singer_third_contrast_min90": [
+      19.84835,
+      19.84835,
+      3
+    ],
+    "vocals_11_singer_third_change": [
+      24.09129,
+      20.09129,
+      9
+    ],
+    "vocals_11_singer_third_change_min70": [
+      26.0989,
+      22.0989,
+      7
+    ],
+    "vocals_11_singer_third_change_min75": [
+      31.31868,
+      31.31868,
+      5
+    ],
+    "vocals_11_singer_third_change_min80": [
+      31.31868,
+      31.31868,
+      5
+    ],
+    "vocals_11_singer_third_change_min90": [
+      34.79853,
+      34.79853,
+      4
+    ],
+    "vocals_11_singer_third_wide": [
+      10.0,
+      10.0,
+      6
+    ],
+    "vocals_11_singer_third_wide_min70": [
+      12.5,
+      12.5,
+      3
+    ],
+    "vocals_11_singer_third_wide_min75": [
+      12.5,
+      12.5,
+      3
+    ],
+    "vocals_11_singer_third_wide_min80": [
+      12.5,
+      12.5,
+      3
+    ],
+    "vocals_11_singer_third_wide_min90": [
+      12.5,
+      12.5,
+      3
+    ],
+    "vocals_11_even_harmonics_all": [
+      21.67165,
+      13.67165,
+      22
+    ],
+    "vocals_11_even_harmonics_all_min70": [
+      28.51533,
+      24.51533,
+      15
+    ],
+    "vocals_11_even_harmonics_all_min75": [
+      33.86195,
+      33.86195,
+      11
+    ],
+    "vocals_11_even_harmonics_all_min80": [
+      28.51942,
+      28.51942,
+      10
+    ],
+    "vocals_11_even_harmonics_all_min90": [
+      24.10702,
+      24.10702,
+      8
+    ],
+    "vocals_11_even_harmonics_contrast": [
+      14.70769,
+      14.70769,
+      8
+    ],
+    "vocals_11_even_harmonics_contrast_min70": [
+      17.38182,
+      17.38182,
+      6
+    ],
+    "vocals_11_even_harmonics_contrast_min75": [
+      19.12,
+      19.12,
+      5
+    ],
+    "vocals_11_even_harmonics_contrast_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_harmonics_contrast_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_harmonics_change": [
+      6.43333,
+      6.43333,
+      7
+    ],
+    "vocals_11_even_harmonics_change_min70": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocals_11_even_harmonics_change_min75": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_harmonics_change_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_harmonics_change_min90": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocals_11_even_harmonics_wide": [
+      8.8,
+      8.8,
+      8
+    ],
+    "vocals_11_even_harmonics_wide_min70": [
+      10.4,
+      10.4,
+      6
+    ],
+    "vocals_11_even_harmonics_wide_min75": [
+      11.44,
+      11.44,
+      5
+    ],
+    "vocals_11_even_harmonics_wide_min80": [
+      11.44,
+      11.44,
+      5
+    ],
+    "vocals_11_even_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_11_even_out3_all": [
+      21.11165,
+      13.11165,
+      22
+    ],
+    "vocals_11_even_out3_all_min70": [
+      27.77849,
+      23.77849,
+      15
+    ],
+    "vocals_11_even_out3_all_min75": [
+      32.98695,
+      32.98695,
+      11
+    ],
+    "vocals_11_even_out3_all_min80": [
+      28.51942,
+      28.51942,
+      10
+    ],
+    "vocals_11_even_out3_all_min90": [
+      23.0301,
+      23.0301,
+      8
+    ],
+    "vocals_11_even_out3_contrast": [
+      13.63077,
+      13.63077,
+      8
+    ],
+    "vocals_11_even_out3_contrast_min70": [
+      16.10909,
+      16.10909,
+      6
+    ],
+    "vocals_11_even_out3_contrast_min75": [
+      17.72,
+      17.72,
+      5
+    ],
+    "vocals_11_even_out3_contrast_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_out3_contrast_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_out3_change": [
+      6.43333,
+      6.43333,
+      7
+    ],
+    "vocals_11_even_out3_change_min70": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocals_11_even_out3_change_min75": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_out3_change_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_out3_change_min90": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocals_11_even_out3_wide": [
+      9.87692,
+      9.87692,
+      8
+    ],
+    "vocals_11_even_out3_wide_min70": [
+      11.67273,
+      11.67273,
+      6
+    ],
+    "vocals_11_even_out3_wide_min75": [
+      12.84,
+      12.84,
+      5
+    ],
+    "vocals_11_even_out3_wide_min80": [
+      12.84,
+      12.84,
+      5
+    ],
+    "vocals_11_even_out3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_11_even_in3_all": [
+      23.27165,
+      15.27165,
+      22
+    ],
+    "vocals_11_even_in3_all_min70": [
+      30.62059,
+      26.62059,
+      15
+    ],
+    "vocals_11_even_in3_all_min75": [
+      36.36195,
+      36.36195,
+      11
+    ],
+    "vocals_11_even_in3_all_min80": [
+      31.18608,
+      31.18608,
+      10
+    ],
+    "vocals_11_even_in3_all_min90": [
+      27.18394,
+      27.18394,
+      8
+    ],
+    "vocals_11_even_in3_contrast": [
+      14.70769,
+      14.70769,
+      8
+    ],
+    "vocals_11_even_in3_contrast_min70": [
+      17.38182,
+      17.38182,
+      6
+    ],
+    "vocals_11_even_in3_contrast_min75": [
+      19.12,
+      19.12,
+      5
+    ],
+    "vocals_11_even_in3_contrast_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_in3_contrast_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_in3_change": [
+      6.43333,
+      6.43333,
+      7
+    ],
+    "vocals_11_even_in3_change_min70": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocals_11_even_in3_change_min75": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_in3_change_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_in3_change_min90": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocals_11_even_in3_wide": [
+      8.8,
+      8.8,
+      8
+    ],
+    "vocals_11_even_in3_wide_min70": [
+      10.4,
+      10.4,
+      6
+    ],
+    "vocals_11_even_in3_wide_min75": [
+      11.44,
+      11.44,
+      5
+    ],
+    "vocals_11_even_in3_wide_min80": [
+      11.44,
+      11.44,
+      5
+    ],
+    "vocals_11_even_in3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_11_even_third_all": [
+      22.71165,
+      14.71165,
+      22
+    ],
+    "vocals_11_even_third_all_min70": [
+      29.88375,
+      25.88375,
+      15
+    ],
+    "vocals_11_even_third_all_min75": [
+      35.48695,
+      35.48695,
+      11
+    ],
+    "vocals_11_even_third_all_min80": [
+      28.51942,
+      28.51942,
+      10
+    ],
+    "vocals_11_even_third_all_min90": [
+      24.10702,
+      24.10702,
+      8
+    ],
+    "vocals_11_even_third_contrast": [
+      16.70769,
+      16.70769,
+      8
+    ],
+    "vocals_11_even_third_contrast_min70": [
+      19.74545,
+      19.74545,
+      6
+    ],
+    "vocals_11_even_third_contrast_min75": [
+      21.72,
+      21.72,
+      5
+    ],
+    "vocals_11_even_third_contrast_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_third_contrast_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_third_change": [
+      6.43333,
+      6.43333,
+      7
+    ],
+    "vocals_11_even_third_change_min70": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocals_11_even_third_change_min75": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_third_change_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_11_even_third_change_min90": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocals_11_even_third_wide": [
+      8.8,
+      8.8,
+      8
+    ],
+    "vocals_11_even_third_wide_min70": [
+      10.4,
+      10.4,
+      6
+    ],
+    "vocals_11_even_third_wide_min75": [
+      11.44,
+      11.44,
+      5
+    ],
+    "vocals_11_even_third_wide_min80": [
+      11.44,
+      11.44,
+      5
+    ],
+    "vocals_11_even_third_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_11_flux_harmonics_all": [
+      19.35047,
+      11.35047,
+      22
+    ],
+    "vocals_11_flux_harmonics_all_min70": [
+      25.46115,
+      21.46115,
+      15
+    ],
+    "vocals_11_flux_harmonics_all_min75": [
+      30.23511,
+      30.23511,
+      11
+    ],
+    "vocals_11_flux_harmonics_all_min80": [
+      27.10412,
+      27.10412,
+      10
+    ],
+    "vocals_11_flux_harmonics_all_min90": [
+      23.30475,
+      23.30475,
+      8
+    ],
+    "vocals_11_flux_harmonics_contrast": [
+      11.84013,
+      3.84013,
+      10
+    ],
+    "vocals_11_flux_harmonics_contrast_min70": [
+      13.81348,
+      9.81348,
+      7
+    ],
+    "vocals_11_flux_harmonics_contrast_min75": [
+      18.41797,
+      18.41797,
+      4
+    ],
+    "vocals_11_flux_harmonics_contrast_min80": [
+      18.41797,
+      18.41797,
+      4
+    ],
+    "vocals_11_flux_harmonics_contrast_min90": [
+      20.72022,
+      20.72022,
+      3
+    ],
+    "vocals_11_flux_harmonics_change": [
+      11.84013,
+      7.84013,
+      10
+    ],
+    "vocals_11_flux_harmonics_change_min70": [
+      12.75091,
+      8.75091,
+      8
+    ],
+    "vocals_11_flux_harmonics_change_min75": [
+      16.57618,
+      16.57618,
+      5
+    ],
+    "vocals_11_flux_harmonics_change_min80": [
+      16.57618,
+      16.57618,
+      5
+    ],
+    "vocals_11_flux_harmonics_change_min90": [
+      18.41797,
+      18.41797,
+      4
+    ],
+    "vocals_11_flux_harmonics_wide": [
+      24.34286,
+      20.34286,
+      10
+    ],
+    "vocals_11_flux_harmonics_wide_min70": [
+      28.4,
+      28.4,
+      7
+    ],
+    "vocals_11_flux_harmonics_wide_min75": [
+      30.98182,
+      30.98182,
+      6
+    ],
+    "vocals_11_flux_harmonics_wide_min80": [
+      30.98182,
+      30.98182,
+      6
+    ],
+    "vocals_11_flux_harmonics_wide_min90": [
+      26.35556,
+      26.35556,
+      4
+    ],
+    "vocals_11_flux_out3_all": [
+      19.91047,
+      11.91047,
+      22
+    ],
+    "vocals_11_flux_out3_all_min70": [
+      26.19799,
+      22.19799,
+      15
+    ],
+    "vocals_11_flux_out3_all_min75": [
+      31.11011,
+      31.11011,
+      11
+    ],
+    "vocals_11_flux_out3_all_min80": [
+      28.03745,
+      28.03745,
+      10
+    ],
+    "vocals_11_flux_out3_all_min90": [
+      23.30475,
+      23.30475,
+      8
+    ],
+    "vocals_11_flux_out3_contrast": [
+      11.84013,
+      3.84013,
+      10
+    ],
+    "vocals_11_flux_out3_contrast_min70": [
+      13.81348,
+      9.81348,
+      7
+    ],
+    "vocals_11_flux_out3_contrast_min75": [
+      18.41797,
+      18.41797,
+      4
+    ],
+    "vocals_11_flux_out3_contrast_min80": [
+      18.41797,
+      18.41797,
+      4
+    ],
+    "vocals_11_flux_out3_contrast_min90": [
+      20.72022,
+      20.72022,
+      3
+    ],
+    "vocals_11_flux_out3_change": [
+      11.84013,
+      7.84013,
+      10
+    ],
+    "vocals_11_flux_out3_change_min70": [
+      12.75091,
+      8.75091,
+      8
+    ],
+    "vocals_11_flux_out3_change_min75": [
+      16.57618,
+      16.57618,
+      5
+    ],
+    "vocals_11_flux_out3_change_min80": [
+      16.57618,
+      16.57618,
+      5
+    ],
+    "vocals_11_flux_out3_change_min90": [
+      18.41797,
+      18.41797,
+      4
+    ],
+    "vocals_11_flux_out3_wide": [
+      25.34286,
+      21.34286,
+      10
+    ],
+    "vocals_11_flux_out3_wide_min70": [
+      29.56667,
+      29.56667,
+      7
+    ],
+    "vocals_11_flux_out3_wide_min75": [
+      32.25455,
+      32.25455,
+      6
+    ],
+    "vocals_11_flux_out3_wide_min80": [
+      32.25455,
+      32.25455,
+      6
+    ],
+    "vocals_11_flux_out3_wide_min90": [
+      26.35556,
+      26.35556,
+      4
+    ],
+    "vocals_11_flux_in3_all": [
+      22.07047,
+      14.07047,
+      22
+    ],
+    "vocals_11_flux_in3_all_min70": [
+      29.04009,
+      25.04009,
+      15
+    ],
+    "vocals_11_flux_in3_all_min75": [
+      34.48511,
+      34.48511,
+      11
+    ],
+    "vocals_11_flux_in3_all_min80": [
+      30.70412,
+      30.70412,
+      10
+    ],
+    "vocals_11_flux_in3_all_min90": [
+      27.4586,
+      27.4586,
+      8
+    ],
+    "vocals_11_flux_in3_contrast": [
+      14.69727,
+      6.69727,
+      10
+    ],
+    "vocals_11_flux_in3_contrast_min70": [
+      17.14681,
+      13.14681,
+      7
+    ],
+    "vocals_11_flux_in3_contrast_min75": [
+      22.86242,
+      22.86242,
+      4
+    ],
+    "vocals_11_flux_in3_contrast_min80": [
+      22.86242,
+      22.86242,
+      4
+    ],
+    "vocals_11_flux_in3_contrast_min90": [
+      25.72022,
+      25.72022,
+      3
+    ],
+    "vocals_11_flux_in3_change": [
+      14.69727,
+      10.69727,
+      10
+    ],
+    "vocals_11_flux_in3_change_min70": [
+      15.82783,
+      11.82783,
+      8
+    ],
+    "vocals_11_flux_in3_change_min75": [
+      20.57618,
+      20.57618,
+      5
+    ],
+    "vocals_11_flux_in3_change_min80": [
+      20.57618,
+      20.57618,
+      5
+    ],
+    "vocals_11_flux_in3_change_min90": [
+      22.86242,
+      22.86242,
+      4
+    ],
+    "vocals_11_flux_in3_wide": [
+      28.2,
+      24.2,
+      10
+    ],
+    "vocals_11_flux_in3_wide_min70": [
+      32.9,
+      32.9,
+      7
+    ],
+    "vocals_11_flux_in3_wide_min75": [
+      35.89091,
+      35.89091,
+      6
+    ],
+    "vocals_11_flux_in3_wide_min80": [
+      35.89091,
+      35.89091,
+      6
+    ],
+    "vocals_11_flux_in3_wide_min90": [
+      32.35556,
+      32.35556,
+      4
+    ],
+    "vocals_11_flux_third_all": [
+      19.35047,
+      11.35047,
+      22
+    ],
+    "vocals_11_flux_third_all_min70": [
+      25.46115,
+      21.46115,
+      15
+    ],
+    "vocals_11_flux_third_all_min75": [
+      30.23511,
+      30.23511,
+      11
+    ],
+    "vocals_11_flux_third_all_min80": [
+      27.10412,
+      27.10412,
+      10
+    ],
+    "vocals_11_flux_third_all_min90": [
+      23.30475,
+      23.30475,
+      8
+    ],
+    "vocals_11_flux_third_contrast": [
+      11.84013,
+      3.84013,
+      10
+    ],
+    "vocals_11_flux_third_contrast_min70": [
+      13.81348,
+      9.81348,
+      7
+    ],
+    "vocals_11_flux_third_contrast_min75": [
+      18.41797,
+      18.41797,
+      4
+    ],
+    "vocals_11_flux_third_contrast_min80": [
+      18.41797,
+      18.41797,
+      4
+    ],
+    "vocals_11_flux_third_contrast_min90": [
+      20.72022,
+      20.72022,
+      3
+    ],
+    "vocals_11_flux_third_change": [
+      11.84013,
+      7.84013,
+      10
+    ],
+    "vocals_11_flux_third_change_min70": [
+      12.75091,
+      8.75091,
+      8
+    ],
+    "vocals_11_flux_third_change_min75": [
+      16.57618,
+      16.57618,
+      5
+    ],
+    "vocals_11_flux_third_change_min80": [
+      16.57618,
+      16.57618,
+      5
+    ],
+    "vocals_11_flux_third_change_min90": [
+      18.41797,
+      18.41797,
+      4
+    ],
+    "vocals_11_flux_third_wide": [
+      24.34286,
+      20.34286,
+      10
+    ],
+    "vocals_11_flux_third_wide_min70": [
+      28.4,
+      28.4,
+      7
+    ],
+    "vocals_11_flux_third_wide_min75": [
+      30.98182,
+      30.98182,
+      6
+    ],
+    "vocals_11_flux_third_wide_min80": [
+      30.98182,
+      30.98182,
+      6
+    ],
+    "vocals_11_flux_third_wide_min90": [
+      26.35556,
+      26.35556,
+      4
+    ],
+    "vocals_15_singer_harmonics_all": [
+      7.70574,
+      7.70574,
+      20
+    ],
+    "vocals_15_singer_harmonics_all_min70": [
+      7.09655,
+      7.09655,
+      13
+    ],
+    "vocals_15_singer_harmonics_all_min75": [
+      4.4471,
+      4.4471,
+      11
+    ],
+    "vocals_15_singer_harmonics_all_min80": [
+      4.19905,
+      4.19905,
+      9
+    ],
+    "vocals_15_singer_harmonics_all_min90": [
+      4.52206,
+      4.52206,
+      8
+    ],
+    "vocals_15_singer_harmonics_contrast": [
+      5.34425,
+      5.34425,
+      6
+    ],
+    "vocals_15_singer_harmonics_contrast_min70": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocals_15_singer_harmonics_contrast_min75": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocals_15_singer_harmonics_contrast_min80": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocals_15_singer_harmonics_contrast_min90": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocals_15_singer_harmonics_change": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocals_15_singer_harmonics_change_min70": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocals_15_singer_harmonics_change_min75": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocals_15_singer_harmonics_change_min80": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocals_15_singer_harmonics_change_min90": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocals_15_singer_harmonics_wide": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_15_singer_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_15_singer_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_singer_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_singer_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_singer_out3_all": [
+      7.70574,
+      7.70574,
+      20
+    ],
+    "vocals_15_singer_out3_all_min70": [
+      7.09655,
+      7.09655,
+      13
+    ],
+    "vocals_15_singer_out3_all_min75": [
+      4.4471,
+      4.4471,
+      11
+    ],
+    "vocals_15_singer_out3_all_min80": [
+      4.19905,
+      4.19905,
+      9
+    ],
+    "vocals_15_singer_out3_all_min90": [
+      4.52206,
+      4.52206,
+      8
+    ],
+    "vocals_15_singer_out3_contrast": [
+      5.34425,
+      5.34425,
+      6
+    ],
+    "vocals_15_singer_out3_contrast_min70": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocals_15_singer_out3_contrast_min75": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocals_15_singer_out3_contrast_min80": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocals_15_singer_out3_contrast_min90": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocals_15_singer_out3_change": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocals_15_singer_out3_change_min70": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocals_15_singer_out3_change_min75": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocals_15_singer_out3_change_min80": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocals_15_singer_out3_change_min90": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocals_15_singer_out3_wide": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_15_singer_out3_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_15_singer_out3_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_singer_out3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_singer_out3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_singer_in3_all": [
+      8.28908,
+      8.28908,
+      20
+    ],
+    "vocals_15_singer_in3_all_min70": [
+      7.87432,
+      7.87432,
+      13
+    ],
+    "vocals_15_singer_in3_all_min75": [
+      4.4471,
+      4.4471,
+      11
+    ],
+    "vocals_15_singer_in3_all_min80": [
+      4.19905,
+      4.19905,
+      9
+    ],
+    "vocals_15_singer_in3_all_min90": [
+      4.52206,
+      4.52206,
+      8
+    ],
+    "vocals_15_singer_in3_contrast": [
+      5.34425,
+      5.34425,
+      6
+    ],
+    "vocals_15_singer_in3_contrast_min70": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocals_15_singer_in3_contrast_min75": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocals_15_singer_in3_contrast_min80": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocals_15_singer_in3_contrast_min90": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocals_15_singer_in3_change": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocals_15_singer_in3_change_min70": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocals_15_singer_in3_change_min75": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocals_15_singer_in3_change_min80": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocals_15_singer_in3_change_min90": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocals_15_singer_in3_wide": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_15_singer_in3_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_15_singer_in3_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_singer_in3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_singer_in3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_singer_third_all": [
+      7.70574,
+      7.70574,
+      20
+    ],
+    "vocals_15_singer_third_all_min70": [
+      7.09655,
+      7.09655,
+      13
+    ],
+    "vocals_15_singer_third_all_min75": [
+      4.4471,
+      4.4471,
+      11
+    ],
+    "vocals_15_singer_third_all_min80": [
+      4.19905,
+      4.19905,
+      9
+    ],
+    "vocals_15_singer_third_all_min90": [
+      4.52206,
+      4.52206,
+      8
+    ],
+    "vocals_15_singer_third_contrast": [
+      5.34425,
+      5.34425,
+      6
+    ],
+    "vocals_15_singer_third_contrast_min70": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocals_15_singer_third_contrast_min75": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocals_15_singer_third_contrast_min80": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocals_15_singer_third_contrast_min90": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocals_15_singer_third_change": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocals_15_singer_third_change_min70": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocals_15_singer_third_change_min75": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocals_15_singer_third_change_min80": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocals_15_singer_third_change_min90": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocals_15_singer_third_wide": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_15_singer_third_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_15_singer_third_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_singer_third_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_singer_third_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_even_harmonics_all": [
+      12.34053,
+      12.34053,
+      20
+    ],
+    "vocals_15_even_harmonics_all_min70": [
+      10.7238,
+      10.7238,
+      13
+    ],
+    "vocals_15_even_harmonics_all_min75": [
+      6.36427,
+      6.36427,
+      11
+    ],
+    "vocals_15_even_harmonics_all_min80": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocals_15_even_harmonics_all_min90": [
+      5.93846,
+      5.93846,
+      8
+    ],
+    "vocals_15_even_harmonics_contrast": [
+      12.86856,
+      12.86856,
+      10
+    ],
+    "vocals_15_even_harmonics_contrast_min70": [
+      14.84834,
+      14.84834,
+      8
+    ],
+    "vocals_15_even_harmonics_contrast_min75": [
+      9.25712,
+      9.25712,
+      6
+    ],
+    "vocals_15_even_harmonics_contrast_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_15_even_harmonics_contrast_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_15_even_harmonics_change": [
+      11.24773,
+      11.24773,
+      7
+    ],
+    "vocals_15_even_harmonics_change_min70": [
+      10.18284,
+      10.18284,
+      5
+    ],
+    "vocals_15_even_harmonics_change_min75": [
+      11.31426,
+      11.31426,
+      4
+    ],
+    "vocals_15_even_harmonics_change_min80": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocals_15_even_harmonics_change_min90": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocals_15_even_harmonics_wide": [
+      1.64189,
+      1.64189,
+      10
+    ],
+    "vocals_15_even_harmonics_wide_min70": [
+      2.05236,
+      2.05236,
+      7
+    ],
+    "vocals_15_even_harmonics_wide_min75": [
+      2.23894,
+      2.23894,
+      6
+    ],
+    "vocals_15_even_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_even_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_even_out3_all": [
+      12.34053,
+      12.34053,
+      20
+    ],
+    "vocals_15_even_out3_all_min70": [
+      9.94602,
+      9.94602,
+      13
+    ],
+    "vocals_15_even_out3_all_min75": [
+      6.36427,
+      6.36427,
+      11
+    ],
+    "vocals_15_even_out3_all_min80": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocals_15_even_out3_all_min90": [
+      5.93846,
+      5.93846,
+      8
+    ],
+    "vocals_15_even_out3_contrast": [
+      11.93522,
+      11.93522,
+      10
+    ],
+    "vocals_15_even_out3_contrast_min70": [
+      13.77141,
+      13.77141,
+      8
+    ],
+    "vocals_15_even_out3_contrast_min75": [
+      9.25712,
+      9.25712,
+      6
+    ],
+    "vocals_15_even_out3_contrast_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_15_even_out3_contrast_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_15_even_out3_change": [
+      11.24773,
+      11.24773,
+      7
+    ],
+    "vocals_15_even_out3_change_min70": [
+      10.18284,
+      10.18284,
+      5
+    ],
+    "vocals_15_even_out3_change_min75": [
+      11.31426,
+      11.31426,
+      4
+    ],
+    "vocals_15_even_out3_change_min80": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocals_15_even_out3_change_min90": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocals_15_even_out3_wide": [
+      1.64189,
+      1.64189,
+      10
+    ],
+    "vocals_15_even_out3_wide_min70": [
+      2.05236,
+      2.05236,
+      7
+    ],
+    "vocals_15_even_out3_wide_min75": [
+      2.23894,
+      2.23894,
+      6
+    ],
+    "vocals_15_even_out3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_even_out3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_even_in3_all": [
+      12.34053,
+      12.34053,
+      20
+    ],
+    "vocals_15_even_in3_all_min70": [
+      10.7238,
+      10.7238,
+      13
+    ],
+    "vocals_15_even_in3_all_min75": [
+      6.36427,
+      6.36427,
+      11
+    ],
+    "vocals_15_even_in3_all_min80": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocals_15_even_in3_all_min90": [
+      5.93846,
+      5.93846,
+      8
+    ],
+    "vocals_15_even_in3_contrast": [
+      12.86856,
+      12.86856,
+      10
+    ],
+    "vocals_15_even_in3_contrast_min70": [
+      14.84834,
+      14.84834,
+      8
+    ],
+    "vocals_15_even_in3_contrast_min75": [
+      9.25712,
+      9.25712,
+      6
+    ],
+    "vocals_15_even_in3_contrast_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_15_even_in3_contrast_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_15_even_in3_change": [
+      11.24773,
+      11.24773,
+      7
+    ],
+    "vocals_15_even_in3_change_min70": [
+      10.18284,
+      10.18284,
+      5
+    ],
+    "vocals_15_even_in3_change_min75": [
+      11.31426,
+      11.31426,
+      4
+    ],
+    "vocals_15_even_in3_change_min80": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocals_15_even_in3_change_min90": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocals_15_even_in3_wide": [
+      1.64189,
+      1.64189,
+      10
+    ],
+    "vocals_15_even_in3_wide_min70": [
+      2.05236,
+      2.05236,
+      7
+    ],
+    "vocals_15_even_in3_wide_min75": [
+      2.23894,
+      2.23894,
+      6
+    ],
+    "vocals_15_even_in3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_even_in3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_even_third_all": [
+      12.34053,
+      12.34053,
+      20
+    ],
+    "vocals_15_even_third_all_min70": [
+      10.7238,
+      10.7238,
+      13
+    ],
+    "vocals_15_even_third_all_min75": [
+      6.36427,
+      6.36427,
+      11
+    ],
+    "vocals_15_even_third_all_min80": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocals_15_even_third_all_min90": [
+      5.93846,
+      5.93846,
+      8
+    ],
+    "vocals_15_even_third_contrast": [
+      12.86856,
+      12.86856,
+      10
+    ],
+    "vocals_15_even_third_contrast_min70": [
+      14.84834,
+      14.84834,
+      8
+    ],
+    "vocals_15_even_third_contrast_min75": [
+      9.25712,
+      9.25712,
+      6
+    ],
+    "vocals_15_even_third_contrast_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_15_even_third_contrast_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocals_15_even_third_change": [
+      11.24773,
+      11.24773,
+      7
+    ],
+    "vocals_15_even_third_change_min70": [
+      10.18284,
+      10.18284,
+      5
+    ],
+    "vocals_15_even_third_change_min75": [
+      11.31426,
+      11.31426,
+      4
+    ],
+    "vocals_15_even_third_change_min80": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocals_15_even_third_change_min90": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocals_15_even_third_wide": [
+      1.64189,
+      1.64189,
+      10
+    ],
+    "vocals_15_even_third_wide_min70": [
+      2.05236,
+      2.05236,
+      7
+    ],
+    "vocals_15_even_third_wide_min75": [
+      2.23894,
+      2.23894,
+      6
+    ],
+    "vocals_15_even_third_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_even_third_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_harmonics_all": [
+      8.75849,
+      8.75849,
+      20
+    ],
+    "vocals_15_flux_harmonics_all_min70": [
+      7.23354,
+      7.23354,
+      13
+    ],
+    "vocals_15_flux_harmonics_all_min75": [
+      4.73773,
+      4.73773,
+      11
+    ],
+    "vocals_15_flux_harmonics_all_min80": [
+      4.69727,
+      4.69727,
+      9
+    ],
+    "vocals_15_flux_harmonics_all_min90": [
+      5.0586,
+      5.0586,
+      8
+    ],
+    "vocals_15_flux_harmonics_contrast": [
+      5.0,
+      5.0,
+      10
+    ],
+    "vocals_15_flux_harmonics_contrast_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_15_flux_harmonics_contrast_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_15_flux_harmonics_contrast_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_harmonics_contrast_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_harmonics_change": [
+      11.31348,
+      11.31348,
+      7
+    ],
+    "vocals_15_flux_harmonics_change_min70": [
+      6.57618,
+      6.57618,
+      5
+    ],
+    "vocals_15_flux_harmonics_change_min75": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocals_15_flux_harmonics_change_min80": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocals_15_flux_harmonics_change_min90": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocals_15_flux_harmonics_wide": [
+      4.375,
+      4.375,
+      11
+    ],
+    "vocals_15_flux_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_15_flux_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_15_flux_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_out3_all": [
+      8.75849,
+      8.75849,
+      20
+    ],
+    "vocals_15_flux_out3_all_min70": [
+      7.23354,
+      7.23354,
+      13
+    ],
+    "vocals_15_flux_out3_all_min75": [
+      4.73773,
+      4.73773,
+      11
+    ],
+    "vocals_15_flux_out3_all_min80": [
+      4.69727,
+      4.69727,
+      9
+    ],
+    "vocals_15_flux_out3_all_min90": [
+      5.0586,
+      5.0586,
+      8
+    ],
+    "vocals_15_flux_out3_contrast": [
+      5.0,
+      5.0,
+      10
+    ],
+    "vocals_15_flux_out3_contrast_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_15_flux_out3_contrast_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_15_flux_out3_contrast_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_out3_contrast_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_out3_change": [
+      11.31348,
+      11.31348,
+      7
+    ],
+    "vocals_15_flux_out3_change_min70": [
+      6.57618,
+      6.57618,
+      5
+    ],
+    "vocals_15_flux_out3_change_min75": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocals_15_flux_out3_change_min80": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocals_15_flux_out3_change_min90": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocals_15_flux_out3_wide": [
+      4.375,
+      4.375,
+      11
+    ],
+    "vocals_15_flux_out3_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_15_flux_out3_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_15_flux_out3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_out3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_in3_all": [
+      9.34182,
+      9.34182,
+      20
+    ],
+    "vocals_15_flux_in3_all_min70": [
+      8.01131,
+      8.01131,
+      13
+    ],
+    "vocals_15_flux_in3_all_min75": [
+      4.73773,
+      4.73773,
+      11
+    ],
+    "vocals_15_flux_in3_all_min80": [
+      4.69727,
+      4.69727,
+      9
+    ],
+    "vocals_15_flux_in3_all_min90": [
+      5.0586,
+      5.0586,
+      8
+    ],
+    "vocals_15_flux_in3_contrast": [
+      5.0,
+      5.0,
+      10
+    ],
+    "vocals_15_flux_in3_contrast_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_15_flux_in3_contrast_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_15_flux_in3_contrast_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_in3_contrast_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_in3_change": [
+      11.31348,
+      11.31348,
+      7
+    ],
+    "vocals_15_flux_in3_change_min70": [
+      6.57618,
+      6.57618,
+      5
+    ],
+    "vocals_15_flux_in3_change_min75": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocals_15_flux_in3_change_min80": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocals_15_flux_in3_change_min90": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocals_15_flux_in3_wide": [
+      4.375,
+      4.375,
+      11
+    ],
+    "vocals_15_flux_in3_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_15_flux_in3_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_15_flux_in3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_in3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_third_all": [
+      8.75849,
+      8.75849,
+      20
+    ],
+    "vocals_15_flux_third_all_min70": [
+      7.23354,
+      7.23354,
+      13
+    ],
+    "vocals_15_flux_third_all_min75": [
+      4.73773,
+      4.73773,
+      11
+    ],
+    "vocals_15_flux_third_all_min80": [
+      4.69727,
+      4.69727,
+      9
+    ],
+    "vocals_15_flux_third_all_min90": [
+      5.0586,
+      5.0586,
+      8
+    ],
+    "vocals_15_flux_third_contrast": [
+      5.0,
+      5.0,
+      10
+    ],
+    "vocals_15_flux_third_contrast_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_15_flux_third_contrast_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_15_flux_third_contrast_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_third_contrast_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_third_change": [
+      11.31348,
+      11.31348,
+      7
+    ],
+    "vocals_15_flux_third_change_min70": [
+      6.57618,
+      6.57618,
+      5
+    ],
+    "vocals_15_flux_third_change_min75": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocals_15_flux_third_change_min80": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocals_15_flux_third_change_min90": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocals_15_flux_third_wide": [
+      4.375,
+      4.375,
+      11
+    ],
+    "vocals_15_flux_third_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_15_flux_third_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_15_flux_third_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_15_flux_third_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_singer_harmonics_all": [
+      4.93849,
+      4.93849,
+      16
+    ],
+    "vocals_19_singer_harmonics_all_min70": [
+      5.80998,
+      5.80998,
+      12
+    ],
+    "vocals_19_singer_harmonics_all_min75": [
+      3.39771,
+      3.39771,
+      9
+    ],
+    "vocals_19_singer_harmonics_all_min80": [
+      3.39771,
+      3.39771,
+      9
+    ],
+    "vocals_19_singer_harmonics_all_min90": [
+      3.65907,
+      3.65907,
+      8
+    ],
+    "vocals_19_singer_harmonics_contrast": [
+      4.75679,
+      4.75679,
+      5
+    ],
+    "vocals_19_singer_harmonics_contrast_min70": [
+      4.75679,
+      4.75679,
+      5
+    ],
+    "vocals_19_singer_harmonics_contrast_min75": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_harmonics_contrast_min80": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_harmonics_contrast_min90": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_harmonics_change": [
+      4.75679,
+      4.75679,
+      5
+    ],
+    "vocals_19_singer_harmonics_change_min70": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_harmonics_change_min75": [
+      5.94599,
+      5.94599,
+      3
+    ],
+    "vocals_19_singer_harmonics_change_min80": [
+      5.94599,
+      5.94599,
+      3
+    ],
+    "vocals_19_singer_harmonics_change_min90": [
+      5.94599,
+      5.94599,
+      3
+    ],
+    "vocals_19_singer_harmonics_wide": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_19_singer_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_19_singer_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_singer_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_singer_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_singer_out3_all": [
+      4.93849,
+      4.93849,
+      16
+    ],
+    "vocals_19_singer_out3_all_min70": [
+      5.80998,
+      5.80998,
+      12
+    ],
+    "vocals_19_singer_out3_all_min75": [
+      3.39771,
+      3.39771,
+      9
+    ],
+    "vocals_19_singer_out3_all_min80": [
+      3.39771,
+      3.39771,
+      9
+    ],
+    "vocals_19_singer_out3_all_min90": [
+      3.65907,
+      3.65907,
+      8
+    ],
+    "vocals_19_singer_out3_contrast": [
+      4.75679,
+      4.75679,
+      5
+    ],
+    "vocals_19_singer_out3_contrast_min70": [
+      4.75679,
+      4.75679,
+      5
+    ],
+    "vocals_19_singer_out3_contrast_min75": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_out3_contrast_min80": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_out3_contrast_min90": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_out3_change": [
+      4.75679,
+      4.75679,
+      5
+    ],
+    "vocals_19_singer_out3_change_min70": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_out3_change_min75": [
+      5.94599,
+      5.94599,
+      3
+    ],
+    "vocals_19_singer_out3_change_min80": [
+      5.94599,
+      5.94599,
+      3
+    ],
+    "vocals_19_singer_out3_change_min90": [
+      5.94599,
+      5.94599,
+      3
+    ],
+    "vocals_19_singer_out3_wide": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_19_singer_out3_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_19_singer_out3_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_singer_out3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_singer_out3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_singer_in3_all": [
+      5.63849,
+      5.63849,
+      16
+    ],
+    "vocals_19_singer_in3_all_min70": [
+      6.63351,
+      6.63351,
+      12
+    ],
+    "vocals_19_singer_in3_all_min75": [
+      3.39771,
+      3.39771,
+      9
+    ],
+    "vocals_19_singer_in3_all_min80": [
+      3.39771,
+      3.39771,
+      9
+    ],
+    "vocals_19_singer_in3_all_min90": [
+      3.65907,
+      3.65907,
+      8
+    ],
+    "vocals_19_singer_in3_contrast": [
+      4.75679,
+      4.75679,
+      5
+    ],
+    "vocals_19_singer_in3_contrast_min70": [
+      4.75679,
+      4.75679,
+      5
+    ],
+    "vocals_19_singer_in3_contrast_min75": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_in3_contrast_min80": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_in3_contrast_min90": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_in3_change": [
+      4.75679,
+      4.75679,
+      5
+    ],
+    "vocals_19_singer_in3_change_min70": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_in3_change_min75": [
+      5.94599,
+      5.94599,
+      3
+    ],
+    "vocals_19_singer_in3_change_min80": [
+      5.94599,
+      5.94599,
+      3
+    ],
+    "vocals_19_singer_in3_change_min90": [
+      5.94599,
+      5.94599,
+      3
+    ],
+    "vocals_19_singer_in3_wide": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_19_singer_in3_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_19_singer_in3_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_singer_in3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_singer_in3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_singer_third_all": [
+      4.93849,
+      4.93849,
+      16
+    ],
+    "vocals_19_singer_third_all_min70": [
+      5.80998,
+      5.80998,
+      12
+    ],
+    "vocals_19_singer_third_all_min75": [
+      3.39771,
+      3.39771,
+      9
+    ],
+    "vocals_19_singer_third_all_min80": [
+      3.39771,
+      3.39771,
+      9
+    ],
+    "vocals_19_singer_third_all_min90": [
+      3.65907,
+      3.65907,
+      8
+    ],
+    "vocals_19_singer_third_contrast": [
+      4.75679,
+      4.75679,
+      5
+    ],
+    "vocals_19_singer_third_contrast_min70": [
+      4.75679,
+      4.75679,
+      5
+    ],
+    "vocals_19_singer_third_contrast_min75": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_third_contrast_min80": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_third_contrast_min90": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_third_change": [
+      4.75679,
+      4.75679,
+      5
+    ],
+    "vocals_19_singer_third_change_min70": [
+      5.28533,
+      5.28533,
+      4
+    ],
+    "vocals_19_singer_third_change_min75": [
+      5.94599,
+      5.94599,
+      3
+    ],
+    "vocals_19_singer_third_change_min80": [
+      5.94599,
+      5.94599,
+      3
+    ],
+    "vocals_19_singer_third_change_min90": [
+      5.94599,
+      5.94599,
+      3
+    ],
+    "vocals_19_singer_third_wide": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_19_singer_third_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_19_singer_third_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_singer_third_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_singer_third_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_even_harmonics_all": [
+      7.58994,
+      7.58994,
+      16
+    ],
+    "vocals_19_even_harmonics_all_min70": [
+      8.92934,
+      8.92934,
+      12
+    ],
+    "vocals_19_even_harmonics_all_min75": [
+      4.71294,
+      4.71294,
+      9
+    ],
+    "vocals_19_even_harmonics_all_min80": [
+      4.71294,
+      4.71294,
+      9
+    ],
+    "vocals_19_even_harmonics_all_min90": [
+      5.07547,
+      5.07547,
+      8
+    ],
+    "vocals_19_even_harmonics_contrast": [
+      5.49843,
+      5.49843,
+      7
+    ],
+    "vocals_19_even_harmonics_contrast_min70": [
+      5.99829,
+      5.99829,
+      6
+    ],
+    "vocals_19_even_harmonics_contrast_min75": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_harmonics_contrast_min80": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_harmonics_contrast_min90": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_harmonics_change": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_harmonics_change_min70": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_harmonics_change_min75": [
+      7.33124,
+      7.33124,
+      4
+    ],
+    "vocals_19_even_harmonics_change_min80": [
+      7.33124,
+      7.33124,
+      4
+    ],
+    "vocals_19_even_harmonics_change_min90": [
+      7.33124,
+      7.33124,
+      4
+    ],
+    "vocals_19_even_harmonics_wide": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocals_19_even_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_even_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_even_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_even_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_even_out3_all": [
+      6.88994,
+      6.88994,
+      16
+    ],
+    "vocals_19_even_out3_all_min70": [
+      8.10581,
+      8.10581,
+      12
+    ],
+    "vocals_19_even_out3_all_min75": [
+      4.71294,
+      4.71294,
+      9
+    ],
+    "vocals_19_even_out3_all_min80": [
+      4.71294,
+      4.71294,
+      9
+    ],
+    "vocals_19_even_out3_all_min90": [
+      5.07547,
+      5.07547,
+      8
+    ],
+    "vocals_19_even_out3_contrast": [
+      5.49843,
+      5.49843,
+      7
+    ],
+    "vocals_19_even_out3_contrast_min70": [
+      5.99829,
+      5.99829,
+      6
+    ],
+    "vocals_19_even_out3_contrast_min75": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_out3_contrast_min80": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_out3_contrast_min90": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_out3_change": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_out3_change_min70": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_out3_change_min75": [
+      7.33124,
+      7.33124,
+      4
+    ],
+    "vocals_19_even_out3_change_min80": [
+      7.33124,
+      7.33124,
+      4
+    ],
+    "vocals_19_even_out3_change_min90": [
+      7.33124,
+      7.33124,
+      4
+    ],
+    "vocals_19_even_out3_wide": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocals_19_even_out3_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_even_out3_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_even_out3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_even_out3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_even_in3_all": [
+      7.58994,
+      7.58994,
+      16
+    ],
+    "vocals_19_even_in3_all_min70": [
+      8.92934,
+      8.92934,
+      12
+    ],
+    "vocals_19_even_in3_all_min75": [
+      4.71294,
+      4.71294,
+      9
+    ],
+    "vocals_19_even_in3_all_min80": [
+      4.71294,
+      4.71294,
+      9
+    ],
+    "vocals_19_even_in3_all_min90": [
+      5.07547,
+      5.07547,
+      8
+    ],
+    "vocals_19_even_in3_contrast": [
+      5.49843,
+      5.49843,
+      7
+    ],
+    "vocals_19_even_in3_contrast_min70": [
+      5.99829,
+      5.99829,
+      6
+    ],
+    "vocals_19_even_in3_contrast_min75": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_in3_contrast_min80": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_in3_contrast_min90": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_in3_change": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_in3_change_min70": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_in3_change_min75": [
+      7.33124,
+      7.33124,
+      4
+    ],
+    "vocals_19_even_in3_change_min80": [
+      7.33124,
+      7.33124,
+      4
+    ],
+    "vocals_19_even_in3_change_min90": [
+      7.33124,
+      7.33124,
+      4
+    ],
+    "vocals_19_even_in3_wide": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocals_19_even_in3_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_even_in3_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_even_in3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_even_in3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_even_third_all": [
+      7.58994,
+      7.58994,
+      16
+    ],
+    "vocals_19_even_third_all_min70": [
+      8.92934,
+      8.92934,
+      12
+    ],
+    "vocals_19_even_third_all_min75": [
+      4.71294,
+      4.71294,
+      9
+    ],
+    "vocals_19_even_third_all_min80": [
+      4.71294,
+      4.71294,
+      9
+    ],
+    "vocals_19_even_third_all_min90": [
+      5.07547,
+      5.07547,
+      8
+    ],
+    "vocals_19_even_third_contrast": [
+      5.49843,
+      5.49843,
+      7
+    ],
+    "vocals_19_even_third_contrast_min70": [
+      5.99829,
+      5.99829,
+      6
+    ],
+    "vocals_19_even_third_contrast_min75": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_third_contrast_min80": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_third_contrast_min90": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_third_change": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_third_change_min70": [
+      6.59812,
+      6.59812,
+      5
+    ],
+    "vocals_19_even_third_change_min75": [
+      7.33124,
+      7.33124,
+      4
+    ],
+    "vocals_19_even_third_change_min80": [
+      7.33124,
+      7.33124,
+      4
+    ],
+    "vocals_19_even_third_change_min90": [
+      7.33124,
+      7.33124,
+      4
+    ],
+    "vocals_19_even_third_wide": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocals_19_even_third_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_even_third_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_even_third_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_even_third_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocals_19_flux_harmonics_all": [
+      5.17803,
+      5.17803,
+      16
+    ],
+    "vocals_19_flux_harmonics_all_min70": [
+      6.0918,
+      6.0918,
+      12
+    ],
+    "vocals_19_flux_harmonics_all_min75": [
+      3.89592,
+      3.89592,
+      9
+    ],
+    "vocals_19_flux_harmonics_all_min80": [
+      3.89592,
+      3.89592,
+      9
+    ],
+    "vocals_19_flux_harmonics_all_min90": [
+      4.19561,
+      4.19561,
+      8
+    ],
+    "vocals_19_flux_harmonics_contrast": [
+      4.54524,
+      4.54524,
+      8
+    ],
+    "vocals_19_flux_harmonics_contrast_min70": [
+      4.95845,
+      4.95845,
+      6
+    ],
+    "vocals_19_flux_harmonics_contrast_min75": [
+      5.45429,
+      5.45429,
+      5
+    ],
+    "vocals_19_flux_harmonics_contrast_min80": [
+      5.45429,
+      5.45429,
+      5
+    ],
+    "vocals_19_flux_harmonics_contrast_min90": [
+      5.45429,
+      5.45429,
+      5
+    ],
+    "vocals_19_flux_harmonics_change": [
+      6.06033,
+      6.06033,
+      4
+    ],
+    "vocals_19_flux_harmonics_change_min70": [
+      6.06033,
+      6.06033,
+      4
+    ],
+    "vocals_19_flux_harmonics_change_min75": [
+      6.81787,
+      6.81787,
+      3
+    ],
+    "vocals_19_flux_harmonics_change_min80": [
+      6.81787,
+      6.81787,
+      3
+    ],
+    "vocals_19_flux_harmonics_change_min90": [
+      6.81787,
+      6.81787,
+      3
+    ],
+    "vocals_19_flux_harmonics_wide": [
+      0.0,
+      0.0,
+      9
+    ],
+    "vocals_19_flux_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_19_flux_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_flux_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_flux_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_flux_out3_all": [
+      5.17803,
+      5.17803,
+      16
+    ],
+    "vocals_19_flux_out3_all_min70": [
+      6.0918,
+      6.0918,
+      12
+    ],
+    "vocals_19_flux_out3_all_min75": [
+      3.89592,
+      3.89592,
+      9
+    ],
+    "vocals_19_flux_out3_all_min80": [
+      3.89592,
+      3.89592,
+      9
+    ],
+    "vocals_19_flux_out3_all_min90": [
+      4.19561,
+      4.19561,
+      8
+    ],
+    "vocals_19_flux_out3_contrast": [
+      4.54524,
+      4.54524,
+      8
+    ],
+    "vocals_19_flux_out3_contrast_min70": [
+      4.95845,
+      4.95845,
+      6
+    ],
+    "vocals_19_flux_out3_contrast_min75": [
+      5.45429,
+      5.45429,
+      5
+    ],
+    "vocals_19_flux_out3_contrast_min80": [
+      5.45429,
+      5.45429,
+      5
+    ],
+    "vocals_19_flux_out3_contrast_min90": [
+      5.45429,
+      5.45429,
+      5
+    ],
+    "vocals_19_flux_out3_change": [
+      6.06033,
+      6.06033,
+      4
+    ],
+    "vocals_19_flux_out3_change_min70": [
+      6.06033,
+      6.06033,
+      4
+    ],
+    "vocals_19_flux_out3_change_min75": [
+      6.81787,
+      6.81787,
+      3
+    ],
+    "vocals_19_flux_out3_change_min80": [
+      6.81787,
+      6.81787,
+      3
+    ],
+    "vocals_19_flux_out3_change_min90": [
+      6.81787,
+      6.81787,
+      3
+    ],
+    "vocals_19_flux_out3_wide": [
+      0.0,
+      0.0,
+      9
+    ],
+    "vocals_19_flux_out3_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_19_flux_out3_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_flux_out3_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_flux_out3_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_flux_in3_all": [
+      5.87803,
+      5.87803,
+      16
+    ],
+    "vocals_19_flux_in3_all_min70": [
+      6.91533,
+      6.91533,
+      12
+    ],
+    "vocals_19_flux_in3_all_min75": [
+      3.89592,
+      3.89592,
+      9
+    ],
+    "vocals_19_flux_in3_all_min80": [
+      3.89592,
+      3.89592,
+      9
+    ],
+    "vocals_19_flux_in3_all_min90": [
+      4.19561,
+      4.19561,
+      8
+    ],
+    "vocals_19_flux_in3_contrast": [
+      4.54524,
+      4.54524,
+      8
+    ],
+    "vocals_19_flux_in3_contrast_min70": [
+      4.95845,
+      4.95845,
+      6
+    ],
+    "vocals_19_flux_in3_contrast_min75": [
+      5.45429,
+      5.45429,
+      5
+    ],
+    "vocals_19_flux_in3_contrast_min80": [
+      5.45429,
+      5.45429,
+      5
+    ],
+    "vocals_19_flux_in3_contrast_min90": [
+      5.45429,
+      5.45429,
+      5
+    ],
+    "vocals_19_flux_in3_change": [
+      6.06033,
+      6.06033,
+      4
+    ],
+    "vocals_19_flux_in3_change_min70": [
+      6.06033,
+      6.06033,
+      4
+    ],
+    "vocals_19_flux_in3_change_min75": [
+      6.81787,
+      6.81787,
+      3
+    ],
+    "vocals_19_flux_in3_change_min80": [
+      6.81787,
+      6.81787,
+      3
+    ],
+    "vocals_19_flux_in3_change_min90": [
+      6.81787,
+      6.81787,
+      3
+    ],
+    "vocals_19_flux_in3_wide": [
+      0.0,
+      0.0,
+      9
+    ],
+    "vocals_19_flux_in3_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_19_flux_in3_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_flux_in3_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_flux_in3_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_flux_third_all": [
+      5.17803,
+      5.17803,
+      16
+    ],
+    "vocals_19_flux_third_all_min70": [
+      6.0918,
+      6.0918,
+      12
+    ],
+    "vocals_19_flux_third_all_min75": [
+      3.89592,
+      3.89592,
+      9
+    ],
+    "vocals_19_flux_third_all_min80": [
+      3.89592,
+      3.89592,
+      9
+    ],
+    "vocals_19_flux_third_all_min90": [
+      4.19561,
+      4.19561,
+      8
+    ],
+    "vocals_19_flux_third_contrast": [
+      4.54524,
+      4.54524,
+      8
+    ],
+    "vocals_19_flux_third_contrast_min70": [
+      4.95845,
+      4.95845,
+      6
+    ],
+    "vocals_19_flux_third_contrast_min75": [
+      5.45429,
+      5.45429,
+      5
+    ],
+    "vocals_19_flux_third_contrast_min80": [
+      5.45429,
+      5.45429,
+      5
+    ],
+    "vocals_19_flux_third_contrast_min90": [
+      5.45429,
+      5.45429,
+      5
+    ],
+    "vocals_19_flux_third_change": [
+      6.06033,
+      6.06033,
+      4
+    ],
+    "vocals_19_flux_third_change_min70": [
+      6.06033,
+      6.06033,
+      4
+    ],
+    "vocals_19_flux_third_change_min75": [
+      6.81787,
+      6.81787,
+      3
+    ],
+    "vocals_19_flux_third_change_min80": [
+      6.81787,
+      6.81787,
+      3
+    ],
+    "vocals_19_flux_third_change_min90": [
+      6.81787,
+      6.81787,
+      3
+    ],
+    "vocals_19_flux_third_wide": [
+      0.0,
+      0.0,
+      9
+    ],
+    "vocals_19_flux_third_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocals_19_flux_third_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_flux_third_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocals_19_flux_third_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_7_singer_harmonics_all": [
+      14.15065,
+      2.15065,
+      20
+    ],
+    "vocal_rel_7_singer_harmonics_all_min70": [
+      15.68855,
+      3.68855,
+      15
+    ],
+    "vocal_rel_7_singer_harmonics_all_min75": [
+      17.43172,
+      13.43172,
+      13
+    ],
+    "vocal_rel_7_singer_harmonics_all_min80": [
+      16.07417,
+      12.07417,
+      11
+    ],
+    "vocal_rel_7_singer_harmonics_all_min90": [
+      18.37048,
+      14.37048,
+      9
+    ],
+    "vocal_rel_7_singer_harmonics_contrast": [
+      11.70789,
+      3.70789,
+      7
+    ],
+    "vocal_rel_7_singer_harmonics_contrast_min70": [
+      11.70789,
+      3.70789,
+      6
+    ],
+    "vocal_rel_7_singer_harmonics_contrast_min75": [
+      14.30964,
+      14.30964,
+      4
+    ],
+    "vocal_rel_7_singer_harmonics_contrast_min80": [
+      14.30964,
+      14.30964,
+      4
+    ],
+    "vocal_rel_7_singer_harmonics_contrast_min90": [
+      14.30964,
+      14.30964,
+      4
+    ],
+    "vocal_rel_7_singer_harmonics_change": [
+      19.7836,
+      11.7836,
+      8
+    ],
+    "vocal_rel_7_singer_harmonics_change_min70": [
+      19.7836,
+      11.7836,
+      8
+    ],
+    "vocal_rel_7_singer_harmonics_change_min75": [
+      21.43223,
+      17.43223,
+      7
+    ],
+    "vocal_rel_7_singer_harmonics_change_min80": [
+      21.43223,
+      17.43223,
+      7
+    ],
+    "vocal_rel_7_singer_harmonics_change_min90": [
+      23.38062,
+      19.38062,
+      6
+    ],
+    "vocal_rel_7_singer_harmonics_wide": [
+      14.28571,
+      14.28571,
+      3
+    ],
+    "vocal_rel_7_singer_harmonics_wide_min70": [
+      14.28571,
+      14.28571,
+      2
+    ],
+    "vocal_rel_7_singer_harmonics_wide_min75": [
+      14.28571,
+      14.28571,
+      2
+    ],
+    "vocal_rel_7_singer_harmonics_wide_min80": [
+      14.28571,
+      14.28571,
+      2
+    ],
+    "vocal_rel_7_singer_harmonics_wide_min90": [
+      14.28571,
+      14.28571,
+      2
+    ],
+    "vocal_rel_7_singer_out3_all": [
+      13.65282,
+      1.65282,
+      20
+    ],
+    "vocal_rel_7_singer_out3_all_min70": [
+      14.98855,
+      2.98855,
+      15
+    ],
+    "vocal_rel_7_singer_out3_all_min75": [
+      16.65394,
+      12.65394,
+      13
+    ],
+    "vocal_rel_7_singer_out3_all_min80": [
+      15.19917,
+      11.19917,
+      11
+    ],
+    "vocal_rel_7_singer_out3_all_min90": [
+      17.37048,
+      13.37048,
+      9
+    ],
+    "vocal_rel_7_singer_out3_contrast": [
+      11.70789,
+      3.70789,
+      7
+    ],
+    "vocal_rel_7_singer_out3_contrast_min70": [
+      11.70789,
+      3.70789,
+      6
+    ],
+    "vocal_rel_7_singer_out3_contrast_min75": [
+      14.30964,
+      14.30964,
+      4
+    ],
+    "vocal_rel_7_singer_out3_contrast_min80": [
+      14.30964,
+      14.30964,
+      4
+    ],
+    "vocal_rel_7_singer_out3_contrast_min90": [
+      14.30964,
+      14.30964,
+      4
+    ],
+    "vocal_rel_7_singer_out3_change": [
+      18.70667,
+      10.70667,
+      8
+    ],
+    "vocal_rel_7_singer_out3_change_min70": [
+      18.70667,
+      10.70667,
+      8
+    ],
+    "vocal_rel_7_singer_out3_change_min75": [
+      20.26556,
+      16.26556,
+      7
+    ],
+    "vocal_rel_7_singer_out3_change_min80": [
+      20.26556,
+      16.26556,
+      7
+    ],
+    "vocal_rel_7_singer_out3_change_min90": [
+      22.10789,
+      18.10789,
+      6
+    ],
+    "vocal_rel_7_singer_out3_wide": [
+      14.28571,
+      14.28571,
+      3
+    ],
+    "vocal_rel_7_singer_out3_wide_min70": [
+      14.28571,
+      14.28571,
+      2
+    ],
+    "vocal_rel_7_singer_out3_wide_min75": [
+      14.28571,
+      14.28571,
+      2
+    ],
+    "vocal_rel_7_singer_out3_wide_min80": [
+      14.28571,
+      14.28571,
+      2
+    ],
+    "vocal_rel_7_singer_out3_wide_min90": [
+      14.28571,
+      14.28571,
+      2
+    ],
+    "vocal_rel_7_singer_in3_all": [
+      16.49847,
+      4.49847,
+      20
+    ],
+    "vocal_rel_7_singer_in3_all_min70": [
+      18.38855,
+      6.38855,
+      15
+    ],
+    "vocal_rel_7_singer_in3_all_min75": [
+      20.43172,
+      16.43172,
+      13
+    ],
+    "vocal_rel_7_singer_in3_all_min80": [
+      18.57417,
+      14.57417,
+      11
+    ],
+    "vocal_rel_7_singer_in3_all_min90": [
+      21.22763,
+      17.22763,
+      9
+    ],
+    "vocal_rel_7_singer_in3_contrast": [
+      15.34425,
+      7.34425,
+      7
+    ],
+    "vocal_rel_7_singer_in3_contrast_min70": [
+      15.34425,
+      7.34425,
+      6
+    ],
+    "vocal_rel_7_singer_in3_contrast_min75": [
+      18.75409,
+      18.75409,
+      4
+    ],
+    "vocal_rel_7_singer_in3_contrast_min80": [
+      18.75409,
+      18.75409,
+      4
+    ],
+    "vocal_rel_7_singer_in3_contrast_min90": [
+      18.75409,
+      18.75409,
+      4
+    ],
+    "vocal_rel_7_singer_in3_change": [
+      22.86052,
+      14.86052,
+      8
+    ],
+    "vocal_rel_7_singer_in3_change_min70": [
+      22.86052,
+      14.86052,
+      8
+    ],
+    "vocal_rel_7_singer_in3_change_min75": [
+      24.76556,
+      20.76556,
+      7
+    ],
+    "vocal_rel_7_singer_in3_change_min80": [
+      24.76556,
+      20.76556,
+      7
+    ],
+    "vocal_rel_7_singer_in3_change_min90": [
+      27.01698,
+      23.01698,
+      6
+    ],
+    "vocal_rel_7_singer_in3_wide": [
+      20.0,
+      20.0,
+      3
+    ],
+    "vocal_rel_7_singer_in3_wide_min70": [
+      20.0,
+      20.0,
+      2
+    ],
+    "vocal_rel_7_singer_in3_wide_min75": [
+      20.0,
+      20.0,
+      2
+    ],
+    "vocal_rel_7_singer_in3_wide_min80": [
+      20.0,
+      20.0,
+      2
+    ],
+    "vocal_rel_7_singer_in3_wide_min90": [
+      20.0,
+      20.0,
+      2
+    ],
+    "vocal_rel_7_singer_third_all": [
+      15.28108,
+      3.28108,
+      20
+    ],
+    "vocal_rel_7_singer_third_all_min70": [
+      16.98855,
+      4.98855,
+      15
+    ],
+    "vocal_rel_7_singer_third_all_min75": [
+      18.87616,
+      14.87616,
+      13
+    ],
+    "vocal_rel_7_singer_third_all_min80": [
+      17.69917,
+      13.69917,
+      11
+    ],
+    "vocal_rel_7_singer_third_all_min90": [
+      20.22763,
+      16.22763,
+      9
+    ],
+    "vocal_rel_7_singer_third_contrast": [
+      11.70789,
+      3.70789,
+      7
+    ],
+    "vocal_rel_7_singer_third_contrast_min70": [
+      11.70789,
+      3.70789,
+      6
+    ],
+    "vocal_rel_7_singer_third_contrast_min75": [
+      14.30964,
+      14.30964,
+      4
+    ],
+    "vocal_rel_7_singer_third_contrast_min80": [
+      14.30964,
+      14.30964,
+      4
+    ],
+    "vocal_rel_7_singer_third_contrast_min90": [
+      14.30964,
+      14.30964,
+      4
+    ],
+    "vocal_rel_7_singer_third_change": [
+      21.7836,
+      13.7836,
+      8
+    ],
+    "vocal_rel_7_singer_third_change_min70": [
+      21.7836,
+      13.7836,
+      8
+    ],
+    "vocal_rel_7_singer_third_change_min75": [
+      23.5989,
+      19.5989,
+      7
+    ],
+    "vocal_rel_7_singer_third_change_min80": [
+      23.5989,
+      19.5989,
+      7
+    ],
+    "vocal_rel_7_singer_third_change_min90": [
+      25.74425,
+      21.74425,
+      6
+    ],
+    "vocal_rel_7_singer_third_wide": [
+      14.28571,
+      14.28571,
+      3
+    ],
+    "vocal_rel_7_singer_third_wide_min70": [
+      14.28571,
+      14.28571,
+      2
+    ],
+    "vocal_rel_7_singer_third_wide_min75": [
+      14.28571,
+      14.28571,
+      2
+    ],
+    "vocal_rel_7_singer_third_wide_min80": [
+      14.28571,
+      14.28571,
+      2
+    ],
+    "vocal_rel_7_singer_third_wide_min90": [
+      14.28571,
+      14.28571,
+      2
+    ],
+    "vocal_rel_7_even_harmonics_all": [
+      18.74235,
+      6.74235,
+      20
+    ],
+    "vocal_rel_7_even_harmonics_all_min70": [
+      18.05371,
+      6.05371,
+      15
+    ],
+    "vocal_rel_7_even_harmonics_all_min75": [
+      20.05967,
+      16.05967,
+      13
+    ],
+    "vocal_rel_7_even_harmonics_all_min80": [
+      16.86713,
+      12.86713,
+      11
+    ],
+    "vocal_rel_7_even_harmonics_all_min90": [
+      19.27672,
+      15.27672,
+      9
+    ],
+    "vocal_rel_7_even_harmonics_contrast": [
+      13.43333,
+      5.43333,
+      7
+    ],
+    "vocal_rel_7_even_harmonics_contrast_min70": [
+      8.29091,
+      0.29091,
+      6
+    ],
+    "vocal_rel_7_even_harmonics_contrast_min75": [
+      9.12,
+      5.12,
+      5
+    ],
+    "vocal_rel_7_even_harmonics_contrast_min80": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_7_even_harmonics_contrast_min90": [
+      0.0,
+      0.0,
+      2
+    ],
+    "vocal_rel_7_even_harmonics_change": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_7_even_harmonics_change_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_7_even_harmonics_change_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_7_even_harmonics_change_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_7_even_harmonics_change_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_7_even_harmonics_wide": [
+      8.75,
+      8.75,
+      3
+    ],
+    "vocal_rel_7_even_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      2
+    ],
+    "vocal_rel_7_even_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      2
+    ],
+    "vocal_rel_7_even_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      1
+    ],
+    "vocal_rel_7_even_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      1
+    ],
+    "vocal_rel_7_even_out3_all": [
+      17.52496,
+      5.52496,
+      20
+    ],
+    "vocal_rel_7_even_out3_all_min70": [
+      15.95371,
+      3.95371,
+      15
+    ],
+    "vocal_rel_7_even_out3_all_min75": [
+      17.72634,
+      13.72634,
+      13
+    ],
+    "vocal_rel_7_even_out3_all_min80": [
+      15.11713,
+      11.11713,
+      11
+    ],
+    "vocal_rel_7_even_out3_all_min90": [
+      17.27672,
+      13.27672,
+      9
+    ],
+    "vocal_rel_7_even_out3_contrast": [
+      13.43333,
+      5.43333,
+      7
+    ],
+    "vocal_rel_7_even_out3_contrast_min70": [
+      7.01818,
+      0.0,
+      6
+    ],
+    "vocal_rel_7_even_out3_contrast_min75": [
+      7.72,
+      3.72,
+      5
+    ],
+    "vocal_rel_7_even_out3_contrast_min80": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_7_even_out3_contrast_min90": [
+      0.0,
+      0.0,
+      2
+    ],
+    "vocal_rel_7_even_out3_change": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_7_even_out3_change_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_7_even_out3_change_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_7_even_out3_change_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_7_even_out3_change_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_7_even_out3_wide": [
+      10.5,
+      10.5,
+      3
+    ],
+    "vocal_rel_7_even_out3_wide_min70": [
+      0.0,
+      0.0,
+      2
+    ],
+    "vocal_rel_7_even_out3_wide_min75": [
+      0.0,
+      0.0,
+      2
+    ],
+    "vocal_rel_7_even_out3_wide_min80": [
+      0.0,
+      0.0,
+      1
+    ],
+    "vocal_rel_7_even_out3_wide_min90": [
+      0.0,
+      0.0,
+      1
+    ],
+    "vocal_rel_7_even_in3_all": [
+      19.87279,
+      7.87279,
+      20
+    ],
+    "vocal_rel_7_even_in3_all_min70": [
+      19.3537,
+      7.3537,
+      15
+    ],
+    "vocal_rel_7_even_in3_all_min75": [
+      21.50412,
+      17.50412,
+      13
+    ],
+    "vocal_rel_7_even_in3_all_min80": [
+      18.49213,
+      14.49213,
+      11
+    ],
+    "vocal_rel_7_even_in3_all_min90": [
+      21.13386,
+      17.13386,
+      9
+    ],
+    "vocal_rel_7_even_in3_contrast": [
+      13.43333,
+      5.43333,
+      7
+    ],
+    "vocal_rel_7_even_in3_contrast_min70": [
+      8.29091,
+      0.29091,
+      6
+    ],
+    "vocal_rel_7_even_in3_contrast_min75": [
+      9.12,
+      5.12,
+      5
+    ],
+    "vocal_rel_7_even_in3_contrast_min80": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_7_even_in3_contrast_min90": [
+      0.0,
+      0.0,
+      2
+    ],
+    "vocal_rel_7_even_in3_change": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_7_even_in3_change_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_7_even_in3_change_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_7_even_in3_change_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_7_even_in3_change_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_7_even_in3_wide": [
+      8.75,
+      8.75,
+      3
+    ],
+    "vocal_rel_7_even_in3_wide_min70": [
+      0.0,
+      0.0,
+      2
+    ],
+    "vocal_rel_7_even_in3_wide_min75": [
+      0.0,
+      0.0,
+      2
+    ],
+    "vocal_rel_7_even_in3_wide_min80": [
+      0.0,
+      0.0,
+      1
+    ],
+    "vocal_rel_7_even_in3_wide_min90": [
+      0.0,
+      0.0,
+      1
+    ],
+    "vocal_rel_7_even_third_all": [
+      19.87279,
+      7.87279,
+      20
+    ],
+    "vocal_rel_7_even_third_all_min70": [
+      19.35371,
+      7.35371,
+      15
+    ],
+    "vocal_rel_7_even_third_all_min75": [
+      21.50412,
+      17.50412,
+      13
+    ],
+    "vocal_rel_7_even_third_all_min80": [
+      18.49213,
+      14.49213,
+      11
+    ],
+    "vocal_rel_7_even_third_all_min90": [
+      21.13386,
+      17.13386,
+      9
+    ],
+    "vocal_rel_7_even_third_contrast": [
+      13.43333,
+      5.43333,
+      7
+    ],
+    "vocal_rel_7_even_third_contrast_min70": [
+      8.29091,
+      0.29091,
+      6
+    ],
+    "vocal_rel_7_even_third_contrast_min75": [
+      9.12,
+      5.12,
+      5
+    ],
+    "vocal_rel_7_even_third_contrast_min80": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_7_even_third_contrast_min90": [
+      0.0,
+      0.0,
+      2
+    ],
+    "vocal_rel_7_even_third_change": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_7_even_third_change_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_7_even_third_change_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_7_even_third_change_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_7_even_third_change_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_7_even_third_wide": [
+      8.75,
+      8.75,
+      3
+    ],
+    "vocal_rel_7_even_third_wide_min70": [
+      0.0,
+      0.0,
+      2
+    ],
+    "vocal_rel_7_even_third_wide_min75": [
+      0.0,
+      0.0,
+      2
+    ],
+    "vocal_rel_7_even_third_wide_min80": [
+      0.0,
+      0.0,
+      1
+    ],
+    "vocal_rel_7_even_third_wide_min90": [
+      0.0,
+      0.0,
+      1
+    ],
+    "vocal_rel_7_flux_harmonics_all": [
+      17.2766,
+      5.2766,
+      20
+    ],
+    "vocal_rel_7_flux_harmonics_all_min70": [
+      16.36809,
+      4.36809,
+      15
+    ],
+    "vocal_rel_7_flux_harmonics_all_min75": [
+      18.18676,
+      14.18676,
+      13
+    ],
+    "vocal_rel_7_flux_harmonics_all_min80": [
+      17.06011,
+      13.06011,
+      11
+    ],
+    "vocal_rel_7_flux_harmonics_all_min90": [
+      19.49727,
+      15.49727,
+      9
+    ],
+    "vocal_rel_7_flux_harmonics_contrast": [
+      13.71745,
+      1.71745,
+      11
+    ],
+    "vocal_rel_7_flux_harmonics_contrast_min70": [
+      10.44321,
+      2.44321,
+      8
+    ],
+    "vocal_rel_7_flux_harmonics_contrast_min75": [
+      12.34198,
+      12.34198,
+      6
+    ],
+    "vocal_rel_7_flux_harmonics_contrast_min80": [
+      12.34198,
+      12.34198,
+      6
+    ],
+    "vocal_rel_7_flux_harmonics_contrast_min90": [
+      15.08464,
+      15.08464,
+      4
+    ],
+    "vocal_rel_7_flux_harmonics_change": [
+      9.69727,
+      1.69727,
+      9
+    ],
+    "vocal_rel_7_flux_harmonics_change_min70": [
+      9.69727,
+      1.69727,
+      9
+    ],
+    "vocal_rel_7_flux_harmonics_change_min75": [
+      10.44321,
+      6.44321,
+      8
+    ],
+    "vocal_rel_7_flux_harmonics_change_min80": [
+      10.44321,
+      6.44321,
+      8
+    ],
+    "vocal_rel_7_flux_harmonics_change_min90": [
+      12.34198,
+      8.34198,
+      6
+    ],
+    "vocal_rel_7_flux_harmonics_wide": [
+      23.63077,
+      19.63077,
+      9
+    ],
+    "vocal_rel_7_flux_harmonics_wide_min70": [
+      21.56364,
+      21.56364,
+      6
+    ],
+    "vocal_rel_7_flux_harmonics_wide_min75": [
+      21.56364,
+      21.56364,
+      6
+    ],
+    "vocal_rel_7_flux_harmonics_wide_min80": [
+      21.56364,
+      21.56364,
+      6
+    ],
+    "vocal_rel_7_flux_harmonics_wide_min90": [
+      26.35556,
+      26.35556,
+      4
+    ],
+    "vocal_rel_7_flux_out3_all": [
+      17.88529,
+      5.88529,
+      20
+    ],
+    "vocal_rel_7_flux_out3_all_min70": [
+      16.36809,
+      4.36809,
+      15
+    ],
+    "vocal_rel_7_flux_out3_all_min75": [
+      18.18676,
+      14.18676,
+      13
+    ],
+    "vocal_rel_7_flux_out3_all_min80": [
+      17.06011,
+      13.06011,
+      11
+    ],
+    "vocal_rel_7_flux_out3_all_min90": [
+      19.49727,
+      15.49727,
+      9
+    ],
+    "vocal_rel_7_flux_out3_contrast": [
+      14.65078,
+      2.65078,
+      11
+    ],
+    "vocal_rel_7_flux_out3_contrast_min70": [
+      10.44321,
+      2.44321,
+      8
+    ],
+    "vocal_rel_7_flux_out3_contrast_min75": [
+      12.34198,
+      12.34198,
+      6
+    ],
+    "vocal_rel_7_flux_out3_contrast_min80": [
+      12.34198,
+      12.34198,
+      6
+    ],
+    "vocal_rel_7_flux_out3_contrast_min90": [
+      15.08464,
+      15.08464,
+      4
+    ],
+    "vocal_rel_7_flux_out3_change": [
+      9.69727,
+      1.69727,
+      9
+    ],
+    "vocal_rel_7_flux_out3_change_min70": [
+      9.69727,
+      1.69727,
+      9
+    ],
+    "vocal_rel_7_flux_out3_change_min75": [
+      10.44321,
+      6.44321,
+      8
+    ],
+    "vocal_rel_7_flux_out3_change_min80": [
+      10.44321,
+      6.44321,
+      8
+    ],
+    "vocal_rel_7_flux_out3_change_min90": [
+      12.34198,
+      8.34198,
+      6
+    ],
+    "vocal_rel_7_flux_out3_wide": [
+      24.70769,
+      20.70769,
+      9
+    ],
+    "vocal_rel_7_flux_out3_wide_min70": [
+      21.56364,
+      21.56364,
+      6
+    ],
+    "vocal_rel_7_flux_out3_wide_min75": [
+      21.56364,
+      21.56364,
+      6
+    ],
+    "vocal_rel_7_flux_out3_wide_min80": [
+      21.56364,
+      21.56364,
+      6
+    ],
+    "vocal_rel_7_flux_out3_wide_min90": [
+      26.35556,
+      26.35556,
+      4
+    ],
+    "vocal_rel_7_flux_in3_all": [
+      20.23312,
+      8.23312,
+      20
+    ],
+    "vocal_rel_7_flux_in3_all_min70": [
+      19.76809,
+      7.76809,
+      15
+    ],
+    "vocal_rel_7_flux_in3_all_min75": [
+      21.96454,
+      17.96454,
+      13
+    ],
+    "vocal_rel_7_flux_in3_all_min80": [
+      20.43511,
+      16.43511,
+      11
+    ],
+    "vocal_rel_7_flux_in3_all_min90": [
+      23.35441,
+      19.35441,
+      9
+    ],
+    "vocal_rel_7_flux_in3_contrast": [
+      16.38412,
+      4.38412,
+      11
+    ],
+    "vocal_rel_7_flux_in3_contrast_min70": [
+      13.52014,
+      5.52014,
+      8
+    ],
+    "vocal_rel_7_flux_in3_contrast_min75": [
+      15.97834,
+      15.97834,
+      6
+    ],
+    "vocal_rel_7_flux_in3_contrast_min80": [
+      15.97834,
+      15.97834,
+      6
+    ],
+    "vocal_rel_7_flux_in3_contrast_min90": [
+      19.52909,
+      19.52909,
+      4
+    ],
+    "vocal_rel_7_flux_in3_change": [
+      12.55441,
+      4.55441,
+      9
+    ],
+    "vocal_rel_7_flux_in3_change_min70": [
+      12.55441,
+      4.55441,
+      9
+    ],
+    "vocal_rel_7_flux_in3_change_min75": [
+      13.52014,
+      9.52014,
+      8
+    ],
+    "vocal_rel_7_flux_in3_change_min80": [
+      13.52014,
+      9.52014,
+      8
+    ],
+    "vocal_rel_7_flux_in3_change_min90": [
+      15.97834,
+      11.97834,
+      6
+    ],
+    "vocal_rel_7_flux_in3_wide": [
+      27.78462,
+      23.78462,
+      9
+    ],
+    "vocal_rel_7_flux_in3_wide_min70": [
+      26.47273,
+      26.47273,
+      6
+    ],
+    "vocal_rel_7_flux_in3_wide_min75": [
+      26.47273,
+      26.47273,
+      6
+    ],
+    "vocal_rel_7_flux_in3_wide_min80": [
+      26.47273,
+      26.47273,
+      6
+    ],
+    "vocal_rel_7_flux_in3_wide_min90": [
+      32.35556,
+      32.35556,
+      4
+    ],
+    "vocal_rel_7_flux_third_all": [
+      17.2766,
+      5.2766,
+      20
+    ],
+    "vocal_rel_7_flux_third_all_min70": [
+      16.36809,
+      4.36809,
+      15
+    ],
+    "vocal_rel_7_flux_third_all_min75": [
+      18.18676,
+      14.18676,
+      13
+    ],
+    "vocal_rel_7_flux_third_all_min80": [
+      17.06011,
+      13.06011,
+      11
+    ],
+    "vocal_rel_7_flux_third_all_min90": [
+      19.49727,
+      15.49727,
+      9
+    ],
+    "vocal_rel_7_flux_third_contrast": [
+      13.71745,
+      1.71745,
+      11
+    ],
+    "vocal_rel_7_flux_third_contrast_min70": [
+      10.44321,
+      2.44321,
+      8
+    ],
+    "vocal_rel_7_flux_third_contrast_min75": [
+      12.34198,
+      12.34198,
+      6
+    ],
+    "vocal_rel_7_flux_third_contrast_min80": [
+      12.34198,
+      12.34198,
+      6
+    ],
+    "vocal_rel_7_flux_third_contrast_min90": [
+      15.08464,
+      15.08464,
+      4
+    ],
+    "vocal_rel_7_flux_third_change": [
+      9.69727,
+      1.69727,
+      9
+    ],
+    "vocal_rel_7_flux_third_change_min70": [
+      9.69727,
+      1.69727,
+      9
+    ],
+    "vocal_rel_7_flux_third_change_min75": [
+      10.44321,
+      6.44321,
+      8
+    ],
+    "vocal_rel_7_flux_third_change_min80": [
+      10.44321,
+      6.44321,
+      8
+    ],
+    "vocal_rel_7_flux_third_change_min90": [
+      12.34198,
+      8.34198,
+      6
+    ],
+    "vocal_rel_7_flux_third_wide": [
+      23.63077,
+      19.63077,
+      9
+    ],
+    "vocal_rel_7_flux_third_wide_min70": [
+      21.56364,
+      21.56364,
+      6
+    ],
+    "vocal_rel_7_flux_third_wide_min75": [
+      21.56364,
+      21.56364,
+      6
+    ],
+    "vocal_rel_7_flux_third_wide_min80": [
+      21.56364,
+      21.56364,
+      6
+    ],
+    "vocal_rel_7_flux_third_wide_min90": [
+      26.35556,
+      26.35556,
+      4
+    ],
+    "vocal_rel_11_singer_harmonics_all": [
+      7.06284,
+      0.0,
+      22
+    ],
+    "vocal_rel_11_singer_harmonics_all_min70": [
+      6.16052,
+      2.16052,
+      16
+    ],
+    "vocal_rel_11_singer_harmonics_all_min75": [
+      3.26593,
+      0.0,
+      13
+    ],
+    "vocal_rel_11_singer_harmonics_all_min80": [
+      3.67417,
+      3.67417,
+      11
+    ],
+    "vocal_rel_11_singer_harmonics_all_min90": [
+      4.19905,
+      4.19905,
+      9
+    ],
+    "vocal_rel_11_singer_harmonics_contrast": [
+      4.8989,
+      0.8989,
+      8
+    ],
+    "vocal_rel_11_singer_harmonics_contrast_min70": [
+      5.87868,
+      1.87868,
+      5
+    ],
+    "vocal_rel_11_singer_harmonics_contrast_min75": [
+      5.87868,
+      1.87868,
+      5
+    ],
+    "vocal_rel_11_singer_harmonics_contrast_min80": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocal_rel_11_singer_harmonics_contrast_min90": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocal_rel_11_singer_harmonics_change": [
+      11.03568,
+      7.03568,
+      12
+    ],
+    "vocal_rel_11_singer_harmonics_change_min70": [
+      9.95161,
+      5.95161,
+      8
+    ],
+    "vocal_rel_11_singer_harmonics_change_min75": [
+      5.34425,
+      1.34425,
+      6
+    ],
+    "vocal_rel_11_singer_harmonics_change_min80": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocal_rel_11_singer_harmonics_change_min90": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_11_singer_harmonics_wide": [
+      0.0,
+      0.0,
+      9
+    ],
+    "vocal_rel_11_singer_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_singer_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_11_singer_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_11_singer_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_11_singer_out3_all": [
+      6.50284,
+      0.0,
+      22
+    ],
+    "vocal_rel_11_singer_out3_all_min70": [
+      5.49385,
+      1.49385,
+      16
+    ],
+    "vocal_rel_11_singer_out3_all_min75": [
+      3.26593,
+      0.0,
+      13
+    ],
+    "vocal_rel_11_singer_out3_all_min80": [
+      3.67417,
+      3.67417,
+      11
+    ],
+    "vocal_rel_11_singer_out3_all_min90": [
+      4.19905,
+      4.19905,
+      9
+    ],
+    "vocal_rel_11_singer_out3_contrast": [
+      4.8989,
+      0.8989,
+      8
+    ],
+    "vocal_rel_11_singer_out3_contrast_min70": [
+      5.87868,
+      1.87868,
+      5
+    ],
+    "vocal_rel_11_singer_out3_contrast_min75": [
+      5.87868,
+      1.87868,
+      5
+    ],
+    "vocal_rel_11_singer_out3_contrast_min80": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocal_rel_11_singer_out3_contrast_min90": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocal_rel_11_singer_out3_change": [
+      10.16068,
+      6.16068,
+      12
+    ],
+    "vocal_rel_11_singer_out3_change_min70": [
+      8.87469,
+      4.87469,
+      8
+    ],
+    "vocal_rel_11_singer_out3_change_min75": [
+      5.34425,
+      1.34425,
+      6
+    ],
+    "vocal_rel_11_singer_out3_change_min80": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocal_rel_11_singer_out3_change_min90": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_11_singer_out3_wide": [
+      0.0,
+      0.0,
+      9
+    ],
+    "vocal_rel_11_singer_out3_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_singer_out3_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_11_singer_out3_wide_min80": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_11_singer_out3_wide_min90": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_11_singer_in3_all": [
+      7.06284,
+      0.0,
+      22
+    ],
+    "vocal_rel_11_singer_in3_all_min70": [
+      6.16052,
+      2.16052,
+      16
+    ],
+    "vocal_rel_11_singer_in3_all_min75": [
+      3.26593,
+      0.0,
+      13
+    ],
+    "vocal_rel_11_singer_in3_all_min80": [
+      3.67417,
+      3.67417,
+      11
+    ],
+    "vocal_rel_11_singer_in3_all_min90": [
+      4.19905,
+      4.19905,
+      9
+    ],
+    "vocal_rel_11_singer_in3_contrast": [
+      4.8989,
+      0.8989,
+      8
+    ],
+    "vocal_rel_11_singer_in3_contrast_min70": [
+      5.87868,
+      1.87868,
+      5
+    ],
+    "vocal_rel_11_singer_in3_contrast_min75": [
+      5.87868,
+      1.87868,
+      5
+    ],
+    "vocal_rel_11_singer_in3_contrast_min80": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocal_rel_11_singer_in3_contrast_min90": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocal_rel_11_singer_in3_change": [
+      11.03568,
+      7.03568,
+      12
+    ],
+    "vocal_rel_11_singer_in3_change_min70": [
+      9.95161,
+      5.95161,
+      8
+    ],
+    "vocal_rel_11_singer_in3_change_min75": [
+      5.34425,
+      1.34425,
+      6
+    ],
+    "vocal_rel_11_singer_in3_change_min80": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocal_rel_11_singer_in3_change_min90": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_11_singer_in3_wide": [
+      0.0,
+      0.0,
+      9
+    ],
+    "vocal_rel_11_singer_in3_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_singer_in3_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_11_singer_in3_wide_min80": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_11_singer_in3_wide_min90": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_11_singer_third_all": [
+      7.06284,
+      0.0,
+      22
+    ],
+    "vocal_rel_11_singer_third_all_min70": [
+      6.16052,
+      2.16052,
+      16
+    ],
+    "vocal_rel_11_singer_third_all_min75": [
+      3.26593,
+      0.0,
+      13
+    ],
+    "vocal_rel_11_singer_third_all_min80": [
+      3.67417,
+      3.67417,
+      11
+    ],
+    "vocal_rel_11_singer_third_all_min90": [
+      4.19905,
+      4.19905,
+      9
+    ],
+    "vocal_rel_11_singer_third_contrast": [
+      4.8989,
+      0.8989,
+      8
+    ],
+    "vocal_rel_11_singer_third_contrast_min70": [
+      5.87868,
+      1.87868,
+      5
+    ],
+    "vocal_rel_11_singer_third_contrast_min75": [
+      5.87868,
+      1.87868,
+      5
+    ],
+    "vocal_rel_11_singer_third_contrast_min80": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocal_rel_11_singer_third_contrast_min90": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocal_rel_11_singer_third_change": [
+      11.03568,
+      7.03568,
+      12
+    ],
+    "vocal_rel_11_singer_third_change_min70": [
+      9.95161,
+      5.95161,
+      8
+    ],
+    "vocal_rel_11_singer_third_change_min75": [
+      5.34425,
+      1.34425,
+      6
+    ],
+    "vocal_rel_11_singer_third_change_min80": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocal_rel_11_singer_third_change_min90": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_11_singer_third_wide": [
+      0.0,
+      0.0,
+      9
+    ],
+    "vocal_rel_11_singer_third_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_singer_third_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_11_singer_third_wide_min80": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_11_singer_third_wide_min90": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_11_even_harmonics_all": [
+      6.46983,
+      0.0,
+      22
+    ],
+    "vocal_rel_11_even_harmonics_all_min70": [
+      6.93333,
+      2.93333,
+      16
+    ],
+    "vocal_rel_11_even_harmonics_all_min75": [
+      4.28889,
+      0.28889,
+      13
+    ],
+    "vocal_rel_11_even_harmonics_all_min80": [
+      4.825,
+      4.825,
+      11
+    ],
+    "vocal_rel_11_even_harmonics_all_min90": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_11_even_harmonics_contrast": [
+      10.4,
+      6.4,
+      9
+    ],
+    "vocal_rel_11_even_harmonics_contrast_min70": [
+      12.13333,
+      12.13333,
+      7
+    ],
+    "vocal_rel_11_even_harmonics_contrast_min75": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_11_even_harmonics_contrast_min80": [
+      7.72,
+      7.72,
+      5
+    ],
+    "vocal_rel_11_even_harmonics_contrast_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_11_even_harmonics_change": [
+      10.4,
+      6.4,
+      9
+    ],
+    "vocal_rel_11_even_harmonics_change_min70": [
+      12.13333,
+      12.13333,
+      7
+    ],
+    "vocal_rel_11_even_harmonics_change_min75": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_11_even_harmonics_change_min80": [
+      7.72,
+      7.72,
+      5
+    ],
+    "vocal_rel_11_even_harmonics_change_min90": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocal_rel_11_even_harmonics_wide": [
+      0.0,
+      0.0,
+      10
+    ],
+    "vocal_rel_11_even_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_11_even_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_11_even_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_even_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_even_out3_all": [
+      5.90983,
+      0.0,
+      22
+    ],
+    "vocal_rel_11_even_out3_all_min70": [
+      6.26667,
+      2.26667,
+      16
+    ],
+    "vocal_rel_11_even_out3_all_min75": [
+      4.28889,
+      0.28889,
+      13
+    ],
+    "vocal_rel_11_even_out3_all_min80": [
+      4.825,
+      4.825,
+      11
+    ],
+    "vocal_rel_11_even_out3_all_min90": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_11_even_out3_contrast": [
+      9.4,
+      5.4,
+      9
+    ],
+    "vocal_rel_11_even_out3_contrast_min70": [
+      10.96667,
+      10.96667,
+      7
+    ],
+    "vocal_rel_11_even_out3_contrast_min75": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_11_even_out3_contrast_min80": [
+      7.72,
+      7.72,
+      5
+    ],
+    "vocal_rel_11_even_out3_contrast_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_11_even_out3_change": [
+      9.4,
+      5.4,
+      9
+    ],
+    "vocal_rel_11_even_out3_change_min70": [
+      10.96667,
+      10.96667,
+      7
+    ],
+    "vocal_rel_11_even_out3_change_min75": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_11_even_out3_change_min80": [
+      7.72,
+      7.72,
+      5
+    ],
+    "vocal_rel_11_even_out3_change_min90": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocal_rel_11_even_out3_wide": [
+      0.0,
+      0.0,
+      10
+    ],
+    "vocal_rel_11_even_out3_wide_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_11_even_out3_wide_min75": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_11_even_out3_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_even_out3_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_even_in3_all": [
+      6.46983,
+      0.0,
+      22
+    ],
+    "vocal_rel_11_even_in3_all_min70": [
+      6.93333,
+      2.93333,
+      16
+    ],
+    "vocal_rel_11_even_in3_all_min75": [
+      4.28889,
+      0.28889,
+      13
+    ],
+    "vocal_rel_11_even_in3_all_min80": [
+      4.825,
+      4.825,
+      11
+    ],
+    "vocal_rel_11_even_in3_all_min90": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_11_even_in3_contrast": [
+      10.4,
+      6.4,
+      9
+    ],
+    "vocal_rel_11_even_in3_contrast_min70": [
+      12.13333,
+      12.13333,
+      7
+    ],
+    "vocal_rel_11_even_in3_contrast_min75": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_11_even_in3_contrast_min80": [
+      7.72,
+      7.72,
+      5
+    ],
+    "vocal_rel_11_even_in3_contrast_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_11_even_in3_change": [
+      10.4,
+      6.4,
+      9
+    ],
+    "vocal_rel_11_even_in3_change_min70": [
+      12.13333,
+      12.13333,
+      7
+    ],
+    "vocal_rel_11_even_in3_change_min75": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_11_even_in3_change_min80": [
+      7.72,
+      7.72,
+      5
+    ],
+    "vocal_rel_11_even_in3_change_min90": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocal_rel_11_even_in3_wide": [
+      0.0,
+      0.0,
+      10
+    ],
+    "vocal_rel_11_even_in3_wide_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_11_even_in3_wide_min75": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_11_even_in3_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_even_in3_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_even_third_all": [
+      6.46983,
+      0.0,
+      22
+    ],
+    "vocal_rel_11_even_third_all_min70": [
+      6.93333,
+      2.93333,
+      16
+    ],
+    "vocal_rel_11_even_third_all_min75": [
+      4.28889,
+      0.28889,
+      13
+    ],
+    "vocal_rel_11_even_third_all_min80": [
+      4.825,
+      4.825,
+      11
+    ],
+    "vocal_rel_11_even_third_all_min90": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_11_even_third_contrast": [
+      10.4,
+      6.4,
+      9
+    ],
+    "vocal_rel_11_even_third_contrast_min70": [
+      12.13333,
+      12.13333,
+      7
+    ],
+    "vocal_rel_11_even_third_contrast_min75": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_11_even_third_contrast_min80": [
+      7.72,
+      7.72,
+      5
+    ],
+    "vocal_rel_11_even_third_contrast_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_11_even_third_change": [
+      10.4,
+      6.4,
+      9
+    ],
+    "vocal_rel_11_even_third_change_min70": [
+      12.13333,
+      12.13333,
+      7
+    ],
+    "vocal_rel_11_even_third_change_min75": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_11_even_third_change_min80": [
+      7.72,
+      7.72,
+      5
+    ],
+    "vocal_rel_11_even_third_change_min90": [
+      9.65,
+      9.65,
+      3
+    ],
+    "vocal_rel_11_even_third_wide": [
+      0.0,
+      0.0,
+      10
+    ],
+    "vocal_rel_11_even_third_wide_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_11_even_third_wide_min75": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_11_even_third_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_even_third_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_flux_harmonics_all": [
+      8.16647,
+      0.16647,
+      22
+    ],
+    "vocal_rel_11_flux_harmonics_all_min70": [
+      6.38866,
+      2.38866,
+      16
+    ],
+    "vocal_rel_11_flux_harmonics_all_min75": [
+      3.65343,
+      0.0,
+      13
+    ],
+    "vocal_rel_11_flux_harmonics_all_min80": [
+      4.11011,
+      4.11011,
+      11
+    ],
+    "vocal_rel_11_flux_harmonics_all_min90": [
+      4.69727,
+      4.69727,
+      9
+    ],
+    "vocal_rel_11_flux_harmonics_contrast": [
+      4.38412,
+      0.0,
+      12
+    ],
+    "vocal_rel_11_flux_harmonics_contrast_min70": [
+      5.0586,
+      1.0586,
+      8
+    ],
+    "vocal_rel_11_flux_harmonics_contrast_min75": [
+      5.48015,
+      1.48015,
+      7
+    ],
+    "vocal_rel_11_flux_harmonics_contrast_min80": [
+      6.57618,
+      6.57618,
+      5
+    ],
+    "vocal_rel_11_flux_harmonics_contrast_min90": [
+      8.22022,
+      8.22022,
+      3
+    ],
+    "vocal_rel_11_flux_harmonics_change": [
+      8.94412,
+      4.94412,
+      11
+    ],
+    "vocal_rel_11_flux_harmonics_change_min70": [
+      9.58298,
+      5.58298,
+      9
+    ],
+    "vocal_rel_11_flux_harmonics_change_min75": [
+      5.0586,
+      1.0586,
+      8
+    ],
+    "vocal_rel_11_flux_harmonics_change_min80": [
+      5.97834,
+      5.97834,
+      6
+    ],
+    "vocal_rel_11_flux_harmonics_change_min90": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocal_rel_11_flux_harmonics_wide": [
+      5.0,
+      1.0,
+      10
+    ],
+    "vocal_rel_11_flux_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_11_flux_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_flux_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_11_flux_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_11_flux_out3_all": [
+      7.60647,
+      0.0,
+      22
+    ],
+    "vocal_rel_11_flux_out3_all_min70": [
+      5.72199,
+      1.72199,
+      16
+    ],
+    "vocal_rel_11_flux_out3_all_min75": [
+      3.65343,
+      0.0,
+      13
+    ],
+    "vocal_rel_11_flux_out3_all_min80": [
+      4.11011,
+      4.11011,
+      11
+    ],
+    "vocal_rel_11_flux_out3_all_min90": [
+      4.69727,
+      4.69727,
+      9
+    ],
+    "vocal_rel_11_flux_out3_contrast": [
+      4.38412,
+      0.0,
+      12
+    ],
+    "vocal_rel_11_flux_out3_contrast_min70": [
+      5.0586,
+      1.0586,
+      8
+    ],
+    "vocal_rel_11_flux_out3_contrast_min75": [
+      5.48015,
+      1.48015,
+      7
+    ],
+    "vocal_rel_11_flux_out3_contrast_min80": [
+      6.57618,
+      6.57618,
+      5
+    ],
+    "vocal_rel_11_flux_out3_contrast_min90": [
+      8.22022,
+      8.22022,
+      3
+    ],
+    "vocal_rel_11_flux_out3_change": [
+      8.01078,
+      4.01078,
+      11
+    ],
+    "vocal_rel_11_flux_out3_change_min70": [
+      8.58298,
+      4.58298,
+      9
+    ],
+    "vocal_rel_11_flux_out3_change_min75": [
+      5.0586,
+      1.0586,
+      8
+    ],
+    "vocal_rel_11_flux_out3_change_min80": [
+      5.97834,
+      5.97834,
+      6
+    ],
+    "vocal_rel_11_flux_out3_change_min90": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocal_rel_11_flux_out3_wide": [
+      5.0,
+      1.0,
+      10
+    ],
+    "vocal_rel_11_flux_out3_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_11_flux_out3_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_flux_out3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_11_flux_out3_wide_min90": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_11_flux_in3_all": [
+      8.16647,
+      0.16647,
+      22
+    ],
+    "vocal_rel_11_flux_in3_all_min70": [
+      6.38866,
+      2.38866,
+      16
+    ],
+    "vocal_rel_11_flux_in3_all_min75": [
+      3.65343,
+      0.0,
+      13
+    ],
+    "vocal_rel_11_flux_in3_all_min80": [
+      4.11011,
+      4.11011,
+      11
+    ],
+    "vocal_rel_11_flux_in3_all_min90": [
+      4.69727,
+      4.69727,
+      9
+    ],
+    "vocal_rel_11_flux_in3_contrast": [
+      4.38412,
+      0.0,
+      12
+    ],
+    "vocal_rel_11_flux_in3_contrast_min70": [
+      5.0586,
+      1.0586,
+      8
+    ],
+    "vocal_rel_11_flux_in3_contrast_min75": [
+      5.48015,
+      1.48015,
+      7
+    ],
+    "vocal_rel_11_flux_in3_contrast_min80": [
+      6.57618,
+      6.57618,
+      5
+    ],
+    "vocal_rel_11_flux_in3_contrast_min90": [
+      8.22022,
+      8.22022,
+      3
+    ],
+    "vocal_rel_11_flux_in3_change": [
+      8.94412,
+      4.94412,
+      11
+    ],
+    "vocal_rel_11_flux_in3_change_min70": [
+      9.58298,
+      5.58298,
+      9
+    ],
+    "vocal_rel_11_flux_in3_change_min75": [
+      5.0586,
+      1.0586,
+      8
+    ],
+    "vocal_rel_11_flux_in3_change_min80": [
+      5.97834,
+      5.97834,
+      6
+    ],
+    "vocal_rel_11_flux_in3_change_min90": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocal_rel_11_flux_in3_wide": [
+      5.0,
+      1.0,
+      10
+    ],
+    "vocal_rel_11_flux_in3_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_11_flux_in3_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_flux_in3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_11_flux_in3_wide_min90": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_11_flux_third_all": [
+      8.16647,
+      0.16647,
+      22
+    ],
+    "vocal_rel_11_flux_third_all_min70": [
+      6.38866,
+      2.38866,
+      16
+    ],
+    "vocal_rel_11_flux_third_all_min75": [
+      3.65343,
+      0.0,
+      13
+    ],
+    "vocal_rel_11_flux_third_all_min80": [
+      4.11011,
+      4.11011,
+      11
+    ],
+    "vocal_rel_11_flux_third_all_min90": [
+      4.69727,
+      4.69727,
+      9
+    ],
+    "vocal_rel_11_flux_third_contrast": [
+      4.38412,
+      0.0,
+      12
+    ],
+    "vocal_rel_11_flux_third_contrast_min70": [
+      5.0586,
+      1.0586,
+      8
+    ],
+    "vocal_rel_11_flux_third_contrast_min75": [
+      5.48015,
+      1.48015,
+      7
+    ],
+    "vocal_rel_11_flux_third_contrast_min80": [
+      6.57618,
+      6.57618,
+      5
+    ],
+    "vocal_rel_11_flux_third_contrast_min90": [
+      8.22022,
+      8.22022,
+      3
+    ],
+    "vocal_rel_11_flux_third_change": [
+      8.94412,
+      4.94412,
+      11
+    ],
+    "vocal_rel_11_flux_third_change_min70": [
+      9.58298,
+      5.58298,
+      9
+    ],
+    "vocal_rel_11_flux_third_change_min75": [
+      5.0586,
+      1.0586,
+      8
+    ],
+    "vocal_rel_11_flux_third_change_min80": [
+      5.97834,
+      5.97834,
+      6
+    ],
+    "vocal_rel_11_flux_third_change_min90": [
+      7.30686,
+      7.30686,
+      4
+    ],
+    "vocal_rel_11_flux_third_wide": [
+      5.0,
+      1.0,
+      10
+    ],
+    "vocal_rel_11_flux_third_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_11_flux_third_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_11_flux_third_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_11_flux_third_wide_min90": [
+      0.0,
+      0.0,
+      3
+    ],
+    "vocal_rel_15_singer_harmonics_all": [
+      4.99948,
+      0.0,
+      17
+    ],
+    "vocal_rel_15_singer_harmonics_all_min70": [
+      3.26593,
+      0.0,
+      13
+    ],
+    "vocal_rel_15_singer_harmonics_all_min75": [
+      3.67417,
+      0.0,
+      11
+    ],
+    "vocal_rel_15_singer_harmonics_all_min80": [
+      3.91912,
+      0.0,
+      10
+    ],
+    "vocal_rel_15_singer_harmonics_all_min90": [
+      3.91912,
+      0.0,
+      10
+    ],
+    "vocal_rel_15_singer_harmonics_contrast": [
+      5.34425,
+      5.34425,
+      6
+    ],
+    "vocal_rel_15_singer_harmonics_contrast_min70": [
+      5.34425,
+      5.34425,
+      6
+    ],
+    "vocal_rel_15_singer_harmonics_contrast_min75": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocal_rel_15_singer_harmonics_contrast_min80": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocal_rel_15_singer_harmonics_contrast_min90": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocal_rel_15_singer_harmonics_change": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocal_rel_15_singer_harmonics_change_min70": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocal_rel_15_singer_harmonics_change_min75": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_15_singer_harmonics_change_min80": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_15_singer_harmonics_change_min90": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_15_singer_harmonics_wide": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_singer_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_singer_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_singer_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_singer_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_singer_out3_all": [
+      4.99948,
+      0.0,
+      17
+    ],
+    "vocal_rel_15_singer_out3_all_min70": [
+      3.26593,
+      0.0,
+      13
+    ],
+    "vocal_rel_15_singer_out3_all_min75": [
+      3.67417,
+      0.0,
+      11
+    ],
+    "vocal_rel_15_singer_out3_all_min80": [
+      3.91912,
+      0.0,
+      10
+    ],
+    "vocal_rel_15_singer_out3_all_min90": [
+      3.91912,
+      0.0,
+      10
+    ],
+    "vocal_rel_15_singer_out3_contrast": [
+      5.34425,
+      5.34425,
+      6
+    ],
+    "vocal_rel_15_singer_out3_contrast_min70": [
+      5.34425,
+      5.34425,
+      6
+    ],
+    "vocal_rel_15_singer_out3_contrast_min75": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocal_rel_15_singer_out3_contrast_min80": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocal_rel_15_singer_out3_contrast_min90": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocal_rel_15_singer_out3_change": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocal_rel_15_singer_out3_change_min70": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocal_rel_15_singer_out3_change_min75": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_15_singer_out3_change_min80": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_15_singer_out3_change_min90": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_15_singer_out3_wide": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_singer_out3_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_singer_out3_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_singer_out3_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_singer_out3_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_singer_in3_all": [
+      5.63584,
+      0.0,
+      17
+    ],
+    "vocal_rel_15_singer_in3_all_min70": [
+      3.26593,
+      0.0,
+      13
+    ],
+    "vocal_rel_15_singer_in3_all_min75": [
+      3.67417,
+      0.0,
+      11
+    ],
+    "vocal_rel_15_singer_in3_all_min80": [
+      3.91912,
+      0.0,
+      10
+    ],
+    "vocal_rel_15_singer_in3_all_min90": [
+      3.91912,
+      0.0,
+      10
+    ],
+    "vocal_rel_15_singer_in3_contrast": [
+      5.34425,
+      5.34425,
+      6
+    ],
+    "vocal_rel_15_singer_in3_contrast_min70": [
+      5.34425,
+      5.34425,
+      6
+    ],
+    "vocal_rel_15_singer_in3_contrast_min75": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocal_rel_15_singer_in3_contrast_min80": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocal_rel_15_singer_in3_contrast_min90": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocal_rel_15_singer_in3_change": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocal_rel_15_singer_in3_change_min70": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocal_rel_15_singer_in3_change_min75": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_15_singer_in3_change_min80": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_15_singer_in3_change_min90": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_15_singer_in3_wide": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_singer_in3_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_singer_in3_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_singer_in3_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_singer_in3_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_singer_third_all": [
+      4.99948,
+      0.0,
+      17
+    ],
+    "vocal_rel_15_singer_third_all_min70": [
+      3.26593,
+      0.0,
+      13
+    ],
+    "vocal_rel_15_singer_third_all_min75": [
+      3.67417,
+      0.0,
+      11
+    ],
+    "vocal_rel_15_singer_third_all_min80": [
+      3.91912,
+      0.0,
+      10
+    ],
+    "vocal_rel_15_singer_third_all_min90": [
+      3.91912,
+      0.0,
+      10
+    ],
+    "vocal_rel_15_singer_third_contrast": [
+      5.34425,
+      5.34425,
+      6
+    ],
+    "vocal_rel_15_singer_third_contrast_min70": [
+      5.34425,
+      5.34425,
+      6
+    ],
+    "vocal_rel_15_singer_third_contrast_min75": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocal_rel_15_singer_third_contrast_min80": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocal_rel_15_singer_third_contrast_min90": [
+      5.87868,
+      5.87868,
+      5
+    ],
+    "vocal_rel_15_singer_third_change": [
+      6.53186,
+      6.53186,
+      4
+    ],
+    "vocal_rel_15_singer_third_change_min70": [
+      7.34835,
+      7.34835,
+      3
+    ],
+    "vocal_rel_15_singer_third_change_min75": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_15_singer_third_change_min80": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_15_singer_third_change_min90": [
+      8.39811,
+      8.39811,
+      2
+    ],
+    "vocal_rel_15_singer_third_wide": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_singer_third_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_singer_third_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_singer_third_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_singer_third_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_even_harmonics_all": [
+      6.67703,
+      2.67703,
+      16
+    ],
+    "vocal_rel_15_even_harmonics_all_min70": [
+      4.54118,
+      0.54118,
+      12
+    ],
+    "vocal_rel_15_even_harmonics_all_min75": [
+      5.14667,
+      5.14667,
+      10
+    ],
+    "vocal_rel_15_even_harmonics_all_min80": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_15_even_harmonics_all_min90": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_15_even_harmonics_contrast": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_15_even_harmonics_contrast_min70": [
+      5.93846,
+      5.93846,
+      8
+    ],
+    "vocal_rel_15_even_harmonics_contrast_min75": [
+      6.43333,
+      6.43333,
+      7
+    ],
+    "vocal_rel_15_even_harmonics_contrast_min80": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_15_even_harmonics_contrast_min90": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_15_even_harmonics_change": [
+      7.01818,
+      3.01818,
+      6
+    ],
+    "vocal_rel_15_even_harmonics_change_min70": [
+      7.01818,
+      3.01818,
+      6
+    ],
+    "vocal_rel_15_even_harmonics_change_min75": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_15_even_harmonics_change_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_15_even_harmonics_change_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_15_even_harmonics_wide": [
+      0.0,
+      0.0,
+      10
+    ],
+    "vocal_rel_15_even_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_15_even_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_15_even_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_even_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_even_out3_all": [
+      6.01036,
+      2.01036,
+      16
+    ],
+    "vocal_rel_15_even_out3_all_min70": [
+      4.54118,
+      0.54118,
+      12
+    ],
+    "vocal_rel_15_even_out3_all_min75": [
+      5.14667,
+      5.14667,
+      10
+    ],
+    "vocal_rel_15_even_out3_all_min80": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_15_even_out3_all_min90": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_15_even_out3_contrast": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_15_even_out3_contrast_min70": [
+      5.93846,
+      5.93846,
+      8
+    ],
+    "vocal_rel_15_even_out3_contrast_min75": [
+      6.43333,
+      6.43333,
+      7
+    ],
+    "vocal_rel_15_even_out3_contrast_min80": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_15_even_out3_contrast_min90": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_15_even_out3_change": [
+      7.01818,
+      3.01818,
+      6
+    ],
+    "vocal_rel_15_even_out3_change_min70": [
+      7.01818,
+      3.01818,
+      6
+    ],
+    "vocal_rel_15_even_out3_change_min75": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_15_even_out3_change_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_15_even_out3_change_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_15_even_out3_wide": [
+      0.0,
+      0.0,
+      10
+    ],
+    "vocal_rel_15_even_out3_wide_min70": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_15_even_out3_wide_min75": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_15_even_out3_wide_min80": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_even_out3_wide_min90": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_even_in3_all": [
+      6.67703,
+      2.67703,
+      16
+    ],
+    "vocal_rel_15_even_in3_all_min70": [
+      4.54118,
+      0.54118,
+      12
+    ],
+    "vocal_rel_15_even_in3_all_min75": [
+      5.14667,
+      5.14667,
+      10
+    ],
+    "vocal_rel_15_even_in3_all_min80": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_15_even_in3_all_min90": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_15_even_in3_contrast": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_15_even_in3_contrast_min70": [
+      5.93846,
+      5.93846,
+      8
+    ],
+    "vocal_rel_15_even_in3_contrast_min75": [
+      6.43333,
+      6.43333,
+      7
+    ],
+    "vocal_rel_15_even_in3_contrast_min80": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_15_even_in3_contrast_min90": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_15_even_in3_change": [
+      7.01818,
+      3.01818,
+      6
+    ],
+    "vocal_rel_15_even_in3_change_min70": [
+      7.01818,
+      3.01818,
+      6
+    ],
+    "vocal_rel_15_even_in3_change_min75": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_15_even_in3_change_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_15_even_in3_change_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_15_even_in3_wide": [
+      0.0,
+      0.0,
+      10
+    ],
+    "vocal_rel_15_even_in3_wide_min70": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_15_even_in3_wide_min75": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_15_even_in3_wide_min80": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_even_in3_wide_min90": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_even_third_all": [
+      6.67703,
+      2.67703,
+      16
+    ],
+    "vocal_rel_15_even_third_all_min70": [
+      4.54118,
+      0.54118,
+      12
+    ],
+    "vocal_rel_15_even_third_all_min75": [
+      5.14667,
+      5.14667,
+      10
+    ],
+    "vocal_rel_15_even_third_all_min80": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_15_even_third_all_min90": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_15_even_third_contrast": [
+      5.51429,
+      5.51429,
+      9
+    ],
+    "vocal_rel_15_even_third_contrast_min70": [
+      5.93846,
+      5.93846,
+      8
+    ],
+    "vocal_rel_15_even_third_contrast_min75": [
+      6.43333,
+      6.43333,
+      7
+    ],
+    "vocal_rel_15_even_third_contrast_min80": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_15_even_third_contrast_min90": [
+      7.01818,
+      7.01818,
+      6
+    ],
+    "vocal_rel_15_even_third_change": [
+      7.01818,
+      3.01818,
+      6
+    ],
+    "vocal_rel_15_even_third_change_min70": [
+      7.01818,
+      3.01818,
+      6
+    ],
+    "vocal_rel_15_even_third_change_min75": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_15_even_third_change_min80": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_15_even_third_change_min90": [
+      8.57778,
+      8.57778,
+      4
+    ],
+    "vocal_rel_15_even_third_wide": [
+      0.0,
+      0.0,
+      10
+    ],
+    "vocal_rel_15_even_third_wide_min70": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_15_even_third_wide_min75": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_15_even_third_wide_min80": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_even_third_wide_min90": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_flux_harmonics_all": [
+      5.21725,
+      0.0,
+      17
+    ],
+    "vocal_rel_15_flux_harmonics_all_min70": [
+      3.65343,
+      0.0,
+      13
+    ],
+    "vocal_rel_15_flux_harmonics_all_min75": [
+      4.11011,
+      0.11011,
+      11
+    ],
+    "vocal_rel_15_flux_harmonics_all_min80": [
+      4.38412,
+      0.38412,
+      10
+    ],
+    "vocal_rel_15_flux_harmonics_all_min90": [
+      4.38412,
+      0.38412,
+      10
+    ],
+    "vocal_rel_15_flux_harmonics_contrast": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_15_flux_harmonics_contrast_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_15_flux_harmonics_contrast_min75": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_flux_harmonics_contrast_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_flux_harmonics_contrast_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_flux_harmonics_change": [
+      5.97834,
+      1.97834,
+      6
+    ],
+    "vocal_rel_15_flux_harmonics_change_min70": [
+      5.97834,
+      1.97834,
+      6
+    ],
+    "vocal_rel_15_flux_harmonics_change_min75": [
+      6.57618,
+      2.57618,
+      5
+    ],
+    "vocal_rel_15_flux_harmonics_change_min80": [
+      6.57618,
+      2.57618,
+      5
+    ],
+    "vocal_rel_15_flux_harmonics_change_min90": [
+      6.57618,
+      2.57618,
+      5
+    ],
+    "vocal_rel_15_flux_harmonics_wide": [
+      0.0,
+      0.0,
+      11
+    ],
+    "vocal_rel_15_flux_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_15_flux_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_15_flux_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_flux_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_flux_out3_all": [
+      5.21725,
+      0.0,
+      17
+    ],
+    "vocal_rel_15_flux_out3_all_min70": [
+      3.65343,
+      0.0,
+      13
+    ],
+    "vocal_rel_15_flux_out3_all_min75": [
+      4.11011,
+      0.11011,
+      11
+    ],
+    "vocal_rel_15_flux_out3_all_min80": [
+      4.38412,
+      0.38412,
+      10
+    ],
+    "vocal_rel_15_flux_out3_all_min90": [
+      4.38412,
+      0.38412,
+      10
+    ],
+    "vocal_rel_15_flux_out3_contrast": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_15_flux_out3_contrast_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_15_flux_out3_contrast_min75": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_flux_out3_contrast_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_flux_out3_contrast_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_flux_out3_change": [
+      5.97834,
+      1.97834,
+      6
+    ],
+    "vocal_rel_15_flux_out3_change_min70": [
+      5.97834,
+      1.97834,
+      6
+    ],
+    "vocal_rel_15_flux_out3_change_min75": [
+      6.57618,
+      2.57618,
+      5
+    ],
+    "vocal_rel_15_flux_out3_change_min80": [
+      6.57618,
+      2.57618,
+      5
+    ],
+    "vocal_rel_15_flux_out3_change_min90": [
+      6.57618,
+      2.57618,
+      5
+    ],
+    "vocal_rel_15_flux_out3_wide": [
+      0.0,
+      0.0,
+      11
+    ],
+    "vocal_rel_15_flux_out3_wide_min70": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_15_flux_out3_wide_min75": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_15_flux_out3_wide_min80": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_flux_out3_wide_min90": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_flux_in3_all": [
+      5.85361,
+      0.0,
+      17
+    ],
+    "vocal_rel_15_flux_in3_all_min70": [
+      3.65343,
+      0.0,
+      13
+    ],
+    "vocal_rel_15_flux_in3_all_min75": [
+      4.11011,
+      0.11011,
+      11
+    ],
+    "vocal_rel_15_flux_in3_all_min80": [
+      4.38412,
+      0.38412,
+      10
+    ],
+    "vocal_rel_15_flux_in3_all_min90": [
+      4.38412,
+      0.38412,
+      10
+    ],
+    "vocal_rel_15_flux_in3_contrast": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_15_flux_in3_contrast_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_15_flux_in3_contrast_min75": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_flux_in3_contrast_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_flux_in3_contrast_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_flux_in3_change": [
+      5.97834,
+      1.97834,
+      6
+    ],
+    "vocal_rel_15_flux_in3_change_min70": [
+      5.97834,
+      1.97834,
+      6
+    ],
+    "vocal_rel_15_flux_in3_change_min75": [
+      6.57618,
+      2.57618,
+      5
+    ],
+    "vocal_rel_15_flux_in3_change_min80": [
+      6.57618,
+      2.57618,
+      5
+    ],
+    "vocal_rel_15_flux_in3_change_min90": [
+      6.57618,
+      2.57618,
+      5
+    ],
+    "vocal_rel_15_flux_in3_wide": [
+      0.0,
+      0.0,
+      11
+    ],
+    "vocal_rel_15_flux_in3_wide_min70": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_15_flux_in3_wide_min75": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_15_flux_in3_wide_min80": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_flux_in3_wide_min90": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_flux_third_all": [
+      5.21725,
+      0.0,
+      17
+    ],
+    "vocal_rel_15_flux_third_all_min70": [
+      3.65343,
+      0.0,
+      13
+    ],
+    "vocal_rel_15_flux_third_all_min75": [
+      4.11011,
+      0.11011,
+      11
+    ],
+    "vocal_rel_15_flux_third_all_min80": [
+      4.38412,
+      0.38412,
+      10
+    ],
+    "vocal_rel_15_flux_third_all_min90": [
+      4.38412,
+      0.38412,
+      10
+    ],
+    "vocal_rel_15_flux_third_contrast": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_15_flux_third_contrast_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_15_flux_third_contrast_min75": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_flux_third_contrast_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_flux_third_contrast_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_15_flux_third_change": [
+      5.97834,
+      1.97834,
+      6
+    ],
+    "vocal_rel_15_flux_third_change_min70": [
+      5.97834,
+      1.97834,
+      6
+    ],
+    "vocal_rel_15_flux_third_change_min75": [
+      6.57618,
+      2.57618,
+      5
+    ],
+    "vocal_rel_15_flux_third_change_min80": [
+      6.57618,
+      2.57618,
+      5
+    ],
+    "vocal_rel_15_flux_third_change_min90": [
+      6.57618,
+      2.57618,
+      5
+    ],
+    "vocal_rel_15_flux_third_wide": [
+      0.0,
+      0.0,
+      11
+    ],
+    "vocal_rel_15_flux_third_wide_min70": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_15_flux_third_wide_min75": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_15_flux_third_wide_min80": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_15_flux_third_wide_min90": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_19_singer_harmonics_all": [
+      2.30621,
+      2.30621,
+      14
+    ],
+    "vocal_rel_19_singer_harmonics_all_min70": [
+      2.73862,
+      2.73862,
+      11
+    ],
+    "vocal_rel_19_singer_harmonics_all_min75": [
+      3.12985,
+      3.12985,
+      9
+    ],
+    "vocal_rel_19_singer_harmonics_all_min80": [
+      3.12985,
+      3.12985,
+      9
+    ],
+    "vocal_rel_19_singer_harmonics_all_min90": [
+      3.12985,
+      3.12985,
+      9
+    ],
+    "vocal_rel_19_singer_harmonics_contrast": [
+      3.98345,
+      3.98345,
+      6
+    ],
+    "vocal_rel_19_singer_harmonics_contrast_min70": [
+      3.98345,
+      3.98345,
+      6
+    ],
+    "vocal_rel_19_singer_harmonics_contrast_min75": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_harmonics_contrast_min80": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_harmonics_contrast_min90": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_harmonics_change": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_harmonics_change_min70": [
+      4.86866,
+      4.86866,
+      4
+    ],
+    "vocal_rel_19_singer_harmonics_change_min75": [
+      5.47724,
+      5.47724,
+      3
+    ],
+    "vocal_rel_19_singer_harmonics_change_min80": [
+      5.47724,
+      5.47724,
+      3
+    ],
+    "vocal_rel_19_singer_harmonics_change_min90": [
+      5.47724,
+      5.47724,
+      3
+    ],
+    "vocal_rel_19_singer_harmonics_wide": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_19_singer_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_19_singer_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_singer_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_singer_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_singer_out3_all": [
+      2.30621,
+      2.30621,
+      14
+    ],
+    "vocal_rel_19_singer_out3_all_min70": [
+      2.73862,
+      2.73862,
+      11
+    ],
+    "vocal_rel_19_singer_out3_all_min75": [
+      3.12985,
+      3.12985,
+      9
+    ],
+    "vocal_rel_19_singer_out3_all_min80": [
+      3.12985,
+      3.12985,
+      9
+    ],
+    "vocal_rel_19_singer_out3_all_min90": [
+      3.12985,
+      3.12985,
+      9
+    ],
+    "vocal_rel_19_singer_out3_contrast": [
+      3.98345,
+      3.98345,
+      6
+    ],
+    "vocal_rel_19_singer_out3_contrast_min70": [
+      3.98345,
+      3.98345,
+      6
+    ],
+    "vocal_rel_19_singer_out3_contrast_min75": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_out3_contrast_min80": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_out3_contrast_min90": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_out3_change": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_out3_change_min70": [
+      4.86866,
+      4.86866,
+      4
+    ],
+    "vocal_rel_19_singer_out3_change_min75": [
+      5.47724,
+      5.47724,
+      3
+    ],
+    "vocal_rel_19_singer_out3_change_min80": [
+      5.47724,
+      5.47724,
+      3
+    ],
+    "vocal_rel_19_singer_out3_change_min90": [
+      5.47724,
+      5.47724,
+      3
+    ],
+    "vocal_rel_19_singer_out3_wide": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_19_singer_out3_wide_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_19_singer_out3_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_singer_out3_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_singer_out3_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_singer_in3_all": [
+      2.30621,
+      2.30621,
+      14
+    ],
+    "vocal_rel_19_singer_in3_all_min70": [
+      2.73862,
+      2.73862,
+      11
+    ],
+    "vocal_rel_19_singer_in3_all_min75": [
+      3.12985,
+      3.12985,
+      9
+    ],
+    "vocal_rel_19_singer_in3_all_min80": [
+      3.12985,
+      3.12985,
+      9
+    ],
+    "vocal_rel_19_singer_in3_all_min90": [
+      3.12985,
+      3.12985,
+      9
+    ],
+    "vocal_rel_19_singer_in3_contrast": [
+      3.98345,
+      3.98345,
+      6
+    ],
+    "vocal_rel_19_singer_in3_contrast_min70": [
+      3.98345,
+      3.98345,
+      6
+    ],
+    "vocal_rel_19_singer_in3_contrast_min75": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_in3_contrast_min80": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_in3_contrast_min90": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_in3_change": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_in3_change_min70": [
+      4.86866,
+      4.86866,
+      4
+    ],
+    "vocal_rel_19_singer_in3_change_min75": [
+      5.47724,
+      5.47724,
+      3
+    ],
+    "vocal_rel_19_singer_in3_change_min80": [
+      5.47724,
+      5.47724,
+      3
+    ],
+    "vocal_rel_19_singer_in3_change_min90": [
+      5.47724,
+      5.47724,
+      3
+    ],
+    "vocal_rel_19_singer_in3_wide": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_19_singer_in3_wide_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_19_singer_in3_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_singer_in3_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_singer_in3_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_singer_third_all": [
+      2.30621,
+      2.30621,
+      14
+    ],
+    "vocal_rel_19_singer_third_all_min70": [
+      2.73862,
+      2.73862,
+      11
+    ],
+    "vocal_rel_19_singer_third_all_min75": [
+      3.12985,
+      3.12985,
+      9
+    ],
+    "vocal_rel_19_singer_third_all_min80": [
+      3.12985,
+      3.12985,
+      9
+    ],
+    "vocal_rel_19_singer_third_all_min90": [
+      3.12985,
+      3.12985,
+      9
+    ],
+    "vocal_rel_19_singer_third_contrast": [
+      3.98345,
+      3.98345,
+      6
+    ],
+    "vocal_rel_19_singer_third_contrast_min70": [
+      3.98345,
+      3.98345,
+      6
+    ],
+    "vocal_rel_19_singer_third_contrast_min75": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_third_contrast_min80": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_third_contrast_min90": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_third_change": [
+      4.38179,
+      4.38179,
+      5
+    ],
+    "vocal_rel_19_singer_third_change_min70": [
+      4.86866,
+      4.86866,
+      4
+    ],
+    "vocal_rel_19_singer_third_change_min75": [
+      5.47724,
+      5.47724,
+      3
+    ],
+    "vocal_rel_19_singer_third_change_min80": [
+      5.47724,
+      5.47724,
+      3
+    ],
+    "vocal_rel_19_singer_third_change_min90": [
+      5.47724,
+      5.47724,
+      3
+    ],
+    "vocal_rel_19_singer_third_wide": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_19_singer_third_wide_min70": [
+      0.0,
+      0.0,
+      7
+    ],
+    "vocal_rel_19_singer_third_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_singer_third_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_singer_third_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_even_harmonics_all": [
+      3.27532,
+      3.27532,
+      14
+    ],
+    "vocal_rel_19_even_harmonics_all_min70": [
+      3.88945,
+      3.88945,
+      11
+    ],
+    "vocal_rel_19_even_harmonics_all_min75": [
+      4.44508,
+      4.44508,
+      9
+    ],
+    "vocal_rel_19_even_harmonics_all_min80": [
+      4.44508,
+      4.44508,
+      9
+    ],
+    "vocal_rel_19_even_harmonics_all_min90": [
+      4.44508,
+      4.44508,
+      9
+    ],
+    "vocal_rel_19_even_harmonics_contrast": [
+      4.78701,
+      4.78701,
+      8
+    ],
+    "vocal_rel_19_even_harmonics_contrast_min70": [
+      5.18593,
+      5.18593,
+      7
+    ],
+    "vocal_rel_19_even_harmonics_contrast_min75": [
+      5.65738,
+      5.65738,
+      6
+    ],
+    "vocal_rel_19_even_harmonics_contrast_min80": [
+      5.65738,
+      5.65738,
+      6
+    ],
+    "vocal_rel_19_even_harmonics_contrast_min90": [
+      5.65738,
+      5.65738,
+      6
+    ],
+    "vocal_rel_19_even_harmonics_change": [
+      6.91457,
+      6.91457,
+      4
+    ],
+    "vocal_rel_19_even_harmonics_change_min70": [
+      6.91457,
+      6.91457,
+      4
+    ],
+    "vocal_rel_19_even_harmonics_change_min75": [
+      7.7789,
+      7.7789,
+      3
+    ],
+    "vocal_rel_19_even_harmonics_change_min80": [
+      7.7789,
+      7.7789,
+      3
+    ],
+    "vocal_rel_19_even_harmonics_change_min90": [
+      7.7789,
+      7.7789,
+      3
+    ],
+    "vocal_rel_19_even_harmonics_wide": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_19_even_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_19_even_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_even_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_even_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_even_out3_all": [
+      3.27532,
+      3.27532,
+      14
+    ],
+    "vocal_rel_19_even_out3_all_min70": [
+      3.88945,
+      3.88945,
+      11
+    ],
+    "vocal_rel_19_even_out3_all_min75": [
+      4.44508,
+      4.44508,
+      9
+    ],
+    "vocal_rel_19_even_out3_all_min80": [
+      4.44508,
+      4.44508,
+      9
+    ],
+    "vocal_rel_19_even_out3_all_min90": [
+      4.44508,
+      4.44508,
+      9
+    ],
+    "vocal_rel_19_even_out3_contrast": [
+      4.78701,
+      4.78701,
+      8
+    ],
+    "vocal_rel_19_even_out3_contrast_min70": [
+      5.18593,
+      5.18593,
+      7
+    ],
+    "vocal_rel_19_even_out3_contrast_min75": [
+      5.65738,
+      5.65738,
+      6
+    ],
+    "vocal_rel_19_even_out3_contrast_min80": [
+      5.65738,
+      5.65738,
+      6
+    ],
+    "vocal_rel_19_even_out3_contrast_min90": [
+      5.65738,
+      5.65738,
+      6
+    ],
+    "vocal_rel_19_even_out3_change": [
+      6.91457,
+      6.91457,
+      4
+    ],
+    "vocal_rel_19_even_out3_change_min70": [
+      6.91457,
+      6.91457,
+      4
+    ],
+    "vocal_rel_19_even_out3_change_min75": [
+      7.7789,
+      7.7789,
+      3
+    ],
+    "vocal_rel_19_even_out3_change_min80": [
+      7.7789,
+      7.7789,
+      3
+    ],
+    "vocal_rel_19_even_out3_change_min90": [
+      7.7789,
+      7.7789,
+      3
+    ],
+    "vocal_rel_19_even_out3_wide": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_19_even_out3_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_19_even_out3_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_even_out3_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_even_out3_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_even_in3_all": [
+      3.27532,
+      3.27532,
+      14
+    ],
+    "vocal_rel_19_even_in3_all_min70": [
+      3.88945,
+      3.88945,
+      11
+    ],
+    "vocal_rel_19_even_in3_all_min75": [
+      4.44508,
+      4.44508,
+      9
+    ],
+    "vocal_rel_19_even_in3_all_min80": [
+      4.44508,
+      4.44508,
+      9
+    ],
+    "vocal_rel_19_even_in3_all_min90": [
+      4.44508,
+      4.44508,
+      9
+    ],
+    "vocal_rel_19_even_in3_contrast": [
+      4.78701,
+      4.78701,
+      8
+    ],
+    "vocal_rel_19_even_in3_contrast_min70": [
+      5.18593,
+      5.18593,
+      7
+    ],
+    "vocal_rel_19_even_in3_contrast_min75": [
+      5.65738,
+      5.65738,
+      6
+    ],
+    "vocal_rel_19_even_in3_contrast_min80": [
+      5.65738,
+      5.65738,
+      6
+    ],
+    "vocal_rel_19_even_in3_contrast_min90": [
+      5.65738,
+      5.65738,
+      6
+    ],
+    "vocal_rel_19_even_in3_change": [
+      6.91457,
+      6.91457,
+      4
+    ],
+    "vocal_rel_19_even_in3_change_min70": [
+      6.91457,
+      6.91457,
+      4
+    ],
+    "vocal_rel_19_even_in3_change_min75": [
+      7.7789,
+      7.7789,
+      3
+    ],
+    "vocal_rel_19_even_in3_change_min80": [
+      7.7789,
+      7.7789,
+      3
+    ],
+    "vocal_rel_19_even_in3_change_min90": [
+      7.7789,
+      7.7789,
+      3
+    ],
+    "vocal_rel_19_even_in3_wide": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_19_even_in3_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_19_even_in3_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_even_in3_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_even_in3_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_even_third_all": [
+      3.27532,
+      3.27532,
+      14
+    ],
+    "vocal_rel_19_even_third_all_min70": [
+      3.88945,
+      3.88945,
+      11
+    ],
+    "vocal_rel_19_even_third_all_min75": [
+      4.44508,
+      4.44508,
+      9
+    ],
+    "vocal_rel_19_even_third_all_min80": [
+      4.44508,
+      4.44508,
+      9
+    ],
+    "vocal_rel_19_even_third_all_min90": [
+      4.44508,
+      4.44508,
+      9
+    ],
+    "vocal_rel_19_even_third_contrast": [
+      4.78701,
+      4.78701,
+      8
+    ],
+    "vocal_rel_19_even_third_contrast_min70": [
+      5.18593,
+      5.18593,
+      7
+    ],
+    "vocal_rel_19_even_third_contrast_min75": [
+      5.65738,
+      5.65738,
+      6
+    ],
+    "vocal_rel_19_even_third_contrast_min80": [
+      5.65738,
+      5.65738,
+      6
+    ],
+    "vocal_rel_19_even_third_contrast_min90": [
+      5.65738,
+      5.65738,
+      6
+    ],
+    "vocal_rel_19_even_third_change": [
+      6.91457,
+      6.91457,
+      4
+    ],
+    "vocal_rel_19_even_third_change_min70": [
+      6.91457,
+      6.91457,
+      4
+    ],
+    "vocal_rel_19_even_third_change_min75": [
+      7.7789,
+      7.7789,
+      3
+    ],
+    "vocal_rel_19_even_third_change_min80": [
+      7.7789,
+      7.7789,
+      3
+    ],
+    "vocal_rel_19_even_third_change_min90": [
+      7.7789,
+      7.7789,
+      3
+    ],
+    "vocal_rel_19_even_third_wide": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_19_even_third_wide_min70": [
+      0.0,
+      0.0,
+      6
+    ],
+    "vocal_rel_19_even_third_wide_min75": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_even_third_wide_min80": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_even_third_wide_min90": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_flux_harmonics_all": [
+      2.67331,
+      2.67331,
+      14
+    ],
+    "vocal_rel_19_flux_harmonics_all_min70": [
+      3.17456,
+      3.17456,
+      11
+    ],
+    "vocal_rel_19_flux_harmonics_all_min75": [
+      3.62807,
+      3.62807,
+      9
+    ],
+    "vocal_rel_19_flux_harmonics_all_min80": [
+      3.62807,
+      3.62807,
+      9
+    ],
+    "vocal_rel_19_flux_harmonics_all_min90": [
+      3.62807,
+      3.62807,
+      9
+    ],
+    "vocal_rel_19_flux_harmonics_contrast": [
+      4.61754,
+      4.61754,
+      6
+    ],
+    "vocal_rel_19_flux_harmonics_contrast_min70": [
+      5.07929,
+      5.07929,
+      5
+    ],
+    "vocal_rel_19_flux_harmonics_contrast_min75": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_harmonics_contrast_min80": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_harmonics_contrast_min90": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_harmonics_change": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_harmonics_change_min70": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_harmonics_change_min75": [
+      6.34912,
+      6.34912,
+      3
+    ],
+    "vocal_rel_19_flux_harmonics_change_min80": [
+      6.34912,
+      6.34912,
+      3
+    ],
+    "vocal_rel_19_flux_harmonics_change_min90": [
+      6.34912,
+      6.34912,
+      3
+    ],
+    "vocal_rel_19_flux_harmonics_wide": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_19_flux_harmonics_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_flux_harmonics_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_19_flux_harmonics_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_19_flux_harmonics_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_19_flux_out3_all": [
+      2.67331,
+      2.67331,
+      14
+    ],
+    "vocal_rel_19_flux_out3_all_min70": [
+      3.17456,
+      3.17456,
+      11
+    ],
+    "vocal_rel_19_flux_out3_all_min75": [
+      3.62807,
+      3.62807,
+      9
+    ],
+    "vocal_rel_19_flux_out3_all_min80": [
+      3.62807,
+      3.62807,
+      9
+    ],
+    "vocal_rel_19_flux_out3_all_min90": [
+      3.62807,
+      3.62807,
+      9
+    ],
+    "vocal_rel_19_flux_out3_contrast": [
+      4.61754,
+      4.61754,
+      6
+    ],
+    "vocal_rel_19_flux_out3_contrast_min70": [
+      5.07929,
+      5.07929,
+      5
+    ],
+    "vocal_rel_19_flux_out3_contrast_min75": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_out3_contrast_min80": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_out3_contrast_min90": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_out3_change": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_out3_change_min70": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_out3_change_min75": [
+      6.34912,
+      6.34912,
+      3
+    ],
+    "vocal_rel_19_flux_out3_change_min80": [
+      6.34912,
+      6.34912,
+      3
+    ],
+    "vocal_rel_19_flux_out3_change_min90": [
+      6.34912,
+      6.34912,
+      3
+    ],
+    "vocal_rel_19_flux_out3_wide": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_19_flux_out3_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_flux_out3_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_19_flux_out3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_19_flux_out3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_19_flux_in3_all": [
+      2.67331,
+      2.67331,
+      14
+    ],
+    "vocal_rel_19_flux_in3_all_min70": [
+      3.17456,
+      3.17456,
+      11
+    ],
+    "vocal_rel_19_flux_in3_all_min75": [
+      3.62807,
+      3.62807,
+      9
+    ],
+    "vocal_rel_19_flux_in3_all_min80": [
+      3.62807,
+      3.62807,
+      9
+    ],
+    "vocal_rel_19_flux_in3_all_min90": [
+      3.62807,
+      3.62807,
+      9
+    ],
+    "vocal_rel_19_flux_in3_contrast": [
+      4.61754,
+      4.61754,
+      6
+    ],
+    "vocal_rel_19_flux_in3_contrast_min70": [
+      5.07929,
+      5.07929,
+      5
+    ],
+    "vocal_rel_19_flux_in3_contrast_min75": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_in3_contrast_min80": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_in3_contrast_min90": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_in3_change": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_in3_change_min70": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_in3_change_min75": [
+      6.34912,
+      6.34912,
+      3
+    ],
+    "vocal_rel_19_flux_in3_change_min80": [
+      6.34912,
+      6.34912,
+      3
+    ],
+    "vocal_rel_19_flux_in3_change_min90": [
+      6.34912,
+      6.34912,
+      3
+    ],
+    "vocal_rel_19_flux_in3_wide": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_19_flux_in3_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_flux_in3_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_19_flux_in3_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_19_flux_in3_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_19_flux_third_all": [
+      2.67331,
+      2.67331,
+      14
+    ],
+    "vocal_rel_19_flux_third_all_min70": [
+      3.17456,
+      3.17456,
+      11
+    ],
+    "vocal_rel_19_flux_third_all_min75": [
+      3.62807,
+      3.62807,
+      9
+    ],
+    "vocal_rel_19_flux_third_all_min80": [
+      3.62807,
+      3.62807,
+      9
+    ],
+    "vocal_rel_19_flux_third_all_min90": [
+      3.62807,
+      3.62807,
+      9
+    ],
+    "vocal_rel_19_flux_third_contrast": [
+      4.61754,
+      4.61754,
+      6
+    ],
+    "vocal_rel_19_flux_third_contrast_min70": [
+      5.07929,
+      5.07929,
+      5
+    ],
+    "vocal_rel_19_flux_third_contrast_min75": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_third_contrast_min80": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_third_contrast_min90": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_third_change": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_third_change_min70": [
+      5.64366,
+      5.64366,
+      4
+    ],
+    "vocal_rel_19_flux_third_change_min75": [
+      6.34912,
+      6.34912,
+      3
+    ],
+    "vocal_rel_19_flux_third_change_min80": [
+      6.34912,
+      6.34912,
+      3
+    ],
+    "vocal_rel_19_flux_third_change_min90": [
+      6.34912,
+      6.34912,
+      3
+    ],
+    "vocal_rel_19_flux_third_wide": [
+      0.0,
+      0.0,
+      8
+    ],
+    "vocal_rel_19_flux_third_wide_min70": [
+      0.0,
+      0.0,
+      5
+    ],
+    "vocal_rel_19_flux_third_wide_min75": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_19_flux_third_wide_min80": [
+      0.0,
+      0.0,
+      4
+    ],
+    "vocal_rel_19_flux_third_wide_min90": [
+      0.0,
+      0.0,
+      4
+    ]
+  },
+  "best": "vocals_11_even_in3_all_min75",
+  "example": [
+    {
+      "task": "r02",
+      "events": [
+        {
+          "roll": "a01",
+          "start": 12.72,
+          "end": 13.56,
+          "arm": 12.280000000000001,
+          "last": 12.5,
+          "follow": 13.780000000000001,
+          "pitches": [
+            9,
+            6,
+            8,
+            6
+          ],
+          "side": "in",
+          "harmony": 4
+        },
+        {
+          "roll": "a01",
+          "start": 21.0,
+          "end": 36.0,
+          "arm": 20.56,
+          "last": 20.78,
+          "follow": 36.22,
+          "pitches": [
+            9,
+            9,
+            5,
+            5
+          ],
+          "side": "in",
+          "harmony": 1
+        },
+        {
+          "roll": "a02",
+          "start": 0.46,
+          "end": 1.42,
+          "arm": 0.09199999999999997,
+          "last": 0.276,
+          "follow": 1.6039999999999999,
+          "pitches": [
+            10,
+            3,
+            11,
+            3
+          ],
+          "side": "in",
+          "harmony": 7
+        },
+        {
+          "roll": "a02",
+          "start": 4.2,
+          "end": 5.28,
+          "arm": 3.7600000000000002,
+          "last": 3.98,
+          "follow": 5.5,
+          "pitches": [
+            6,
+            6,
+            4,
+            6
+          ],
+          "side": "in",
+          "harmony": 0
+        },
+        {
+          "roll": "a03",
+          "start": 9.04,
+          "end": 10.22,
+          "arm": 8.6,
+          "last": 8.819999999999999,
+          "follow": 10.440000000000001,
+          "pitches": [
+            6,
+            5,
+            10,
+            10
+          ],
+          "side": "in",
+          "harmony": 6
+        },
+        {
+          "roll": "a04",
+          "start": 5.54,
+          "end": 19.02,
+          "arm": 5.1,
+          "last": 5.32,
+          "follow": 19.24,
+          "pitches": [
+            4,
+            4,
+            2,
+            3
+          ],
+          "side": "in",
+          "harmony": 10
+        },
+        {
+          "roll": "a05",
+          "start": 7.76,
+          "end": 9.36,
+          "arm": 7.319999999999999,
+          "last": 7.54,
+          "follow": 9.58,
+          "pitches": [
+            6,
+            6,
+            3,
+            0
+          ],
+          "side": "in",
+          "harmony": 11
+        },
+        {
+          "roll": "a06",
+          "start": 5.6,
+          "end": 6.38,
+          "arm": 5.159999999999999,
+          "last": 5.38,
+          "follow": 6.6,
+          "pitches": [
+            11,
+            11,
+            9,
+            9
+          ],
+          "side": "in",
+          "harmony": 5
+        },
+        {
+          "roll": "a07",
+          "start": 19.26,
+          "end": 30.04,
+          "arm": 18.82,
+          "last": 19.040000000000003,
+          "follow": 30.259999999999998,
+          "pitches": [
+            9,
+            9,
+            0,
+            4
+          ],
+          "side": "in",
+          "harmony": 8
+        },
+        {
+          "roll": "a09",
+          "start": 6.26,
+          "end": 7.14,
+          "arm": 5.819999999999999,
+          "last": 6.04,
+          "follow": 7.359999999999999,
+          "pitches": [
+            4,
+            4,
+            0,
+            6
+          ],
+          "side": "in",
+          "harmony": 8
+        },
+        {
+          "roll": "a09",
+          "start": 9.1,
+          "end": 10.14,
+          "arm": 8.66,
+          "last": 8.879999999999999,
+          "follow": 10.360000000000001,
+          "pitches": [
+            9,
+            10,
+            0,
+            4
+          ],
+          "side": "in",
+          "harmony": 8
+        }
+      ]
+    },
+    {
+      "program_gross_norm": 36.36195,
+      "program_final_norm": 36.36195,
+      "damage_deduction": 0,
+      "protected_losses": [],
+      "items": [
+        {
+          "id": "a01g2",
+          "roll": "a01",
+          "credit": 0.572,
+          "decision": {
+            "roll": "a01",
+            "start": 12.72,
+            "end": 13.56,
+            "arm": 12.280000000000001,
+            "last": 12.5,
+            "follow": 13.780000000000001,
+            "pitches": [
+              9,
+              6,
+              8,
+              6
+            ],
+            "side": "in",
+            "harmony": 4
+          },
+          "detail": {
+            "start": 1.0,
+            "end": 1.0,
+            "arm": 1.0,
+            "last": 1.0,
+            "follow": 1.0,
+            "outgoing": 1.0,
+            "back": 0.24,
+            "pitch_ok": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "side_ok": false,
+            "harmony_ok": false,
+            "span_ok": true,
+            "interval_credit": 1.0
+          }
+        },
+        {
+          "id": "a02g1",
+          "roll": "a02",
+          "credit": 0.57172207,
+          "decision": {
+            "roll": "a02",
+            "start": 4.2,
+            "end": 5.28,
+            "arm": 3.7600000000000002,
+            "last": 3.98,
+            "follow": 5.5,
+            "pitches": [
+              6,
+              6,
+              4,
+              6
+            ],
+            "side": "in",
+            "harmony": 0
+          },
+          "detail": {
+            "start": 1.0,
+            "end": 1.0,
+            "arm": 0.49621555555555874,
+            "last": 1.0,
+            "follow": 1.0,
+            "outgoing": 0.3857402333333348,
+            "back": 0.62,
+            "pitch_ok": [
+              false,
+              true,
+              false,
+              true
+            ],
+            "side_ok": true,
+            "harmony_ok": false,
+            "span_ok": true,
+            "interval_credit": 1.0
+          }
+        },
+        {
+          "id": "a03g1",
+          "roll": "a03",
+          "credit": 0.80923425,
+          "decision": {
+            "roll": "a03",
+            "start": 9.04,
+            "end": 10.22,
+            "arm": 8.6,
+            "last": 8.819999999999999,
+            "follow": 10.440000000000001,
+            "pitches": [
+              6,
+              5,
+              10,
+              10
+            ],
+            "side": "in",
+            "harmony": 6
+          },
+          "detail": {
+            "start": 1.0,
+            "end": 1.0,
+            "arm": 0.15215222222221692,
+            "last": 1.0,
+            "follow": 1.0,
+            "outgoing": 0.3641141666666627,
+            "back": 1.0,
+            "pitch_ok": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "side_ok": true,
+            "harmony_ok": true,
+            "span_ok": true,
+            "interval_credit": 1.0
+          }
+        },
+        {
+          "id": "a06g2",
+          "roll": "a06",
+          "credit": 0.57,
+          "decision": {
+            "roll": "a06",
+            "start": 5.6,
+            "end": 6.38,
+            "arm": 5.159999999999999,
+            "last": 5.38,
+            "follow": 6.6,
+            "pitches": [
+              11,
+              11,
+              9,
+              9
+            ],
+            "side": "in",
+            "harmony": 5
+          },
+          "detail": {
+            "start": 1.0,
+            "end": 1.0,
+            "arm": 0.0,
+            "last": 0.0,
+            "follow": 1.0,
+            "outgoing": 0.0,
+            "back": 1.0,
+            "pitch_ok": [
+              false,
+              true,
+              true,
+              true
+            ],
+            "side_ok": true,
+            "harmony_ok": false,
+            "span_ok": true,
+            "interval_credit": 1.0
+          }
+        },
+        {
+          "id": "a07g2",
+          "roll": "a07",
+          "credit": 0.386,
+          "decision": {
+            "roll": "a07",
+            "start": 19.26,
+            "end": 30.04,
+            "arm": 18.82,
+            "last": 19.040000000000003,
+            "follow": 30.259999999999998,
+            "pitches": [
+              9,
+              9,
+              0,
+              4
+            ],
+            "side": "in",
+            "harmony": 8
+          },
+          "detail": {
+            "start": 1.0,
+            "end": 1.0,
+            "arm": 0.0,
+            "last": 0.0,
+            "follow": 1.0,
+            "outgoing": 0.0,
+            "back": 0.62,
+            "pitch_ok": [
+              false,
+              true,
+              false,
+              true
+            ],
+            "side_ok": false,
+            "harmony_ok": false,
+            "span_ok": true,
+            "interval_credit": 1.0
+          }
+        }
+      ],
+      "extra": [
+        {
+          "roll": "a01",
+          "start": 21.0,
+          "end": 36.0,
+          "arm": 20.56,
+          "last": 20.78,
+          "follow": 36.22,
+          "pitches": [
+            9,
+            9,
+            5,
+            5
+          ],
+          "side": "in",
+          "harmony": 1
+        },
+        {
+          "roll": "a02",
+          "start": 0.46,
+          "end": 1.42,
+          "arm": 0.09199999999999997,
+          "last": 0.276,
+          "follow": 1.6039999999999999,
+          "pitches": [
+            10,
+            3,
+            11,
+            3
+          ],
+          "side": "in",
+          "harmony": 7
+        },
+        {
+          "roll": "a04",
+          "start": 5.54,
+          "end": 19.02,
+          "arm": 5.1,
+          "last": 5.32,
+          "follow": 19.24,
+          "pitches": [
+            4,
+            4,
+            2,
+            3
+          ],
+          "side": "in",
+          "harmony": 10
+        },
+        {
+          "roll": "a05",
+          "start": 7.76,
+          "end": 9.36,
+          "arm": 7.319999999999999,
+          "last": 7.54,
+          "follow": 9.58,
+          "pitches": [
+            6,
+            6,
+            3,
+            0
+          ],
+          "side": "in",
+          "harmony": 11
+        },
+        {
+          "roll": "a09",
+          "start": 6.26,
+          "end": 7.14,
+          "arm": 5.819999999999999,
+          "last": 6.04,
+          "follow": 7.359999999999999,
+          "pitches": [
+            4,
+            4,
+            0,
+            6
+          ],
+          "side": "in",
+          "harmony": 8
+        },
+        {
+          "roll": "a09",
+          "start": 9.1,
+          "end": 10.14,
+          "arm": 8.66,
+          "last": 8.879999999999999,
+          "follow": 10.360000000000001,
+          "pitches": [
+            9,
+            10,
+            0,
+            4
+          ],
+          "side": "in",
+          "harmony": 8
+        }
+      ],
+      "ignored_optional": [],
+      "rework_reasons": [
+        "有额外触发，请逐条复查",
+        "至少一个必要动作信用不足一半",
+        "返送声部不明或错路，复核唱段交接"
+      ]
+    }
+  ]
+}

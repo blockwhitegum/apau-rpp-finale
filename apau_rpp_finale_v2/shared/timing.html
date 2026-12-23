@@ -1,0 +1,197 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>录音和分谱对得上吗 · APAU</title><style>@@STYLE@@
+header a{color:#fff}main{max-width:1140px}.layout{display:grid;grid-template-columns:minmax(0,1.84fr) minmax(290px,1fr);align-items:start;gap:17px}
+#nav,.crumb{display:flex;gap:8px;align-items:center;flex-wrap:wrap}#nav{padding:13px 0 18px}.current,button[aria-pressed=true]{color:#fff;background:var(--teal)}
+#nav select{font-size:15px;font-weight:600}#nav button{padding:8px 12px}.label{font-size:13px;color:#516563}
+.analyze{background:#173739;border:1px solid #102827;color:#fffefa;padding:23px}
+#restore{color:#173739;background:#f4f8ee}#restore:hover{background:#d7ec9e}#samples button{transition:none}footer{display:flex;flex-wrap:wrap;gap:10px 18px!important}footer a{white-space:nowrap}.analyze .muted,.analyze .label{color:#c9dfda}.analyze .eyebrow{color:#daedac}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 6px}
+.metrics>div{border-top:1px solid #55706d;padding:8px 0}.metrics span{display:block;letter-spacing:-.04em;font:600 clamp(21px,2.1vw,29px) var(--mono);color:#eef6d6}
+.plot{width:100%;height:184px;display:block;touch-action:pan-y;cursor:crosshair}.trace{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.trace strong{font-size:15px}.trace output{color:var(--lime);font-family:var(--mono);margin-left:auto}
+#scan{width:100%;margin:10px 0;padding:0;accent-color:var(--lime)}
+hr{border:0;border-top:1px solid #51706c;margin:10px 0 14px}
+audio{width:100%;height:41px;margin:15px 0 6px}.box .pill{margin-bottom:7px}
+#jumps{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}#jumps button{font-size:12px;padding:5px 8px}
+#cue{font-size:14px;line-height:1.9;border-radius:7px;padding:10px 13px;margin-top:13px;background:#f6eddf}#jumpTo{margin:15px 0 0;font-size:13px;display:flex;flex-wrap:wrap;gap:12px}
+#switches{display:flex;gap:6px;flex-wrap:wrap;margin-top:15px}#switches button{font-size:13px;padding:4px 11px}#source{overflow-wrap:anywhere;font-size:12px}
+#ruler{color:#fffefa;font-size:14px}.label,#cue,#info,.small{overflow-wrap:anywhere}.box .row{display:flex;justify-content:space-between;align-items:center;gap:9px}
+#reply{margin-top:16px;background:#173739;color:white}#reply .muted{color:#d1e5de}#reply .plot{cursor:default}#samples{margin:15px 0 5px;display:flex;flex-wrap:wrap;gap:6px}#samples button{font-family:var(--mono);font-size:13px}#how{margin-top:17px}#how li{margin-bottom:5px}#how ul{padding-left:19px}
+[hidden]{display:none!important}@media(max-width:830px){.layout{display:flex;flex-direction:column}.layout>section,.layout>aside{width:100%}.layout>aside{order:-1}.analyze{padding:14px}.analyze .label{font-size:12px}
+.metrics span{font-size:22px}.metrics{gap:6px}.trace output{font-size:13px}.plot{height:155px}main{padding-top:16px}#nav .spacer,header .brand{display:none}#nav select{flex:1}#nav select#choose{width:100%;flex:auto}.intro{font-size:14px}}
+</style></head>
+<body><header><div class="container"><span class="brand"><i></i><i></i><i></i><i></i><i></i></span><span class="eyebrow">APAU　/　TIMING</span><span class="spacer"></span><a href="../../guide.html">阅读总览</a><a href="../../index.html">试听首页</a></div></header>
+<main>
+<div class="flex between"><span class="eyebrow">64 卷　/　99 组对照</span><span class="pill hold">含位置线索　·　仅供保管人复核</span></div>
+<h1>录音和分谱对得上吗？</h1>
+<p class="intro">把录音相对分谱前后移半秒，比较起音和音级轮廓。两处峰值相近时，先听前后乐句。曲线只用于查找可能的错位，不给答卷打分。</p>
+<div id="nav">
+<select id="filter" aria-label="选择检查范围"><option value="focus">优先复核 · 9 卷</option><option value="all">全部 · 64 卷</option></select>
+<select id="choose" aria-label="选择卷"></select>
+<span class="spacer"></span><button id="prev">上一卷</button><span id="number" class="code"></span><button id="next">下一卷</button>
+</div>
+<div class="layout">
+<section>
+<div class="box analyze">
+<div class="flex between"><span id="name" class="eyebrow"></span><span class="muted">横轴为录音相对谱面偏移量</span></div>
+<div class="metrics"><div><div class="label">起音近峰</div><span id="near"></span></div><div><div class="label">起音全域峰</div><span id="wide"></span></div><div><div class="label">音级全域峰</div><span id="tone"></span></div></div>
+<div class="trace"><strong>频谱起音</strong><span class="muted">每 5 ms</span><output id="out1"></output></div>
+<canvas id="onset" class="plot" aria-label="频谱起音在不同时间偏移下的相关系数"></canvas>
+<div id="toneGroup"><hr><div class="trace"><strong>音级轮廓</strong><span class="muted">每 20 ms</span><output id="out2"></output></div>
+<canvas id="pitch" class="plot" aria-label="十二个音级轮廓在不同时间偏移下的相关系数"></canvas></div>
+<p class="muted" id="empty"></p>
+<hr>
+<div class="flex between"><div id="ruler"></div><button class="minor" id="restore">回到零点</button></div>
+<input id="scan" aria-label="查看偏移位置" type="range" min="-500" max="500" step="5" value="0">
+<div class="muted">可点曲线或拖动查看。浅色带为 ±75 ms，圆点是全域最高值。正值表示录音较晚。光标不改变实际播放速度或位置。</div></div>
+<div class="box" id="reply" hidden>
+<h2>两个六音回应的真实电平</h2>
+<div class="flex"><span style="color:#d7ec9e">━ 第一次回应</span><span style="color:#f3a867">━ 第二次回应</span></div>
+<canvas id="levels" class="plot" aria-label="两段录音在首音附近的总电平轨迹"></canvas>
+<p class="muted">以各自分谱的首音为零点，显示前 200 到后 1,250 毫秒的原卷电平。起点附近都有明显上升。它们的音符序列相同，录音波形差别很大。</p>
+</div>
+</section>
+<aside>
+<div class="box">
+<span class="pill" id="kind"></span><h2 id="title"></h2>
+<div id="cue"></div>
+<audio controls preload="metadata" id="player"></audio>
+<div class="muted" id="playLabel"></div>
+<div id="jumps"></div>
+<div id="jumpTo"><a id="proof">原工程与对照声 ↗</a><a id="ab">争议片段 ↗</a><a id="prompt">题面 ↗</a></div>
+</div>
+<div class="box">
+<h2 id="layerHead">换一种对照</h2>
+<div id="switches"></div>
+<p id="info" class="muted" style="margin:9px 0"></p>
+<div class="row"><span>起音格数</span><span id="hits" class="code"></span></div>
+<div class="row"><span>前半卷与后半卷的近峰</span><span id="halves" class="code"></span></div>
+<div class="row" id="rmsRow"><span>电平起音近峰与全域峰</span><span id="rms" class="code"></span></div>
+<div class="row"><span>原录音起点</span><span id="orig" class="code"></span></div>
+<p id="source" class="muted"></p>
+</div>
+<div class="box"><h2>最值得比较的九卷</h2><div id="samples"></div><p class="muted">六卷在两种起音方法中有一种出现远处更强的峰，两卷的音级峰偏远，一卷的后半段起音太少。</p></div>
+</aside></div>
+<details id="how" class="block"><summary>怎样读这些数值</summary>
+<ul><li>纵轴是相关系数，各图单独缩放。近峰只在 ±75 ms 内找，另在 ±500 ms 内找全域最高值。两种范围给出不同结果时，要排查切分、错拍和相邻动作。</li>
+<li>音级轮廓按 20 ms 取点。游标位于两点间时显示最接近的采样点，计算用的时刻也会标出。</li>
+<li>R02 与 R04 的分声部检查只改变参与比较的分谱。R06 可单独比较吉他、钢琴文件。评分用的声音、时间窗和正式工单都没有随这些测量改变。</li>
+<li>这里的偏移适用于一整卷或半卷。不把它当某一个词头、乐器或动作的校正值。点击具体事件回听时会提前约一秒半播放。</li></ul>
+</details>
+<footer><a href="../../docs/录音与分谱对时.html">方法与反例</a><a href="rolls.csv">逐卷数据</a><a href="level_check.csv">电平复算</a><a href="verified.json">检查记录</a><span>获准范围内复核　·　禁训练及公开分发</span></footer>
+</main>
+<script>
+const DATA=@@PAYLOAD@@;
+const $=id=>document.getElementById(id),txt=(id,s)=>{$(id).textContent=s};
+const keys=Object.keys(DATA.items), focus=keys.filter(k=>DATA.items[k].cue);
+const player=$('player'),menu=$('choose'),filter=$('filter');
+const label={mix:'全谱',vocal_score:'人声分谱',scratch_score:'搓碟分谱',guitar:'吉他分组',piano:'钢琴分组'};
+const msg={mix:'全卷原声与所有在用分谱。音级分析排除按轨名识别出的鼓、搓碟与音效。',vocal_score:'保留包含主唱和伴唱的分谱。录音仍是完整混音，其他乐器会影响结果。',scratch_score:'只保留搓碟分谱。录音仍是完整混音。搓碟不参加音级比较。',guitar:'单独的吉他文件对照电吉他分谱。可能有其他乐器残留。',piano:'单独的钢琴文件对照钢琴分谱。可能有其他乐器残留。'};
+const signed=n=>n===undefined?'—':(n>0?'+':'')+n+' ms';
+let cur,layer='mix',order=[],cursor=0;
+function createButton(t,fn){let e=document.createElement('button');e.textContent=t;e.addEventListener('click',fn);return e}
+function plot(id,seq,start,step,marker=true,colour='#d7ec9e'){
+ const c=$(id),W=c.clientWidth,H=c.clientHeight;if(!W||!H)return;
+ const scale=Math.min(2,window.devicePixelRatio||1);
+ c.width=Math.round(W*scale);c.height=Math.round(H*scale);
+ const g=c.getContext('2d');g.scale(scale,scale);
+ const left=45,right=W-14,top=13,bottom=H-28;
+ const last=start+step*(seq[0].length-1),v=seq.flat(),lo=Math.min(...v),hi=Math.max(...v);
+ const y0=marker?Math.floor((Math.min(lo,0)-.01)*10)/10:Math.floor(lo/10)*10,y1=marker?Math.ceil((Math.max(hi,0)+.01)*10)/10:0;
+ const X=s=>left+(s-start)*(right-left)/(last-start),Y=h=>bottom-(h-y0)*(bottom-top)/(y1-y0);
+ const line=(x1,y1,x2,y2,col)=>{g.beginPath();g.strokeStyle=col;g.lineWidth=1;g.moveTo(x1,y1);g.lineTo(x2,y2);g.stroke()};
+ const dot=(x,y,col,r)=>{g.beginPath();g.fillStyle=col;g.arc(x,y,r,0,Math.PI*2);g.fill()};
+ if(marker){g.fillStyle='#345350';g.fillRect(X(-75),top,X(75)-X(-75),bottom-top)}
+ g.font='11px Consolas, monospace';g.fillStyle='#bfd3cd';g.textBaseline='middle';g.textAlign='right';
+ for(let h of [y0,(y0+y1)/2,y1]){line(left,Y(h),right,Y(h),'#426162');g.fillText(h.toFixed(marker?2:0),left-6,Y(h))}
+ if(y0<0&&y1>0)line(left,Y(0),right,Y(0),'#577877');
+ line(X(0),top,X(0),bottom,'#92ada7');
+ let ticks=marker?[-500,-250,0,250,500]:[-200,0,400,800,1250];
+ for(let s of ticks){g.textAlign=s===last?'right':s===start?'left':'center';g.fillStyle='#bed2cd';g.fillText(String(s),X(s),bottom+15)}
+ seq.forEach((a,j)=>{
+   g.strokeStyle=j?'#f5ac72':colour;g.lineWidth=1.8;g.beginPath();
+   a.forEach((y,i)=>{if(i)g.lineTo(X(start+i*step),Y(y));else g.moveTo(X(start+i*step),Y(y))});g.stroke();
+   if(marker){const k=a.indexOf(Math.max(...a)),idx=Math.round((cursor-start)/step),pos=start+idx*step;
+     line(X(pos),top,X(pos),bottom,'#f0ffef80');
+     dot(X(start+k*step),Y(a[k]),'#f0a061',4.5);dot(X(pos),Y(a[idx]),'white',3);
+     txt(id==='pitch'?'out2':'out1',signed(pos)+'　'+a[idx].toFixed(4));
+   }
+ });
+}
+function selected(){return DATA.items[cur]}
+function draw(){
+ let row=selected(),p=row.data[layer],g=p.flux_curve,h=p.pitch_curve;
+ $('onset').hidden=!g.length;$('toneGroup').hidden=!h.length;
+ if(g.length)plot('onset',[g],-500,5);else txt('out1','');
+ if(h.length)plot('pitch',[h],-500,20,true,'#98d8df');
+ $('scan').disabled=$('restore').disabled=(!h.length&&!g.length);
+ txt('empty',!g.length?'有效起音格不足 12，不推算对时值。':!h.length?'这个分谱没有足够的可比音级帧。':'');
+ txt('ruler','当前偏移　'+signed(cursor));
+ if(!$('reply').hidden)plot('levels',DATA.responses.stereo_levels,-200,5,false);
+}
+function seek(time){
+ const start=Math.max(0,time-1.5);
+ player.currentTime=start;
+ player.play().catch(()=>{txt('playLabel','请先在音频控件中点播放。')});
+}
+function switchLayer(part){
+ let row=selected(),p=row.data[part];
+ layer=part;cursor=0;$('scan').value='0';
+ txt('name',cur.toUpperCase().replace('-','  /  ')+'　·　'+label[part]);
+ txt('near',signed(p.onsets.near_ms));txt('wide',signed(p.onsets.best_ms));txt('tone',signed(p.pitch.best_ms));
+ txt('hits',p.onsets.active);
+ txt('halves',signed(p.first_half.near_ms)+' / '+signed(p.second_half.near_ms));
+ txt('rms',row.levels.map(signed).join(' / '));$('rmsRow').hidden=part!=='mix';
+ txt('info',msg[part]);
+ for(const el of $('switches').children)el.setAttribute('aria-pressed',String(el.textContent===label[part]));
+ const src=row.stems[part]||row.original;
+ if(player.getAttribute('src')!==src){player.pause();player.src=src;player.load()}
+ txt('playLabel',(row.stems[part]?label[part]:row.task==='r06'?'三路合听':'原卷')+'　·　'+row.duration+' 秒　·　先调低音量');
+ draw();
+}
+function select(k,hash=true){
+ if(!keys.includes(k))k='r03-a17';
+ cur=k;
+ if(!order.includes(k)){
+   filter.value=focus.includes(k)?'focus':'all';build();
+ }
+ const row=selected();
+ player.pause();menu.value=k;
+ const i=order.indexOf(k);
+ txt('number',(i+1)+' / '+order.length);
+ txt('title',row.title);txt('kind',row.task.toUpperCase()+'　/　'+row.roll);
+ txt('cue',row.cue||'先听原卷。整体起音对齐仍可能掩盖某个声部的出入，必要时逐条对照原分谱。');
+ txt('orig',row.t0.toFixed(3)+' s');txt('source',row.project);
+ $('proof').href='../../tasks/'+row.task+'/private/index.html#go='+row.roll;
+ $('prompt').href='../../docs/prompts/'+row.task+'.html';
+ $('ab').hidden=!row.priority;if(row.priority)$('ab').href='../priority.html#'+row.priority;
+ txt('layerHead',Object.keys(row.data).length>1?'换一种对照':'对照范围');
+ $('switches').hidden=Object.keys(row.data).length===1;
+ $('switches').replaceChildren(...Object.keys(row.data).map(n=>createButton(label[n],()=>switchLayer(n))));
+ $('jumps').replaceChildren(...row.positions.map(([title,t])=>createButton(title+'　'+t.toFixed(3)+' s',()=>seek(t))));
+ $('reply').hidden=k!=='r05-a11';
+ for(const el of $('samples').children)el.setAttribute('aria-pressed',String(el.dataset.key===k));
+ switchLayer('mix');
+ if(hash&&location.hash!=='#'+k)location.hash=k;
+}
+function build(){
+ const value=filter.value;
+ order=keys.filter(k=>value==='all'||(value==='focus'?focus.includes(k):k.startsWith(value+'-')));
+ menu.replaceChildren(...order.map(k=>new Option(k.toUpperCase().replace('-',' / ')+'　'+DATA.items[k].title,k)));
+}
+for(const t of new Set(keys.map(k=>k.slice(0,3))))filter.add(new Option(t.toUpperCase()+'　·　'+keys.filter(k=>k.startsWith(t)).length+' 卷',t));
+filter.onchange=()=>{build();select(order.includes(cur)?cur:order[0])};menu.onchange=()=>select(menu.value);
+$('next').onclick=()=>select(order[(order.indexOf(cur)+1)%order.length]);
+$('prev').onclick=()=>select(order[(order.indexOf(cur)+order.length-1)%order.length]);
+$('samples').replaceChildren(...focus.map(k=>{let el=createButton(k.toUpperCase(),()=>{select(k);$('nav').scrollIntoView({block:'start'})});el.dataset.key=k;return el}));
+$('scan').oninput=()=>{cursor=Number($('scan').value);draw()};
+$('restore').onclick=()=>{cursor=0;$('scan').value=0;draw()};
+for(const id of ['onset','pitch']){
+ const el=$(id);
+ const at=ev=>{let box=el.getBoundingClientRect(),k=(ev.clientX-box.left-45)/(box.width-59);cursor=5*Math.round(Math.min(1,Math.max(0,k))*200-100);$('scan').value=cursor;draw()};
+ el.addEventListener('pointerdown',at);el.addEventListener('pointermove',ev=>{if(ev.buttons===1)at(ev)});
+}
+window.addEventListener('resize',draw);
+window.addEventListener('hashchange',()=>{if(location.hash.slice(1)!==cur)select(location.hash.slice(1),false)});
+select(location.hash.slice(1)||'r03-a17',false);
+</script></body></html>

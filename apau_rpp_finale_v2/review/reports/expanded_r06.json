@@ -1,0 +1,643 @@
+{
+  "summary": {
+    "empty": [
+      0.0,
+      0.0,
+      0
+    ],
+    "paper": [
+      0.83333,
+      0.83333,
+      12
+    ],
+    "abc_fractions": [
+      3.33333,
+      3.33333,
+      12
+    ],
+    "abc_rms": [
+      4.42169,
+      4.42169,
+      12
+    ],
+    "abc_texture": [
+      5.88469,
+      5.88469,
+      12
+    ],
+    "abc_linked": [
+      5.20833,
+      5.20833,
+      12
+    ],
+    "centroid_fractions": [
+      9.47482,
+      9.47482,
+      12
+    ],
+    "centroid_rms": [
+      9.58333,
+      9.58333,
+      12
+    ],
+    "centroid_texture": [
+      7.70833,
+      7.70833,
+      12
+    ],
+    "centroid_linked": [
+      5.83333,
+      5.83333,
+      12
+    ],
+    "rhythm_fractions": [
+      4.16667,
+      4.16667,
+      12
+    ],
+    "rhythm_rms": [
+      4.16667,
+      4.16667,
+      12
+    ],
+    "rhythm_texture": [
+      4.16667,
+      4.16667,
+      12
+    ],
+    "rhythm_linked": [
+      7.91667,
+      7.91667,
+      12
+    ],
+    "sparse_fractions": [
+      6.76648,
+      6.76648,
+      12
+    ],
+    "sparse_rms": [
+      8.75,
+      8.75,
+      12
+    ],
+    "sparse_texture": [
+      6.875,
+      6.875,
+      12
+    ],
+    "sparse_linked": [
+      5.0,
+      5.0,
+      12
+    ],
+    "stems_level_0.18_note": [
+      16.875,
+      16.875,
+      12
+    ],
+    "stems_level_0.18_novelty": [
+      9.375,
+      9.375,
+      12
+    ],
+    "stems_level_0.18_pulse": [
+      16.875,
+      16.875,
+      12
+    ],
+    "stems_level_0.5_note": [
+      18.75,
+      18.75,
+      12
+    ],
+    "stems_level_0.5_novelty": [
+      9.375,
+      9.375,
+      12
+    ],
+    "stems_level_0.5_pulse": [
+      16.875,
+      16.875,
+      12
+    ],
+    "stems_level_1.1_note": [
+      24.375,
+      24.375,
+      12
+    ],
+    "stems_level_1.1_novelty": [
+      9.375,
+      9.375,
+      12
+    ],
+    "stems_level_1.1_pulse": [
+      16.875,
+      16.875,
+      12
+    ],
+    "stems_air_0.18_note": [
+      13.54167,
+      13.54167,
+      12
+    ],
+    "stems_air_0.18_novelty": [
+      6.04167,
+      6.04167,
+      12
+    ],
+    "stems_air_0.18_pulse": [
+      13.54167,
+      13.54167,
+      12
+    ],
+    "stems_air_0.5_note": [
+      15.41667,
+      15.41667,
+      12
+    ],
+    "stems_air_0.5_novelty": [
+      6.04167,
+      6.04167,
+      12
+    ],
+    "stems_air_0.5_pulse": [
+      13.54167,
+      13.54167,
+      12
+    ],
+    "stems_air_1.1_note": [
+      21.04167,
+      21.04167,
+      12
+    ],
+    "stems_air_1.1_novelty": [
+      6.04167,
+      6.04167,
+      12
+    ],
+    "stems_air_1.1_pulse": [
+      13.54167,
+      13.54167,
+      12
+    ],
+    "stems_tilt_0.18_note": [
+      3.33333,
+      3.33333,
+      12
+    ],
+    "stems_tilt_0.18_novelty": [
+      3.33333,
+      3.33333,
+      12
+    ],
+    "stems_tilt_0.18_pulse": [
+      3.33333,
+      3.33333,
+      12
+    ],
+    "stems_tilt_0.5_note": [
+      5.20833,
+      5.20833,
+      12
+    ],
+    "stems_tilt_0.5_novelty": [
+      3.33333,
+      3.33333,
+      12
+    ],
+    "stems_tilt_0.5_pulse": [
+      3.33333,
+      3.33333,
+      12
+    ],
+    "stems_tilt_1.1_note": [
+      10.83333,
+      10.83333,
+      12
+    ],
+    "stems_tilt_1.1_novelty": [
+      3.33333,
+      3.33333,
+      12
+    ],
+    "stems_tilt_1.1_pulse": [
+      3.33333,
+      3.33333,
+      12
+    ],
+    "stems_purity_0.18_note": [
+      1.66667,
+      1.66667,
+      12
+    ],
+    "stems_purity_0.18_novelty": [
+      1.66667,
+      1.66667,
+      12
+    ],
+    "stems_purity_0.18_pulse": [
+      1.66667,
+      1.66667,
+      12
+    ],
+    "stems_purity_0.5_note": [
+      1.66667,
+      1.66667,
+      12
+    ],
+    "stems_purity_0.5_novelty": [
+      1.66667,
+      1.66667,
+      12
+    ],
+    "stems_purity_0.5_pulse": [
+      1.66667,
+      1.66667,
+      12
+    ],
+    "stems_purity_1.1_note": [
+      1.66667,
+      1.66667,
+      12
+    ],
+    "stems_purity_1.1_novelty": [
+      1.66667,
+      1.66667,
+      12
+    ],
+    "stems_purity_1.1_pulse": [
+      1.66667,
+      1.66667,
+      12
+    ]
+  },
+  "best": "stems_level_1.1_note",
+  "example": [
+    {
+      "task": "r06",
+      "events": [
+        {
+          "roll": "a01",
+          "id": "h1",
+          "stem": "s2",
+          "start": 9.94,
+          "end": 17.7,
+          "gain_db": -9.0,
+          "fade_ms": 80
+        },
+        {
+          "roll": "a01",
+          "id": "h2",
+          "stem": "s1",
+          "start": 17.7,
+          "end": 27.16,
+          "gain_db": -9.0,
+          "fade_ms": 80
+        },
+        {
+          "roll": "a02",
+          "id": "h3",
+          "stem": "s3",
+          "start": 5.18,
+          "end": 7.94,
+          "gain_db": -9.0,
+          "fade_ms": 80
+        },
+        {
+          "roll": "a02",
+          "id": "h4",
+          "stem": "s2",
+          "start": 9.52,
+          "end": 11.38,
+          "gain_db": -9.0,
+          "fade_ms": 80
+        },
+        {
+          "roll": "a03",
+          "id": "h5",
+          "stem": "s2",
+          "start": 3.84,
+          "end": 19.34,
+          "gain_db": -9.0,
+          "fade_ms": 80
+        },
+        {
+          "roll": "a03",
+          "id": "h6",
+          "stem": "s1",
+          "start": 19.34,
+          "end": 27.02,
+          "gain_db": -9.0,
+          "fade_ms": 80
+        },
+        {
+          "roll": "a04",
+          "id": "h7",
+          "stem": "s2",
+          "start": 4.14,
+          "end": 5.82,
+          "gain_db": -9.0,
+          "fade_ms": 80
+        },
+        {
+          "roll": "a04",
+          "id": "h8",
+          "stem": "s1",
+          "start": 9.0,
+          "end": 10.54,
+          "gain_db": -9.0,
+          "fade_ms": 80
+        },
+        {
+          "roll": "a05",
+          "id": "h9",
+          "stem": "s2",
+          "start": 1.82,
+          "end": 4.78,
+          "gain_db": -9.0,
+          "fade_ms": 80
+        },
+        {
+          "roll": "a05",
+          "id": "h10",
+          "stem": "s1",
+          "start": 5.7,
+          "end": 7.24,
+          "gain_db": -9.0,
+          "fade_ms": 80
+        },
+        {
+          "roll": "a06",
+          "id": "h11",
+          "stem": "s3",
+          "start": 1.0,
+          "end": 4.2,
+          "gain_db": -9.0,
+          "fade_ms": 80
+        },
+        {
+          "roll": "a06",
+          "id": "h12",
+          "stem": "s2",
+          "start": 4.9,
+          "end": 7.58,
+          "gain_db": -9.0,
+          "fade_ms": 80
+        }
+      ]
+    },
+    {
+      "program_gross_norm": 24.375,
+      "program_final_norm": 24.375,
+      "damage_deduction": 0,
+      "protected_losses": [],
+      "items": [
+        {
+          "id": "h1",
+          "roll": "a01",
+          "credit": 0.1,
+          "decision": {
+            "roll": "a01",
+            "id": "h1",
+            "stem": "s2",
+            "start": 9.94,
+            "end": 17.7,
+            "gain_db": -9.0,
+            "fade_ms": 80
+          },
+          "detail": {
+            "start": 0.0,
+            "end": 0.0,
+            "start_error_ms": 965.19,
+            "end_error_ms": 1950.996,
+            "span_ok": true
+          }
+        },
+        {
+          "id": "h2",
+          "roll": "a01",
+          "credit": 0.0,
+          "decision": {
+            "roll": "a01",
+            "id": "h2",
+            "stem": "s1",
+            "start": 17.7,
+            "end": 27.16,
+            "gain_db": -9.0,
+            "fade_ms": 80
+          },
+          "detail": {
+            "stem": 0
+          }
+        },
+        {
+          "id": "h3",
+          "roll": "a02",
+          "credit": 1.0,
+          "decision": {
+            "roll": "a02",
+            "id": "h3",
+            "stem": "s3",
+            "start": 5.18,
+            "end": 7.94,
+            "gain_db": -9.0,
+            "fade_ms": 80
+          },
+          "detail": {
+            "start": 1.0,
+            "end": 1.0,
+            "start_error_ms": 23.899,
+            "end_error_ms": -119.326,
+            "span_ok": true
+          }
+        },
+        {
+          "id": "h4",
+          "roll": "a02",
+          "credit": 0.0,
+          "decision": {
+            "roll": "a02",
+            "id": "h4",
+            "stem": "s2",
+            "start": 9.52,
+            "end": 11.38,
+            "gain_db": -9.0,
+            "fade_ms": 80
+          },
+          "detail": {
+            "stem": 0
+          }
+        },
+        {
+          "id": "h5",
+          "roll": "a03",
+          "credit": 0.325,
+          "decision": {
+            "roll": "a03",
+            "id": "h5",
+            "stem": "s2",
+            "start": 3.84,
+            "end": 19.34,
+            "gain_db": -9.0,
+            "fade_ms": 80
+          },
+          "detail": {
+            "start": 0.0,
+            "end": 1.0,
+            "start_error_ms": -2918.681,
+            "end_error_ms": 0.674,
+            "span_ok": true
+          }
+        },
+        {
+          "id": "h6",
+          "roll": "a03",
+          "credit": 1.0,
+          "decision": {
+            "roll": "a03",
+            "id": "h6",
+            "stem": "s1",
+            "start": 19.34,
+            "end": 27.02,
+            "gain_db": -9.0,
+            "fade_ms": 80
+          },
+          "detail": {
+            "start": 1.0,
+            "end": 1.0,
+            "start_error_ms": 0.674,
+            "end_error_ms": -61.262,
+            "span_ok": true
+          }
+        },
+        {
+          "id": "h7",
+          "roll": "a04",
+          "credit": 0.1,
+          "decision": {
+            "roll": "a04",
+            "id": "h7",
+            "stem": "s2",
+            "start": 4.14,
+            "end": 5.82,
+            "gain_db": -9.0,
+            "fade_ms": 80
+          },
+          "detail": {
+            "start": 0.0,
+            "end": 0.0,
+            "start_error_ms": 1436.802,
+            "end_error_ms": -754.165,
+            "span_ok": true
+          }
+        },
+        {
+          "id": "h8",
+          "roll": "a04",
+          "credit": 0.1,
+          "decision": {
+            "roll": "a04",
+            "id": "h8",
+            "stem": "s1",
+            "start": 9.0,
+            "end": 10.54,
+            "gain_db": -9.0,
+            "fade_ms": 80
+          },
+          "detail": {
+            "start": 0.0,
+            "end": 0.0,
+            "start_error_ms": 2425.835,
+            "end_error_ms": -7647.068,
+            "span_ok": false
+          }
+        },
+        {
+          "id": "h9",
+          "roll": "a05",
+          "credit": 0.0,
+          "decision": {
+            "roll": "a05",
+            "id": "h9",
+            "stem": "s2",
+            "start": 1.82,
+            "end": 4.78,
+            "gain_db": -9.0,
+            "fade_ms": 80
+          },
+          "detail": {
+            "stem": 0
+          }
+        },
+        {
+          "id": "h10",
+          "roll": "a05",
+          "credit": 0.1,
+          "decision": {
+            "roll": "a05",
+            "id": "h10",
+            "stem": "s1",
+            "start": 5.7,
+            "end": 7.24,
+            "gain_db": -9.0,
+            "fade_ms": 80
+          },
+          "detail": {
+            "start": 0.0,
+            "end": 0.0,
+            "start_error_ms": -12573.52,
+            "end_error_ms": -15025.456,
+            "span_ok": false
+          }
+        },
+        {
+          "id": "h11",
+          "roll": "a06",
+          "credit": 0.1,
+          "decision": {
+            "roll": "a06",
+            "id": "h11",
+            "stem": "s3",
+            "start": 1.0,
+            "end": 4.2,
+            "gain_db": -9.0,
+            "fade_ms": 80
+          },
+          "detail": {
+            "start": 0.0,
+            "end": 0.0,
+            "start_error_ms": -4847.068,
+            "end_error_ms": -5518.036,
+            "span_ok": false
+          }
+        },
+        {
+          "id": "h12",
+          "roll": "a06",
+          "credit": 0.1,
+          "decision": {
+            "roll": "a06",
+            "id": "h12",
+            "stem": "s2",
+            "start": 4.9,
+            "end": 7.58,
+            "gain_db": -9.0,
+            "fade_ms": 80
+          },
+          "detail": {
+            "start": 0.0,
+            "end": 0.0,
+            "start_error_ms": -4818.036,
+            "end_error_ms": -12783.197,
+            "span_ok": false
+          }
+        }
+      ],
+      "extra": [],
+      "ignored_optional": [],
+      "rework_reasons": [
+        "至少一个必要动作信用不足一半"
+      ]
+    }
+  ]
+}

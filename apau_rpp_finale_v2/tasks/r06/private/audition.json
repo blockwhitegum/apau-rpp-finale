@@ -1,0 +1,591 @@
+{
+  "a01": {
+    "clips": [
+      {
+        "label": "三路合听",
+        "path": "listen/a01_sum.wav"
+      },
+      {
+        "label": "s1 单听",
+        "path": "../input/audio/a01_s1.wav"
+      },
+      {
+        "label": "s2 单听",
+        "path": "../input/audio/a01_s2.wav"
+      },
+      {
+        "label": "s3 单听",
+        "path": "../input/audio/a01_s3.wav"
+      },
+      {
+        "label": "按工单让位",
+        "path": "listen/a01_preview.wav"
+      }
+    ],
+    "measurements": {
+      "stem_delay_checks": [
+        {
+          "t": 0,
+          "samples": 0,
+          "ncc": 0.794369
+        },
+        {
+          "t": 5,
+          "samples": 0,
+          "ncc": 0.773269
+        },
+        {
+          "t": 10,
+          "samples": 0,
+          "ncc": 0.871057
+        },
+        {
+          "t": 15,
+          "samples": 0,
+          "ncc": 0.822387
+        },
+        {
+          "t": 20,
+          "samples": 0,
+          "ncc": 0.725508
+        },
+        {
+          "t": 25,
+          "samples": 0,
+          "ncc": 0.397265
+        }
+      ]
+    },
+    "signals": {
+      "h1": {
+        "assigned_stem_rms": -20.441
+      },
+      "h2": {
+        "assigned_stem_rms": -28.029
+      }
+    }
+  },
+  "a02": {
+    "clips": [
+      {
+        "label": "三路合听",
+        "path": "listen/a02_sum.wav"
+      },
+      {
+        "label": "s1 单听",
+        "path": "../input/audio/a02_s1.wav"
+      },
+      {
+        "label": "s2 单听",
+        "path": "../input/audio/a02_s2.wav"
+      },
+      {
+        "label": "s3 单听",
+        "path": "../input/audio/a02_s3.wav"
+      },
+      {
+        "label": "按工单让位",
+        "path": "listen/a02_preview.wav"
+      }
+    ],
+    "measurements": {
+      "stem_delay_checks": [
+        {
+          "t": 0,
+          "samples": 0,
+          "ncc": 0.501891
+        },
+        {
+          "t": 5,
+          "samples": 0,
+          "ncc": 0.606181
+        },
+        {
+          "t": 10,
+          "samples": 0,
+          "ncc": 0.532686
+        },
+        {
+          "t": 15,
+          "samples": 0,
+          "ncc": 0.490631
+        },
+        {
+          "t": 20,
+          "samples": 0,
+          "ncc": 0.660663
+        },
+        {
+          "t": 25,
+          "samples": 0,
+          "ncc": 0.580435
+        }
+      ]
+    },
+    "signals": {
+      "h3": {
+        "assigned_stem_rms": -22.35
+      },
+      "h4": {
+        "assigned_stem_rms": -26.442
+      }
+    }
+  },
+  "a03": {
+    "clips": [
+      {
+        "label": "三路合听",
+        "path": "listen/a03_sum.wav"
+      },
+      {
+        "label": "s1 单听",
+        "path": "../input/audio/a03_s1.wav"
+      },
+      {
+        "label": "s2 单听",
+        "path": "../input/audio/a03_s2.wav"
+      },
+      {
+        "label": "s3 单听",
+        "path": "../input/audio/a03_s3.wav"
+      },
+      {
+        "label": "按工单让位",
+        "path": "listen/a03_preview.wav"
+      }
+    ],
+    "measurements": {
+      "stem_delay_checks": [
+        {
+          "t": 0,
+          "samples": 0,
+          "ncc": 0.391547
+        },
+        {
+          "t": 5,
+          "samples": 0,
+          "ncc": 0.513996
+        },
+        {
+          "t": 10,
+          "samples": 0,
+          "ncc": 0.370603
+        },
+        {
+          "t": 15,
+          "samples": 0,
+          "ncc": 0.374136
+        },
+        {
+          "t": 20,
+          "samples": 0,
+          "ncc": 0.583885
+        },
+        {
+          "t": 25,
+          "samples": 0,
+          "ncc": 0.546862
+        }
+      ]
+    },
+    "signals": {
+      "h5": {
+        "assigned_stem_rms": -31.408
+      },
+      "h6": {
+        "assigned_stem_rms": -19.141
+      }
+    }
+  },
+  "a04": {
+    "clips": [
+      {
+        "label": "三路合听",
+        "path": "listen/a04_sum.wav"
+      },
+      {
+        "label": "s1 单听",
+        "path": "../input/audio/a04_s1.wav"
+      },
+      {
+        "label": "s2 单听",
+        "path": "../input/audio/a04_s2.wav"
+      },
+      {
+        "label": "s3 单听",
+        "path": "../input/audio/a04_s3.wav"
+      },
+      {
+        "label": "按工单让位",
+        "path": "listen/a04_preview.wav"
+      }
+    ],
+    "measurements": {
+      "stem_delay_checks": [
+        {
+          "t": 0,
+          "samples": 0,
+          "ncc": 0.570711
+        },
+        {
+          "t": 5,
+          "samples": 0,
+          "ncc": 0.593796
+        },
+        {
+          "t": 10,
+          "samples": 0,
+          "ncc": 0.621953
+        },
+        {
+          "t": 15,
+          "samples": 0,
+          "ncc": 0.629466
+        },
+        {
+          "t": 20,
+          "samples": 0,
+          "ncc": 0.489153
+        },
+        {
+          "t": 25,
+          "samples": 0,
+          "ncc": 0.63719
+        }
+      ]
+    },
+    "signals": {
+      "h7": {
+        "assigned_stem_rms": -19.431
+      },
+      "h8": {
+        "assigned_stem_rms": -33.115
+      }
+    }
+  },
+  "a05": {
+    "clips": [
+      {
+        "label": "三路合听",
+        "path": "listen/a05_sum.wav"
+      },
+      {
+        "label": "s1 单听",
+        "path": "../input/audio/a05_s1.wav"
+      },
+      {
+        "label": "s2 单听",
+        "path": "../input/audio/a05_s2.wav"
+      },
+      {
+        "label": "s3 单听",
+        "path": "../input/audio/a05_s3.wav"
+      },
+      {
+        "label": "按工单让位",
+        "path": "listen/a05_preview.wav"
+      }
+    ],
+    "measurements": {
+      "stem_delay_checks": [
+        {
+          "t": 0,
+          "samples": 0,
+          "ncc": 0.679786
+        },
+        {
+          "t": 5,
+          "samples": 0,
+          "ncc": 0.720139
+        },
+        {
+          "t": 10,
+          "samples": 0,
+          "ncc": 0.77733
+        },
+        {
+          "t": 15,
+          "samples": 0,
+          "ncc": 0.795119
+        },
+        {
+          "t": 20,
+          "samples": 0,
+          "ncc": 0.873425
+        },
+        {
+          "t": 25,
+          "samples": 0,
+          "ncc": 0.982177
+        }
+      ]
+    },
+    "signals": {
+      "h9": {
+        "assigned_stem_rms": -30.811
+      },
+      "h10": {
+        "assigned_stem_rms": -18.067
+      }
+    }
+  },
+  "a06": {
+    "clips": [
+      {
+        "label": "三路合听",
+        "path": "listen/a06_sum.wav"
+      },
+      {
+        "label": "s1 单听",
+        "path": "../input/audio/a06_s1.wav"
+      },
+      {
+        "label": "s2 单听",
+        "path": "../input/audio/a06_s2.wav"
+      },
+      {
+        "label": "s3 单听",
+        "path": "../input/audio/a06_s3.wav"
+      },
+      {
+        "label": "按工单让位",
+        "path": "listen/a06_preview.wav"
+      }
+    ],
+    "measurements": {
+      "stem_delay_checks": [
+        {
+          "t": 0,
+          "samples": 0,
+          "ncc": 0.485803
+        },
+        {
+          "t": 5,
+          "samples": 0,
+          "ncc": 0.47558
+        },
+        {
+          "t": 10,
+          "samples": 0,
+          "ncc": 0.443119
+        },
+        {
+          "t": 15,
+          "samples": 0,
+          "ncc": 0.454836
+        },
+        {
+          "t": 20,
+          "samples": 0,
+          "ncc": 0.488193
+        },
+        {
+          "t": 25,
+          "samples": 0,
+          "ncc": 0.438279
+        }
+      ]
+    },
+    "signals": {
+      "h11": {
+        "assigned_stem_rms": -23.201
+      },
+      "h12": {
+        "assigned_stem_rms": -26.812
+      }
+    }
+  },
+  "a07": {
+    "clips": [
+      {
+        "label": "三路合听",
+        "path": "listen/a07_sum.wav"
+      },
+      {
+        "label": "s1 单听",
+        "path": "../input/audio/a07_s1.wav"
+      },
+      {
+        "label": "s2 单听",
+        "path": "../input/audio/a07_s2.wav"
+      },
+      {
+        "label": "s3 单听",
+        "path": "../input/audio/a07_s3.wav"
+      },
+      {
+        "label": "按工单让位",
+        "path": "listen/a07_preview.wav"
+      }
+    ],
+    "measurements": {
+      "stem_delay_checks": [
+        {
+          "t": 0,
+          "samples": 0,
+          "ncc": 0.536337
+        },
+        {
+          "t": 5,
+          "samples": 0,
+          "ncc": 0.822158
+        },
+        {
+          "t": 10,
+          "samples": 0,
+          "ncc": 0.764691
+        },
+        {
+          "t": 15,
+          "samples": 0,
+          "ncc": 0.800145
+        },
+        {
+          "t": 20,
+          "samples": 0,
+          "ncc": 0.774047
+        },
+        {
+          "t": 25,
+          "samples": 0,
+          "ncc": 0.755168
+        }
+      ]
+    },
+    "signals": {
+      "h13": {
+        "assigned_stem_rms": -24.939
+      },
+      "h14": {
+        "assigned_stem_rms": -20.483
+      }
+    }
+  },
+  "a08": {
+    "clips": [
+      {
+        "label": "三路合听",
+        "path": "listen/a08_sum.wav"
+      },
+      {
+        "label": "s1 单听",
+        "path": "../input/audio/a08_s1.wav"
+      },
+      {
+        "label": "s2 单听",
+        "path": "../input/audio/a08_s2.wav"
+      },
+      {
+        "label": "s3 单听",
+        "path": "../input/audio/a08_s3.wav"
+      },
+      {
+        "label": "按工单让位",
+        "path": "listen/a08_preview.wav"
+      }
+    ],
+    "measurements": {
+      "stem_delay_checks": [
+        {
+          "t": 0,
+          "samples": 0,
+          "ncc": 0.612568
+        },
+        {
+          "t": 5,
+          "samples": 0,
+          "ncc": 0.587752
+        },
+        {
+          "t": 10,
+          "samples": 0,
+          "ncc": 0.573419
+        },
+        {
+          "t": 15,
+          "samples": 0,
+          "ncc": 0.617419
+        },
+        {
+          "t": 20,
+          "samples": 0,
+          "ncc": 0.594568
+        },
+        {
+          "t": 25,
+          "samples": 0,
+          "ncc": 0.586003
+        }
+      ]
+    },
+    "signals": {
+      "h15": {
+        "assigned_stem_rms": -19.414
+      },
+      "h16": {
+        "assigned_stem_rms": -29.262
+      }
+    }
+  },
+  "a09": {
+    "clips": [
+      {
+        "label": "三路合听",
+        "path": "listen/a09_sum.wav"
+      },
+      {
+        "label": "s1 单听",
+        "path": "../input/audio/a09_s1.wav"
+      },
+      {
+        "label": "s2 单听",
+        "path": "../input/audio/a09_s2.wav"
+      },
+      {
+        "label": "s3 单听",
+        "path": "../input/audio/a09_s3.wav"
+      },
+      {
+        "label": "按工单让位",
+        "path": "listen/a09_preview.wav"
+      }
+    ],
+    "measurements": {
+      "stem_delay_checks": [
+        {
+          "t": 0,
+          "samples": 0,
+          "ncc": 0.332567
+        },
+        {
+          "t": 5,
+          "samples": 0,
+          "ncc": 0.275483
+        },
+        {
+          "t": 10,
+          "samples": 0,
+          "ncc": 0.299433
+        },
+        {
+          "t": 15,
+          "samples": 0,
+          "ncc": 0.470597
+        },
+        {
+          "t": 20,
+          "samples": 0,
+          "ncc": 0.482673
+        }
+      ]
+    },
+    "signals": {
+      "h17": {
+        "assigned_stem_rms": -37.665
+      },
+      "h18": {
+        "assigned_stem_rms": -28.052
+      }
+    }
+  }
+}

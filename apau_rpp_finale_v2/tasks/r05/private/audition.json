@@ -1,0 +1,206 @@
+{
+  "a01": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a01.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "m2": {
+        "in_margin": 0.14087,
+        "out_margin": 0.37565,
+        "last_200ms_db": -19.54,
+        "first_200ms_db": -19.43
+      }
+    }
+  },
+  "a02": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a02.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "m11": {
+        "in_margin": 7.04962,
+        "out_margin": 0.32962,
+        "last_200ms_db": -19.41,
+        "first_200ms_db": -19.3
+      }
+    }
+  },
+  "a03": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a03.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "m4": {
+        "in_margin": 0.24174,
+        "out_margin": 0.18957,
+        "last_200ms_db": -35.48,
+        "first_200ms_db": -35.93
+      }
+    }
+  },
+  "a04": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a04.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "m1": {
+        "in_margin": 9.18983,
+        "out_margin": 4.46983,
+        "last_200ms_db": -21.8,
+        "first_200ms_db": -18.77
+      }
+    }
+  },
+  "a05": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a05.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "m7": {
+        "in_margin": 10.26844,
+        "out_margin": 4.02844,
+        "last_200ms_db": -28.81,
+        "first_200ms_db": -29.69
+      }
+    }
+  },
+  "a06": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a06.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "m9": {
+        "in_margin": 0.24522,
+        "out_margin": 0.21391,
+        "last_200ms_db": -22.25,
+        "first_200ms_db": -20.87
+      }
+    }
+  },
+  "a07": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a07.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "m6": {
+        "in_margin": 19.28962,
+        "out_margin": 27.52962,
+        "last_200ms_db": -86.07,
+        "first_200ms_db": -18.31
+      }
+    }
+  },
+  "a08": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a08.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "m8": {
+        "in_margin": 0.16112,
+        "out_margin": 6.72112,
+        "last_200ms_db": -21.36,
+        "first_200ms_db": -24.78
+      }
+    }
+  },
+  "a09": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a09.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "m3": {
+        "in_margin": 0.24,
+        "out_margin": 0.21805,
+        "last_200ms_db": -21.73,
+        "first_200ms_db": -19.11
+      }
+    }
+  },
+  "a10": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a10.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "m12": {
+        "in_margin": 9.15875,
+        "out_margin": 17.15875,
+        "last_200ms_db": -80.14,
+        "first_200ms_db": -19.69
+      }
+    }
+  },
+  "a11": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a11.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "m5": {
+        "in_margin": 0.8,
+        "out_margin": 0.38261,
+        "last_200ms_db": -42.04,
+        "first_200ms_db": -19.89
+      }
+    }
+  },
+  "a12": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a12.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "m10": {
+        "in_margin": 0.51453,
+        "out_margin": 0.22484,
+        "last_200ms_db": -20.21,
+        "first_200ms_db": -31.44
+      }
+    }
+  }
+}

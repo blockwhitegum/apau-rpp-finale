@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>最后一道交付 · RPP 收官复核室</title>
+<style>@@CSS@@
+html{scroll-behavior:smooth}body{background:#f4f5ef}.container,main{width:min(1220px,92%)}a{text-decoration:none}a:hover{text-decoration:underline}header{padding:14px 0}header a{color:#edfff2}.mast{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;margin:12px 0 36px}.mast h1{font-size:clamp(36px,4.5vw,60px);font-weight:690;letter-spacing:-.06em;line-height:1.35;margin:10px 0 14px}.mast p{font-size:15px;max-width:35em;color:#435856;line-height:1.86}.feature{min-width:0;background:#143c3c;color:#f6f7f0;border-radius:17px;padding:24px;box-shadow:0px 10px 27px #183d370f}.feature .muted{color:#bad2ce}.feature .eyebrow,.feature a{color:var(--lime)}.feature h2{font-size:21px;margin:7px 0 4px}.feature button{color:white;background:#254f4e;border:1px solid #507575;font-size:13px}.feature button[aria-pressed=true],#play{background:#dbefa5;color:var(--fg);border-color:#dbefa5}.feature button:hover{border-color:#fff}.player{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.time{font:16px var(--mono);font-variant-numeric:tabular-nums}.feature .controls{margin-top:15px}.feature .tail{margin-top:12px;font-size:13px}.metrics{display:flex;gap:6px 27px;flex-wrap:wrap;margin-top:24px;padding-top:19px;border-top:1px solid #ccd6ce}.metrics strong{display:block;font:600 23px var(--mono)}.metrics span{font-size:13px;color:#55726b}.features{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}.flags{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.flags a{font-size:13px}.features h2{font-size:22px}.lead{margin:7px 0 16px}.lines{display:flex;flex-direction:column;gap:0;border-radius:14px;overflow:hidden;border:1px solid var(--border);background:#fffefa}
+.line{display:grid;grid-template-columns:45px minmax(245px,1.5fr) 103px minmax(95px,.48fr) auto;gap:18px;align-items:center;padding:17px 22px;border-bottom:1px solid #dfe5e1}.line:last-child{border:0}.line:hover{background:#f9fbf5}.line h3 a{color:#173b38;font-size:17px}.line p{margin:2px 0 0}.line .code{font-size:16px;font-weight:600;color:#116756}.line div{min-width:0}.line .links{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.links a{font-size:13px;border:1px solid #d4deda;padding:6px 11px;border-radius:7px;white-space:nowrap}.links .start{background:#176752;color:#fff;border-color:#176752}.links a:hover{background:#e0ebe4;color:#123930;text-decoration:none}
+.score{font:600 17px var(--mono);display:flex;align-items:center;gap:10px}.rail{display:inline-block;position:relative;height:6px;background:#e4ece8;max-width:68px;flex:1;border-radius:4px}.rail em{position:absolute;left:0;top:0;height:6px;background:#4e9786;border-radius:4px}.rail:after{content:'';position:absolute;top:-3px;bottom:-3px;left:60%;border-left:1px solid #a46536}
+#trace{margin-top:10px;height:90px;display:block;width:100%;cursor:crosshair;touch-action:pan-y}.box{border-radius:14px}details.research{margin:15px 0 30px;padding:15px 21px;background:#f7ecdc;border-color:#ead6b8}details.research summary{color:#894816}.research .line{padding:12px 0 4px;background:transparent}.research .links a{border-color:#cbbda8}.research .links .start{color:#704015;background:transparent}.research .line .code{color:#874322}.research .rail em{background:#c68046}.how{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:15px 0}.how article{padding:19px 22px;border:1px solid var(--border);border-radius:14px;background:#fffefa}.how p{margin:9px 0 12px;color:#485f5d}.how h3{font-size:17px}.how a{font-weight:550}.legal{border-top:1px solid #ccd6cf;padding-top:16px;display:flex;gap:8px 22px;flex-wrap:wrap}.legal a{text-decoration:underline}.warning{color:#8a4b1b}.topnote{font-size:13px}.path{font:13px var(--mono)}.holdtag{color:#93511b}
+@media(max-width:1110px){.line{grid-template-columns:40px 1fr 100px 95px auto;gap:11px;padding:15px}.links a{padding:6px 8px}.rail{display:none}.mast{gap:22px}.feature{padding:19px}.metrics{gap:10px 20px}}
+@media(max-width:915px){.mast{grid-template-columns:1fr;gap:22px}.mast p{max-width:100%}.mast h1{font-size:42px}.line{grid-template-columns:42px 1fr 95px;gap:8px}.line .links{grid-column:2 / -1}.tot{grid-row:2;grid-column:2/4}.tot br{display:none}.line .rating{grid-row:1;grid-column:3}.how{grid-template-columns:1fr}.features h2{font-size:20px}.metrics{justify-content:space-between}.topnote{display:none}}
+@media(max-width:570px){.mast h1{font-size:35px}.mast{margin-top:2px;margin-bottom:25px}.line{grid-template-columns:36px 1fr;gap:7px 4px;padding:16px 13px}.line .tot{grid-column:2;grid-row:2}.line .links{grid-column:1/-1;padding-top:4px}.line .rating{grid-row:3;grid-column:2;display:flex;gap:10px;align-items:center}.line .score{font-size:15px}.line .links{gap:7px}.line h3 a{font-size:16px}.line .code{font-size:14px;align-self:flex-start}.feature h2{font-size:18px}.feature{padding:15px}.feature .spacer{display:none}.metrics{gap:7px}.metrics strong{font-size:20px}.metrics span{font-size:12px}#trace{height:72px}.player .time{font-size:14px}.player button{padding:7px 9px}details.research{padding:13px}.flags{gap:6px 14px}.legal{font-size:12px}}
+</style></head>
+<body><header><div class="container"><span class="brand"><i></i><i></i><i></i><i></i><i></i></span><span class="eyebrow">APAU　/　RPP　02</span><span class="spacer"></span><span class="topnote">内部复核用　·　含参考位置</span><a href="guide.html">使用说明 ↗</a></div></header>
+<main>
+<section class="mast"><div><div class="eyebrow accent">原工程档案　/　2026.12.23</div>
+<h1>最后一道交付</h1>
+<p>把审听批注放回原带，给乐手标出变拍后的第一拍，保护修复时最容易被当成噪声的演奏。每个评分位置都能回到工程记录和原声。</p>
+<div class="metrics"><div><strong>06</strong><span>候选任务</span></div><div><strong>@@PROJECTS@@</strong><span>原始工程</span></div><div><strong>@@REELS@@</strong><span>试听分卷</span></div><div><strong>@@TIME@@</strong><span>原卷净时长</span></div></div></div>
+<div class="feature" id="sample"><div class="features"><span id="demo" class="eyebrow">R03　/　a03</span><span class="muted">保管人示例 · 含提示位置</span></div>
+<h2>数过两拍，下一拍回到哪里？</h2><div class="muted">先听原卷，再切到工程数拍。同一处播放，留意鼓和吉他的入口。</div>
+<canvas id="trace" role="slider" aria-label="位置，秒" aria-valuemin="0" aria-valuemax="18" tabindex="0"></canvas>
+<div class="player controls"><button id="play">▶ 播放</button><span class="time" id="now">0.000 s</span><span class="spacer"></span><button id="dry" aria-pressed="true">A 原卷</button><button id="cue" aria-pressed="false">B 加点击</button><button id="reset">回到过门</button></div>
+<div class="features tail"><span class="muted" id="msgdemo">先调低音量。点击声来自工程拍号与速度图。</span><a href="tasks/r03/private/index.html#go=a03">查看证据 ↗</a></div></div></section>
+<section id="tasks"><div class="features"><div class="flags"><h2>六道试听候选</h2><span class="pill hold">待独立首听</span></div><div class="flags"><a href="review/priority.html"><b>17 处争议复听 ↗</b></a><a href="docs/十题去留与证据.html">原十题去留</a><a href="docs/压测与失败记录.html">脚本成绩</a><a href="docs/复核与重建.html">签核与重建</a></div></div>
+<p class="muted lead">建议从 R01、R04 开始。R03 调整过计分权重，建议优先复测。此列为定向脚本的最高程序分，包含按文件和口令筛选的组合。程序满分 100，图示 0–50，竖线为 30 分。随机作答另列，正式成绩待双评。</p>
+<div class="lines">@@ROWS@@</div>
+<details class="research"><summary>已撤下一道研究题　·　片尾导播脚本达到 @@HOLD@@ 分</summary>@@RESEARCH@@<p class="muted holdtag">超出试跑条件。压缩包单列在 dist/hold，暂停交付评分。</p></details></section>
+<section><h2>按用途取包</h2><div class="how">
+<article><h3>答题者</h3><p>只取对应题号的答题包。解压后打开 index.html，在波形上取点、试听并导出清单、说明和成品。</p><a href="dist/input/">打开答题包目录 ↗</a></article>
+<article><h3>独立首听人</h3><p>每位听者单独使用一份首听包。逐卷写下时间与理由。不要让首听人看到本页或任何工程对照。</p><a href="dist/listener/">打开首听包目录 ↗</a></article>
+<article><h3>评阅保管人</h3><p>每题一份完整压缩包。封存首听表后再打开对照页。逐条核定，交付双评意见冲突时另行仲裁。</p><a href="dist/evaluator/">打开评阅包目录 ↗</a></article></div></section>
+<footer class="legal"><span class="warning">仅供获准的内部评测　·　公开再分发授权待核　·　禁训练</span><span>保留了旧题部分录音，未作未见题声明。</span><a href="review/exposure.csv">重用区间</a><a href="dist/manifest.json">文件清单</a><a href="release_status.json">核验状态</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id),x=@@PEAKS@@,tracks=['tasks/r03/input/audio/a03.wav','tasks/r03/private/listen/a03_preview.wav'].map(p=>{const a=new Audio(p);a.preload='metadata';return a});
+let mode=0,stream=tracks[0],c=$('trace'),o=c.getContext('2d');
+function draw(){
+  let w=c.clientWidth,h=c.clientHeight,ratio=window.devicePixelRatio||1,t=stream.currentTime||0;
+  $('now').textContent=t.toFixed(3)+' s';c.setAttribute('aria-valuenow',t.toFixed(3));if(!w)return;
+  if(c.width!==Math.round(w*ratio)||c.height!==Math.round(h*ratio)){c.width=Math.round(w*ratio);c.height=Math.round(h*ratio)}
+  o.setTransform(ratio,0,0,ratio,0,0);o.clearRect(0,0,w,h);let m=(h-16)/2;
+  for(let k=0;k<18;k+=3){o.fillStyle='#42605d';o.fillRect(k*w/18,0,1,h-16);o.fillStyle='#b8cebd';o.font='11px Consolas';o.fillText(k+'s',k*w/18+2,h-1)}
+  for(let i=0;i<w;i++){let y=0;for(let b=Math.floor(i*x.length/w);b<Math.ceil((i+1)*x.length/w);b++)y=Math.max(y,x[b]||0);
+  o.fillStyle=i<w*t/18?'#dbefa5':'#7bb0a2';o.fillRect(i,m-y*m/255,1,Math.max(.8,2*y*m/255))}
+  if(mode){for(let q of @@PULSES@@){o.fillStyle='#f2be7a';o.fillRect(q*w/18,0,1.6,h-16)}}
+  o.fillStyle='#fff';o.fillRect(w*t/18,0,2,h-16);
+}
+function tick(){draw();if(!stream.paused)requestAnimationFrame(tick)}
+for(const a of tracks){a.onplay=()=>{$('play').textContent='Ⅱ 暂停';tick()};a.onpause=()=>{if(a===stream)$('play').textContent='▶ 播放';draw()};a.onloadedmetadata=draw}
+function seek(t){stream.currentTime=Math.min(18,Math.max(0,t));draw()}
+function play(){stream.play().catch(()=>{$('msgdemo').textContent='请在完整项目目录中打开本页。'})}
+function toggle(i){if(i===mode)return;let s=stream.currentTime,keep=!stream.paused;stream.pause();mode=i;stream=tracks[i];seek(s);if(keep)play();else $('play').textContent='▶ 播放';$('dry').setAttribute('aria-pressed',String(!mode));$('cue').setAttribute('aria-pressed',String(!!mode));draw()}
+$('dry').onclick=()=>toggle(0);$('cue').onclick=()=>toggle(1);$('play').onclick=()=>stream.paused?play():stream.pause();$('reset').onclick=()=>seek(4.65);
+c.onpointerdown=e=>seek(18*(e.clientX-c.getBoundingClientRect().left)/c.clientWidth);c.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();seek(stream.currentTime+(e.key==='ArrowLeft'?-.1:.1))}};
+window.addEventListener('resize',draw);draw();
+</script></body></html>

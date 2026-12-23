@@ -1,0 +1,131 @@
+{
+  "results": [
+    {
+      "task": "r01",
+      "roles": 3,
+      "edge_cases": 0,
+      "rolls": 5,
+      "exported": true,
+      "draft_reload": true,
+      "audio": true,
+      "review_switch": true,
+      "browser_print": {
+        "frames": 1236000,
+        "peak_residual": 0,
+        "rms_residual": 0
+      },
+      "source_check": 100,
+      "human": false
+    },
+    {
+      "task": "r02",
+      "roles": 3,
+      "edge_cases": 4,
+      "rolls": 11,
+      "exported": true,
+      "draft_reload": true,
+      "audio": true,
+      "review_switch": true,
+      "browser_print": {
+        "frames": 16752000,
+        "peak_residual": 1.210719347000122e-7,
+        "rms_residual": 3.366707129340922e-8
+      },
+      "source_check": 100,
+      "human": false
+    },
+    {
+      "task": "r03",
+      "roles": 3,
+      "edge_cases": 8,
+      "rolls": 21,
+      "exported": true,
+      "draft_reload": true,
+      "audio": true,
+      "review_switch": true,
+      "browser_print": {
+        "frames": 20928000,
+        "peak_residual": 1.1920930376163597e-7,
+        "rms_residual": 6.381312877964881e-9
+      },
+      "source_check": 100,
+      "human": false
+    },
+    {
+      "task": "r04",
+      "roles": 3,
+      "edge_cases": 0,
+      "rolls": 6,
+      "exported": true,
+      "draft_reload": true,
+      "audio": true,
+      "review_switch": true,
+      "browser_print": {
+        "frames": 1591514,
+        "peak_residual": 0,
+        "rms_residual": 0
+      },
+      "source_check": 100,
+      "human": false
+    },
+    {
+      "task": "r05",
+      "roles": 3,
+      "edge_cases": 0,
+      "rolls": 12,
+      "exported": true,
+      "draft_reload": true,
+      "audio": true,
+      "review_switch": true,
+      "browser_print": {
+        "frames": 3840000,
+        "peak_residual": 1.1920928955078125e-7,
+        "rms_residual": 6.219969111583547e-9
+      },
+      "source_check": 100,
+      "human": false
+    },
+    {
+      "task": "r06",
+      "roles": 3,
+      "edge_cases": 0,
+      "rolls": 9,
+      "exported": true,
+      "draft_reload": true,
+      "audio": true,
+      "review_switch": true,
+      "browser_print": {
+        "frames": 13104000,
+        "peak_residual": 1.2665987014770508e-7,
+        "rms_residual": 6.064242105000185e-8
+      },
+      "source_check": 100,
+      "human": false
+    },
+    {
+      "task": "r07",
+      "roles": 3,
+      "edge_cases": 0,
+      "rolls": 4,
+      "exported": true,
+      "draft_reload": true,
+      "audio": true,
+      "review_switch": true,
+      "browser_print": {
+        "frames": 7344000,
+        "peak_residual": 1.1920930376163597e-7,
+        "rms_residual": 4.251437418739519e-9
+      },
+      "source_check": 100,
+      "human": false
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "forms": [
+    "REFERENCE_REVIEW_V2",
+    "SUBMISSION_REVIEW_V2",
+    "ADJUDICATION_V2"
+  ],
+  "home": true
+}

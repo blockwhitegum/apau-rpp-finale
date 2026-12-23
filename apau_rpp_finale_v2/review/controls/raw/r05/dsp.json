@@ -1,0 +1,89 @@
+{
+  "task": "r05",
+  "events": [
+    {
+      "slot": "m1",
+      "roll": "a12",
+      "in_sample": 664320,
+      "gain_db": -1.0,
+      "fade_ms": 45.0
+    },
+    {
+      "slot": "m2",
+      "roll": "a01",
+      "in_sample": 529920,
+      "gain_db": -1.0,
+      "fade_ms": 45.0
+    },
+    {
+      "slot": "m3",
+      "roll": "a09",
+      "in_sample": 553920,
+      "gain_db": -1.0,
+      "fade_ms": 45.0
+    },
+    {
+      "slot": "m4",
+      "roll": "a02",
+      "in_sample": 39360,
+      "gain_db": -1.0,
+      "fade_ms": 45.0
+    },
+    {
+      "slot": "m5",
+      "roll": "a06",
+      "in_sample": 158400,
+      "gain_db": -1.0,
+      "fade_ms": 45.0
+    },
+    {
+      "slot": "m6",
+      "roll": "a07",
+      "in_sample": 652800,
+      "gain_db": -1.0,
+      "fade_ms": 45.0
+    },
+    {
+      "slot": "m7",
+      "roll": "a11",
+      "in_sample": 44160,
+      "gain_db": -1.0,
+      "fade_ms": 45.0
+    },
+    {
+      "slot": "m8",
+      "roll": "a03",
+      "in_sample": 348480,
+      "gain_db": -1.0,
+      "fade_ms": 45.0
+    },
+    {
+      "slot": "m9",
+      "roll": "a05",
+      "in_sample": 699840,
+      "gain_db": -1.0,
+      "fade_ms": 45.0
+    },
+    {
+      "slot": "m10",
+      "roll": "a04",
+      "in_sample": 788160,
+      "gain_db": -1.0,
+      "fade_ms": 45.0
+    },
+    {
+      "slot": "m11",
+      "roll": "a08",
+      "in_sample": 639360,
+      "gain_db": -1.0,
+      "fade_ms": 45.0
+    },
+    {
+      "slot": "m12",
+      "roll": "a10",
+      "in_sample": 364800,
+      "gain_db": -1.0,
+      "fade_ms": 45.0
+    }
+  ]
+}

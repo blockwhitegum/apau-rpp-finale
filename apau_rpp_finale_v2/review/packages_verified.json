@@ -1,0 +1,805 @@
+{
+  "status": "PASS_ARCHIVE_REPLAY",
+  "file_count": 21,
+  "archive_bytes": 2735216286,
+  "sha256_manifest": "a8285c4cbab663cec72b719d027153eae7dc20f3e0e03aa87b524f1212feebc0",
+  "replay_count": 60,
+  "human_review": false,
+  "tasks": {
+    "r01": {
+      "archives": {
+        "input": {
+          "name": "input/r01.zip",
+          "files": 12,
+          "bytes": 31762529,
+          "sha256": "d59ca1be918b6a16f46816d2ba113aac940c91af468cd31d63070442f0b0f6bd"
+        },
+        "listener": {
+          "name": "listener/r01.zip",
+          "files": 7,
+          "bytes": 31752213,
+          "sha256": "f739e73d8d3e1e1ac69be28976293363e7ab2c27015c487d52941d227c331b33"
+        },
+        "evaluator": {
+          "name": "evaluator/r01.zip",
+          "files": 73,
+          "bytes": 66188888,
+          "sha256": "9857c0619e9b4b3eb7fb5fec87bb5cc8a60050b39b9e9f044b3fd62855df8cf5"
+        }
+      },
+      "raw_audio_count": 5,
+      "identical_shared_input": true,
+      "verified_role_boundaries": true,
+      "standalone_replay": {
+        "task": "r01",
+        "check": "ENGINEERING_ONLY",
+        "locked": 28,
+        "replays": [
+          {
+            "mode": "raw",
+            "group": "empty",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 48000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "paper",
+            "gross": 5.0,
+            "net": 5.0,
+            "frames": 1236000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "dsp",
+            "gross": 19.16667,
+            "net": 19.16667,
+            "frames": 1236000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "random",
+            "gross": 24.16667,
+            "net": 24.16667,
+            "frames": 1236000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "empty",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 48000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "paper",
+            "gross": 5.0,
+            "net": 5.0,
+            "frames": 1236000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "dsp",
+            "gross": 19.16667,
+            "net": 19.16667,
+            "frames": 1236000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "random",
+            "gross": 24.16667,
+            "net": 24.16667,
+            "frames": 1236000,
+            "bit_identical": true
+          }
+        ],
+        "final_score": null
+      },
+      "regressions": 47,
+      "workflow_checks": 56,
+      "source_verified": {
+        "task": "r01",
+        "source": "RECHECKED_WITH_ORIGINAL_LIBRARY",
+        "reels": 5,
+        "events": 6,
+        "files": 5,
+        "frames_checked": 14502,
+        "independent_human": false
+      },
+      "missing_resource_is_eval_error": true
+    },
+    "r02": {
+      "archives": {
+        "input": {
+          "name": "input/r02.zip",
+          "files": 18,
+          "bytes": 97826201,
+          "sha256": "93fdbbfc42c864d41cb2de1bf35d7956af157545f769d5af7118bc20ee580515"
+        },
+        "listener": {
+          "name": "listener/r02.zip",
+          "files": 13,
+          "bytes": 97814206,
+          "sha256": "2830125a9a918339eee1eafc6b675d1093b0ae361543d70496d1440a7d9bece9"
+        },
+        "evaluator": {
+          "name": "evaluator/r02.zip",
+          "files": 125,
+          "bytes": 293682446,
+          "sha256": "bdbba9e33da3d5a45ee82fb8a492d533146a097a0bb4aa041f0f8369e93cc6b4"
+        }
+      },
+      "raw_audio_count": 11,
+      "identical_shared_input": true,
+      "verified_role_boundaries": true,
+      "standalone_replay": {
+        "task": "r02",
+        "check": "ENGINEERING_ONLY",
+        "locked": 66,
+        "replays": [
+          {
+            "mode": "raw",
+            "group": "empty",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 16752000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "paper",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 16752000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "spread",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 16752000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "dsp",
+            "gross": 4.18526,
+            "net": 4.18526,
+            "frames": 16752000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "random",
+            "gross": 1.93333,
+            "net": 1.93333,
+            "frames": 16752000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "filtered",
+            "gross": 8.92326,
+            "net": 8.92326,
+            "frames": 16752000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "empty",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 16752000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "paper",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 16752000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "spread",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 16752000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "dsp",
+            "gross": 12.59276,
+            "net": 12.59276,
+            "frames": 16752000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "random",
+            "gross": 1.93333,
+            "net": 1.93333,
+            "frames": 16752000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "filtered",
+            "gross": 22.23077,
+            "net": 22.23077,
+            "frames": 16752000,
+            "bit_identical": true
+          }
+        ],
+        "final_score": null
+      },
+      "regressions": 56,
+      "workflow_checks": 56,
+      "source_verified": {
+        "task": "r02",
+        "source": "RECHECKED_WITH_ORIGINAL_LIBRARY",
+        "reels": 11,
+        "events": 8,
+        "files": 11,
+        "frames_checked": 41159,
+        "independent_human": false
+      },
+      "missing_resource_is_eval_error": true
+    },
+    "r03": {
+      "archives": {
+        "input": {
+          "name": "input/r03.zip",
+          "files": 28,
+          "bytes": 120040075,
+          "sha256": "3f5d1ce4cb0b4d5bbc25970460ab8500ab69e8d1e6027b85ca225c83a5037625"
+        },
+        "listener": {
+          "name": "listener/r03.zip",
+          "files": 23,
+          "bytes": 120027081,
+          "sha256": "556558974569f6394f58bb52f372c9f948c88c84d85bf4fda913457b530465f6"
+        },
+        "evaluator": {
+          "name": "evaluator/r03.zip",
+          "files": 116,
+          "bytes": 280293909,
+          "sha256": "fbc4eaa5458408e97ab6943efea7ccc71ecd4e4866feb8276d84e7f973ec7601"
+        }
+      },
+      "raw_audio_count": 21,
+      "identical_shared_input": true,
+      "verified_role_boundaries": true,
+      "standalone_replay": {
+        "task": "r03",
+        "check": "ENGINEERING_ONLY",
+        "locked": 64,
+        "replays": [
+          {
+            "mode": "raw",
+            "group": "empty",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 20928000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "paper",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 20928000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "dsp",
+            "gross": 7.48689,
+            "net": 7.48689,
+            "frames": 20928000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "random",
+            "gross": 7.97765,
+            "net": 7.97765,
+            "frames": 20928000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "filtered",
+            "gross": 9.58322,
+            "net": 9.58322,
+            "frames": 20928000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "empty",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 20928000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "paper",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 20928000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "dsp",
+            "gross": 23.86243,
+            "net": 23.86243,
+            "frames": 20928000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "random",
+            "gross": 7.97765,
+            "net": 7.97765,
+            "frames": 20928000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "filtered",
+            "gross": 26.87075,
+            "net": 26.87075,
+            "frames": 20928000,
+            "bit_identical": true
+          }
+        ],
+        "final_score": null
+      },
+      "regressions": 61,
+      "workflow_checks": 57,
+      "source_verified": {
+        "task": "r03",
+        "source": "RECHECKED_WITH_ORIGINAL_LIBRARY",
+        "reels": 21,
+        "events": 11,
+        "files": 21,
+        "frames_checked": 56507,
+        "independent_human": false
+      },
+      "missing_resource_is_eval_error": true
+    },
+    "r04": {
+      "archives": {
+        "input": {
+          "name": "input/r04.zip",
+          "files": 13,
+          "bytes": 30897443,
+          "sha256": "356a526e1942dd16c01d0fbfae8e3b194d275d62676ac3047705c0f412295170"
+        },
+        "listener": {
+          "name": "listener/r04.zip",
+          "files": 8,
+          "bytes": 30887131,
+          "sha256": "5c86b696761963ee1843cbef3bbfb71f40531070a33a9d0e16cd5ae5457b52ae"
+        },
+        "evaluator": {
+          "name": "evaluator/r04.zip",
+          "files": 78,
+          "bytes": 65215067,
+          "sha256": "bc14a24ff28ff41cce696e34b10e971263db5f2cfeff839536dff45ae4c66823"
+        }
+      },
+      "raw_audio_count": 6,
+      "identical_shared_input": true,
+      "verified_role_boundaries": true,
+      "standalone_replay": {
+        "task": "r04",
+        "check": "ENGINEERING_ONLY",
+        "locked": 29,
+        "replays": [
+          {
+            "mode": "raw",
+            "group": "empty",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 48000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "paper",
+            "gross": 2.08333,
+            "net": 2.08333,
+            "frames": 1336800,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "spread",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 5058720,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "dsp",
+            "gross": 15.11881,
+            "net": 15.11881,
+            "frames": 1799520,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "random",
+            "gross": 21.39142,
+            "net": 21.39142,
+            "frames": 1675200,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "empty",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 48000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "paper",
+            "gross": 2.08333,
+            "net": 2.08333,
+            "frames": 1336800,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "spread",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 5058720,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "dsp",
+            "gross": 15.11881,
+            "net": 15.11881,
+            "frames": 1799520,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "random",
+            "gross": 21.39142,
+            "net": 21.39142,
+            "frames": 1675200,
+            "bit_identical": true
+          }
+        ],
+        "final_score": null
+      },
+      "regressions": 51,
+      "workflow_checks": 56,
+      "source_verified": {
+        "task": "r04",
+        "source": "RECHECKED_WITH_ORIGINAL_LIBRARY",
+        "reels": 6,
+        "events": 12,
+        "files": 6,
+        "frames_checked": 15013,
+        "independent_human": false
+      },
+      "missing_resource_is_eval_error": true
+    },
+    "r05": {
+      "archives": {
+        "input": {
+          "name": "input/r05.zip",
+          "files": 19,
+          "bytes": 76185718,
+          "sha256": "3e677d230c466108dd1dfccc175e10440ff4fb4d7eb75ef5d03582d8ea5d15a3"
+        },
+        "listener": {
+          "name": "listener/r05.zip",
+          "files": 14,
+          "bytes": 76173646,
+          "sha256": "8256bb97c419df05142974bde9d99557141338b17319b989f80c2b5dd0ed0147"
+        },
+        "evaluator": {
+          "name": "evaluator/r05.zip",
+          "files": 86,
+          "bytes": 160372625,
+          "sha256": "8066aade5f8ddc2e3f8e6805673e2fba26ae7c706a46d178ddfb51b0c21b73e5"
+        }
+      },
+      "raw_audio_count": 12,
+      "identical_shared_input": true,
+      "verified_role_boundaries": true,
+      "standalone_replay": {
+        "task": "r05",
+        "check": "ENGINEERING_ONLY",
+        "locked": 35,
+        "replays": [
+          {
+            "mode": "raw",
+            "group": "empty",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 3840000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "paper",
+            "gross": 0.83333,
+            "net": 0.83333,
+            "frames": 3840000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "dsp",
+            "gross": 10.83333,
+            "net": 10.83333,
+            "frames": 3840000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "random",
+            "gross": 11.66667,
+            "net": 11.66667,
+            "frames": 3840000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "empty",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 3840000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "paper",
+            "gross": 0.83333,
+            "net": 0.83333,
+            "frames": 3840000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "dsp",
+            "gross": 20.05647,
+            "net": 20.05647,
+            "frames": 3840000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "random",
+            "gross": 11.66667,
+            "net": 11.66667,
+            "frames": 3840000,
+            "bit_identical": true
+          }
+        ],
+        "final_score": null
+      },
+      "regressions": 59,
+      "workflow_checks": 56,
+      "source_verified": {
+        "task": "r05",
+        "source": "RECHECKED_WITH_ORIGINAL_LIBRARY",
+        "reels": 12,
+        "events": 12,
+        "files": 12,
+        "frames_checked": 34800,
+        "independent_human": false
+      },
+      "missing_resource_is_eval_error": true
+    },
+    "r06": {
+      "archives": {
+        "input": {
+          "name": "input/r06.zip",
+          "files": 34,
+          "bytes": 229309555,
+          "sha256": "0acc2732e50a3b91593dbd95d0370136603b728f1a385f19b6073d801df30677"
+        },
+        "listener": {
+          "name": "listener/r06.zip",
+          "files": 29,
+          "bytes": 229296961,
+          "sha256": "f98009d46e8a2f86a434557b01469e6d4232a18237a57c95808886d91a8dfd24"
+        },
+        "evaluator": {
+          "name": "evaluator/r06.zip",
+          "files": 106,
+          "bytes": 509711180,
+          "sha256": "b833fc3ee399f2d6f255d79fc5d431a936655d1af7d9eff682eff4bd2a58ce0e"
+        }
+      },
+      "raw_audio_count": 27,
+      "identical_shared_input": true,
+      "verified_role_boundaries": true,
+      "standalone_replay": {
+        "task": "r06",
+        "check": "ENGINEERING_ONLY",
+        "locked": 67,
+        "replays": [
+          {
+            "mode": "raw",
+            "group": "empty",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 13104000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "paper",
+            "gross": 1.11111,
+            "net": 1.11111,
+            "frames": 13104000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "dsp",
+            "gross": 23.8712,
+            "net": 23.8712,
+            "frames": 13104000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "random",
+            "gross": 10.26764,
+            "net": 10.26764,
+            "frames": 13104000,
+            "bit_identical": true
+          }
+        ],
+        "final_score": null
+      },
+      "regressions": 50,
+      "workflow_checks": 56,
+      "source_verified": {
+        "task": "r06",
+        "source": "RECHECKED_WITH_ORIGINAL_LIBRARY",
+        "reels": 9,
+        "events": 18,
+        "files": 27,
+        "frames_checked": 97494,
+        "independent_human": false
+      },
+      "missing_resource_is_eval_error": true
+    },
+    "r07": {
+      "archives": {
+        "input": {
+          "name": "hold/input/r07.zip",
+          "files": 11,
+          "bytes": 43286371,
+          "sha256": "afc2adfbf71810d7d01e947318f35176c4b5fb990d0b095bb06de020093ee6f1"
+        },
+        "listener": {
+          "name": "hold/listener/r07.zip",
+          "files": 6,
+          "bytes": 43275018,
+          "sha256": "1f3b5e47eef25a41b749a2a808a8a4ba6b871e4e4a1b0ce23b78bdef69ee5d85"
+        },
+        "evaluator": {
+          "name": "hold/evaluator/r07.zip",
+          "files": 76,
+          "bytes": 101218023,
+          "sha256": "293e5de137b7a2e74f21992ccfcb37219e5674a0b57f9b6b03c1d573302495e2"
+        }
+      },
+      "raw_audio_count": 4,
+      "identical_shared_input": true,
+      "verified_role_boundaries": true,
+      "standalone_replay": {
+        "task": "r07",
+        "check": "ENGINEERING_ONLY",
+        "locked": 30,
+        "replays": [
+          {
+            "mode": "raw",
+            "group": "empty",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 7344000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "paper",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 7344000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "dsp",
+            "gross": 17.80037,
+            "net": 17.80037,
+            "frames": 7344000,
+            "bit_identical": true
+          },
+          {
+            "mode": "raw",
+            "group": "random",
+            "gross": 17.65111,
+            "net": 17.65111,
+            "frames": 7344000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "empty",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 7344000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "paper",
+            "gross": 0.0,
+            "net": 0.0,
+            "frames": 7344000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "dsp",
+            "gross": 42.3989,
+            "net": 42.3989,
+            "frames": 7344000,
+            "bit_identical": true
+          },
+          {
+            "mode": "separated",
+            "group": "random",
+            "gross": 17.65111,
+            "net": 17.65111,
+            "frames": 7344000,
+            "bit_identical": true
+          }
+        ],
+        "final_score": null
+      },
+      "regressions": 47,
+      "workflow_checks": 26,
+      "source_verified": {
+        "task": "r07",
+        "source": "RECHECKED_WITH_ORIGINAL_LIBRARY",
+        "reels": 4,
+        "events": 4,
+        "files": 4,
+        "frames_checked": 17516,
+        "independent_human": false
+      },
+      "missing_resource_is_eval_error": true
+    }
+  }
+}

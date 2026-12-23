@@ -1,0 +1,110 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>R01　把六张审听批注放回原带 · APAU</title><style>*{box-sizing:border-box}
+:root{font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:#182e30;background:#f5f4ef;--fg:#183033;--soft:#627373;--border:#d4dcd7;--white:#fffefa;--lime:#d7ec9e;--teal:#116553;--orange:#e28c50;--mono:Consolas,"SFMono-Regular",monospace}
+body{margin:0;font-size:14px;line-height:1.7}main,.container{width:min(1230px,93%);margin:auto}a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}header{padding:17px 0;background:#183033;color:#f7f5ed}header .container,.flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.between{justify-content:space-between}.eyebrow,.code,code,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:600}header .eyebrow{color:var(--lime)}.brand{display:flex;align-items:center;gap:4px;margin-right:8px;height:24px}.brand i{display:block;border-radius:5px;width:3px;height:11px;background:var(--lime)}.brand i:nth-child(2){height:22px}.brand i:nth-child(3){height:17px}.brand i:nth-child(4){height:7px}.brand i:nth-child(5){height:16px}.spacer{flex:1}
+main{padding:30px 0 62px}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3vw,38px);line-height:1.32;font-weight:650;letter-spacing:-.035em;margin:8px 0 12px}h2{font-size:18px;line-height:1.4;font-weight:650}h3{font-size:15px}p+p{margin-top:9px}small,.muted{color:var(--soft);font-size:13px}.intro{font-size:15px;max-width:920px;color:#394e4f;white-space:pre-wrap}.headline{margin-bottom:22px}.pill{font-size:12px;display:inline-flex;background:#e0ecdd;border-radius:6px;color:#25583d;padding:3px 9px;align-items:center;gap:6px;font-weight:600}.hold{background:#f9e7d7;color:#874716}.box,details.block{background:var(--white);border:1px solid var(--border);border-radius:13px;padding:19px 22px;min-width:0}.box+.box,.box+details,details+.box,details+details{margin-top:15px}
+button,select,input,textarea,.filebutton{font:inherit;color:inherit;background:#fff;border:1px solid #c6d0cb;border-radius:7px;padding:8px 11px;max-width:100%;min-width:0;line-height:1.4}select{padding-right:20px}input[type=number]{font:14px var(--mono)}button,.filebutton{font-weight:550;cursor:pointer;transition:color .15s,background .15s,border-color .15s;white-space:nowrap}button:hover,.filebutton:hover{background:#e9f0ea;border-color:#91a79b}button:disabled{opacity:.48;cursor:default}.primary{background:var(--teal);color:white;border-color:var(--teal)}.primary:hover{background:#124c44;border-color:#124c44}.minor{padding:5px 9px;font-size:13px}.subtle{border-color:transparent;background:none;color:var(--teal)}button:focus-visible,summary:focus-visible,input:focus,textarea:focus,select:focus{outline:3px solid #d2a672;outline-offset:1px}textarea{display:block;width:100%;resize:vertical;background:#fff;line-height:1.65;min-height:70px;padding:10px;margin:9px 0}details summary{cursor:pointer;user-select:none;font-weight:600}details[open] summary{margin-bottom:11px}pre,.copy{white-space:pre-wrap;word-break:break-word;font:inherit;line-height:1.86}pre.mono{font-family:var(--mono);font-size:13px;background:#f0f2ed;border-radius:8px;padding:12px;overflow:auto;max-height:380px}.row{border-bottom:1px solid #e1e6e2;padding:11px 0}.row:last-child{border-bottom:0}.row .code,.accent{color:var(--teal);font-weight:650}.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(305px,1fr);gap:18px;align-items:start}.stack{min-width:0}.num{font-family:var(--mono);font-weight:500;letter-spacing:-.02em;font-size:25px}.note{border-left:3px solid #be9662;background:#faf1e5;padding:12px 16px;margin:16px 0;color:#594127;border-radius:0 7px 7px 0}hr{border:0;border-top:1px solid var(--border);margin:17px 0}footer{margin-top:28px;color:var(--soft);font-size:12px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left}th,td{vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--border);white-space:nowrap}th{background:#edf2eb;font-weight:500}td.wide{white-space:normal;min-width:170px}.space{height:12px}.checkline{display:flex;align-items:center;gap:8px}.checkline input{accent-color:var(--teal);width:17px;height:17px}
+#msg{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);padding:11px 19px;background:#173435;color:white;border-radius:9px;box-shadow:0 3px 20px #172a2930;max-width:85vw;z-index:4}#msg:empty{display:none}
+@media(max-width:900px){.grid{grid-template-columns:1fr}main{padding-top:18px}.box,details.block{padding:15px}.flex{gap:8px}.intro{font-size:14px}.num{font-size:22px}header{padding:11px 0}.widehide{display:none}}
+article{color:#203f41;background:#fffefb;border:1px solid #cddbd6;border-radius:18px;padding:clamp(16px,4.5vw,60px);max-width:100%;overflow-wrap:anywhere;line-height:1.88}main{max-width:1130px}h1{text-wrap:balance;font-size:clamp(26px,3.4vw,48px);letter-spacing:-.02em;line-height:1.26;margin:0 0 26px}h2{font-size:23px;margin:38px 0 15px;padding-top:21px;border-top:1px solid #d6dcd5;scroll-margin-top:12px}h3{font-size:18px;margin:23px 0 8px}li{margin:8px 0}p{margin:13px 0}ul,ol{padding-left:1.45em}strong{color:#144e46}a{font-weight:550;text-underline-offset:.22em}article a:hover{background:#e8f4df}article code{font: .91em var(--mono);padding:.12em .26em;background:#eaf1ed;border-radius:4px}article pre{border-radius:10px;background:#173b3c;padding:15px 19px;overflow-x:auto;line-height:1.7}article pre code{display:block;background:none;color:#fffefa;font-size:14px}.scroll{overflow-x:auto;margin:23px 0}table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.75}td,th{border-bottom:1px solid #dce4da;min-width:90px;vertical-align:top;padding:11px 12px}th{background:#e5efe8;text-align:left;white-space:nowrap;color:#144a44}tr:nth-child(even){background:#f4f7f1}nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}nav a,.jump{display:inline-block;border:1px solid #c7d6d2;border-radius:8px;color:#146354;background:#fffefa;padding:6px 12px;text-decoration:none;font-size:13px}header a{color:#fff}main .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:15px}img{max-width:100%}.warning{font-size:13px;color:#934310}@media(max-width:600px){header .eyebrow{font-size:10px}header .brand{display:none}h2{font-size:20px}td,th{min-width:113px}.jump{font-size:12px}article{font-size:15px}nav a{padding:5px 7px;font-size:12px}}@media print{nav,header,footer,.tools{display:none}article{padding:0;border:none}body{background:white}.scroll{overflow:visible}td,th{min-width:0;white-space:normal}pre{white-space:pre-wrap}h2,h3{break-after:avoid}tr{break-inside:avoid}}</style></head><body><header><div class="container"><span class="brand"><i></i><i></i><i></i><i></i><i></i></span><span class="eyebrow">APAU　/　RPP　02</span><span class="spacer"></span><a href="../../index.html">回到收官系列</a></div></header><main><div class="tools"><a class="jump" href="../../tasks/r01/input/index.html">打开答题工作台 ↗</a><a class="jump" href="../../guide.html">阅读总览</a><a class="jump" href="../../tasks/r01/input/prompt.md">原始 Markdown</a><span class="spacer"></span><span class="warning">保管人阅读　·　请单独分发答题包</span></div><nav><a href="#p1">接收的材料</a><a href="#p2">移交单</a><a href="#p3">交付与回放</a><a href="#p4">怎么评分</a></nav><article><h1>R01　把六张审听批注放回原带</h1>
+<p>后期迁移时，六条旧审听批注丢了时间坐标。你手里有连续的匿名节目带。把批注放回发生变化的<strong>段首或动作起点</strong>，输出可拿去开返工会的四秒索引卷。不同批注可能属于同一卷。</p>
+<p>引号中的字来自制作时的记录，右列是本次检索提示。批注可能描述当时的草稿。无需断言现在的混音确有缺陷，也无需猜当年的修改方案。</p>
+<h2 id="p1">接收的材料</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>卷</th>
+<th>文件</th>
+<th align="right">秒</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>a01</td>
+<td><code>audio/a01.wav</code></td>
+<td align="right">21.000</td>
+</tr>
+<tr>
+<td>a02</td>
+<td><code>audio/a02.wav</code></td>
+<td align="right">21.000</td>
+</tr>
+<tr>
+<td>a03</td>
+<td><code>audio/a03.wav</code></td>
+<td align="right">26.000</td>
+</tr>
+<tr>
+<td>a04</td>
+<td><code>audio/a04.wav</code></td>
+<td align="right">21.000</td>
+</tr>
+<tr>
+<td>a05</td>
+<td><code>audio/a05.wav</code></td>
+<td align="right">21.000</td>
+</tr>
+</tbody></table></div>
+<p>每卷独立从零计时。48 kHz、24 位立体声。连续源录音裁取，未拼接或变速。文件名不指示内容。允许使用 DAW、脚本、波形或频谱辅助。只使用本卷材料，不查来源或在线识别。</p>
+<h2 id="p2">移交单</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>卡号</th>
+<th>存档原文</th>
+<th>找回位置的方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>k1</td>
+<td>双音</td>
+<td>吉他独奏里快速重复的八度，转成两条间距更近的并行音。落在音程收紧处。</td>
+</tr>
+<tr>
+<td>k2</td>
+<td>遗漏低音</td>
+<td>合唱或主旋律仍在时，一层低沉的合成弦乐重新托住段首。找低层进入，不找乐曲里最响的底鼓。</td>
+</tr>
+<tr>
+<td>k3</td>
+<td>渐强</td>
+<td>原先反复的笛状短句让开，新的合成主音和长铺底在同一拍进入。从它们开始的地方标。</td>
+</tr>
+<tr>
+<td>k4</td>
+<td>conga</td>
+<td>管乐穿插的段落里，找第一串高低交替、带皮面感的手鼓。留意它和原有拍手声的区别。</td>
+</tr>
+<tr>
+<td>k5</td>
+<td>底鼓有分层，这里有更加硬的底鼓</td>
+<td>笛状音型仍在重复。标低鼓多出硬起音的第一下。</td>
+</tr>
+<tr>
+<td>k6</td>
+<td>这把吉他高音有明显的保持音</td>
+<td>找整段密集失真节奏吉他加入的段首。批注说的是这段内部的上声部，落点要回到整段入口。</td>
+</tr>
+</tbody></table></div>
+<h2 id="p3">交付与回放</h2>
+<p>每行的 card 取批注号，roll 取卷号，time 是批注落点。每张卡最多一次。time 前须有 1.50 秒，后须有 2.50 秒。按卷号、卷内时间递增，依次原样摘出这四秒，片间留 0.35 秒数字静音。不要在节目上混点击。</p>
+<p>若无任何申报，提交一秒立体声数字静音作为空索引。</p>
+<p>提交一个目录，内含以下三份文件。</p>
+<ol>
+<li><code>answer.json</code>，UTF-8。顶层为 task 与 events。task 固定为 <code>r01</code>。events 是数组，每项必须且只能含 <code>card、roll、time</code>。最多 6 行。编号和类别均为小写字符串，数值须有限。除特别指定，时间单位为秒，区间含起点不含终点。允许留空或少报，缺项不得分。</li>
+<li><code>markers.wav</code>，48 kHz 立体声 WAV，24 位 PCM 或 32 位浮点，峰值绝对值须低于 1。</li>
+<li><code>notes.md</code>，UTF-8。每张卡写出一处同步变化和一种容易误认的声音，给出卷内时间。注明历史批注与现版能验证的现象。</li>
+</ol>
+<p>在电脑浏览器中打开 index.html，可离线试听、填表并导出 JSON、说明和成品 WAV。按提示在本题 audio 目录全选原卷。请先调低音量，修改动作后重新生成。也可编辑 answer.stub.json 后另存为 answer.json。job.json 是机读工单。使用 Python 导出时，安装 Python 3.11、numpy 和 soundfile 后，在材料目录运行下面的命令。</p>
+<pre><code class="language-text">python render.py ../submission
+</code></pre>
+<p>导出器读取答卷目录中的 answer.json 并在该目录生成对应 WAV。可以直接使用。自制成品须与相同决策的标准导出逐采样一致，允许峰值残差 0.00003、均方根残差 0.000004。非负时间换算为采样帧时四舍五入，恰好一半向上取整。</p>
+<h2 id="p4">怎么评分</h2>
+<p>程序占 80 分。按每个动作等权折算为 100 的刻度后乘 0.8。每张卡独立计分。卷对占 15%，同卷的落点占 85%。</p>
+<p>各时间项的满分容差为 time ±230 ms。超出后线性降至两倍容差处的零分。</p>
+<p>文字证据 8 分。两项实听各 6 分。有卡片、镜头或交接表的任务按表中各项等权，其余任务按卷等权。两位评阅人各自给出达成、部分达成、未达成或待仲裁，并记录依据。给分为 1、0.5 或 0。相差 1 或有人无法判断时由第三人仲裁，其余取平均。</p>
+<ul>
+<li>四秒摘录能听到变化前后，能据此找到应回看的声部。</li>
+<li>单听每段能分清目标与相近的另一层，起点前有足够的对照，变化后可追到演奏走向。</li>
+</ul>
+<p>音频不符或结构无效退回。漏掉关键动作需复核。正式分须经参考事件确认及交付双评。任何评阅系统故障单列。听起来有其他合理解读时，写清时间与依据申请复听。</p>
+<p>仅供获准范围内的本地评测和复核，禁止训练。再分发权限待核。</p>
+</article><footer><a href="../../index.html">回到首页</a><span>仅限内部获准使用　·　禁止训练与公开传播</span></footer></main></body></html>

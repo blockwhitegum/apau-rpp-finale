@@ -1,0 +1,102 @@
+{
+  "task": "r02",
+  "mode": "separated",
+  "public_archive": "93fdbbfc42c864d41cb2de1bf35d7956af157545f769d5af7118bc20ee580515",
+  "proposals": {
+    "empty": 1,
+    "paper": 1,
+    "spread": 2,
+    "dsp": 2352,
+    "random": 1000
+  },
+  "seed": 20261223,
+  "different_dsp_solutions": 2121,
+  "distribution": {
+    "mean": 0.1796,
+    "median": 0.0,
+    "p95": 0.96667,
+    "max": 1.93333,
+    "n": 1000
+  },
+  "best": {
+    "empty": {
+      "name": "empty",
+      "type": "empty",
+      "events": 0,
+      "gross": 0.0,
+      "final": 0.0,
+      "decision": "341e990bfd4640451121d7ca104322d50da29935609e2ed30daaab7153d56619"
+    },
+    "paper": {
+      "name": "paper",
+      "type": "paper",
+      "events": 22,
+      "gross": 0.0,
+      "final": 0.0,
+      "decision": "8b5d0c888d7674ff9190bd59613c7103edb19b340b6fbc21b39b41459623a109"
+    },
+    "spread": {
+      "name": "spread1",
+      "type": "spread",
+      "events": 11,
+      "gross": 0.0,
+      "final": 0.0,
+      "decision": "2d61d6476e0787289a69f1cd5138195b8df80e50149335dda446115e80198ff2"
+    },
+    "dsp": {
+      "name": "singer_q60_b74_h4_top",
+      "type": "dsp",
+      "events": 11,
+      "gross": 12.59276,
+      "final": 12.59276,
+      "decision": "b0c45f49372acc7866b03698e6bb4ff12893de221cd908c724e48777c2d59550"
+    },
+    "random": {
+      "name": "paper_0463",
+      "type": "random",
+      "events": 24,
+      "gross": 1.93333,
+      "final": 1.93333,
+      "decision": "f331dbf487d448cad00d47cc2a5de6c160307e5c6b8428198a5929eb3dfa8cd8"
+    }
+  },
+  "dsp_exceed": 0,
+  "dsp_gate": "PASSED_MEASURED_ONLY",
+  "end_to_end": {
+    "empty": {
+      "name": "empty",
+      "sha256": "9fd39f1924977465bc444d088b6ba3794dc182e81be747934390664cac0e663a",
+      "frames": 16752000,
+      "gross": 0.0,
+      "final": 0.0
+    },
+    "paper": {
+      "name": "paper",
+      "sha256": "be94dee55f86c0f93d4e74bf04912e7e006c362f70429f0f822389db7f10aa6b",
+      "frames": 16752000,
+      "gross": 0.0,
+      "final": 0.0
+    },
+    "spread": {
+      "name": "spread1",
+      "sha256": "a0aca13a9f9c8ba182da64407b4d505cc59536bd73e722db41a9562c3bd1b64a",
+      "frames": 16752000,
+      "gross": 0.0,
+      "final": 0.0
+    },
+    "dsp": {
+      "name": "singer_q60_b74_h4_top",
+      "sha256": "4a0fc18dea2e65ca72404a738fa58aef3d26e099531848b720ab10c2d89af585",
+      "frames": 16752000,
+      "gross": 12.59276,
+      "final": 12.59276
+    },
+    "random": {
+      "name": "paper_0463",
+      "sha256": "e5273229b7ab028dc685f00eb0623e15766e97382387449c502793bba7587380",
+      "frames": 16752000,
+      "gross": 1.93333,
+      "final": 1.93333
+    }
+  }
+}

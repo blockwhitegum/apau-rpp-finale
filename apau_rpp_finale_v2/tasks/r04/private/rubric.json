@@ -1,0 +1,311 @@
+{
+  "task": "r04",
+  "version": 2,
+  "deductions": [],
+  "answer_contract": "input/job.json",
+  "checks": [
+    {
+      "id": "P",
+      "route": "PROGRAM",
+      "weight": 80,
+      "gt": "原始工程与配套录音中可回查的事件。时码换到本卷零点。",
+      "pass_rule": "每组推拉按首尾时刻共同评分。",
+      "fail_rule": "未匹配或未完成的事件不计，超窗按公开规则连续扣分。",
+      "requires": []
+    },
+    {
+      "id": "T",
+      "route": "TEXT",
+      "weight": 8,
+      "requires": [
+        "合法且可重建的交付物"
+      ],
+      "gt": "逐组说明往复纹理，举出相近的未保护声和区分理由。说明哪些未选区域仍需人工确认。",
+      "pass_rule": "按评阅表逐条记录证据与达成比例，全部确证给满分。",
+      "fail_rule": "无有效依据、与实物冲突或完全未达成给零分。无法确认转交仲裁。"
+    },
+    {
+      "id": "A1",
+      "route": "AUDIO",
+      "weight": 6,
+      "requires": [
+        "合法且可重建的交付物"
+      ],
+      "gt": "关键推拉发声完整，未截头、截尾或把重复动作漏掉一半。",
+      "pass_rule": "按评阅表逐条记录证据与达成比例，全部确证给满分。",
+      "fail_rule": "无有效依据、与实物冲突或完全未达成给零分。无法确认转交仲裁。"
+    },
+    {
+      "id": "A2",
+      "route": "AUDIO",
+      "weight": 6,
+      "requires": [
+        "合法且可重建的交付物"
+      ],
+      "gt": "摘录的上下文能听出往复、转向或刹擦，能分清相邻的镲、噪声及叠加。",
+      "pass_rule": "按评阅表逐条记录证据与达成比例，全部确证给满分。",
+      "fail_rule": "无有效依据、与实物冲突或完全未达成给零分。无法确认转交仲裁。"
+    }
+  ],
+  "scale": 100,
+  "unknown": "PENDING_REVIEW",
+  "critical": "错交音频或不满足数据契约记 INVALID_SUBMISSION。音频失败保留可计算的原始事件分数。缺评阅资源记 EVAL_ERROR。",
+  "aggregation": "P × 0.8 加两位复核人的平均分，分歧按仲裁。返工不篡改数字。",
+  "tolerance_s": {
+    "start": 0.14,
+    "end": 0.18
+  },
+  "program_events": [
+    {
+      "id": "a01s1",
+      "roll": "a01",
+      "rule": "独立 SCRATCH 轨上相邻动作之间的实际空白超过 0.60 秒就另开一组。首起音至最末释放。",
+      "route": "PROGRAM",
+      "gt": {
+        "start": 10.2574603,
+        "end": 11.678513
+      },
+      "optional": false,
+      "proof": "reference.json#a01s1",
+      "weight_share": 1,
+      "pass_rule": "每组推拉按首尾时刻共同评分。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.14,
+        "end": 0.18
+      }
+    },
+    {
+      "id": "a02s1",
+      "roll": "a02",
+      "rule": "独立 SCRATCH 轨上相邻动作之间的实际空白超过 0.60 秒就另开一组。首起音至最末释放。",
+      "route": "PROGRAM",
+      "gt": {
+        "start": 4.2791564,
+        "end": 6.0566564
+      },
+      "optional": false,
+      "proof": "reference.json#a02s1",
+      "weight_share": 1,
+      "pass_rule": "每组推拉按首尾时刻共同评分。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.14,
+        "end": 0.18
+      }
+    },
+    {
+      "id": "a02s2",
+      "roll": "a02",
+      "rule": "独立 SCRATCH 轨上相邻动作之间的实际空白超过 0.60 秒就另开一组。首起音至最末释放。",
+      "route": "PROGRAM",
+      "gt": {
+        "start": 7.0791564,
+        "end": 9.0791564
+      },
+      "optional": false,
+      "proof": "reference.json#a02s2",
+      "weight_share": 1,
+      "pass_rule": "每组推拉按首尾时刻共同评分。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.14,
+        "end": 0.18
+      }
+    },
+    {
+      "id": "a02s3",
+      "roll": "a02",
+      "rule": "独立 SCRATCH 轨上相邻动作之间的实际空白超过 0.60 秒就另开一组。首起音至最末释放。",
+      "route": "PROGRAM",
+      "gt": {
+        "start": 10.6791564,
+        "end": 12.4566564
+      },
+      "optional": false,
+      "proof": "reference.json#a02s3",
+      "weight_share": 1,
+      "pass_rule": "每组推拉按首尾时刻共同评分。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.14,
+        "end": 0.18
+      }
+    },
+    {
+      "id": "a02s4",
+      "roll": "a02",
+      "rule": "独立 SCRATCH 轨上相邻动作之间的实际空白超过 0.60 秒就另开一组。首起音至最末释放。",
+      "route": "PROGRAM",
+      "gt": {
+        "start": 13.4791564,
+        "end": 15.4791564
+      },
+      "optional": false,
+      "proof": "reference.json#a02s4",
+      "weight_share": 1,
+      "pass_rule": "每组推拉按首尾时刻共同评分。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.14,
+        "end": 0.18
+      }
+    },
+    {
+      "id": "a03s1",
+      "roll": "a03",
+      "rule": "独立 SCRATCH 轨上相邻动作之间的实际空白超过 0.60 秒就另开一组。首起音至最末释放。",
+      "route": "PROGRAM",
+      "gt": {
+        "start": 5.4516393,
+        "end": 8.5254098
+      },
+      "optional": false,
+      "proof": "reference.json#a03s1",
+      "weight_share": 1,
+      "pass_rule": "每组推拉按首尾时刻共同评分。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.14,
+        "end": 0.18
+      }
+    },
+    {
+      "id": "a03s2",
+      "roll": "a03",
+      "rule": "独立 SCRATCH 轨上相邻动作之间的实际空白超过 0.60 秒就另开一组。首起音至最末释放。",
+      "route": "PROGRAM",
+      "gt": {
+        "start": 9.3860656,
+        "end": 13.3204918
+      },
+      "optional": false,
+      "proof": "reference.json#a03s2",
+      "weight_share": 1,
+      "pass_rule": "每组推拉按首尾时刻共同评分。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.14,
+        "end": 0.18
+      }
+    },
+    {
+      "id": "a04s1",
+      "roll": "a04",
+      "rule": "独立 SCRATCH 轨上相邻动作之间的实际空白超过 0.60 秒就另开一组。首起音至最末释放。",
+      "route": "PROGRAM",
+      "gt": {
+        "start": 10.6393103,
+        "end": 13.8462069
+      },
+      "optional": false,
+      "proof": "reference.json#a04s1",
+      "weight_share": 1,
+      "pass_rule": "每组推拉按首尾时刻共同评分。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.14,
+        "end": 0.18
+      }
+    },
+    {
+      "id": "a05s1",
+      "roll": "a05",
+      "rule": "独立 SCRATCH 轨上相邻动作之间的实际空白超过 0.60 秒就另开一组。首起音至最末释放。",
+      "route": "PROGRAM",
+      "gt": {
+        "start": 5.2054317,
+        "end": 6.5054317
+      },
+      "optional": false,
+      "proof": "reference.json#a05s1",
+      "weight_share": 1,
+      "pass_rule": "每组推拉按首尾时刻共同评分。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.14,
+        "end": 0.18
+      }
+    },
+    {
+      "id": "a05s2",
+      "roll": "a05",
+      "rule": "独立 SCRATCH 轨上相邻动作之间的实际空白超过 0.60 秒就另开一组。首起音至最末释放。",
+      "route": "PROGRAM",
+      "gt": {
+        "start": 8.4054317,
+        "end": 10.5054317
+      },
+      "optional": false,
+      "proof": "reference.json#a05s2",
+      "weight_share": 1,
+      "pass_rule": "每组推拉按首尾时刻共同评分。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.14,
+        "end": 0.18
+      }
+    },
+    {
+      "id": "a05s3",
+      "roll": "a05",
+      "rule": "独立 SCRATCH 轨上相邻动作之间的实际空白超过 0.60 秒就另开一组。首起音至最末释放。",
+      "route": "PROGRAM",
+      "gt": {
+        "start": 11.6054317,
+        "end": 12.9054317
+      },
+      "optional": false,
+      "proof": "reference.json#a05s3",
+      "weight_share": 1,
+      "pass_rule": "每组推拉按首尾时刻共同评分。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.14,
+        "end": 0.18
+      }
+    },
+    {
+      "id": "a06s1",
+      "roll": "a06",
+      "rule": "独立 SCRATCH 轨上相邻动作之间的实际空白超过 0.60 秒就另开一组。首起音至最末释放。",
+      "route": "PROGRAM",
+      "gt": {
+        "start": 10.6214944,
+        "end": 11.236879
+      },
+      "optional": false,
+      "proof": "reference.json#a06s1",
+      "weight_share": 1,
+      "pass_rule": "每组推拉按首尾时刻共同评分。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "start": 0.14,
+        "end": 0.18
+      }
+    }
+  ],
+  "mandatory_count": 12,
+  "review_units": [
+    "a01",
+    "a02",
+    "a03",
+    "a04",
+    "a05",
+    "a06"
+  ],
+  "gates": [
+    {
+      "id": "format",
+      "rule": "answer.json 格式合法且文件可重建",
+      "failure": "INVALID_SUBMISSION"
+    },
+    {
+      "id": "review",
+      "rule": "参考核定与双评未完成时不出正式分数",
+      "failure": "PENDING_REVIEW"
+    }
+  ],
+  "caps": [],
+  "human_rule": "按单元分别给 0、0.5 或 1。相差 1 或有未知则仲裁，其余取均值。缺 notes.md 时文字固定零分。"
+}

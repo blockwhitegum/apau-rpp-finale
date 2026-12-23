@@ -1,0 +1,88 @@
+{
+  "role": "TEST_OUTPUT_NOT_A_REFERENCE",
+  "control": "phase_cue_0.55_prior_0.75",
+  "rule": "side_large_0.66",
+  "wave_hash": "83c701407fe62869295048e8a11fa88e997520e3b79ff2249dd565a25cd3380e",
+  "program": 26.87075,
+  "mix": [
+    0.75,
+    0.42
+  ],
+  "items": {
+    "a03": {
+      "file": "examples/a03_script.wav",
+      "sha256": "a9a2576416f615059105b29e1d9e55b9150cfdc7a023e7cbfe4fba278bbad50b",
+      "item": {
+        "id": "a03",
+        "roll": "a03",
+        "credit": 0.27142857,
+        "decision": {
+          "roll": "a03",
+          "begin": 5.72,
+          "down": 7.8,
+          "next": 11.96,
+          "beats": 2
+        },
+        "detail": {
+          "begin": 0.0,
+          "down": 1.0,
+          "next": 0.0,
+          "meter": true,
+          "pulses": 0.14285714285714285
+        }
+      },
+      "offset": 1824000,
+      "frames": 864000
+    },
+    "a08": {
+      "file": "examples/a08_script.wav",
+      "sha256": "1034cab0923f3a5cdc47e7ba917fe657e31848dcc9f40d38aac4cfa3c9cc0ad8",
+      "item": {
+        "id": "a08",
+        "roll": "a08",
+        "credit": 1.0,
+        "decision": {
+          "roll": "a08",
+          "begin": 12.68,
+          "down": 14.84,
+          "next": 16.28,
+          "beats": 3
+        },
+        "detail": {
+          "begin": 1.0,
+          "down": 1.0,
+          "next": 1.0,
+          "meter": true,
+          "pulses": 1.0
+        }
+      },
+      "offset": 6672000,
+      "frames": 1056000
+    },
+    "a17": {
+      "file": "examples/a17_script.wav",
+      "sha256": "f77f2b493680d031a1d83464d2ce83f72f85646225ced8a4a7cbf89e2b1f0654",
+      "item": {
+        "id": "a17",
+        "roll": "a17",
+        "credit": 0.35,
+        "decision": {
+          "roll": "a17",
+          "begin": 12.82,
+          "down": 14.18,
+          "next": 16.9,
+          "beats": 2
+        },
+        "detail": {
+          "begin": 0.0,
+          "down": 1.0,
+          "next": 1.0,
+          "meter": false,
+          "pulses": 0.0
+        }
+      },
+      "offset": 15840000,
+      "frames": 1056000
+    }
+  }
+}

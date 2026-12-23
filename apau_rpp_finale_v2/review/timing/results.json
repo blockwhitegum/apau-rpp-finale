@@ -1,0 +1,67 @@
+{
+  "use": "TIMING_DIAGNOSTIC_ONLY",
+  "changes_to_scores": 0,
+  "human": false,
+  "scored": false,
+  "counts": {
+    "guitar": {
+      "rolls": 9,
+      "starts": 2743,
+      "flags": {},
+      "onsets_narrow_within_40": 9,
+      "onsets_wide_within_75": 9,
+      "pitch_within_100": 9
+    },
+    "mix": {
+      "rolls": 64,
+      "starts": 65812,
+      "flags": {
+        "pitch": 2,
+        "wide_onset": 2,
+        "short_half": 1
+      },
+      "onsets_narrow_within_40": 64,
+      "onsets_wide_within_75": 62,
+      "pitch_within_100": 62
+    },
+    "piano": {
+      "rolls": 9,
+      "starts": 1078,
+      "flags": {
+        "short_half": 1
+      },
+      "onsets_narrow_within_40": 9,
+      "onsets_wide_within_75": 9,
+      "pitch_within_100": 9
+    },
+    "scratch_score": {
+      "rolls": 6,
+      "starts": 254,
+      "flags": {
+        "few_onsets": 2,
+        "short_half": 4,
+        "few_pitched": 6,
+        "wide_onset": 2
+      },
+      "onsets_narrow_within_40": 4,
+      "onsets_wide_within_75": 2,
+      "pitch_within_100": 0
+    },
+    "vocal_score": {
+      "rolls": 11,
+      "starts": 1654,
+      "flags": {
+        "wide_onset": 2,
+        "pitch": 1
+      },
+      "onsets_narrow_within_40": 11,
+      "onsets_wide_within_75": 9,
+      "pitch_within_100": 10
+    }
+  },
+  "files": {
+    "method.json": "f67a8ed10a8c82df6312a164ebd68048148c529aab00d07e567522438103ccce",
+    "rolls.csv": "cf516485e2231642a653f86774c0a7e8d48fb8853cbaacc52092ba583b86c9da",
+    "profiles.json": "8cd3f4f8b2a62a0087e960d35f8bfc066cc1790a21e439d79669579a30928f0a"
+  }
+}

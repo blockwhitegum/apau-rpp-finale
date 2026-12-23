@@ -1,0 +1,5224 @@
+[
+  {
+    "id": "pe01",
+    "test": "permutation",
+    "decision": "s01 s02 s03",
+    "gross": 35.71,
+    "effective": 35.71,
+    "program_raw": 20.0,
+    "max_raw": 56.0,
+    "pending_range": [
+      20.0,
+      40.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_duck_events": 0.0,
+      "P2_protect_zones": 1.0,
+      "P3_handoff_timing": 0.0,
+      "P4_replay_fidelity": 1.0
+    },
+    "output": {
+      "automation.json": {
+        "schema": "automation.v1",
+        "master_gain_db": -3.0,
+        "segments": [
+          {
+            "stem": "s01.wav",
+            "start_s": 0,
+            "end_s": 12,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s02.wav",
+            "start_s": 12,
+            "end_s": 24.5,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s02.wav",
+            "start_s": 28,
+            "end_s": 39.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s03.wav",
+            "start_s": 49.6,
+            "end_s": 56.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s01.wav",
+            "start_s": 57.6,
+            "end_s": 66.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe01",
+    "test": "permutation",
+    "decision": "s01 s03 s02",
+    "gross": 45.73,
+    "effective": 45.73,
+    "program_raw": 25.61,
+    "max_raw": 56.0,
+    "pending_range": [
+      25.61,
+      69.61
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_duck_events": 0.4289,
+      "P2_protect_zones": 0.4191,
+      "P3_handoff_timing": 0.3952,
+      "P4_replay_fidelity": 1.0
+    },
+    "output": {
+      "automation.json": {
+        "schema": "automation.v1",
+        "master_gain_db": -3.0,
+        "segments": [
+          {
+            "stem": "s01.wav",
+            "start_s": 0,
+            "end_s": 12,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s03.wav",
+            "start_s": 12,
+            "end_s": 24.5,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s03.wav",
+            "start_s": 28,
+            "end_s": 39.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s02.wav",
+            "start_s": 49.6,
+            "end_s": 56.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s01.wav",
+            "start_s": 57.6,
+            "end_s": 66.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe01",
+    "test": "permutation",
+    "decision": "s02 s01 s03",
+    "gross": 42.92,
+    "effective": 31.87,
+    "program_raw": 24.04,
+    "max_raw": 56.0,
+    "pending_range": [
+      17.85,
+      37.85
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_duck_events": 0.3954,
+      "P2_protect_zones": 0.3713,
+      "P3_handoff_timing": 0.3867,
+      "P4_replay_fidelity": 1.0
+    },
+    "output": {
+      "automation.json": {
+        "schema": "automation.v1",
+        "master_gain_db": -3.0,
+        "segments": [
+          {
+            "stem": "s02.wav",
+            "start_s": 0,
+            "end_s": 12,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s01.wav",
+            "start_s": 12,
+            "end_s": 24.5,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s01.wav",
+            "start_s": 28,
+            "end_s": 39.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s03.wav",
+            "start_s": 49.6,
+            "end_s": 56.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s02.wav",
+            "start_s": 57.6,
+            "end_s": 66.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe01",
+    "test": "permutation",
+    "decision": "s02 s03 s01",
+    "gross": 99.16,
+    "effective": 99.16,
+    "program_raw": 55.53,
+    "max_raw": 56.0,
+    "pending_range": [
+      55.53,
+      99.53
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_duck_events": 0.991,
+      "P2_protect_zones": 1.0,
+      "P3_handoff_timing": 0.9819,
+      "P4_replay_fidelity": 1.0
+    },
+    "output": {
+      "automation.json": {
+        "schema": "automation.v1",
+        "master_gain_db": -3.0,
+        "segments": [
+          {
+            "stem": "s02.wav",
+            "start_s": 0,
+            "end_s": 12,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s03.wav",
+            "start_s": 12,
+            "end_s": 24.5,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s03.wav",
+            "start_s": 28,
+            "end_s": 39.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s01.wav",
+            "start_s": 49.6,
+            "end_s": 56.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s02.wav",
+            "start_s": 57.6,
+            "end_s": 66.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe01",
+    "test": "permutation",
+    "decision": "s03 s01 s02",
+    "gross": 13.0,
+    "effective": 13.0,
+    "program_raw": 7.28,
+    "max_raw": 56.0,
+    "pending_range": [
+      7.28,
+      27.28
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_duck_events": 0.0,
+      "P2_protect_zones": 0.205,
+      "P3_handoff_timing": 0.0,
+      "P4_replay_fidelity": 1.0
+    },
+    "output": {
+      "automation.json": {
+        "schema": "automation.v1",
+        "master_gain_db": -3.0,
+        "segments": [
+          {
+            "stem": "s03.wav",
+            "start_s": 0,
+            "end_s": 12,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s01.wav",
+            "start_s": 12,
+            "end_s": 24.5,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s01.wav",
+            "start_s": 28,
+            "end_s": 39.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s02.wav",
+            "start_s": 49.6,
+            "end_s": 56.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s03.wav",
+            "start_s": 57.6,
+            "end_s": 66.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe01",
+    "test": "permutation",
+    "decision": "s03 s02 s01",
+    "gross": 30.36,
+    "effective": 24.65,
+    "program_raw": 17.0,
+    "max_raw": 56.0,
+    "pending_range": [
+      13.8,
+      33.8
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_duck_events": 0.1568,
+      "P2_protect_zones": 0.4167,
+      "P3_handoff_timing": 0.2,
+      "P4_replay_fidelity": 1.0
+    },
+    "output": {
+      "automation.json": {
+        "schema": "automation.v1",
+        "master_gain_db": -3.0,
+        "segments": [
+          {
+            "stem": "s03.wav",
+            "start_s": 0,
+            "end_s": 12,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s02.wav",
+            "start_s": 12,
+            "end_s": 24.5,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s02.wav",
+            "start_s": 28,
+            "end_s": 39.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s01.wav",
+            "start_s": 49.6,
+            "end_s": 56.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s03.wav",
+            "start_s": 57.6,
+            "end_s": 66.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe01",
+    "test": "centroid_roles",
+    "decision": "s02 s03 s01",
+    "gross": 99.16,
+    "effective": 99.16,
+    "program_raw": 55.53,
+    "max_raw": 56.0,
+    "pending_range": [
+      55.53,
+      99.53
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_duck_events": 0.991,
+      "P2_protect_zones": 1.0,
+      "P3_handoff_timing": 0.9819,
+      "P4_replay_fidelity": 1.0
+    },
+    "output": {
+      "automation.json": {
+        "schema": "automation.v1",
+        "master_gain_db": -3.0,
+        "segments": [
+          {
+            "stem": "s02.wav",
+            "start_s": 0,
+            "end_s": 12,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s03.wav",
+            "start_s": 12,
+            "end_s": 24.5,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s03.wav",
+            "start_s": 28,
+            "end_s": 39.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s01.wav",
+            "start_s": 49.6,
+            "end_s": 56.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          },
+          {
+            "stem": "s02.wav",
+            "start_s": 57.6,
+            "end_s": 66.2,
+            "gain_db": -9.0,
+            "fade_in_ms": 60.0,
+            "fade_out_ms": 80.0
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a01 a02 a03 a04",
+    "gross": 8.59,
+    "effective": 8.59,
+    "program_raw": 5.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      5.5,
+      13.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.0,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a01 a02 a04 a03",
+    "gross": 31.09,
+    "effective": 31.09,
+    "program_raw": 19.9,
+    "max_raw": 64.0,
+    "pending_range": [
+      19.9,
+      55.9
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.3333,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a01 a03 a02 a04",
+    "gross": 8.59,
+    "effective": 8.59,
+    "program_raw": 5.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      5.5,
+      13.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.0,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a01 a03 a04 a02",
+    "gross": 58.59,
+    "effective": 58.59,
+    "program_raw": 37.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      37.5,
+      73.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.6667,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a01 a04 a02 a03",
+    "gross": 8.59,
+    "effective": 8.59,
+    "program_raw": 5.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      5.5,
+      13.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.0,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a01 a04 a03 a02",
+    "gross": 46.09,
+    "effective": 46.09,
+    "program_raw": 29.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      29.5,
+      65.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.3333,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a02 a01 a03 a04",
+    "gross": 31.09,
+    "effective": 31.09,
+    "program_raw": 19.9,
+    "max_raw": 64.0,
+    "pending_range": [
+      19.9,
+      55.9
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.3333,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a02 a01 a04 a03",
+    "gross": 43.59,
+    "effective": 43.59,
+    "program_raw": 27.9,
+    "max_raw": 64.0,
+    "pending_range": [
+      27.9,
+      63.9
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.6667,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a02 a03 a01 a04",
+    "gross": 8.59,
+    "effective": 8.59,
+    "program_raw": 5.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      5.5,
+      13.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.0,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a02 a03 a04 a01",
+    "gross": 31.09,
+    "effective": 31.09,
+    "program_raw": 19.9,
+    "max_raw": 64.0,
+    "pending_range": [
+      19.9,
+      55.9
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.3333,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a02 a04 a01 a03",
+    "gross": 8.59,
+    "effective": 8.59,
+    "program_raw": 5.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      5.5,
+      13.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.0,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a02 a04 a03 a01",
+    "gross": 8.59,
+    "effective": 8.59,
+    "program_raw": 5.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      5.5,
+      13.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.0,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a03 a01 a02 a04",
+    "gross": 45.55,
+    "effective": 45.55,
+    "program_raw": 29.15,
+    "max_raw": 64.0,
+    "pending_range": [
+      29.15,
+      65.15
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.3333,
+      "P2_structure_source": 0.5375,
+      "P3_seams_tail": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a03 a01 a04 a02",
+    "gross": 100.0,
+    "effective": 100.0,
+    "program_raw": 64.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      64.0,
+      100.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 1.0,
+      "P2_structure_source": 1.0,
+      "P3_seams_tail": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a03 a02 a01 a04",
+    "gross": 23.05,
+    "effective": 23.05,
+    "program_raw": 14.75,
+    "max_raw": 64.0,
+    "pending_range": [
+      14.75,
+      22.75
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.0,
+      "P2_structure_source": 0.5375,
+      "P3_seams_tail": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a03 a02 a04 a01",
+    "gross": 45.55,
+    "effective": 45.55,
+    "program_raw": 29.15,
+    "max_raw": 64.0,
+    "pending_range": [
+      29.15,
+      65.15
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.3333,
+      "P2_structure_source": 0.5375,
+      "P3_seams_tail": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a03 a04 a01 a02",
+    "gross": 60.55,
+    "effective": 60.55,
+    "program_raw": 38.75,
+    "max_raw": 64.0,
+    "pending_range": [
+      38.75,
+      74.75
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.3333,
+      "P2_structure_source": 0.5375,
+      "P3_seams_tail": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a03 a04 a02 a01",
+    "gross": 23.05,
+    "effective": 23.05,
+    "program_raw": 14.75,
+    "max_raw": 64.0,
+    "pending_range": [
+      14.75,
+      22.75
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.0,
+      "P2_structure_source": 0.5375,
+      "P3_seams_tail": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a04 a01 a02 a03",
+    "gross": 31.09,
+    "effective": 31.09,
+    "program_raw": 19.9,
+    "max_raw": 64.0,
+    "pending_range": [
+      19.9,
+      55.9
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.3333,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a04 a01 a03 a02",
+    "gross": 58.59,
+    "effective": 58.59,
+    "program_raw": 37.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      37.5,
+      73.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.6667,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a04 a02 a01 a03",
+    "gross": 8.59,
+    "effective": 8.59,
+    "program_raw": 5.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      5.5,
+      13.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.0,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a04 a02 a03 a01",
+    "gross": 8.59,
+    "effective": 8.59,
+    "program_raw": 5.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      5.5,
+      13.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.0,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a04 a03 a01 a02",
+    "gross": 46.09,
+    "effective": 46.09,
+    "program_raw": 29.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      29.5,
+      65.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.3333,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "permutation",
+    "decision": "a04 a03 a02 a01",
+    "gross": 8.59,
+    "effective": 8.59,
+    "program_raw": 5.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      5.5,
+      13.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.0,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "level_locks",
+    "decision": "a03 a01 a02 a04",
+    "gross": 45.55,
+    "effective": 45.55,
+    "program_raw": 29.15,
+    "max_raw": 64.0,
+    "pending_range": [
+      29.15,
+      65.15
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.3333,
+      "P2_structure_source": 0.5375,
+      "P3_seams_tail": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "centroid_locks",
+    "decision": "a01 a04 a03 a02",
+    "gross": 46.09,
+    "effective": 46.09,
+    "program_raw": 29.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      29.5,
+      65.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.3333,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "edge_locks",
+    "decision": "a03 a01 a04 a02",
+    "gross": 100.0,
+    "effective": 100.0,
+    "program_raw": 64.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      64.0,
+      100.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 1.0,
+      "P2_structure_source": 1.0,
+      "P3_seams_tail": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 672000,
+            "source_out": 960000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe02",
+    "test": "same_dsp2_only_public_locks",
+    "decision": "a01 a04 a03 a02",
+    "gross": 46.09,
+    "effective": 46.09,
+    "program_raw": 29.5,
+    "max_raw": 64.0,
+    "pending_range": [
+      29.5,
+      65.5
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_picture_locks": 0.3333,
+      "P2_structure_source": 0.075,
+      "P3_seams_tail": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 480,
+            "fade_out": 480
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 288000,
+            "gain_db": 0.0,
+            "fade_in": 480,
+            "fade_out": 480
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 480000,
+            "destination_in": 672000,
+            "gain_db": 0.0,
+            "fade_in": 480,
+            "fade_out": 480
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 288000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 480,
+            "fade_out": 480
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe04",
+    "test": "valley_alternate_safe_first",
+    "decision": "[1.84, 1.85, 1.26, 1.06, 10.0, 1.67, 2.04, 1.83, 2.45, 10.0, 1.29, 1.51, 3.66, 5.55, 11.99, 12.0, 2.84, 1.37, 4.29, 1.5, 12.01, 1.32, 6.66, 2.01, 12.0, 9.0]",
+    "gross": 15.37,
+    "effective": 9.22,
+    "program_raw": 11.07,
+    "max_raw": 72.0,
+    "pending_range": [
+      6.64,
+      34.64
+    ],
+    "rework": [
+      "RULE_B_VOCAL_LEAK:25.19s"
+    ],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_blocked_recall_f1": 0.2372,
+      "P2_safe_windows": 0.0,
+      "P3_decoy_exclusion": 0.2212
+    },
+    "output": {
+      "clearance.json": {
+        "schema": "clearance.v1",
+        "blocked_windows": [
+          {
+            "reel": "a01.wav",
+            "start_s": 1.84,
+            "end_s": 3.69,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 4.95,
+            "end_s": 6.01,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 16.01,
+            "end_s": 17.68,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 19.72,
+            "end_s": 21.55,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 24.0,
+            "end_s": 34.0,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 35.29,
+            "end_s": 36.8,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 40.46,
+            "end_s": 46.01,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 12.0,
+            "end_s": 14.84,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 16.21,
+            "end_s": 20.5,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 22.0,
+            "end_s": 34.01,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 35.33,
+            "end_s": 41.99,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 44.0,
+            "end_s": 56.0,
+            "reason_type": "lexical_vocal"
+          }
+        ],
+        "safe_windows": [
+          {
+            "reel": "a01.wav",
+            "start_s": 0,
+            "end_s": 1.84
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 3.69,
+            "end_s": 4.95
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 6.01,
+            "end_s": 16.01
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 17.68,
+            "end_s": 19.72
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 21.55,
+            "end_s": 24.0
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 34.0,
+            "end_s": 35.29
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 36.8,
+            "end_s": 40.46
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 46.01,
+            "end_s": 58.0
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 0,
+            "end_s": 12.0
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 14.84,
+            "end_s": 16.21
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 20.5,
+            "end_s": 22.0
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 34.01,
+            "end_s": 35.33
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 41.99,
+            "end_s": 44.0
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 56.0,
+            "end_s": 65.0
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe04",
+    "test": "valley_alternate_block_first",
+    "decision": "[1.84, 1.85, 1.26, 1.06, 10.0, 1.67, 2.04, 1.83, 2.45, 10.0, 1.29, 1.51, 3.66, 5.55, 11.99, 12.0, 2.84, 1.37, 4.29, 1.5, 12.01, 1.32, 6.66, 2.01, 12.0, 9.0]",
+    "gross": 16.3,
+    "effective": 9.62,
+    "program_raw": 11.73,
+    "max_raw": 72.0,
+    "pending_range": [
+      6.93,
+      34.93
+    ],
+    "rework": [
+      "RULE_B_VOCAL_LEAK:23.81s"
+    ],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_blocked_recall_f1": 0.2474,
+      "P2_safe_windows": 0.0,
+      "P3_decoy_exclusion": 0.2403
+    },
+    "output": {
+      "clearance.json": {
+        "schema": "clearance.v1",
+        "blocked_windows": [
+          {
+            "reel": "a01.wav",
+            "start_s": 0,
+            "end_s": 1.84,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 3.69,
+            "end_s": 4.95,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 6.01,
+            "end_s": 16.01,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 17.68,
+            "end_s": 19.72,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 21.55,
+            "end_s": 24.0,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 34.0,
+            "end_s": 35.29,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 36.8,
+            "end_s": 40.46,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 46.01,
+            "end_s": 58.0,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 0,
+            "end_s": 12.0,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 14.84,
+            "end_s": 16.21,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 20.5,
+            "end_s": 22.0,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 34.01,
+            "end_s": 35.33,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 41.99,
+            "end_s": 44.0,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 56.0,
+            "end_s": 65.0,
+            "reason_type": "lexical_vocal"
+          }
+        ],
+        "safe_windows": [
+          {
+            "reel": "a01.wav",
+            "start_s": 1.84,
+            "end_s": 3.69
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 4.95,
+            "end_s": 6.01
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 16.01,
+            "end_s": 17.68
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 19.72,
+            "end_s": 21.55
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 24.0,
+            "end_s": 34.0
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 35.29,
+            "end_s": 36.8
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 40.46,
+            "end_s": 46.01
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 12.0,
+            "end_s": 14.84
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 16.21,
+            "end_s": 20.5
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 22.0,
+            "end_s": 34.01
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 35.33,
+            "end_s": 41.99
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 44.0,
+            "end_s": 56.0
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe04",
+    "test": "valley_modal_length",
+    "decision": "[1.84, 1.85, 1.26, 1.06, 10.0, 1.67, 2.04, 1.83, 2.45, 10.0, 1.29, 1.51, 3.66, 5.55, 11.99, 12.0, 2.84, 1.37, 4.29, 1.5, 12.01, 1.32, 6.66, 2.01, 12.0, 9.0]",
+    "gross": 49.99,
+    "effective": 49.99,
+    "program_raw": 36.0,
+    "max_raw": 72.0,
+    "pending_range": [
+      36.0,
+      64.0
+    ],
+    "rework": [
+      "RULE_B_VOCAL_LEAK:29.01s"
+    ],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_blocked_recall_f1": 0.5714,
+      "P2_safe_windows": 0.0,
+      "P3_decoy_exclusion": 0.9998
+    },
+    "output": {
+      "clearance.json": {
+        "schema": "clearance.v1",
+        "blocked_windows": [
+          {
+            "reel": "a01.wav",
+            "start_s": 6.01,
+            "end_s": 16.01,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 24.0,
+            "end_s": 34.0,
+            "reason_type": "lexical_vocal"
+          }
+        ],
+        "safe_windows": [
+          {
+            "reel": "a01.wav",
+            "start_s": 0,
+            "end_s": 1.84
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 1.84,
+            "end_s": 3.69
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 3.69,
+            "end_s": 4.95
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 4.95,
+            "end_s": 6.01
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 16.01,
+            "end_s": 17.68
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 17.68,
+            "end_s": 19.72
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 19.72,
+            "end_s": 21.55
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 21.55,
+            "end_s": 24.0
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 34.0,
+            "end_s": 35.29
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 35.29,
+            "end_s": 36.8
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 36.8,
+            "end_s": 40.46
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 40.46,
+            "end_s": 46.01
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 46.01,
+            "end_s": 58.0
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 0,
+            "end_s": 12.0
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 12.0,
+            "end_s": 14.84
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 14.84,
+            "end_s": 16.21
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 16.21,
+            "end_s": 20.5
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 20.5,
+            "end_s": 22.0
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 22.0,
+            "end_s": 34.01
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 34.01,
+            "end_s": 35.33
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 35.33,
+            "end_s": 41.99
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 41.99,
+            "end_s": 44.0
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 44.0,
+            "end_s": 56.0
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 56.0,
+            "end_s": 65.0
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe04",
+    "test": "zero_alternate_safe_first",
+    "decision": "[6, 10, 8, 10, 12, 12.0, 12, 10, 12, 10, 12, 9.0]",
+    "gross": 86.59,
+    "effective": 86.59,
+    "program_raw": 62.35,
+    "max_raw": 72.0,
+    "pending_range": [
+      62.35,
+      90.35
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_blocked_recall_f1": 0.9091,
+      "P2_safe_windows": 0.9118,
+      "P3_decoy_exclusion": 0.7505
+    },
+    "output": {
+      "clearance.json": {
+        "schema": "clearance.v1",
+        "blocked_windows": [
+          {
+            "reel": "a01.wav",
+            "start_s": 6,
+            "end_s": 16,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 24,
+            "end_s": 34,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 46,
+            "end_s": 58.0,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 12,
+            "end_s": 22,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 34,
+            "end_s": 44,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 56,
+            "end_s": 65.0,
+            "reason_type": "lexical_vocal"
+          }
+        ],
+        "safe_windows": [
+          {
+            "reel": "a01.wav",
+            "start_s": 0,
+            "end_s": 6
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 16,
+            "end_s": 24
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 34,
+            "end_s": 46
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 0,
+            "end_s": 12
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 22,
+            "end_s": 34
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 44,
+            "end_s": 56
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe04",
+    "test": "zero_alternate_block_first",
+    "decision": "[6, 10, 8, 10, 12, 12.0, 12, 10, 12, 10, 12, 9.0]",
+    "gross": 0.0,
+    "effective": 0.0,
+    "program_raw": 0.0,
+    "max_raw": 72.0,
+    "pending_range": [
+      0.0,
+      28.0
+    ],
+    "rework": [
+      "RULE_B_VOCAL_LEAK:49.00s"
+    ],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_blocked_recall_f1": 0.0,
+      "P2_safe_windows": 0.0,
+      "P3_decoy_exclusion": 0.0
+    },
+    "output": {
+      "clearance.json": {
+        "schema": "clearance.v1",
+        "blocked_windows": [
+          {
+            "reel": "a01.wav",
+            "start_s": 0,
+            "end_s": 6,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 16,
+            "end_s": 24,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 34,
+            "end_s": 46,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 0,
+            "end_s": 12,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 22,
+            "end_s": 34,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 44,
+            "end_s": 56,
+            "reason_type": "lexical_vocal"
+          }
+        ],
+        "safe_windows": [
+          {
+            "reel": "a01.wav",
+            "start_s": 6,
+            "end_s": 16
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 24,
+            "end_s": 34
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 46,
+            "end_s": 58.0
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 12,
+            "end_s": 22
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 34,
+            "end_s": 44
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 56,
+            "end_s": 65.0
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe04",
+    "test": "zero_modal_length",
+    "decision": "[6, 10, 8, 10, 12, 12.0, 12, 10, 12, 10, 12, 9.0]",
+    "gross": 0.0,
+    "effective": 0.0,
+    "program_raw": 0.0,
+    "max_raw": 72.0,
+    "pending_range": [
+      0.0,
+      28.0
+    ],
+    "rework": [
+      "RULE_B_VOCAL_LEAK:49.00s"
+    ],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_blocked_recall_f1": 0.0,
+      "P2_safe_windows": 0.0,
+      "P3_decoy_exclusion": 0.0
+    },
+    "output": {
+      "clearance.json": {
+        "schema": "clearance.v1",
+        "blocked_windows": [
+          {
+            "reel": "a01.wav",
+            "start_s": 34,
+            "end_s": 46,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 46,
+            "end_s": 58.0,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 0,
+            "end_s": 12,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 22,
+            "end_s": 34,
+            "reason_type": "lexical_vocal"
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 44,
+            "end_s": 56,
+            "reason_type": "lexical_vocal"
+          }
+        ],
+        "safe_windows": [
+          {
+            "reel": "a01.wav",
+            "start_s": 0,
+            "end_s": 6
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 6,
+            "end_s": 16
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 16,
+            "end_s": 24
+          },
+          {
+            "reel": "a01.wav",
+            "start_s": 24,
+            "end_s": 34
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 12,
+            "end_s": 22
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 34,
+            "end_s": 44
+          },
+          {
+            "reel": "a02.wav",
+            "start_s": 56,
+            "end_s": 65.0
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe05",
+    "test": "equal_sections",
+    "decision": "C-G",
+    "gross": 68.98,
+    "effective": 68.98,
+    "program_raw": 38.63,
+    "max_raw": 56.0,
+    "pending_range": [
+      38.63,
+      82.63
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_mute_decisions": 0.8747,
+      "P2_keep_protection": 0.9599,
+      "P3_switch_timing": 0.1111,
+      "P4_monitor_sync": 1.0
+    },
+    "output": {
+      "switches.json": {
+        "schema": "switches.v1",
+        "mute_windows": [
+          {
+            "start_s": 6.8,
+            "end_s": 13.6,
+            "fade_in_ms": 40,
+            "fade_out_ms": 60
+          },
+          {
+            "start_s": 27.2,
+            "end_s": 34.0,
+            "fade_in_ms": 40,
+            "fade_out_ms": 60
+          },
+          {
+            "start_s": 47.6,
+            "end_s": 54.4,
+            "fade_in_ms": 40,
+            "fade_out_ms": 60
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe07",
+    "test": "relative_drop",
+    "decision": "two shows",
+    "gross": 46.4,
+    "effective": 46.4,
+    "program_raw": 33.41,
+    "max_raw": 72.0,
+    "pending_range": [
+      33.41,
+      61.41
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_release_times": 0.4074,
+      "P2_false_ending": 0.5,
+      "P3_ordering_delta": 0.5
+    },
+    "output": {
+      "release.json": {
+        "schema": "release.v1",
+        "shows": [
+          {
+            "show": "a01.wav",
+            "false_ending_s": 23.1,
+            "host_mic_s": 29.7,
+            "credit_cut_s": 31.7,
+            "full_fade_s": 35.3
+          },
+          {
+            "show": "a02.wav",
+            "false_ending_s": 21.2,
+            "host_mic_s": 31.9,
+            "credit_cut_s": 33.9,
+            "full_fade_s": 36.9
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a01 a02 a03 a04",
+    "gross": 28.75,
+    "effective": 28.75,
+    "program_raw": 18.4,
+    "max_raw": 64.0,
+    "pending_range": [
+      18.4,
+      54.4
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.3333,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a01 a02 a04 a03",
+    "gross": 56.25,
+    "effective": 56.25,
+    "program_raw": 36.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      36.0,
+      72.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.6667,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a01 a03 a02 a04",
+    "gross": 6.25,
+    "effective": 6.25,
+    "program_raw": 4.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      4.0,
+      12.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.0,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a01 a03 a04 a02",
+    "gross": 6.25,
+    "effective": 6.25,
+    "program_raw": 4.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      4.0,
+      12.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.0,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a01 a04 a02 a03",
+    "gross": 43.75,
+    "effective": 43.75,
+    "program_raw": 28.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      28.0,
+      64.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.3333,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a01 a04 a03 a02",
+    "gross": 6.25,
+    "effective": 6.25,
+    "program_raw": 4.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      4.0,
+      12.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.0,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a02 a01 a03 a04",
+    "gross": 6.25,
+    "effective": 6.25,
+    "program_raw": 4.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      4.0,
+      12.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.0,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a02 a01 a04 a03",
+    "gross": 43.75,
+    "effective": 43.75,
+    "program_raw": 28.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      28.0,
+      64.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.3333,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a02 a03 a01 a04",
+    "gross": 28.75,
+    "effective": 28.75,
+    "program_raw": 18.4,
+    "max_raw": 64.0,
+    "pending_range": [
+      18.4,
+      54.4
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.3333,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a02 a03 a04 a01",
+    "gross": 6.25,
+    "effective": 6.25,
+    "program_raw": 4.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      4.0,
+      12.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.0,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a02 a04 a01 a03",
+    "gross": 56.25,
+    "effective": 56.25,
+    "program_raw": 36.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      36.0,
+      72.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.6667,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a02 a04 a03 a01",
+    "gross": 6.25,
+    "effective": 6.25,
+    "program_raw": 4.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      4.0,
+      12.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.0,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a03 a01 a02 a04",
+    "gross": 6.25,
+    "effective": 6.25,
+    "program_raw": 4.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      4.0,
+      12.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.0,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a03 a01 a04 a02",
+    "gross": 6.25,
+    "effective": 6.25,
+    "program_raw": 4.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      4.0,
+      12.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.0,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a03 a02 a01 a04",
+    "gross": 41.25,
+    "effective": 41.25,
+    "program_raw": 26.4,
+    "max_raw": 64.0,
+    "pending_range": [
+      26.4,
+      62.4
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.6667,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a03 a02 a04 a01",
+    "gross": 28.75,
+    "effective": 28.75,
+    "program_raw": 18.4,
+    "max_raw": 64.0,
+    "pending_range": [
+      18.4,
+      54.4
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.3333,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a03 a04 a01 a02",
+    "gross": 28.75,
+    "effective": 28.75,
+    "program_raw": 18.4,
+    "max_raw": 64.0,
+    "pending_range": [
+      18.4,
+      54.4
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.3333,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a03 a04 a02 a01",
+    "gross": 6.25,
+    "effective": 6.25,
+    "program_raw": 4.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      4.0,
+      12.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.0,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a04 a01 a02 a03",
+    "gross": 59.37,
+    "effective": 59.37,
+    "program_raw": 38.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      38.0,
+      74.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.3333,
+      "P2_dual_song_structure": 0.5,
+      "P3_seams_and_title": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a04 a01 a03 a02",
+    "gross": 21.88,
+    "effective": 21.88,
+    "program_raw": 14.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      14.0,
+      22.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.0,
+      "P2_dual_song_structure": 0.5,
+      "P3_seams_and_title": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a04 a02 a01 a03",
+    "gross": 100.0,
+    "effective": 100.0,
+    "program_raw": 64.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      64.0,
+      100.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 1.0,
+      "P2_dual_song_structure": 1.0,
+      "P3_seams_and_title": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a04 a02 a03 a01",
+    "gross": 44.37,
+    "effective": 44.37,
+    "program_raw": 28.4,
+    "max_raw": 64.0,
+    "pending_range": [
+      28.4,
+      64.4
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.3333,
+      "P2_dual_song_structure": 0.5,
+      "P3_seams_and_title": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a04 a03 a01 a02",
+    "gross": 44.37,
+    "effective": 44.37,
+    "program_raw": 28.4,
+    "max_raw": 64.0,
+    "pending_range": [
+      28.4,
+      64.4
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.3333,
+      "P2_dual_song_structure": 0.5,
+      "P3_seams_and_title": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "permutation",
+    "decision": "a04 a03 a02 a01",
+    "gross": 21.88,
+    "effective": 21.88,
+    "program_raw": 14.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      14.0,
+      22.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.0,
+      "P2_dual_song_structure": 0.5,
+      "P3_seams_and_title": 0.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "level_locks",
+    "decision": "a01 a02 a03 a04",
+    "gross": 28.75,
+    "effective": 28.75,
+    "program_raw": 18.4,
+    "max_raw": 64.0,
+    "pending_range": [
+      18.4,
+      54.4
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.3333,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 0.4,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "centroid_locks",
+    "decision": "a04 a02 a01 a03",
+    "gross": 100.0,
+    "effective": 100.0,
+    "program_raw": 64.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      64.0,
+      100.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 1.0,
+      "P2_dual_song_structure": 1.0,
+      "P3_seams_and_title": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "edge_locks",
+    "decision": "a01 a04 a02 a03",
+    "gross": 43.75,
+    "effective": 43.75,
+    "program_raw": 28.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      28.0,
+      64.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 0.3333,
+      "P2_dual_song_structure": 0.0,
+      "P3_seams_and_title": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 576000,
+            "source_out": 960000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 960,
+            "fade_out": 960
+          }
+        ]
+      }
+    },
+    "measurements": null
+  },
+  {
+    "id": "pe10",
+    "test": "same_dsp2_only_public_locks",
+    "decision": "a04 a02 a01 a03",
+    "gross": 100.0,
+    "effective": 100.0,
+    "program_raw": 64.0,
+    "max_raw": 64.0,
+    "pending_range": [
+      64.0,
+      100.0
+    ],
+    "rework": [],
+    "status": "PENDING_REVIEW",
+    "caps": [],
+    "gates": [],
+    "program_atoms": {
+      "P1_relay_locks": 1.0,
+      "P2_dual_song_structure": 1.0,
+      "P3_seams_and_title": 1.0,
+      "P4_format_replay": 1.0
+    },
+    "output": {
+      "edits.json": {
+        "schema": "edl.v1",
+        "sample_rate": 48000,
+        "clips": [
+          {
+            "source": "a04.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 0,
+            "gain_db": 0.0,
+            "fade_in": 480,
+            "fade_out": 480
+          },
+          {
+            "source": "a02.wav",
+            "source_in": 0,
+            "source_out": 576000,
+            "destination_in": 576000,
+            "gain_db": 0.0,
+            "fade_in": 480,
+            "fade_out": 480
+          },
+          {
+            "source": "a01.wav",
+            "source_in": 0,
+            "source_out": 624000,
+            "destination_in": 1152000,
+            "gain_db": 0.0,
+            "fade_in": 480,
+            "fade_out": 480
+          },
+          {
+            "source": "a03.wav",
+            "source_in": 0,
+            "source_out": 384000,
+            "destination_in": 1776000,
+            "gain_db": 0.0,
+            "fade_in": 480,
+            "fade_out": 480
+          }
+        ]
+      }
+    },
+    "measurements": null
+  }
+]

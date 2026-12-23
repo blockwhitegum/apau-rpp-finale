@@ -1,0 +1,116 @@
+{
+  "a01": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a01.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a01s1": {
+        "notes": 9,
+        "mixed_rms_db": -19.084
+      }
+    }
+  },
+  "a02": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a02.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a02s1": {
+        "notes": 24,
+        "mixed_rms_db": -19.623
+      },
+      "a02s2": {
+        "notes": 36,
+        "mixed_rms_db": -19.919
+      },
+      "a02s3": {
+        "notes": 24,
+        "mixed_rms_db": -19.942
+      },
+      "a02s4": {
+        "notes": 36,
+        "mixed_rms_db": -18.886
+      }
+    }
+  },
+  "a03": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a03.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a03s1": {
+        "notes": 36,
+        "mixed_rms_db": -19.459
+      },
+      "a03s2": {
+        "notes": 27,
+        "mixed_rms_db": -19.331
+      }
+    }
+  },
+  "a04": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a04.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a04s1": {
+        "notes": 31,
+        "mixed_rms_db": -20.007
+      }
+    }
+  },
+  "a05": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a05.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a05s1": {
+        "notes": 6,
+        "mixed_rms_db": -19.936
+      },
+      "a05s2": {
+        "notes": 10,
+        "mixed_rms_db": -20.21
+      },
+      "a05s3": {
+        "notes": 8,
+        "mixed_rms_db": -19.97
+      }
+    }
+  },
+  "a06": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a06.wav"
+      }
+    ],
+    "measurements": {},
+    "signals": {
+      "a06s1": {
+        "notes": 7,
+        "mixed_rms_db": -25.679
+      }
+    }
+  }
+}

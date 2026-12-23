@@ -1,0 +1,14 @@
+**/__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.rpp*
+*.npz
+*.pt
+*.zip
+*.part
+*.tmp
+**/tmp/
+**/records/
+**/submission/
+delivery/recipes/

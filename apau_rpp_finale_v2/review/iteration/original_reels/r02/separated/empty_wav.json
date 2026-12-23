@@ -1,0 +1,92 @@
+{
+  "task": "r02",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 0.0,
+  "program_final_norm": 0.0,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "至少一个必要动作的得分不足一半",
+    "伴唱定音有缺漏，请核对进退提示",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "b5e12c3e115cd57a35280198151b1793bbec000c72df30b54967e91acc6428de",
+  "reference_id": "8dc5c61b4edef0a5f90f6c236e9dfbf77b2d4a00f5e9ab981284427dc52ff176",
+  "rubric_id": "6bf8f321ccc17cc186859cc9bb785f322694769d7cc641272d5ecdcb83096f4b",
+  "items": [
+    {
+      "id": "a01v1",
+      "roll": "a01",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a03v1",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a04v1",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a04v2",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a06v1",
+      "roll": "a06",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a07v2",
+      "roll": "a07",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    }
+  ],
+  "extra": [],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 11952000,
+    "peak_residual": 5.960464477539063e-08,
+    "rms_residual": 2.9374855391594065e-08
+  },
+  "program_points": 0.0,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    0.0,
+    12.0
+  ],
+  "control_name": "empty",
+  "wav_sha256": "d808391ee5bb6faf09d7fe8d6d24823d6c7ebb10fea0b3a5c5843b482f67dccd",
+  "review": "CONTROL_ONLY"
+}

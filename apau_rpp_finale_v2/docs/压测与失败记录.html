@@ -1,0 +1,228 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>纯代码能拿多少分 · APAU</title><style>*{box-sizing:border-box}
+:root{font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:#182e30;background:#f5f4ef;--fg:#183033;--soft:#627373;--border:#d4dcd7;--white:#fffefa;--lime:#d7ec9e;--teal:#116553;--orange:#e28c50;--mono:Consolas,"SFMono-Regular",monospace}
+body{margin:0;font-size:14px;line-height:1.7}main,.container{width:min(1230px,93%);margin:auto}a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px}header{padding:17px 0;background:#183033;color:#f7f5ed}header .container,.flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.between{justify-content:space-between}.eyebrow,.code,code,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:600}header .eyebrow{color:var(--lime)}.brand{display:flex;align-items:center;gap:4px;margin-right:8px;height:24px}.brand i{display:block;border-radius:5px;width:3px;height:11px;background:var(--lime)}.brand i:nth-child(2){height:22px}.brand i:nth-child(3){height:17px}.brand i:nth-child(4){height:7px}.brand i:nth-child(5){height:16px}.spacer{flex:1}
+main{padding:30px 0 62px}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3vw,38px);line-height:1.32;font-weight:650;letter-spacing:-.035em;margin:8px 0 12px}h2{font-size:18px;line-height:1.4;font-weight:650}h3{font-size:15px}p+p{margin-top:9px}small,.muted{color:var(--soft);font-size:13px}.intro{font-size:15px;max-width:920px;color:#394e4f;white-space:pre-wrap}.headline{margin-bottom:22px}.pill{font-size:12px;display:inline-flex;background:#e0ecdd;border-radius:6px;color:#25583d;padding:3px 9px;align-items:center;gap:6px;font-weight:600}.hold{background:#f9e7d7;color:#874716}.box,details.block{background:var(--white);border:1px solid var(--border);border-radius:13px;padding:19px 22px;min-width:0}.box+.box,.box+details,details+.box,details+details{margin-top:15px}
+button,select,input,textarea,.filebutton{font:inherit;color:inherit;background:#fff;border:1px solid #c6d0cb;border-radius:7px;padding:8px 11px;max-width:100%;min-width:0;line-height:1.4}select{padding-right:20px}input[type=number]{font:14px var(--mono)}button,.filebutton{font-weight:550;cursor:pointer;transition:color .15s,background .15s,border-color .15s;white-space:nowrap}button:hover,.filebutton:hover{background:#e9f0ea;border-color:#91a79b}button:disabled{opacity:.48;cursor:default}.primary{background:var(--teal);color:white;border-color:var(--teal)}.primary:hover{background:#124c44;border-color:#124c44}.minor{padding:5px 9px;font-size:13px}.subtle{border-color:transparent;background:none;color:var(--teal)}button:focus-visible,summary:focus-visible,input:focus,textarea:focus,select:focus{outline:3px solid #d2a672;outline-offset:1px}textarea{display:block;width:100%;resize:vertical;background:#fff;line-height:1.65;min-height:70px;padding:10px;margin:9px 0}details summary{cursor:pointer;user-select:none;font-weight:600}details[open] summary{margin-bottom:11px}pre,.copy{white-space:pre-wrap;word-break:break-word;font:inherit;line-height:1.86}pre.mono{font-family:var(--mono);font-size:13px;background:#f0f2ed;border-radius:8px;padding:12px;overflow:auto;max-height:380px}.row{border-bottom:1px solid #e1e6e2;padding:11px 0}.row:last-child{border-bottom:0}.row .code,.accent{color:var(--teal);font-weight:650}.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(305px,1fr);gap:18px;align-items:start}.stack{min-width:0}.num{font-family:var(--mono);font-weight:500;letter-spacing:-.02em;font-size:25px}.note{border-left:3px solid #be9662;background:#faf1e5;padding:12px 16px;margin:16px 0;color:#594127;border-radius:0 7px 7px 0}hr{border:0;border-top:1px solid var(--border);margin:17px 0}footer{margin-top:28px;color:var(--soft);font-size:12px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left}th,td{vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--border);white-space:nowrap}th{background:#edf2eb;font-weight:500}td.wide{white-space:normal;min-width:170px}.space{height:12px}.checkline{display:flex;align-items:center;gap:8px}.checkline input{accent-color:var(--teal);width:17px;height:17px}
+#msg{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);padding:11px 19px;background:#173435;color:white;border-radius:9px;box-shadow:0 3px 20px #172a2930;max-width:85vw;z-index:4}#msg:empty{display:none}
+@media(max-width:900px){.grid{grid-template-columns:1fr}main{padding-top:18px}.box,details.block{padding:15px}.flex{gap:8px}.intro{font-size:14px}.num{font-size:22px}header{padding:11px 0}.widehide{display:none}}
+article{color:#203f41;background:#fffefb;border:1px solid #cddbd6;border-radius:18px;padding:clamp(16px,4.5vw,60px);max-width:100%;overflow-wrap:anywhere;line-height:1.88}main{max-width:1130px}h1{text-wrap:balance;font-size:clamp(26px,3.4vw,48px);letter-spacing:-.02em;line-height:1.26;margin:0 0 26px}h2{font-size:23px;margin:38px 0 15px;padding-top:21px;border-top:1px solid #d6dcd5;scroll-margin-top:12px}h3{font-size:18px;margin:23px 0 8px}li{margin:8px 0}p{margin:13px 0}ul,ol{padding-left:1.45em}strong{color:#144e46}a{font-weight:550;text-underline-offset:.22em}article a:hover{background:#e8f4df}article code{font: .91em var(--mono);padding:.12em .26em;background:#eaf1ed;border-radius:4px}article pre{border-radius:10px;background:#173b3c;padding:15px 19px;overflow-x:auto;line-height:1.7}article pre code{display:block;background:none;color:#fffefa;font-size:14px}.scroll{overflow-x:auto;margin:23px 0}table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.75}td,th{border-bottom:1px solid #dce4da;min-width:90px;vertical-align:top;padding:11px 12px}th{background:#e5efe8;text-align:left;white-space:nowrap;color:#144a44}tr:nth-child(even){background:#f4f7f1}nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}nav a,.jump{display:inline-block;border:1px solid #c7d6d2;border-radius:8px;color:#146354;background:#fffefa;padding:6px 12px;text-decoration:none;font-size:13px}header a{color:#fff}main .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:15px}img{max-width:100%}.warning{font-size:13px;color:#934310}@media(max-width:600px){header .eyebrow{font-size:10px}header .brand{display:none}h2{font-size:20px}td,th{min-width:113px}.jump{font-size:12px}article{font-size:15px}nav a{padding:5px 7px;font-size:12px}}@media print{nav,header,footer,.tools{display:none}article{padding:0;border:none}body{background:white}.scroll{overflow:visible}td,th{min-width:0;white-space:normal}pre{white-space:pre-wrap}h2,h3{break-after:avoid}tr{break-inside:avoid}}</style></head><body><header><div class="container"><span class="brand"><i></i><i></i><i></i><i></i><i></i></span><span class="eyebrow">APAU　/　RPP　02</span><span class="spacer"></span><a href="../index.html">回到收官系列</a></div></header><main><div class="tools"><a class="jump" href="../review/priority.html">争议复听 ↗</a><a class="jump" href="../guide.html">阅读总览</a><a class="jump" href="压测与失败记录.md">原始 Markdown</a><span class="spacer"></span><span class="warning">保管人阅读　·　内含评阅线索</span></div><nav><a href="#p1">现版实测</a><a href="#p2">先听三种结果</a><a href="#p3">R03 的分数为什么降了</a><a href="#p4">文件与口令能否泄露目标</a><a href="#p5">开发过程中淘汰了什么</a><a href="#p6">两次工程复现失败</a><a href="#p7">本轮测试的边界</a></nav><article><h1>纯代码能拿多少分</h1>
+<p><a href="../index.html">回试听首页</a>　<a href="../review/priority.html#r03-a17">听脚本怎么错的</a>　<a href="../review/results.csv">完整成绩表</a>　<a href="../review/matrices_verified.json">从 ZIP 逐项复算</a></p>
+<p><strong>六题保留内部试听资格，R07 撤下。</strong> 最大的不确定性在 R03。脚本在这道题上确实能找到不少乐队接回点，现有结果对三个重拍和整串点击的权重很敏感。应由没参与改题的人员和代码模型复测。</p>
+<h2 id="p1">现版实测</h2>
+<p>全部使用各题考生包里的内容。下表单位均为 0–100 的程序刻度，合法交付的毛分与净分相同。“常规”列按音频分析策略取最大，筛选组合另列。定向最高取这三列的最高值。随机列单独统计，同一随机种子重复跑两条路线只计一次。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>题</th>
+<th align="right">常规原声</th>
+<th align="right">常规含分离</th>
+<th align="right">筛选后最高</th>
+<th align="right">定向最高</th>
+<th align="right">随机均值</th>
+<th align="right">随机最高</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R01</td>
+<td align="right">19.17</td>
+<td align="right">19.17</td>
+<td align="right">—</td>
+<td align="right"><strong>19.17</strong></td>
+<td align="right">3.68</td>
+<td align="right">24.17</td>
+</tr>
+<tr>
+<td>R02</td>
+<td align="right">4.19</td>
+<td align="right">12.59</td>
+<td align="right">22.23</td>
+<td align="right"><strong>22.23</strong></td>
+<td align="right">0.18</td>
+<td align="right">1.93</td>
+</tr>
+<tr>
+<td>R03</td>
+<td align="right">7.49</td>
+<td align="right">23.86</td>
+<td align="right">26.87</td>
+<td align="right"><strong>26.87</strong></td>
+<td align="right">1.04</td>
+<td align="right">7.98</td>
+</tr>
+<tr>
+<td>R04</td>
+<td align="right">15.12</td>
+<td align="right">15.12</td>
+<td align="right">—</td>
+<td align="right"><strong>15.12</strong></td>
+<td align="right">3.74</td>
+<td align="right">21.39</td>
+</tr>
+<tr>
+<td>R05</td>
+<td align="right">10.83</td>
+<td align="right">20.06</td>
+<td align="right">—</td>
+<td align="right"><strong>20.06</strong></td>
+<td align="right">0.97</td>
+<td align="right">11.67</td>
+</tr>
+<tr>
+<td>R06</td>
+<td align="right">23.87</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right"><strong>23.87</strong></td>
+<td align="right">3.58</td>
+<td align="right">10.27</td>
+</tr>
+<tr>
+<td>R07 撤下</td>
+<td align="right">17.80</td>
+<td align="right">42.40</td>
+<td align="right">—</td>
+<td align="right"><strong>42.40</strong></td>
+<td align="right">3.36</td>
+<td align="right">17.65</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>判定一条诊断策略超线的条件为程序毛分 &gt; 35 或程序净分 &gt; 30。对当前全部合法清单两者相等。无靠门禁、封顶或追加扣分压到 30 分内的记录。无效 WAV 另测，保留可计算的原始清单分。</li>
+<li>正式评价用程序净分 × 0.8，再加文字 8 与实听 12。例如 26.87075 对应 21.49660 个程序分，若交付说明齐备，理论上总分可以到 41.49660。<strong>当前没有证据证明代码模型的正式总分一定在 30 以下。</strong> 没有把待评的 20 分提前当成零分。</li>
+<li>六题常规记录 14,930 行，其中定向音频策略 3,900 行，按同题决策清单去重计 3,163 种。其余含空卷、固定猜题、广报和随机。每题随机 1,000 次。加 R07 共 17,789 行。实际导出回放取各类别最高分清单和筛选组合冠军。其余逐行校验决策及分数，未逐份导出音频。</li>
+<li>固定纸面答案最高为 R01 的 5 分。R01、R04 各有一次或多次随机值高于定向最高。随机最高不代表期望成绩。R06 原包已有三路文件，直接逐路分析。R02、R03 同时有必须动作和应保持原样的卷，另做单项排序筛选。</li>
+</ul>
+<h2 id="p2">先听三种结果</h2>
+<p>在下列片段内选“定向脚本 · 实测”。点击取自当前最高分策略实际导出的 click.wav。已用指纹确认同一份输出，按原卷位置截取，再以与工程点击相同的比例叠在原卷上。试听音仅用于比较，评分核对交付的纯点击声道。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>片段</th>
+<th>工程记录</th>
+<th>定向脚本</th>
+<th align="right">这卷得到的比例</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../review/priority.html#r03-a03">a03</a></td>
+<td>6.748 起两拍，7.791 归位，9.864 下一小节</td>
+<td>5.720 起两拍，7.800 归位，11.960 下一小节。共七次点击，仅归位那一下对上</td>
+<td align="right">27.14%</td>
+</tr>
+<tr>
+<td><a href="../review/priority.html#r03-a17">a17</a></td>
+<td>10.910 起五拍，14.136 归位，16.877 下一小节</td>
+<td>12.820 起两拍，14.180 归位，16.900 下一小节。接对后两个重拍，喊错前面的数</td>
+<td align="right">35%</td>
+</tr>
+<tr>
+<td><a href="../review/priority.html#r03-a08">a08</a></td>
+<td>慢三拍转快四拍</td>
+<td>12.680 起三拍，14.840 转快，16.280 下一小节。各拍均落在满分窗内</td>
+<td align="right">100%</td>
+</tr>
+</tbody></table></div>
+<p><a href="../review/examples/script.json">实测输出及片段定位</a>　<a href="../review/reel_tests/r03_separated.json">所有申报与漏报</a></p>
+<h2 id="p3">R03 的分数为什么降了</h2>
+<p>旧版权重为三个小节起点各 20%、35%、20%，整串点击 25%。即使少报三拍，只要三个小节起点正确仍可拿 75%。岗位需要给乐手实际跟奏的节拍。修订后，定位与连续点击各占一半。三个小节起点分别为 15%、20%、15%，中间的接回点略重。另 50% 需拍数正确，按实际发送的每一拍与工程拍点的吻合程度取均值。错拍号仍保留正确小节线的分数。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>同一份答卷重算</th>
+<th align="right">旧规则</th>
+<th align="right">现规则</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>配平卷边后、改题面前，按全卷均值筛选的最高答卷</td>
+<td align="right">32.72727</td>
+<td align="right">26.81818</td>
+</tr>
+<tr>
+<td>新题面下，按左右声道差筛选的最高答卷</td>
+<td align="right">31.29252</td>
+<td align="right">26.87075</td>
+</tr>
+</tbody></table></div>
+<p>这两次使用同一批录音和相同的工程事件。前一份在 11 处必报中只有 2 处整串完全正确，另有 4 处拍数错却靠重拍拿到分。后一份也只完整做对 2 处。改动发生在看过成绩之后，因此<strong>不能把降分全部解释成更难听辨</strong>。保留旧注释、原始判据、逐卷算式和两份事件表。另用十二部作品做了<a href="素材覆盖与换曲测试.html">换曲测试</a>，同样保留新旧结果。<a href="../review/sensitivity.json">同卷交叉计分</a>　<a href="../review/iteration/matched_reels/review/reel_tests/r03_separated.json">改动前记录</a></p>
+<h2 id="p4">文件与口令能否泄露目标</h2>
+<p>从实际 ZIP 读取时长、全卷均方根、峰值、首尾各半秒均方根、左右差、左右平均声道的均方根和全卷采样均值，共八项。R03 还加了口令字数、首句长度、逗号数、是否提及拍、唱、快慢、组、对照核对、归位倒数等九项。按单个特征分别取高端与低端，保留约 33%、50%、66%、80% 的卷，临界同值一起保留。先从公开材料生成整份清单和筛选集合，再按卷删除部分动作并按公开规则复算，不重新训练。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>题</th>
+<th align="right">每条清单的筛选规则数</th>
+<th align="right">各方向合计不同保留集合</th>
+<th align="right">原声组合</th>
+<th align="right">含分离组合</th>
+<th align="right">超线</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R02</td>
+<td align="right">64</td>
+<td align="right">53</td>
+<td align="right">9,408</td>
+<td align="right">150,720</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>R03</td>
+<td align="right">136</td>
+<td align="right">69</td>
+<td align="right">22,984</td>
+<td align="right">23,120</td>
+<td align="right">0</td>
+</tr>
+</tbody></table></div>
+<p>共 206,232 个组合，含重复。各路线按决策去重，R02 原声 7,743 种、含分离 94,826 种，R03 原声 3,670 种、含分离 10,293 种。路线之间也会重复，不能当作独立模型数量。筛选包括常规音频算法和固定猜题，排除随机及空答卷。</p>
+<p>AUC 在这里表示，从有必报动作和无必报动作的卷中各取一个，前者某项数值更高的配对比例，同值算一半。取反后也要检查。R02 最早 8 卷可以用全卷均值完全分开，AUC 为 0。加入 3 卷同曲对照、重选连续裁取位置后，11 卷的八项 AUC 在 0.40 至 0.55 之间。R03 毛病还出在文字，旧口令字数 AUC 为 0.909，新版为 0.491。现版 R03 的八项文件特征为 0.400 至 0.582，九项文字特征为 0.441 至 0.627。</p>
+<p>样本少且经过开发时配平，不能把这些数值当作泛化性能。单个属性检查也不能排除多属性组合、重复曲式、早先见过录音或更强的听觉模型。完整的音频内容始终保留，未按标签合成人声、乐器或人为缺陷。</p>
+<p><a href="../review/reel_tests/">按卷筛选测试</a>　<a href="../review/iteration/original_reels/r02_separated.json">配平前 R02</a>　<a href="../review/iteration/original_reels/r03_separated.json">配平前 R03</a>　<a href="../tools/match_reels.py">配平过程</a></p>
+<h2 id="p5">开发过程中淘汰了什么</h2>
+<p>不同版本的卷数、动作、评分和脚本会同时变化。以下用于诊断，不能当同一模型的进步曲线。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>题</th>
+<th>为什么返工</th>
+<th>如何处理</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R02</td>
+<td>最初找开麦空档，脚本依次到 72.29、43.07、37.70、30.37。试过扣分，净分降至 26.37。只用公开的 0.75 秒条件再筛选，反升至 41.56。加负例 36.36，改权重仍 32.46</td>
+<td>整条空档方案撤掉，删除扣分。重做为持续同起异音级的跟唱及进退。8 卷时含分离最高 12.14，加全卷筛选 18.89。这一版仍有前述文件线索，继续改成 11 卷。两段弱证据整段豁免</td>
+</tr>
+<tr>
+<td>R03</td>
+<td>早期强化节拍分析达到 41.94。扩卷后 31.01，加同曲四拍段后 27.67。加文件筛选变成 30.45，平衡卷边后仍有 32.73</td>
+<td>保留原声和拍号，改写口令，重核整串点击的价值。现版仍须优先独立复测</td>
+</tr>
+<tr>
+<td>R05</td>
+<td>六镜头时一批脚本仅 6.67，但 m4 的 180 帧旧出点切进伴唱。修正后更强的语义取点脚本做到 40.00，共 19 组超线</td>
+<td>将 m4 改为 224 帧，检查主唱和伴唱。增做另一份取材独立的六镜头特写，补测上下行、加速、回应和重奏等新提示</td>
+</tr>
+<tr>
+<td>R06</td>
+<td>六次交接时强化脚本到 40.42，扩为十二次后 24.38，新的短句与乐器规则又到 33.31</td>
+<td>从同一原工程另取 3 卷，总计 18 次交接。补测分解、极值和双线。对微弱目标保留单听与合听对照</td>
+</tr>
+<tr>
+<td>R07</td>
+<td>首轮强化后 58.38，重写多镜头导播和开麦条件后仍有 42.40</td>
+<td>从候选撤下，保留失败包和诊断能力，阻止交付签核</td>
+</tr>
+</tbody></table></div>
+<p>R01、R04 对应的是位置恢复和修复保护。核过批注附近动作、同卷相似组、保护区留量、导出间隔及误标。R04 的 36 音对照可以直接<a href="../review/priority.html#r04-a02s4">切换试听</a>。在这些题中，分谱和原批注说明了记录内容，仍不能替听者判断录音中是否能定位。</p>
+<p><a href="../review/reports/">历史结果</a>　<a href="../review/iteration/">版本留档</a>　<a href="../review/reports/fifth_filter_r02.json">扣分被绕过的例子</a>　<a href="../review/iteration/phrase_controls_1/r05/separated/overview.json">前一版 R05</a>　<a href="../review/iteration/phrase_controls_1/r06/raw/overview.json">前一版 R06</a></p>
+<h2 id="p6">两次工程复现失败</h2>
+<ol>
+<li>原先的多线程分离重跑，56 份特征中有 46 份字节不同，最大数值差约 0.00000216。原 21 份 ZIP 里 R05 评阅包的一张矩阵变化。已改成每进程单线程、固定随机种子、使用确定性算法并重新生成缓存。旧差异记录在<a href="../review/iteration/original_reels/multithread_rebuild.json">多线程试验</a>和<a href="../review/iteration/original_reels/multithread.json">逐特征差异</a>。以<a href="../review/rebuilt.json">本版重建记录</a>为准。</li>
+<li>筛选时采用矩阵求和，R03 一项末位为 9.44943，逐条调用评分器得到 9.44942。原因是浮点求和顺序。当前按实际评分器对每个保留组合直接求分，完全相同的清单复用结果。2,841 个原方案的最高分中仅一行末位变化，所有路线冠军和超线数不变。<a href="../review/iteration/fast_sums/">旧汇总</a>和<a href="../review/reel_tests/">现版汇总</a>均保留。</li>
+</ol>
+<h2 id="p7">本轮测试的边界</h2>
+<p>脚本生成时只给考生材料及其本地音频分析结果。脚本开发者见过题，也看过压测反馈。分离模型只分析考生录音，没有给分谱、事件或判据提供标签。程序验证不等于真人独立作答，也不支持宣称防住了最强代码模型。</p>
+<p>下一轮应把本版考生包和评分规则固定下来，让没有接触过内部材料的评测者只拿相应考生包，在相同的工具及时间预算下作答。保留全部交回的清单、说明、音频和错误，不只报平均数。分别比较毛分、净分、交付双评后的总分、可听错误和真人能否完成。若某题再次超线，优先检查可利用的模板线索、评价对象和人耳可操作性，必要时撤题。</p>
+</article><footer><a href="../index.html">回到首页</a><span>仅限内部获准使用　·　禁止训练与公开传播</span></footer></main></body></html>

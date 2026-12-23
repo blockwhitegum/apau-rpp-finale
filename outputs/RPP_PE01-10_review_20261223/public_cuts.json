@@ -1,0 +1,318 @@
+{
+  "pe02": {
+    "order": [
+      "a01.wav",
+      "a04.wav",
+      "a03.wav",
+      "a02.wav"
+    ],
+    "spectral_centroid_hz": {
+      "a01.wav": 1324.8730585125788,
+      "a02.wav": 1388.5135241861856,
+      "a03.wav": 1357.5126597744454,
+      "a04.wav": 1349.531107277071
+    },
+    "cuts_s": [
+      0.0,
+      6.0,
+      14.0,
+      24.0,
+      30.0
+    ],
+    "clips": [
+      {
+        "source": "a01.wav",
+        "source_in": 0,
+        "source_out": 288000,
+        "destination_in": 0,
+        "gain_db": 0.0,
+        "fade_in": 480,
+        "fade_out": 480
+      },
+      {
+        "source": "a04.wav",
+        "source_in": 0,
+        "source_out": 384000,
+        "destination_in": 288000,
+        "gain_db": 0.0,
+        "fade_in": 480,
+        "fade_out": 480
+      },
+      {
+        "source": "a03.wav",
+        "source_in": 0,
+        "source_out": 480000,
+        "destination_in": 672000,
+        "gain_db": 0.0,
+        "fade_in": 480,
+        "fade_out": 480
+      },
+      {
+        "source": "a02.wav",
+        "source_in": 0,
+        "source_out": 288000,
+        "destination_in": 1152000,
+        "gain_db": 0.0,
+        "fade_in": 480,
+        "fade_out": 480
+      }
+    ],
+    "scorer": {
+      "task_id": "pe02",
+      "fixture": false,
+      "hard_fail": false,
+      "status": "PENDING_REVIEW",
+      "program_weight": 64.0,
+      "program_raw": 29.5,
+      "program_gross_norm": 46.09,
+      "program_after_requires_norm": 46.09,
+      "program_final_norm": 46.09,
+      "pending_weight": 36.0,
+      "gross_uncascaded": null,
+      "gross_upper_bound": 65.5,
+      "after_requires": null,
+      "after_deductions": null,
+      "after_caps": null,
+      "final_score": null,
+      "fixture_final_score": null,
+      "pending_range": [
+        29.5,
+        65.5
+      ],
+      "deductions_triggered": [],
+      "caps_triggered": [],
+      "gates_triggered": [],
+      "rework_reasons": [],
+      "atoms": [
+        {
+          "id": "P1_picture_locks",
+          "group": "P1",
+          "channel": "PROGRAM",
+          "weight": 24.0,
+          "raw_credit": 0.3333,
+          "effective_credit": 0.3333,
+          "cascade_blocked_by": null,
+          "detail": "lock_score=0.333, opening_ok=False, micro=0"
+        },
+        {
+          "id": "P2_structure_source",
+          "group": "P2",
+          "channel": "PROGRAM",
+          "weight": 20.0,
+          "raw_credit": 0.075,
+          "effective_credit": 0.075,
+          "cascade_blocked_by": null,
+          "detail": "used=['a01.wav', 'a02.wav', 'a03.wav', 'a04.wav'], cov_s=30.00, order_ok=0.0"
+        },
+        {
+          "id": "P3_seams_tail",
+          "group": "P3",
+          "channel": "PROGRAM",
+          "weight": 16.0,
+          "raw_credit": 1.0,
+          "effective_credit": 1.0,
+          "cascade_blocked_by": null,
+          "detail": "max_fade_ms=10.0, tail_ok=1.0, stacked_s=0.00"
+        },
+        {
+          "id": "P4_format_replay",
+          "group": "P4",
+          "channel": "PROGRAM",
+          "weight": 4.0,
+          "raw_credit": 1.0,
+          "effective_credit": 1.0,
+          "cascade_blocked_by": null,
+          "detail": "{\"ok\": true, \"gain\": 1.0, \"residual_db\": -151.42, \"len_diff_ms\": 0.0}"
+        },
+        {
+          "id": "T1_edit_rationale",
+          "group": "T1",
+          "channel": "TEXT",
+          "weight": 8.0,
+          "raw_credit": null,
+          "effective_credit": null,
+          "cascade_blocked_by": null,
+          "detail": ""
+        },
+        {
+          "id": "H1_picture_sync",
+          "group": "H1",
+          "channel": "HUMAN-AUDIO",
+          "weight": 16.0,
+          "raw_credit": null,
+          "effective_credit": null,
+          "cascade_blocked_by": null,
+          "detail": ""
+        },
+        {
+          "id": "H2_seam_natural",
+          "group": "H2",
+          "channel": "HUMAN-AUDIO",
+          "weight": 12.0,
+          "raw_credit": null,
+          "effective_credit": null,
+          "cascade_blocked_by": null,
+          "detail": ""
+        }
+      ]
+    }
+  },
+  "pe10": {
+    "order": [
+      "a04.wav",
+      "a02.wav",
+      "a01.wav",
+      "a03.wav"
+    ],
+    "spectral_centroid_hz": {
+      "a01.wav": 989.2065496600665,
+      "a02.wav": 932.6175861180232,
+      "a03.wav": 1132.5488564006575,
+      "a04.wav": 890.4950071728138
+    },
+    "cuts_s": [
+      0.0,
+      12.0,
+      24.0,
+      37.0,
+      45.0
+    ],
+    "clips": [
+      {
+        "source": "a04.wav",
+        "source_in": 0,
+        "source_out": 576000,
+        "destination_in": 0,
+        "gain_db": 0.0,
+        "fade_in": 480,
+        "fade_out": 480
+      },
+      {
+        "source": "a02.wav",
+        "source_in": 0,
+        "source_out": 576000,
+        "destination_in": 576000,
+        "gain_db": 0.0,
+        "fade_in": 480,
+        "fade_out": 480
+      },
+      {
+        "source": "a01.wav",
+        "source_in": 0,
+        "source_out": 624000,
+        "destination_in": 1152000,
+        "gain_db": 0.0,
+        "fade_in": 480,
+        "fade_out": 480
+      },
+      {
+        "source": "a03.wav",
+        "source_in": 0,
+        "source_out": 384000,
+        "destination_in": 1776000,
+        "gain_db": 0.0,
+        "fade_in": 480,
+        "fade_out": 480
+      }
+    ],
+    "scorer": {
+      "task_id": "pe10",
+      "fixture": false,
+      "hard_fail": false,
+      "status": "PENDING_REVIEW",
+      "program_weight": 64.0,
+      "program_raw": 64.0,
+      "program_gross_norm": 100.0,
+      "program_after_requires_norm": 100.0,
+      "program_final_norm": 100.0,
+      "pending_weight": 36.0,
+      "gross_uncascaded": null,
+      "gross_upper_bound": 100.0,
+      "after_requires": null,
+      "after_deductions": null,
+      "after_caps": null,
+      "final_score": null,
+      "fixture_final_score": null,
+      "pending_range": [
+        64.0,
+        100.0
+      ],
+      "deductions_triggered": [],
+      "caps_triggered": [],
+      "gates_triggered": [],
+      "rework_reasons": [],
+      "atoms": [
+        {
+          "id": "P1_relay_locks",
+          "group": "P1",
+          "channel": "PROGRAM",
+          "weight": 24.0,
+          "raw_credit": 1.0,
+          "effective_credit": 1.0,
+          "cascade_blocked_by": null,
+          "detail": "lock_score=1.000, opening_ok=True, micro=0"
+        },
+        {
+          "id": "P2_dual_song_structure",
+          "group": "P2",
+          "channel": "PROGRAM",
+          "weight": 20.0,
+          "raw_credit": 1.0,
+          "effective_credit": 1.0,
+          "cascade_blocked_by": null,
+          "detail": "dur_a=24.00s, dur_b=21.00s, used=['a01.wav', 'a02.wav', 'a03.wav', 'a04.wav'], order_ok=1.0"
+        },
+        {
+          "id": "P3_seams_and_title",
+          "group": "P3",
+          "channel": "PROGRAM",
+          "weight": 16.0,
+          "raw_credit": 1.0,
+          "effective_credit": 1.0,
+          "cascade_blocked_by": null,
+          "detail": "max_fade_ms=10.0, tail_ok=1.0, stacked_s=0.00"
+        },
+        {
+          "id": "P4_format_replay",
+          "group": "P4",
+          "channel": "PROGRAM",
+          "weight": 4.0,
+          "raw_credit": 1.0,
+          "effective_credit": 1.0,
+          "cascade_blocked_by": null,
+          "detail": "{\"ok\": true, \"gain\": 1.0, \"residual_db\": -155.23, \"len_diff_ms\": 0.0}"
+        },
+        {
+          "id": "T1_relay_rationale",
+          "group": "T1",
+          "channel": "TEXT",
+          "weight": 8.0,
+          "raw_credit": null,
+          "effective_credit": null,
+          "cascade_blocked_by": null,
+          "detail": ""
+        },
+        {
+          "id": "H1_narrative_sync",
+          "group": "H1",
+          "channel": "HUMAN-AUDIO",
+          "weight": 16.0,
+          "raw_credit": null,
+          "effective_credit": null,
+          "cascade_blocked_by": null,
+          "detail": ""
+        },
+        {
+          "id": "H2_transition_tail",
+          "group": "H2",
+          "channel": "HUMAN-AUDIO",
+          "weight": 12.0,
+          "raw_credit": null,
+          "effective_credit": null,
+          "cascade_blocked_by": null,
+          "detail": ""
+        }
+      ]
+    }
+  }
+}

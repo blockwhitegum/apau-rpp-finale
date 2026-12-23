@@ -1,0 +1,1455 @@
+{
+  "a01": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a01.wav"
+      },
+      {
+        "label": "配套伴奏 · 校时后",
+        "path": "listen/a01_music.wav"
+      },
+      {
+        "label": "配平差值 · 含串音",
+        "path": "listen/a01_residual.wav"
+      },
+      {
+        "label": "工程进退提示",
+        "path": "listen/a01_preview.wav"
+      }
+    ],
+    "measurements": {
+      "lag_samples": 0,
+      "paired_check_lag": 0,
+      "ncc": 0.87769,
+      "gain": 5.261136316162435,
+      "preview_gain": 0.2913933656833167
+    },
+    "signals": {
+      "a01v1": [
+        {
+          "role": "lead",
+          "pc": 6,
+          "support_slices_db": [
+            -1.48,
+            0.0
+          ],
+          "edge": "first",
+          "line": 24235,
+          "duration_s": 0.2308,
+          "pair_diff_dbfs": -14.746,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              6,
+              5,
+              1,
+              4
+            ]
+          },
+          "side": {
+            "relative_db": -4.32,
+            "rank": 9,
+            "classes": [
+              0,
+              2,
+              8,
+              5
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 1,
+          "support_slices_db": [
+            -1.96,
+            -3.03
+          ],
+          "edge": "first",
+          "line": 22988,
+          "duration_s": 0.2308,
+          "pair_diff_dbfs": -14.746,
+          "mid": {
+            "relative_db": -5.97,
+            "rank": 3,
+            "classes": [
+              6,
+              5,
+              1,
+              4
+            ]
+          },
+          "side": {
+            "relative_db": -2.76,
+            "rank": 6,
+            "classes": [
+              0,
+              2,
+              8,
+              5
+            ]
+          }
+        },
+        {
+          "role": "lead",
+          "pc": 6,
+          "support_slices_db": [
+            0.0
+          ],
+          "edge": "last",
+          "line": 24267,
+          "duration_s": 0.0769,
+          "pair_diff_dbfs": -13.655,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              6,
+              7,
+              5,
+              1
+            ]
+          },
+          "side": {
+            "relative_db": -2.7,
+            "rank": 10,
+            "classes": [
+              2,
+              4,
+              1,
+              9
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 1,
+          "support_slices_db": [
+            -2.13
+          ],
+          "edge": "last",
+          "line": 23020,
+          "duration_s": 0.0769,
+          "pair_diff_dbfs": -13.655,
+          "mid": {
+            "relative_db": -8.07,
+            "rank": 4,
+            "classes": [
+              6,
+              7,
+              5,
+              1
+            ]
+          },
+          "side": {
+            "relative_db": -0.79,
+            "rank": 3,
+            "classes": [
+              2,
+              4,
+              1,
+              9
+            ]
+          }
+        }
+      ],
+      "a01v2": [
+        {
+          "role": "lead",
+          "pc": 1,
+          "support_slices_db": [
+            -2.25
+          ],
+          "edge": "first",
+          "line": 24275,
+          "duration_s": 0.1538,
+          "pair_diff_dbfs": -13.875,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              1,
+              0,
+              6,
+              8
+            ]
+          },
+          "side": {
+            "relative_db": -1.51,
+            "rank": 2,
+            "classes": [
+              8,
+              1,
+              0,
+              11
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 9,
+          "support_slices_db": [
+            -6.72
+          ],
+          "edge": "first",
+          "line": 23022,
+          "duration_s": 0.1538,
+          "pair_diff_dbfs": -13.875,
+          "mid": {
+            "relative_db": -10.56,
+            "rank": 8,
+            "classes": [
+              1,
+              0,
+              6,
+              8
+            ]
+          },
+          "side": {
+            "relative_db": -6.25,
+            "rank": 11,
+            "classes": [
+              8,
+              1,
+              0,
+              11
+            ]
+          }
+        },
+        {
+          "role": "lead",
+          "pc": 8,
+          "support_slices_db": [
+            0.0
+          ],
+          "edge": "last",
+          "line": 24335,
+          "duration_s": 0.1538,
+          "pair_diff_dbfs": -13.412,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              8,
+              7,
+              1,
+              3
+            ]
+          },
+          "side": {
+            "relative_db": -2.0,
+            "rank": 2,
+            "classes": [
+              7,
+              8,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 4,
+          "support_slices_db": [
+            -20.7
+          ],
+          "edge": "last",
+          "line": 23082,
+          "duration_s": 0.1538,
+          "pair_diff_dbfs": -13.412,
+          "mid": {
+            "relative_db": -20.21,
+            "rank": 11,
+            "classes": [
+              8,
+              7,
+              1,
+              3
+            ]
+          },
+          "side": {
+            "relative_db": -21.6,
+            "rank": 10,
+            "classes": [
+              7,
+              8,
+              0,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "a02": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a02.wav"
+      },
+      {
+        "label": "配套伴奏 · 校时后",
+        "path": "listen/a02_music.wav"
+      },
+      {
+        "label": "配平差值 · 含串音",
+        "path": "listen/a02_residual.wav"
+      },
+      {
+        "label": "工程进退提示",
+        "path": "listen/a02_preview.wav"
+      }
+    ],
+    "measurements": {
+      "lag_samples": 8131,
+      "paired_check_lag": 0,
+      "ncc": 0.88925,
+      "gain": 0.9140306585757885,
+      "preview_gain": 0.24553531972768472
+    },
+    "signals": {}
+  },
+  "a03": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a03.wav"
+      },
+      {
+        "label": "配套伴奏 · 校时后",
+        "path": "listen/a03_music.wav"
+      },
+      {
+        "label": "配平差值 · 含串音",
+        "path": "listen/a03_residual.wav"
+      },
+      {
+        "label": "工程进退提示",
+        "path": "listen/a03_preview.wav"
+      }
+    ],
+    "measurements": {
+      "lag_samples": 0,
+      "paired_check_lag": 0,
+      "ncc": 0.89877,
+      "gain": 0.946019146977322,
+      "preview_gain": 0.3315278959320646
+    },
+    "signals": {}
+  },
+  "a04": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a04.wav"
+      },
+      {
+        "label": "配套伴奏 · 校时后",
+        "path": "listen/a04_music.wav"
+      },
+      {
+        "label": "配平差值 · 含串音",
+        "path": "listen/a04_residual.wav"
+      },
+      {
+        "label": "工程进退提示",
+        "path": "listen/a04_preview.wav"
+      }
+    ],
+    "measurements": {
+      "lag_samples": 23449,
+      "paired_check_lag": 2,
+      "ncc": 0.70039,
+      "gain": 0.8575369064751114,
+      "preview_gain": 0.30303575948687944
+    },
+    "signals": {
+      "a04v1": [
+        {
+          "role": "lead",
+          "pc": 7,
+          "support_slices_db": [
+            0.0,
+            0.0
+          ],
+          "edge": "first",
+          "line": 61021,
+          "duration_s": 0.2256,
+          "pair_diff_dbfs": -10.012,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              7,
+              0,
+              8,
+              2
+            ]
+          },
+          "side": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              7,
+              10,
+              9,
+              3
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 4,
+          "support_slices_db": [
+            -5.48,
+            -3.97
+          ],
+          "edge": "first",
+          "line": 59755,
+          "duration_s": 0.2256,
+          "pair_diff_dbfs": -10.012,
+          "mid": {
+            "relative_db": -13.44,
+            "rank": 7,
+            "classes": [
+              7,
+              0,
+              8,
+              2
+            ]
+          },
+          "side": {
+            "relative_db": -2.84,
+            "rank": 5,
+            "classes": [
+              7,
+              10,
+              9,
+              3
+            ]
+          }
+        },
+        {
+          "role": "lead",
+          "pc": 7,
+          "support_slices_db": [
+            -3.89,
+            -2.03,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge": "last",
+          "line": 61110,
+          "duration_s": 0.6767,
+          "pair_diff_dbfs": -10.425,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              7,
+              0,
+              4,
+              5
+            ]
+          },
+          "side": {
+            "relative_db": -0.69,
+            "rank": 3,
+            "classes": [
+              4,
+              9,
+              7,
+              2
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 4,
+          "support_slices_db": [
+            0.0,
+            -8.48,
+            0.0,
+            0.0,
+            -0.7,
+            -1.32,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge": "last",
+          "line": 59843,
+          "duration_s": 0.6767,
+          "pair_diff_dbfs": -10.425,
+          "mid": {
+            "relative_db": -7.97,
+            "rank": 3,
+            "classes": [
+              7,
+              0,
+              4,
+              5
+            ]
+          },
+          "side": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              4,
+              9,
+              7,
+              2
+            ]
+          }
+        }
+      ],
+      "a04v2": [
+        {
+          "role": "lead",
+          "pc": 4,
+          "support_slices_db": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge": "first",
+          "line": 61112,
+          "duration_s": 0.4511,
+          "pair_diff_dbfs": -9.026,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              4,
+              11,
+              7,
+              0
+            ]
+          },
+          "side": {
+            "relative_db": -2.04,
+            "rank": 2,
+            "classes": [
+              11,
+              4,
+              0,
+              7
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 0,
+          "support_slices_db": [
+            -2.38,
+            -1.98,
+            -6.7,
+            -2.38,
+            -0.07,
+            -1.9
+          ],
+          "edge": "first",
+          "line": 59845,
+          "duration_s": 0.4511,
+          "pair_diff_dbfs": -9.026,
+          "mid": {
+            "relative_db": -6.92,
+            "rank": 4,
+            "classes": [
+              4,
+              11,
+              7,
+              0
+            ]
+          },
+          "side": {
+            "relative_db": -3.68,
+            "rank": 3,
+            "classes": [
+              11,
+              4,
+              0,
+              7
+            ]
+          }
+        },
+        {
+          "role": "lead",
+          "pc": 9,
+          "support_slices_db": [
+            -13.58,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge": "last",
+          "line": 61142,
+          "duration_s": 2.0301,
+          "pair_diff_dbfs": -10.866,
+          "mid": {
+            "relative_db": -0.6,
+            "rank": 2,
+            "classes": [
+              8,
+              9,
+              11,
+              1
+            ]
+          },
+          "side": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              9,
+              5,
+              2,
+              4
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 6,
+          "support_slices_db": [
+            -10.24,
+            -1.6,
+            -14.27,
+            -15.08,
+            -5.98,
+            -2.71,
+            -6.35,
+            -1.15,
+            0.0,
+            0.0,
+            0.0,
+            -1.75,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -4.53,
+            -2.79,
+            0.0,
+            0.0,
+            0.0,
+            -6.18
+          ],
+          "edge": "last",
+          "line": 59875,
+          "duration_s": 2.0301,
+          "pair_diff_dbfs": -10.866,
+          "mid": {
+            "relative_db": -11.34,
+            "rank": 8,
+            "classes": [
+              8,
+              9,
+              11,
+              1
+            ]
+          },
+          "side": {
+            "relative_db": -12.37,
+            "rank": 9,
+            "classes": [
+              9,
+              5,
+              2,
+              4
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "a05": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a05.wav"
+      },
+      {
+        "label": "配套伴奏 · 校时后",
+        "path": "listen/a05_music.wav"
+      },
+      {
+        "label": "配平差值 · 含串音",
+        "path": "listen/a05_residual.wav"
+      },
+      {
+        "label": "工程进退提示",
+        "path": "listen/a05_preview.wav"
+      }
+    ],
+    "measurements": {
+      "lag_samples": 477,
+      "paired_check_lag": 0,
+      "ncc": 0.87862,
+      "gain": 0.9430948305724756,
+      "preview_gain": 0.3251209581535916
+    },
+    "signals": {}
+  },
+  "a06": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a06.wav"
+      },
+      {
+        "label": "配套伴奏 · 校时后",
+        "path": "listen/a06_music.wav"
+      },
+      {
+        "label": "配平差值 · 含串音",
+        "path": "listen/a06_residual.wav"
+      },
+      {
+        "label": "工程进退提示",
+        "path": "listen/a06_preview.wav"
+      }
+    ],
+    "measurements": {
+      "lag_samples": 0,
+      "paired_check_lag": 0,
+      "ncc": 0.88824,
+      "gain": 0.946019146977322,
+      "preview_gain": 0.32668565172861475
+    },
+    "signals": {
+      "a06v1": [
+        {
+          "role": "lead",
+          "pc": 10,
+          "support_slices_db": [
+            0.0
+          ],
+          "edge": "first",
+          "line": 35953,
+          "duration_s": 0.1622,
+          "pair_diff_dbfs": -15.098,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              10,
+              3,
+              5,
+              9
+            ]
+          },
+          "side": {
+            "relative_db": -6.34,
+            "rank": 2,
+            "classes": [
+              6,
+              10,
+              1,
+              11
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 6,
+          "support_slices_db": [
+            0.0
+          ],
+          "edge": "first",
+          "line": 34723,
+          "duration_s": 0.1622,
+          "pair_diff_dbfs": -15.098,
+          "mid": {
+            "relative_db": -15.46,
+            "rank": 5,
+            "classes": [
+              10,
+              3,
+              5,
+              9
+            ]
+          },
+          "side": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              6,
+              10,
+              1,
+              11
+            ]
+          }
+        },
+        {
+          "role": "lead",
+          "pc": 4,
+          "support_slices_db": [
+            0.0,
+            0.0,
+            0.0,
+            -1.57
+          ],
+          "edge": "last",
+          "line": 36127,
+          "duration_s": 0.3243,
+          "pair_diff_dbfs": -20.211,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              4,
+              11,
+              9,
+              5
+            ]
+          },
+          "side": {
+            "relative_db": -2.96,
+            "rank": 2,
+            "classes": [
+              11,
+              4,
+              9,
+              6
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 11,
+          "support_slices_db": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge": "last",
+          "line": 34897,
+          "duration_s": 0.3243,
+          "pair_diff_dbfs": -20.211,
+          "mid": {
+            "relative_db": -7.46,
+            "rank": 2,
+            "classes": [
+              4,
+              11,
+              9,
+              5
+            ]
+          },
+          "side": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              11,
+              4,
+              9,
+              6
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "a07": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a07.wav"
+      },
+      {
+        "label": "配套伴奏 · 校时后",
+        "path": "listen/a07_music.wav"
+      },
+      {
+        "label": "配平差值 · 含串音",
+        "path": "listen/a07_residual.wav"
+      },
+      {
+        "label": "工程进退提示",
+        "path": "listen/a07_preview.wav"
+      }
+    ],
+    "measurements": {
+      "lag_samples": 0,
+      "paired_check_lag": 0,
+      "ncc": 0.82632,
+      "gain": 5.261136316162435,
+      "preview_gain": 0.2644237449117346
+    },
+    "signals": {
+      "a07v1": [
+        {
+          "role": "lead",
+          "pc": 4,
+          "support_slices_db": [
+            -4.67
+          ],
+          "edge": "first",
+          "line": 24488,
+          "duration_s": 0.1538,
+          "pair_diff_dbfs": -12.081,
+          "mid": {
+            "relative_db": -1.76,
+            "rank": 4,
+            "classes": [
+              10,
+              9,
+              3,
+              4
+            ]
+          },
+          "side": {
+            "relative_db": -8.0,
+            "rank": 6,
+            "classes": [
+              10,
+              11,
+              3,
+              5
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 0,
+          "support_slices_db": [
+            -9.94
+          ],
+          "edge": "first",
+          "line": 23182,
+          "duration_s": 0.1538,
+          "pair_diff_dbfs": -12.081,
+          "mid": {
+            "relative_db": -12.65,
+            "rank": 12,
+            "classes": [
+              10,
+              9,
+              3,
+              4
+            ]
+          },
+          "side": {
+            "relative_db": -10.15,
+            "rank": 11,
+            "classes": [
+              10,
+              11,
+              3,
+              5
+            ]
+          }
+        },
+        {
+          "role": "lead",
+          "pc": 4,
+          "support_slices_db": [
+            0.0,
+            0.0
+          ],
+          "edge": "last",
+          "line": 24524,
+          "duration_s": 0.2308,
+          "pair_diff_dbfs": -12.06,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              4,
+              3,
+              11,
+              8
+            ]
+          },
+          "side": {
+            "relative_db": -8.57,
+            "rank": 7,
+            "classes": [
+              8,
+              9,
+              10,
+              1
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 9,
+          "support_slices_db": [
+            0.0,
+            -1.29
+          ],
+          "edge": "last",
+          "line": 23218,
+          "duration_s": 0.2308,
+          "pair_diff_dbfs": -12.06,
+          "mid": {
+            "relative_db": -6.05,
+            "rank": 5,
+            "classes": [
+              4,
+              3,
+              11,
+              8
+            ]
+          },
+          "side": {
+            "relative_db": -0.45,
+            "rank": 2,
+            "classes": [
+              8,
+              9,
+              10,
+              1
+            ]
+          }
+        }
+      ],
+      "a07v2": [
+        {
+          "role": "lead",
+          "pc": 7,
+          "support_slices_db": [
+            0.0
+          ],
+          "edge": "first",
+          "line": 24548,
+          "duration_s": 0.1538,
+          "pair_diff_dbfs": -12.735,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              7,
+              2,
+              8,
+              1
+            ]
+          },
+          "side": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              7,
+              0,
+              9,
+              6
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 2,
+          "support_slices_db": [
+            -4.09
+          ],
+          "edge": "first",
+          "line": 23278,
+          "duration_s": 0.1538,
+          "pair_diff_dbfs": -12.735,
+          "mid": {
+            "relative_db": -7.7,
+            "rank": 2,
+            "classes": [
+              7,
+              2,
+              8,
+              1
+            ]
+          },
+          "side": {
+            "relative_db": -4.42,
+            "rank": 8,
+            "classes": [
+              7,
+              0,
+              9,
+              6
+            ]
+          }
+        },
+        {
+          "role": "lead",
+          "pc": 9,
+          "support_slices_db": [
+            -3.45,
+            -2.24,
+            0.0,
+            0.0,
+            0.0,
+            -0.56
+          ],
+          "edge": "last",
+          "line": 24578,
+          "duration_s": 0.4615,
+          "pair_diff_dbfs": -12.409,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              9,
+              4,
+              8,
+              10
+            ]
+          },
+          "side": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              9,
+              4,
+              3,
+              10
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 4,
+          "support_slices_db": [
+            -5.59,
+            -4.87,
+            -5.0,
+            -1.37,
+            0.0,
+            -8.37
+          ],
+          "edge": "last",
+          "line": 23308,
+          "duration_s": 0.4615,
+          "pair_diff_dbfs": -12.409,
+          "mid": {
+            "relative_db": -3.47,
+            "rank": 2,
+            "classes": [
+              9,
+              4,
+              8,
+              10
+            ]
+          },
+          "side": {
+            "relative_db": -2.25,
+            "rank": 2,
+            "classes": [
+              9,
+              4,
+              3,
+              10
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "a08": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a08.wav"
+      },
+      {
+        "label": "配套伴奏 · 校时后",
+        "path": "listen/a08_music.wav"
+      },
+      {
+        "label": "配平差值 · 含串音",
+        "path": "listen/a08_residual.wav"
+      },
+      {
+        "label": "工程进退提示",
+        "path": "listen/a08_preview.wav"
+      }
+    ],
+    "measurements": {
+      "lag_samples": 0,
+      "paired_check_lag": 0,
+      "ncc": 0.85457,
+      "gain": 0.9879046634906652,
+      "preview_gain": 0.37475517303112454
+    },
+    "signals": {}
+  },
+  "a09": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a09.wav"
+      },
+      {
+        "label": "配套伴奏 · 校时后",
+        "path": "listen/a09_music.wav"
+      },
+      {
+        "label": "配平差值 · 含串音",
+        "path": "listen/a09_residual.wav"
+      },
+      {
+        "label": "工程进退提示",
+        "path": "listen/a09_preview.wav"
+      }
+    ],
+    "measurements": {
+      "lag_samples": 0,
+      "paired_check_lag": 0,
+      "ncc": 0.83071,
+      "gain": 5.261136316162435,
+      "preview_gain": 0.26417670004370736
+    },
+    "signals": {}
+  },
+  "a10": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a10.wav"
+      },
+      {
+        "label": "配套伴奏 · 校时后",
+        "path": "listen/a10_music.wav"
+      },
+      {
+        "label": "配平差值 · 含串音",
+        "path": "listen/a10_residual.wav"
+      },
+      {
+        "label": "工程进退提示",
+        "path": "listen/a10_preview.wav"
+      }
+    ],
+    "measurements": {
+      "lag_samples": 23449,
+      "paired_check_lag": 0,
+      "ncc": 0.74969,
+      "gain": 0.8575369064751114,
+      "preview_gain": 0.3607475216990461
+    },
+    "signals": {}
+  },
+  "a11": {
+    "clips": [
+      {
+        "label": "原卷",
+        "path": "../input/audio/a11.wav"
+      },
+      {
+        "label": "配套伴奏 · 校时后",
+        "path": "listen/a11_music.wav"
+      },
+      {
+        "label": "配平差值 · 含串音",
+        "path": "listen/a11_residual.wav"
+      },
+      {
+        "label": "工程进退提示",
+        "path": "listen/a11_preview.wav"
+      }
+    ],
+    "measurements": {
+      "lag_samples": 23449,
+      "paired_check_lag": 1,
+      "ncc": 0.7996,
+      "gain": 0.8575369064751114,
+      "preview_gain": 0.36104547755865607
+    },
+    "signals": {
+      "a11v1": [
+        {
+          "role": "lead",
+          "pc": 11,
+          "support_slices_db": [
+            -2.31,
+            -4.14,
+            0.0,
+            0.0,
+            0.0,
+            -1.02
+          ],
+          "edge": "first",
+          "line": 61145,
+          "duration_s": 0.4511,
+          "pair_diff_dbfs": -15.447,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              11,
+              10,
+              4,
+              3
+            ]
+          },
+          "side": {
+            "relative_db": -3.52,
+            "rank": 3,
+            "classes": [
+              7,
+              4,
+              11,
+              6
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 7,
+          "support_slices_db": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.49,
+            -0.53
+          ],
+          "edge": "first",
+          "line": 60417,
+          "duration_s": 0.4511,
+          "pair_diff_dbfs": -15.447,
+          "mid": {
+            "relative_db": -9.9,
+            "rank": 5,
+            "classes": [
+              11,
+              10,
+              4,
+              3
+            ]
+          },
+          "side": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              7,
+              4,
+              11,
+              6
+            ]
+          }
+        },
+        {
+          "role": "lead",
+          "pc": 9,
+          "support_slices_db": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge": "last",
+          "line": 61181,
+          "duration_s": 0.6767,
+          "pair_diff_dbfs": -16.274,
+          "mid": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              9,
+              4,
+              2,
+              1
+            ]
+          },
+          "side": {
+            "relative_db": 0.0,
+            "rank": 1,
+            "classes": [
+              9,
+              1,
+              6,
+              4
+            ]
+          }
+        },
+        {
+          "role": "choir",
+          "pc": 6,
+          "support_slices_db": [
+            0.0,
+            0.0,
+            -2.36,
+            -0.35,
+            0.0,
+            0.0,
+            -4.99,
+            -3.39,
+            -1.19
+          ],
+          "edge": "last",
+          "line": 60453,
+          "duration_s": 0.6767,
+          "pair_diff_dbfs": -16.274,
+          "mid": {
+            "relative_db": -12.67,
+            "rank": 5,
+            "classes": [
+              9,
+              4,
+              2,
+              1
+            ]
+          },
+          "side": {
+            "relative_db": -2.23,
+            "rank": 3,
+            "classes": [
+              9,
+              1,
+              6,
+              4
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "task": "r02",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 12.59276,
+  "program_final_norm": 12.59276,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "有额外触发，请逐条复查",
+    "至少一个必要动作的得分不足一半",
+    "伴唱定音有缺漏，请核对进退提示",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "3e1d882d5306455f9a932efabfae03b0e77c2cf29f42d64406e09cda7be57a16",
+  "reference_id": "db6ea2315da6ea10c6ebf7d0e8f38822b30cab43b4d639f85b7b106c05dff20d",
+  "rubric_id": "8116d246d7358f5fdc61a520017972e708eee2979f8ca22954f800f69fef4942",
+  "items": [
+    {
+      "id": "a01v1",
+      "roll": "a01",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a04v1",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a04v2",
+      "roll": "a04",
+      "credit": 0.07,
+      "decision": {
+        "roll": "a04",
+        "start": 35.04,
+        "last": 44.06,
+        "end": 44.22,
+        "lead": [
+          6,
+          11
+        ],
+        "harmony": [
+          2,
+          7
+        ]
+      },
+      "detail": {
+        "start": 0.0,
+        "end": 0.0,
+        "last": 1.0,
+        "lead_ok": [
+          false,
+          false
+        ],
+        "harmony_ok": [
+          false,
+          false
+        ],
+        "opening": 0.0,
+        "closing": 0.2,
+        "span_ok": true,
+        "interval_credit": 0.0
+      }
+    },
+    {
+      "id": "a06v1",
+      "roll": "a06",
+      "credit": 0.425,
+      "decision": {
+        "roll": "a06",
+        "start": 8.5,
+        "last": 17.74,
+        "end": 17.88,
+        "lead": [
+          10,
+          1
+        ],
+        "harmony": [
+          6,
+          9
+        ]
+      },
+      "detail": {
+        "start": 1.0,
+        "end": 0.0,
+        "last": 0.0,
+        "lead_ok": [
+          true,
+          false
+        ],
+        "harmony_ok": [
+          true,
+          false
+        ],
+        "opening": 1.0,
+        "closing": 0.0,
+        "span_ok": true,
+        "interval_credit": 0.25
+      }
+    },
+    {
+      "id": "a07v2",
+      "roll": "a07",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a11v1",
+      "roll": "a11",
+      "credit": 0.57538468,
+      "decision": {
+        "roll": "a11",
+        "start": 3.84,
+        "last": 9.84,
+        "end": 10.0,
+        "lead": [
+          11,
+          9
+        ],
+        "harmony": [
+          7,
+          5
+        ]
+      },
+      "detail": {
+        "start": 0.9420816000000016,
+        "end": 0.0,
+        "last": 1.0,
+        "lead_ok": [
+          true,
+          true
+        ],
+        "harmony_ok": [
+          true,
+          false
+        ],
+        "opening": 0.9420816000000016,
+        "closing": 0.5,
+        "span_ok": true,
+        "interval_credit": 0.2355204000000004
+      }
+    }
+  ],
+  "extra": [
+    {
+      "roll": "a01",
+      "start": 11.56,
+      "last": 20.28,
+      "end": 20.38,
+      "lead": [
+        6,
+        8
+      ],
+      "harmony": [
+        2,
+        4
+      ]
+    },
+    {
+      "roll": "a02",
+      "start": 0.36,
+      "last": 13.86,
+      "end": 14.0,
+      "lead": [
+        1,
+        11
+      ],
+      "harmony": [
+        9,
+        7
+      ]
+    },
+    {
+      "roll": "a02",
+      "start": 29.3,
+      "last": 47.48,
+      "end": 47.64,
+      "lead": [
+        4,
+        6
+      ],
+      "harmony": [
+        0,
+        2
+      ]
+    },
+    {
+      "roll": "a03",
+      "start": 22.52,
+      "last": 27.48,
+      "end": 27.64,
+      "lead": [
+        2,
+        9
+      ],
+      "harmony": [
+        10,
+        5
+      ]
+    },
+    {
+      "roll": "a05",
+      "start": 7.64,
+      "last": 13.28,
+      "end": 13.48,
+      "lead": [
+        1,
+        4
+      ],
+      "harmony": [
+        9,
+        0
+      ]
+    },
+    {
+      "roll": "a05",
+      "start": 27.44,
+      "last": 35.34,
+      "end": 35.54,
+      "lead": [
+        0,
+        5
+      ],
+      "harmony": [
+        8,
+        1
+      ]
+    },
+    {
+      "roll": "a07",
+      "start": 1.44,
+      "last": 14.94,
+      "end": 15.04,
+      "lead": [
+        3,
+        9
+      ],
+      "harmony": [
+        11,
+        5
+      ]
+    },
+    {
+      "roll": "a08",
+      "start": 17.36,
+      "last": 21.48,
+      "end": 21.64,
+      "lead": [
+        2,
+        11
+      ],
+      "harmony": [
+        10,
+        7
+      ]
+    }
+  ],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 16752000,
+    "peak_residual": 1.1894735507667065e-07,
+    "rms_residual": 3.591569255940345e-08
+  },
+  "program_points": 10.07421,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    10.07421,
+    22.07421
+  ],
+  "control_name": "singer_q60_b74_h4_top",
+  "wav_sha256": "4a0fc18dea2e65ca72404a738fa58aef3d26e099531848b720ab10c2d89af585",
+  "review": "CONTROL_ONLY"
+}

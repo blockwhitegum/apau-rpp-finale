@@ -1,0 +1,167 @@
+{
+  "task": "r06",
+  "events": [
+    {
+      "id": "h1",
+      "roll": "a01",
+      "stem": "s2",
+      "start": 0.76,
+      "end": 8.98,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h2",
+      "roll": "a01",
+      "stem": "s1",
+      "start": 8.98,
+      "end": 22.52,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h3",
+      "roll": "a02",
+      "stem": "s3",
+      "start": 5.18,
+      "end": 7.96,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h4",
+      "roll": "a02",
+      "stem": "s2",
+      "start": 9.52,
+      "end": 16.3,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h5",
+      "roll": "a03",
+      "stem": "s2",
+      "start": 3.84,
+      "end": 19.34,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h6",
+      "roll": "a03",
+      "stem": "s1",
+      "start": 19.34,
+      "end": 27.04,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h7",
+      "roll": "a04",
+      "stem": "s2",
+      "start": 2.76,
+      "end": 6.609999999999999,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h8",
+      "roll": "a04",
+      "stem": "s1",
+      "start": 6.609999999999999,
+      "end": 25.94,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h9",
+      "roll": "a05",
+      "stem": "s2",
+      "start": 4.72,
+      "end": 20.22,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h10",
+      "roll": "a05",
+      "stem": "s1",
+      "start": 20.22,
+      "end": 22.08,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h11",
+      "roll": "a06",
+      "stem": "s3",
+      "start": 9.7,
+      "end": 12.6,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h12",
+      "roll": "a06",
+      "stem": "s2",
+      "start": 12.6,
+      "end": 17.5,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h13",
+      "roll": "a07",
+      "stem": "s2",
+      "start": 14.0,
+      "end": 17.86,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h14",
+      "roll": "a07",
+      "stem": "s1",
+      "start": 17.86,
+      "end": 25.08,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h15",
+      "roll": "a08",
+      "stem": "s2",
+      "start": 3.48,
+      "end": 16.98,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h16",
+      "roll": "a08",
+      "stem": "s1",
+      "start": 16.98,
+      "end": 29.12,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h17",
+      "roll": "a09",
+      "stem": "s2",
+      "start": 1.1,
+      "end": 16.6,
+      "gain_db": -9,
+      "fade_ms": 80
+    },
+    {
+      "id": "h18",
+      "roll": "a09",
+      "stem": "s3",
+      "start": 16.6,
+      "end": 24.36,
+      "gain_db": -9,
+      "fade_ms": 80
+    }
+  ]
+}

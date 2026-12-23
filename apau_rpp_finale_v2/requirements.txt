@@ -1,0 +1,7 @@
+# Reference Windows build and source verification, Python 3.11.9.
+# Rendering and routine evaluation use only numpy and soundfile.
+numpy==2.4.6
+soundfile==0.14.0
+scipy==1.17.1
+# Optional local model and browser environment are documented in docs/复核与重建.md.
+

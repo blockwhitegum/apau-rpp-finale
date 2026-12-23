@@ -1,0 +1,253 @@
+{
+  "summary": {
+    "empty": [
+      0.0,
+      0.0,
+      0
+    ],
+    "paper": [
+      0.0,
+      0.0,
+      7
+    ],
+    "novelty": [
+      6.59681,
+      6.59681,
+      7
+    ],
+    "rise": [
+      17.18112,
+      17.18112,
+      7
+    ],
+    "rhythm": [
+      5.72721,
+      5.72721,
+      7
+    ],
+    "phrase": [
+      10.0,
+      10.0,
+      7
+    ],
+    "phase": [
+      5.0,
+      5.0,
+      7
+    ],
+    "drum_accents": [
+      5.0,
+      5.0,
+      7
+    ],
+    "separated": [
+      22.85714,
+      22.85714,
+      7
+    ]
+  },
+  "best": "separated",
+  "example": [
+    {
+      "task": "r03",
+      "events": [
+        {
+          "roll": "a01",
+          "begin": 10.16,
+          "beats": 3,
+          "down": 12.26,
+          "next": 15.06
+        },
+        {
+          "roll": "a02",
+          "begin": 4.7,
+          "beats": 3,
+          "down": 7.82,
+          "next": 11.98
+        },
+        {
+          "roll": "a03",
+          "begin": 6.82,
+          "beats": 2,
+          "down": 8.26,
+          "next": 9.7
+        },
+        {
+          "roll": "a04",
+          "begin": 5.78,
+          "beats": 5,
+          "down": 9.78,
+          "next": 12.98
+        },
+        {
+          "roll": "a05",
+          "begin": 2.68,
+          "beats": 5,
+          "down": 7.58,
+          "next": 11.5
+        },
+        {
+          "roll": "a06",
+          "begin": 11.5,
+          "beats": 5,
+          "down": 14.0,
+          "next": 16.0
+        },
+        {
+          "roll": "a07",
+          "begin": 0.94,
+          "beats": 5,
+          "down": 5.04,
+          "next": 8.32
+        }
+      ]
+    },
+    {
+      "program_gross_norm": 22.85714,
+      "program_final_norm": 22.85714,
+      "damage_deduction": 0,
+      "protected_losses": [],
+      "items": [
+        {
+          "id": "a01",
+          "roll": "a01",
+          "credit": 0.35,
+          "decision": {
+            "roll": "a01",
+            "begin": 10.16,
+            "beats": 3,
+            "down": 12.26,
+            "next": 15.06
+          },
+          "detail": {
+            "begin": 0.0,
+            "down": 1.0,
+            "next": 0.0,
+            "meter": false,
+            "pulses": 0.0
+          }
+        },
+        {
+          "id": "a02",
+          "roll": "a02",
+          "credit": 0.35,
+          "decision": {
+            "roll": "a02",
+            "begin": 4.7,
+            "beats": 3,
+            "down": 7.82,
+            "next": 11.98
+          },
+          "detail": {
+            "begin": 0.0,
+            "down": 1.0,
+            "next": 0.0,
+            "meter": false,
+            "pulses": 0.0
+          }
+        },
+        {
+          "id": "a03",
+          "roll": "a03",
+          "credit": 0.0,
+          "decision": {
+            "roll": "a03",
+            "begin": 6.82,
+            "beats": 2,
+            "down": 8.26,
+            "next": 9.7
+          },
+          "detail": {
+            "begin": 0.0,
+            "down": 0.0,
+            "next": 0.0,
+            "meter": false,
+            "pulses": 0.0
+          }
+        },
+        {
+          "id": "a04",
+          "roll": "a04",
+          "credit": 0.55,
+          "decision": {
+            "roll": "a04",
+            "begin": 5.78,
+            "beats": 5,
+            "down": 9.78,
+            "next": 12.98
+          },
+          "detail": {
+            "begin": 0.0,
+            "down": 1.0,
+            "next": 1.0,
+            "meter": false,
+            "pulses": 0.0
+          }
+        },
+        {
+          "id": "a05",
+          "roll": "a05",
+          "credit": 0.35,
+          "decision": {
+            "roll": "a05",
+            "begin": 2.68,
+            "beats": 5,
+            "down": 7.58,
+            "next": 11.5
+          },
+          "detail": {
+            "begin": 0.0,
+            "down": 1.0,
+            "next": 0.0,
+            "meter": false,
+            "pulses": 0.0
+          }
+        },
+        {
+          "id": "a06",
+          "roll": "a06",
+          "credit": 0.0,
+          "decision": {
+            "roll": "a06",
+            "begin": 11.5,
+            "beats": 5,
+            "down": 14.0,
+            "next": 16.0
+          },
+          "detail": {
+            "begin": 0.0,
+            "down": 0.0,
+            "next": 0.0,
+            "meter": true,
+            "pulses": 0.0
+          }
+        },
+        {
+          "id": "a07",
+          "roll": "a07",
+          "credit": 0.0,
+          "decision": {
+            "roll": "a07",
+            "begin": 0.94,
+            "beats": 5,
+            "down": 5.04,
+            "next": 8.32
+          },
+          "detail": {
+            "begin": 0.0,
+            "down": 0.0,
+            "next": 0.0,
+            "meter": false,
+            "pulses": 0.0
+          }
+        }
+      ],
+      "extra": [],
+      "ignored_optional": [],
+      "rework_reasons": [
+        "至少一个必要动作信用不足一半",
+        "错拍号或未交"
+      ]
+    }
+  ]
+}

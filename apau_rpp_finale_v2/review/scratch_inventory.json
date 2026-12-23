@@ -1,0 +1,91 @@
+{
+  "scope": "Seven remaining primary saves with SCRATCH at end of track name. Size screen only. Times are on the media clock.",
+  "human": false,
+  "is_reference": false,
+  "thresholds": {
+    "min_onsets": 4,
+    "min_length": 0.45,
+    "gap_greater_than": 0.6
+  },
+  "summary": {
+    "373932-20260301-14": {
+      "project": "2026/3/373932-20260301-14EDM/373932-20260301-14.rpp",
+      "sha256": "8dae1d9605d14f0e3d498cb28a6a6df5020024dd38e0ff25ed8ed27b1013e56e",
+      "tracks": [
+        "A12-SCRATCH"
+      ],
+      "groups": 1,
+      "onsets": 3,
+      "passing": 0,
+      "largest_group_s": 0.3222656
+    },
+    "376393-20260502-20": {
+      "project": "2026(2)/5/376393-20260502-20/376393-20260502-20.rpp-bak",
+      "sha256": "95609fe586a4bca49fca2935debff1e5cc5e1b6defadc6c11168708f8ec51467",
+      "tracks": [
+        "A06-SCRATCH"
+      ],
+      "groups": 2,
+      "onsets": 44,
+      "passing": 2,
+      "largest_group_s": 1.5909091
+    },
+    "CL507990": {
+      "project": "2026/1/CL507990/CL507990W_R02.rpp-bak",
+      "sha256": "9664640a0955c73e3b11cdd5a5dd709808ed394940191f1e0ff271d5444d2a21",
+      "tracks": [
+        "A14  SCRATCH"
+      ],
+      "groups": 39,
+      "onsets": 492,
+      "passing": 39,
+      "largest_group_s": 9.0889831
+    },
+    "CQ641734": {
+      "project": "2025/10/CQ641734/CQ641734W_R02.rpp",
+      "sha256": "9a6de3ea225be65ebc0c191de3783e02651623c8c9f9fc85d514caf06eb2576f",
+      "tracks": [
+        "A13  LEAD & SOFT PAD & SCRATCH"
+      ],
+      "groups": 10,
+      "onsets": 456,
+      "passing": 10,
+      "largest_group_s": 27.2307692
+    },
+    "CQ646029": {
+      "project": "2026(2)/2/CQ646029/CQ646029W_R02 (1).rpp",
+      "sha256": "3bed57139636fc95799739520214d773a8e7b46caccf158385bf26c457ec873a",
+      "tracks": [
+        "A15  SCRATCH"
+      ],
+      "groups": 2,
+      "onsets": 1924,
+      "passing": 2,
+      "largest_group_s": 95.8303571
+    },
+    "CQ646947": {
+      "project": "2026/3/CQ646947/CQ646947W_R02.rpp-bak",
+      "sha256": "6d46627de4235223c4fc0c2039fdd23e9b6083e58de4df3c295109787c2367bb",
+      "tracks": [
+        "A07  SCRATCH"
+      ],
+      "groups": 13,
+      "onsets": 57,
+      "passing": 1,
+      "largest_group_s": 1.2711864
+    },
+    "SP12061": {
+      "project": "2026/8/SP12061/SP12061_阳光彩虹小白马+-+大张伟.rpp-bak",
+      "sha256": "49f5d0c82a87cbe0c309af1d0f621068847d7e68962c53a91ea40242f7db92fd",
+      "tracks": [
+        "2-12-SCRATCH"
+      ],
+      "groups": 12,
+      "onsets": 156,
+      "passing": 12,
+      "largest_group_s": 2.890625
+    }
+  },
+  "rows": 79,
+  "csv_sha256": "c5caced63f9469329f47b3fa0f7e02190cb4cd1a3045acf4c51f28fb59541459"
+}

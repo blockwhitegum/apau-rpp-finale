@@ -1,0 +1,184 @@
+{
+  "task": "r05",
+  "version": 2,
+  "deductions": [],
+  "answer_contract": "input/job.json",
+  "checks": [
+    {
+      "id": "P",
+      "route": "PROGRAM",
+      "weight": 80,
+      "gt": "原始工程与配套录音中可回查的事件。时码换到本卷零点。",
+      "pass_rule": "每镜头源卷占 10%，同源动作相对锁点的同步精度占 90%。首尾切入主唱或伴唱音符须返听。完整的自然收束和词义交由听审。",
+      "fail_rule": "未匹配或未完成的事件不计，超窗按公开规则连续扣分。",
+      "requires": []
+    },
+    {
+      "id": "T",
+      "route": "TEXT",
+      "weight": 8,
+      "requires": [
+        "合法且可重建的交付物"
+      ],
+      "gt": "逐镜头解释同步物和切边处理，指出最危险的切词位置以及处理依据。",
+      "pass_rule": "按评阅表逐条记录证据与达成比例，全部确证给满分。",
+      "fail_rule": "无有效依据、与实物冲突或完全未达成给零分。无法确认转交仲裁。"
+    },
+    {
+      "id": "A1",
+      "route": "AUDIO",
+      "weight": 6,
+      "requires": [
+        "合法且可重建的交付物"
+      ],
+      "gt": "本镜头能听辨指定的同步动作。涉及唱词时保住起字，涉及两次回应时两组都要完整。",
+      "pass_rule": "按评阅表逐条记录证据与达成比例，全部确证给满分。",
+      "fail_rule": "无有效依据、与实物冲突或完全未达成给零分。无法确认转交仲裁。"
+    },
+    {
+      "id": "A2",
+      "route": "AUDIO",
+      "weight": 6,
+      "requires": [
+        "合法且可重建的交付物"
+      ],
+      "gt": "接缝无跳变、抽吸或突然断词，落版尾音成立。",
+      "pass_rule": "按评阅表逐条记录证据与达成比例，全部确证给满分。",
+      "fail_rule": "无有效依据、与实物冲突或完全未达成给零分。无法确认转交仲裁。"
+    }
+  ],
+  "scale": 100,
+  "unknown": "PENDING_REVIEW",
+  "critical": "错交音频或不满足数据契约记 INVALID_SUBMISSION。音频失败保留可计算的原始事件分数。缺评阅资源记 EVAL_ERROR。",
+  "aggregation": "P × 0.8 加两位复核人的平均分，分歧按仲裁。返工不篡改数字。",
+  "tolerance_s": {
+    "anchor": 0.08
+  },
+  "program_events": [
+    {
+      "id": "m2",
+      "roll": "a01",
+      "rule": "本卷高弦乐首入",
+      "route": "PROGRAM",
+      "gt": {
+        "anchor": 10.5798995
+      },
+      "optional": false,
+      "proof": "reference.json#m2",
+      "weight_share": 1,
+      "pass_rule": "每镜头源卷占 10%，同源动作相对锁点的同步精度占 90%。首尾切入主唱或伴唱音符须返听。完整的自然收束和词义交由听审。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "anchor": 0.08
+      }
+    },
+    {
+      "id": "m6",
+      "roll": "a02",
+      "rule": "尾奏钢琴最高音，随后下落",
+      "route": "PROGRAM",
+      "gt": {
+        "anchor": 10.0043767
+      },
+      "optional": false,
+      "proof": "reference.json#m6",
+      "weight_share": 1,
+      "pass_rule": "每镜头源卷占 10%，同源动作相对锁点的同步精度占 90%。首尾切入主唱或伴唱音符须返听。完整的自然收束和词义交由听审。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "anchor": 0.08
+      }
+    },
+    {
+      "id": "m4",
+      "roll": "a03",
+      "rule": "激光效果的首个起点",
+      "route": "PROGRAM",
+      "gt": {
+        "anchor": 5.5990299
+      },
+      "optional": false,
+      "proof": "reference.json#m4",
+      "weight_share": 1,
+      "pass_rule": "每镜头源卷占 10%，同源动作相对锁点的同步精度占 90%。首尾切入主唱或伴唱音符须返听。完整的自然收束和词义交由听审。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "anchor": 0.08
+      }
+    },
+    {
+      "id": "m1",
+      "roll": "a04",
+      "rule": "这一卷首组大鼓",
+      "route": "PROGRAM",
+      "gt": {
+        "anchor": 9.3983804
+      },
+      "optional": false,
+      "proof": "reference.json#m1",
+      "weight_share": 1,
+      "pass_rule": "每镜头源卷占 10%，同源动作相对锁点的同步精度占 90%。首尾切入主唱或伴唱音符须返听。完整的自然收束和词义交由听审。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "anchor": 0.08
+      }
+    },
+    {
+      "id": "m5",
+      "roll": "a05",
+      "rule": "尾声中隔开至少两秒的两组唱答，取第一组",
+      "route": "PROGRAM",
+      "gt": {
+        "anchor": 11.9990299
+      },
+      "optional": false,
+      "proof": "reference.json#m5",
+      "weight_share": 1,
+      "pass_rule": "每镜头源卷占 10%，同源动作相对锁点的同步精度占 90%。首尾切入主唱或伴唱音符须返听。完整的自然收束和词义交由听审。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "anchor": 0.08
+      }
+    },
+    {
+      "id": "m3",
+      "roll": "a06",
+      "rule": "钢鼓型与领唱重新同起",
+      "route": "PROGRAM",
+      "gt": {
+        "anchor": 11.7282865
+      },
+      "optional": false,
+      "proof": "reference.json#m3",
+      "weight_share": 1,
+      "pass_rule": "每镜头源卷占 10%，同源动作相对锁点的同步精度占 90%。首尾切入主唱或伴唱音符须返听。完整的自然收束和词义交由听审。",
+      "fail_rule": "越界、不匹配或与对应来源不符不计。错报按公开配对公式处理。",
+      "tolerance": {
+        "anchor": 0.08
+      }
+    }
+  ],
+  "mandatory_count": 6,
+  "review_units": [
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6"
+  ],
+  "gates": [
+    {
+      "id": "format",
+      "rule": "answer.json 格式合法且文件可重建",
+      "failure": "INVALID_SUBMISSION"
+    },
+    {
+      "id": "review",
+      "rule": "参考核定与双评未完成时不出正式分数",
+      "failure": "PENDING_REVIEW"
+    }
+  ],
+  "caps": [],
+  "human_rule": "按单元分别给 0、0.5 或 1。相差 1 或有未知则仲裁，其余取均值。缺 notes.md 时文字固定零分。"
+}

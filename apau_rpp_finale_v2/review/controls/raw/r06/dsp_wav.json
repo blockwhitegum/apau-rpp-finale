@@ -1,0 +1,391 @@
+{
+  "task": "r06",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 23.8712,
+  "program_final_norm": 23.8712,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "至少一个必要动作的得分不足一半",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "09c7811e3bc6a3987bd4c3720f3fbc11827d3b79b925018087a4a4be7a586244",
+  "reference_id": "1b5b147b61a9d57769a46809eb8fd907a314d5507f9f172ac859375e67c856e0",
+  "rubric_id": "d2f3400f1438e8e633d18b89785aac8971000488d51aa921b817a81d77a9d6ca",
+  "items": [
+    {
+      "id": "h1",
+      "roll": "a01",
+      "credit": 0.1,
+      "decision": {
+        "id": "h1",
+        "roll": "a01",
+        "stem": "s2",
+        "start": 0.76,
+        "end": 8.98,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "start": 0.0,
+        "end": 0.0,
+        "start_error_ms": -8214.81,
+        "end_error_ms": -6769.004,
+        "span_ok": true
+      }
+    },
+    {
+      "id": "h2",
+      "roll": "a01",
+      "credit": 0.0,
+      "decision": {
+        "id": "h2",
+        "roll": "a01",
+        "stem": "s1",
+        "start": 8.98,
+        "end": 22.52,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h3",
+      "roll": "a02",
+      "credit": 1.0,
+      "decision": {
+        "id": "h3",
+        "roll": "a02",
+        "stem": "s3",
+        "start": 5.18,
+        "end": 7.96,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "start": 1.0,
+        "end": 1.0,
+        "start_error_ms": 23.899,
+        "end_error_ms": -99.326,
+        "span_ok": true
+      }
+    },
+    {
+      "id": "h4",
+      "roll": "a02",
+      "credit": 0.0,
+      "decision": {
+        "id": "h4",
+        "roll": "a02",
+        "stem": "s2",
+        "start": 9.52,
+        "end": 16.3,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h5",
+      "roll": "a03",
+      "credit": 0.325,
+      "decision": {
+        "id": "h5",
+        "roll": "a03",
+        "stem": "s2",
+        "start": 3.84,
+        "end": 19.34,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "start": 0.0,
+        "end": 1.0,
+        "start_error_ms": -2918.681,
+        "end_error_ms": 0.674,
+        "span_ok": true
+      }
+    },
+    {
+      "id": "h6",
+      "roll": "a03",
+      "credit": 1.0,
+      "decision": {
+        "id": "h6",
+        "roll": "a03",
+        "stem": "s1",
+        "start": 19.34,
+        "end": 27.04,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "start": 1.0,
+        "end": 1.0,
+        "start_error_ms": 0.674,
+        "end_error_ms": -41.262,
+        "span_ok": true
+      }
+    },
+    {
+      "id": "h7",
+      "roll": "a04",
+      "credit": 1.0,
+      "decision": {
+        "id": "h7",
+        "roll": "a04",
+        "stem": "s2",
+        "start": 2.76,
+        "end": 6.609999999999999,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "start": 1.0,
+        "end": 1.0,
+        "start_error_ms": 56.802,
+        "end_error_ms": 35.835,
+        "span_ok": true
+      }
+    },
+    {
+      "id": "h8",
+      "roll": "a04",
+      "credit": 0.1,
+      "decision": {
+        "id": "h8",
+        "roll": "a04",
+        "stem": "s1",
+        "start": 6.609999999999999,
+        "end": 25.94,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "start": 1.0,
+        "end": 0.0,
+        "start_error_ms": 35.835,
+        "end_error_ms": 7752.932,
+        "span_ok": false
+      }
+    },
+    {
+      "id": "h9",
+      "roll": "a05",
+      "credit": 0.0,
+      "decision": {
+        "id": "h9",
+        "roll": "a05",
+        "stem": "s2",
+        "start": 4.72,
+        "end": 20.22,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h10",
+      "roll": "a05",
+      "credit": 0.2718166,
+      "decision": {
+        "id": "h10",
+        "roll": "a05",
+        "stem": "s1",
+        "start": 20.22,
+        "end": 22.08,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "start": 0.0,
+        "end": 0.763629333333327,
+        "start_error_ms": 1946.48,
+        "end_error_ms": -185.456,
+        "span_ok": true
+      }
+    },
+    {
+      "id": "h11",
+      "roll": "a06",
+      "credit": 0.1,
+      "decision": {
+        "id": "h11",
+        "roll": "a06",
+        "stem": "s3",
+        "start": 9.7,
+        "end": 12.6,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "start": 0.0,
+        "end": 0.0,
+        "start_error_ms": 3852.931,
+        "end_error_ms": 2881.964,
+        "span_ok": true
+      }
+    },
+    {
+      "id": "h12",
+      "roll": "a06",
+      "credit": 0.1,
+      "decision": {
+        "id": "h12",
+        "roll": "a06",
+        "stem": "s2",
+        "start": 12.6,
+        "end": 17.5,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "start": 0.0,
+        "end": 0.0,
+        "start_error_ms": 2881.964,
+        "end_error_ms": -2863.197,
+        "span_ok": true
+      }
+    },
+    {
+      "id": "h13",
+      "roll": "a07",
+      "credit": 0.0,
+      "decision": {
+        "id": "h13",
+        "roll": "a07",
+        "stem": "s2",
+        "start": 14.0,
+        "end": 17.86,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h14",
+      "roll": "a07",
+      "credit": 0.1,
+      "decision": {
+        "id": "h14",
+        "roll": "a07",
+        "stem": "s1",
+        "start": 17.86,
+        "end": 25.08,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "start": 0.0,
+        "end": 0.0,
+        "start_error_ms": 9689.706,
+        "end_error_ms": 7232.286,
+        "span_ok": false
+      }
+    },
+    {
+      "id": "h15",
+      "roll": "a08",
+      "credit": 0.1,
+      "decision": {
+        "id": "h15",
+        "roll": "a08",
+        "stem": "s2",
+        "start": 3.48,
+        "end": 16.98,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "start": 0.0,
+        "end": 0.0,
+        "start_error_ms": -3841.907,
+        "end_error_ms": 2883.899,
+        "span_ok": false
+      }
+    },
+    {
+      "id": "h16",
+      "roll": "a08",
+      "credit": 0.1,
+      "decision": {
+        "id": "h16",
+        "roll": "a08",
+        "stem": "s1",
+        "start": 16.98,
+        "end": 29.12,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "start": 0.0,
+        "end": 0.0,
+        "start_error_ms": 2883.899,
+        "end_error_ms": 2443.254,
+        "span_ok": true
+      }
+    },
+    {
+      "id": "h17",
+      "roll": "a09",
+      "credit": 0.0,
+      "decision": {
+        "id": "h17",
+        "roll": "a09",
+        "stem": "s2",
+        "start": 1.1,
+        "end": 16.6,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h18",
+      "roll": "a09",
+      "credit": 0.0,
+      "decision": {
+        "id": "h18",
+        "roll": "a09",
+        "stem": "s3",
+        "start": 16.6,
+        "end": 24.36,
+        "gain_db": -9,
+        "fade_ms": 80
+      },
+      "detail": {
+        "stem": 0
+      }
+    }
+  ],
+  "extra": [],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 13104000,
+    "peak_residual": 1.1895463103428483e-07,
+    "rms_residual": 6.233722583300848e-08
+  },
+  "program_points": 19.09696,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    19.09696,
+    31.09696
+  ],
+  "control_name": "play_level_1.4_1.3",
+  "wav_sha256": "c953f91c2ea8633c8618e2823dbdf8c04a856ec4aef70a77409dba4d834f5d8b",
+  "review": "CONTROL_ONLY"
+}

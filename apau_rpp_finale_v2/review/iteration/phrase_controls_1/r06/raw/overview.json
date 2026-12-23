@@ -1,0 +1,86 @@
+{
+  "task": "r06",
+  "mode": "raw",
+  "public_archive": "0b9ab02ac017a3e5d6c0cfcf228521d0ec9aefa2402e6b2af9caab9e9997acaa",
+  "proposals": {
+    "empty": 1,
+    "paper": 1,
+    "dsp": 100,
+    "random": 1000
+  },
+  "seed": 20261223,
+  "different_dsp_solutions": 100,
+  "distribution": {
+    "mean": 3.6364,
+    "median": 3.33333,
+    "p95": 6.20732,
+    "max": 11.89369,
+    "n": 1000
+  },
+  "best": {
+    "empty": {
+      "name": "empty",
+      "type": "empty",
+      "events": 0,
+      "gross": 0.0,
+      "final": 0.0,
+      "decision": "bd521356a3899c9b2d8a3a3ced7b6dc66ae3a5852246836cab7df0571fc8615c"
+    },
+    "paper": {
+      "name": "paper",
+      "type": "paper",
+      "events": 12,
+      "gross": 0.83333,
+      "final": 0.83333,
+      "decision": "f870c0bbffd958b5ccec94eb854c9cbeabdf892e38f6dae9a3981bf0dd4dfe4b"
+    },
+    "dsp": {
+      "name": "play_level_1.4_1.3",
+      "type": "dsp",
+      "events": 12,
+      "gross": 33.3068,
+      "final": 33.3068,
+      "decision": "765a5dd90d2c8e307ea8bc0ef2ffb5973186ac9cb98c2813048cc77b7726127b"
+    },
+    "random": {
+      "name": "paper_0416",
+      "type": "random",
+      "events": 12,
+      "gross": 11.89369,
+      "final": 11.89369,
+      "decision": "e59a9c3cc39742d1088afceecc1309a9a2759639df400336ec9ba6cd3f3c1115"
+    }
+  },
+  "dsp_exceed": 2,
+  "dsp_gate": "HOLD",
+  "end_to_end": {
+    "empty": {
+      "name": "empty",
+      "sha256": "f2f910b11e479f9579ddf2c102e17a38e7cc2f359e7783d80c000284ea3f5351",
+      "frames": 8880000,
+      "gross": 0.0,
+      "final": 0.0
+    },
+    "paper": {
+      "name": "paper",
+      "sha256": "6644c9ff1913bcf76931e84272f1738972091e97607cfc119e2937aa1d0461ab",
+      "frames": 8880000,
+      "gross": 0.83333,
+      "final": 0.83333
+    },
+    "dsp": {
+      "name": "play_level_1.4_1.3",
+      "sha256": "f871c36fe0b34ef0473222f6a73e0664fd5dee6f94d791e66abf3f52223060d8",
+      "frames": 8880000,
+      "gross": 33.3068,
+      "final": 33.3068
+    },
+    "random": {
+      "name": "paper_0416",
+      "sha256": "97be098053333a7c12909e9388f7b633315934e0d3b86f6514a7afcbeadfe0ba",
+      "frames": 8880000,
+      "gross": 11.89369,
+      "final": 11.89369
+    }
+  }
+}

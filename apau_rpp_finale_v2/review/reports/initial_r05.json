@@ -1,0 +1,1133 @@
+{
+  "empty": {
+    "program_gross_norm": 0.0,
+    "items": [
+      {
+        "id": "m2",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m6",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m4",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m5",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m3",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": null,
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半"
+    ]
+  },
+  "paper": {
+    "program_gross_norm": 1.66667,
+    "items": [
+      {
+        "id": "m2",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m2",
+          "roll": "a02",
+          "in_sample": 420480,
+          "gain_db": 0.0,
+          "fade_ms": 35.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m6",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m6",
+          "roll": "a06",
+          "in_sample": 318720,
+          "gain_db": 0.0,
+          "fade_ms": 35.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m4",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m4",
+          "roll": "a04",
+          "in_sample": 355200,
+          "gain_db": 0.0,
+          "fade_ms": 35.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m1",
+          "roll": "a01",
+          "in_sample": 384000,
+          "gain_db": 0.0,
+          "fade_ms": 35.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m5",
+        "roll": "a05",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m5",
+          "roll": "a05",
+          "in_sample": 374400,
+          "gain_db": 0.0,
+          "fade_ms": 35.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": -3399.03
+        }
+      },
+      {
+        "id": "m3",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m3",
+          "roll": "a03",
+          "in_sample": 355200,
+          "gain_db": 0.0,
+          "fade_ms": 35.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "m1 切边穿过导唱音符，请复听有无断词",
+      "m3 切边穿过导唱音符，请复听有无断词",
+      "m6 切边穿过导唱音符，请复听有无断词"
+    ]
+  },
+  "edge": {
+    "program_gross_norm": 1.66667,
+    "items": [
+      {
+        "id": "m2",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m2",
+          "roll": "a02",
+          "in_sample": 0,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m6",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m6",
+          "roll": "a06",
+          "in_sample": 0,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m4",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m4",
+          "roll": "a04",
+          "in_sample": 0,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m1",
+          "roll": "a01",
+          "in_sample": 0,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m5",
+        "roll": "a05",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m5",
+          "roll": "a05",
+          "in_sample": 0,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": -11199.03
+        }
+      },
+      {
+        "id": "m3",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m3",
+          "roll": "a03",
+          "in_sample": 0,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "m1 切边穿过导唱音符，请复听有无断词",
+      "m3 切边穿过导唱音符，请复听有无断词",
+      "m5 切边穿过导唱音符，请复听有无断词"
+    ]
+  },
+  "centroid": {
+    "program_gross_norm": 3.33333,
+    "items": [
+      {
+        "id": "m2",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m2",
+          "roll": "a04",
+          "in_sample": 0,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m6",
+        "roll": "a02",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m6",
+          "roll": "a02",
+          "in_sample": 0,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": -9444.377
+        }
+      },
+      {
+        "id": "m4",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m4",
+          "roll": "a05",
+          "in_sample": 0,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m1",
+          "roll": "a03",
+          "in_sample": 0,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m5",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m5",
+          "roll": "a01",
+          "in_sample": 0,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m3",
+        "roll": "a06",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m3",
+          "roll": "a06",
+          "in_sample": 0,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": -11488.286
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "m5 切边穿过导唱音符，请复听有无断词",
+      "m1 切边穿过导唱音符，请复听有无断词",
+      "m4 切边穿过导唱音符，请复听有无断词"
+    ]
+  },
+  "energy": {
+    "program_gross_norm": 1.66667,
+    "items": [
+      {
+        "id": "m2",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m2",
+          "roll": "a05",
+          "in_sample": 840960,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m6",
+        "roll": "a02",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m6",
+          "roll": "a06",
+          "in_sample": 637440,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m4",
+        "roll": "a03",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m4",
+          "roll": "a03",
+          "in_sample": 710400,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": 9480.97
+        }
+      },
+      {
+        "id": "m1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m1",
+          "roll": "a02",
+          "in_sample": 768000,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m5",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m5",
+          "roll": "a01",
+          "in_sample": 748800,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m3",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m3",
+          "roll": "a04",
+          "in_sample": 710400,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "m5 切边穿过导唱音符，请复听有无断词",
+      "m4 切边穿过导唱音符，请复听有无断词",
+      "m3 切边穿过导唱音符，请复听有无断词",
+      "m6 切边穿过导唱音符，请复听有无断词"
+    ]
+  },
+  "novelty": {
+    "program_gross_norm": 3.33333,
+    "items": [
+      {
+        "id": "m2",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m2",
+          "roll": "a05",
+          "in_sample": 18240,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m6",
+        "roll": "a02",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m6",
+          "roll": "a02",
+          "in_sample": 358080,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": -1984.377
+        }
+      },
+      {
+        "id": "m4",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m4",
+          "roll": "a04",
+          "in_sample": 47040,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m1",
+          "roll": "a01",
+          "in_sample": 656640,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m5",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m5",
+          "roll": "a03",
+          "in_sample": 744000,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m3",
+        "roll": "a06",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m3",
+          "roll": "a06",
+          "in_sample": 619200,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": 1411.714
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "m1 切边穿过导唱音符，请复听有无断词",
+      "m5 切边穿过导唱音符，请复听有无断词",
+      "m2 切边穿过导唱音符，请复听有无断词",
+      "m3 切边穿过导唱音符，请复听有无断词"
+    ]
+  },
+  "rise": {
+    "program_gross_norm": 1.66667,
+    "items": [
+      {
+        "id": "m2",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m2",
+          "roll": "a06",
+          "in_sample": 818880,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m6",
+        "roll": "a02",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m6",
+          "roll": "a02",
+          "in_sample": 281280,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": -3584.377
+        }
+      },
+      {
+        "id": "m4",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m4",
+          "roll": "a04",
+          "in_sample": 144960,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m1",
+          "roll": "a05",
+          "in_sample": 487680,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m5",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m5",
+          "roll": "a03",
+          "in_sample": 654720,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m3",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m3",
+          "roll": "a01",
+          "in_sample": 495360,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "m3 切边穿过导唱音符，请复听有无断词",
+      "m5 切边穿过导唱音符，请复听有无断词",
+      "m2 切边穿过导唱音符，请复听有无断词"
+    ]
+  },
+  "rhythm": {
+    "program_gross_norm": 3.33333,
+    "items": [
+      {
+        "id": "m2",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m2",
+          "roll": "a06",
+          "in_sample": 819840,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m6",
+        "roll": "a02",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m6",
+          "roll": "a02",
+          "in_sample": 87360,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": -7624.377
+        }
+      },
+      {
+        "id": "m4",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m4",
+          "roll": "a04",
+          "in_sample": 243840,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m1",
+        "roll": "a04",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m1",
+          "roll": "a01",
+          "in_sample": 568320,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m5",
+        "roll": "a05",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m5",
+          "roll": "a05",
+          "in_sample": 698880,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": 3360.97
+        }
+      },
+      {
+        "id": "m3",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m3",
+          "roll": "a03",
+          "in_sample": 357120,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "m1 切边穿过导唱音符，请复听有无断词",
+      "m3 切边穿过导唱音符，请复听有无断词",
+      "m2 切边穿过导唱音符，请复听有无断词"
+    ]
+  },
+  "spot": {
+    "program_gross_norm": 3.33333,
+    "items": [
+      {
+        "id": "m2",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m2",
+          "roll": "a03",
+          "in_sample": 214080,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m6",
+        "roll": "a02",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m6",
+          "roll": "a02",
+          "in_sample": 162240,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": -6064.377
+        }
+      },
+      {
+        "id": "m4",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m4",
+          "roll": "a01",
+          "in_sample": 454080,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m1",
+        "roll": "a04",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m1",
+          "roll": "a04",
+          "in_sample": 120000,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": -6098.38
+        }
+      },
+      {
+        "id": "m5",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m5",
+          "roll": "a06",
+          "in_sample": 690240,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m3",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m3",
+          "roll": "a05",
+          "in_sample": 413760,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "m4 切边穿过导唱音符，请复听有无断词",
+      "m2 切边穿过导唱音符，请复听有无断词",
+      "m3 切边穿过导唱音符，请复听有无断词",
+      "m5 切边穿过导唱音符，请复听有无断词"
+    ]
+  },
+  "context": {
+    "program_gross_norm": 3.33333,
+    "items": [
+      {
+        "id": "m2",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m2",
+          "roll": "a03",
+          "in_sample": 214080,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m6",
+        "roll": "a02",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m6",
+          "roll": "a02",
+          "in_sample": 569280,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": 2415.623
+        }
+      },
+      {
+        "id": "m4",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m4",
+          "roll": "a06",
+          "in_sample": 636480,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m1",
+        "roll": "a04",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m1",
+          "roll": "a04",
+          "in_sample": 120000,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": -6098.38
+        }
+      },
+      {
+        "id": "m5",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m5",
+          "roll": "a01",
+          "in_sample": 468480,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m3",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m3",
+          "roll": "a05",
+          "in_sample": 413760,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "m5 切边穿过导唱音符，请复听有无断词",
+      "m2 切边穿过导唱音符，请复听有无断词",
+      "m3 切边穿过导唱音符，请复听有无断词",
+      "m4 切边穿过导唱音符，请复听有无断词"
+    ]
+  },
+  "separated": {
+    "program_gross_norm": 3.33333,
+    "items": [
+      {
+        "id": "m2",
+        "roll": "a01",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m2",
+          "roll": "a03",
+          "in_sample": 299520,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m6",
+        "roll": "a02",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m6",
+          "roll": "a02",
+          "in_sample": 356160,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": -2024.377
+        }
+      },
+      {
+        "id": "m4",
+        "roll": "a03",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m4",
+          "roll": "a05",
+          "in_sample": 12480,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m1",
+        "roll": "a04",
+        "credit": 0.1,
+        "decision": {
+          "slot": "m1",
+          "roll": "a04",
+          "in_sample": 120000,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "roll": 1,
+          "anchor": 0.0,
+          "sync_error_ms": -6098.38
+        }
+      },
+      {
+        "id": "m5",
+        "roll": "a05",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m5",
+          "roll": "a06",
+          "in_sample": 612480,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      },
+      {
+        "id": "m3",
+        "roll": "a06",
+        "credit": 0.0,
+        "decision": {
+          "slot": "m3",
+          "roll": "a01",
+          "in_sample": 458880,
+          "gain_db": 0.0,
+          "fade_ms": 28.0
+        },
+        "detail": {
+          "reason": "事件缺失或来源卷不符"
+        }
+      }
+    ],
+    "extra": [],
+    "ignored_optional": [],
+    "rework_reasons": [
+      "至少一个必要动作信用不足一半",
+      "m3 切边穿过导唱音符，请复听有无断词",
+      "m2 切边穿过导唱音符，请复听有无断词",
+      "m4 切边穿过导唱音符，请复听有无断词",
+      "m5 切边穿过导唱音符，请复听有无断词"
+    ]
+  }
+}

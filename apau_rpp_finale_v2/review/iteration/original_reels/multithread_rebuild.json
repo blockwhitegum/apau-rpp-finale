@@ -1,0 +1,236 @@
+{
+  "status": "NEEDS_INVESTIGATION",
+  "model_inference_repeated": true,
+  "original_recordings": true,
+  "old_answer_keys": false,
+  "old_inputs": [
+    "source ledgers",
+    "deduplication index"
+  ],
+  "historical_experiments": "copied as prior evidence, not regenerated",
+  "shared_checkpoint": true,
+  "analyses": 56,
+  "analysis_hash_changes": [
+    "r01_a01_22535acc9cdf.npz",
+    "r01_a02_1b4abdf739ec.npz",
+    "r01_a03_40c9954449b9.npz",
+    "r01_a04_10a68ba23e29.npz",
+    "r01_a05_a26c8852a383.npz",
+    "r02_a01_aad88430b911.npz",
+    "r02_a02_d5170f33cf11.npz",
+    "r02_a03_4e1d896939fb.npz",
+    "r02_a04_8ea80fe460ff.npz",
+    "r02_a05_3601f336e155.npz",
+    "r02_a06_7aae0a9cf41b.npz",
+    "r02_a07_22eab97e63e0.npz",
+    "r02_a08_47914269584e.npz",
+    "r03_a01_31324db6fed1.npz",
+    "r03_a02_2f654ff141c2.npz",
+    "r03_a03_d5872b8daae9.npz",
+    "r03_a04_3c6b67e71f15.npz",
+    "r03_a05_9d46f1e7487d.npz",
+    "r03_a06_bc3c3985e126.npz",
+    "r03_a07_2e2ad4868e40.npz",
+    "r03_a08_a1e050725e12.npz",
+    "r03_a09_d642b8a155d0.npz",
+    "r03_a11_78a17fa48692.npz",
+    "r03_a12_6ff42622084f.npz",
+    "r03_a13_8a8874b710da.npz",
+    "r03_a14_c1a3785ea973.npz",
+    "r03_a15_9b9e45cfc02e.npz",
+    "r03_a16_2b15222a3126.npz",
+    "r03_a17_cc6d0f9a1096.npz",
+    "r03_a18_520889462dc3.npz",
+    "r03_a19_5aa662d372c7.npz",
+    "r03_a20_88c6883ef78d.npz",
+    "r03_a21_f9a7c7797d91.npz",
+    "r04_a01_436814039ed9.npz",
+    "r04_a02_cf28569fcea7.npz",
+    "r04_a03_7572dd466d4b.npz",
+    "r04_a04_792e025ce54b.npz",
+    "r04_a05_f52330b96bd5.npz",
+    "r04_a06_473fbeaa3ea2.npz",
+    "r05_a01_9bae2f619ef7.npz",
+    "r05_a03_6fb5c69bbb7a.npz",
+    "r05_a04_f1180ac28bf3.npz",
+    "r07_a01_9e109167bb5c.npz",
+    "r07_a02_9aee73c85051.npz",
+    "r07_a03_654a8e735684.npz",
+    "r07_a04_72ffca9e7122.npz"
+  ],
+  "repeated_stages": [
+    "tools/pairs.py",
+    "tools/build.py",
+    "tools/verify_sources.py",
+    "tools/probes.py",
+    "tools/pages.py",
+    "tools/exposure.py",
+    "tools/archive_compare.py",
+    "tools/ear_checks.py",
+    "tools/priority.py",
+    "tools/package.py inputs",
+    "tools/separate.py tasks tmp/separation",
+    "tools/diagnostics.py --mode leaders",
+    "tests/run.py",
+    "tests/workflow.py",
+    "tools/release.py",
+    "node tests/browser.cjs",
+    "node tests/priority.cjs",
+    "tools/package.py evaluators"
+  ],
+  "archives": [
+    {
+      "name": "input/r01.zip",
+      "original": "f705a993df6e965ba0739920c4f9bc9e43a0818ff5ab61f04798f40280fc97fe",
+      "rebuilt": "f705a993df6e965ba0739920c4f9bc9e43a0818ff5ab61f04798f40280fc97fe",
+      "identical": true
+    },
+    {
+      "name": "input/r02.zip",
+      "original": "ea36966d8a651ba9feef77235a70b82fcfaa4df5eabbb802c69da011694e7087",
+      "rebuilt": "ea36966d8a651ba9feef77235a70b82fcfaa4df5eabbb802c69da011694e7087",
+      "identical": true
+    },
+    {
+      "name": "input/r03.zip",
+      "original": "fec203e0bf16eedc4678ad5a934a607f44b2e6c1e6ca79683308c3813977fc47",
+      "rebuilt": "fec203e0bf16eedc4678ad5a934a607f44b2e6c1e6ca79683308c3813977fc47",
+      "identical": true
+    },
+    {
+      "name": "input/r04.zip",
+      "original": "b278dd33e2db532cd9e88c93633d5ad4c885fc3ae696f1bd9d8c981b2827a94a",
+      "rebuilt": "b278dd33e2db532cd9e88c93633d5ad4c885fc3ae696f1bd9d8c981b2827a94a",
+      "identical": true
+    },
+    {
+      "name": "input/r05.zip",
+      "original": "9a959137bd351c8e0bf60b01d632a2413a216d23ec16e88eb966759df639a424",
+      "rebuilt": "9a959137bd351c8e0bf60b01d632a2413a216d23ec16e88eb966759df639a424",
+      "identical": true
+    },
+    {
+      "name": "input/r06.zip",
+      "original": "8333ecfddb60d6109fe5c75112e5167233c579b6430b010fe6132068c7315af8",
+      "rebuilt": "8333ecfddb60d6109fe5c75112e5167233c579b6430b010fe6132068c7315af8",
+      "identical": true
+    },
+    {
+      "name": "hold/input/r07.zip",
+      "original": "d8e7d981a9d96b40aeaf022e788417016aa9e787210b391ddd5e9bda90f8677a",
+      "rebuilt": "d8e7d981a9d96b40aeaf022e788417016aa9e787210b391ddd5e9bda90f8677a",
+      "identical": true
+    },
+    {
+      "name": "listener/r01.zip",
+      "original": "1550a191bd6deac181ac66d803746315dce19e1a142eb1545867745b481b917f",
+      "rebuilt": "1550a191bd6deac181ac66d803746315dce19e1a142eb1545867745b481b917f",
+      "identical": true
+    },
+    {
+      "name": "listener/r02.zip",
+      "original": "bcfa536f8b0a1aa471037f92514f9d9f037f1181ba8451124b21a6efe0d07617",
+      "rebuilt": "bcfa536f8b0a1aa471037f92514f9d9f037f1181ba8451124b21a6efe0d07617",
+      "identical": true
+    },
+    {
+      "name": "listener/r03.zip",
+      "original": "8a538a80327755591e8c6d0eeb30609cc710db0aef4e76ba3b71b9ccf0b643d3",
+      "rebuilt": "8a538a80327755591e8c6d0eeb30609cc710db0aef4e76ba3b71b9ccf0b643d3",
+      "identical": true
+    },
+    {
+      "name": "listener/r04.zip",
+      "original": "a94fcffb01bd7cf48a87a72903ff5cba73a7af8d6a000cc7e339385024595ad1",
+      "rebuilt": "a94fcffb01bd7cf48a87a72903ff5cba73a7af8d6a000cc7e339385024595ad1",
+      "identical": true
+    },
+    {
+      "name": "listener/r05.zip",
+      "original": "3c4980280dfd56c97b2307950559bba4a41ebdf37bcdf167e8d671cfaa6d9ba5",
+      "rebuilt": "3c4980280dfd56c97b2307950559bba4a41ebdf37bcdf167e8d671cfaa6d9ba5",
+      "identical": true
+    },
+    {
+      "name": "listener/r06.zip",
+      "original": "60dca5a9f719b35e28fda54fb87419f937b6fb08d0bdb1cfca8e7e1df01c170b",
+      "rebuilt": "60dca5a9f719b35e28fda54fb87419f937b6fb08d0bdb1cfca8e7e1df01c170b",
+      "identical": true
+    },
+    {
+      "name": "hold/listener/r07.zip",
+      "original": "cc8e3ebd3e9d7b60eb229975818e423cd1e99a9f524934a8297909d593091652",
+      "rebuilt": "cc8e3ebd3e9d7b60eb229975818e423cd1e99a9f524934a8297909d593091652",
+      "identical": true
+    },
+    {
+      "name": "evaluator/r01.zip",
+      "original": "5fdbc1f48d1902f3f23f494c35bd359200b26dddf6f6a5be58b2adec83dd0aaa",
+      "rebuilt": "5fdbc1f48d1902f3f23f494c35bd359200b26dddf6f6a5be58b2adec83dd0aaa",
+      "identical": true
+    },
+    {
+      "name": "evaluator/r02.zip",
+      "original": "86a476dad09be7d1ed8d6c2b0d24cf15056629b5ac5b0d3bd36f9f693b6c9ca2",
+      "rebuilt": "86a476dad09be7d1ed8d6c2b0d24cf15056629b5ac5b0d3bd36f9f693b6c9ca2",
+      "identical": true
+    },
+    {
+      "name": "evaluator/r03.zip",
+      "original": "e906655ffb0461efa23c8241e6b7a33db9ebc1146cd56a87efbc0dcf95a226b3",
+      "rebuilt": "e906655ffb0461efa23c8241e6b7a33db9ebc1146cd56a87efbc0dcf95a226b3",
+      "identical": true
+    },
+    {
+      "name": "evaluator/r04.zip",
+      "original": "48f8261e98452c85d9e57dde59270cc35d10c320f631e6bb9a76b2fc2ed0964d",
+      "rebuilt": "48f8261e98452c85d9e57dde59270cc35d10c320f631e6bb9a76b2fc2ed0964d",
+      "identical": true
+    },
+    {
+      "name": "evaluator/r05.zip",
+      "original": "41a5a23b80213215938b07c2ade6e2ea3119e3523395e16fac35b4a58aabef3b",
+      "rebuilt": "7662f5d7794705261a9c4d6048d4927cccf269df43cde6fdb0cab5d2cf826ad5",
+      "identical": false
+    },
+    {
+      "name": "evaluator/r06.zip",
+      "original": "5de1fb9ef81513bb9f4af207fda215e6e76254a4d4f5b4dd7ed658eeb4795078",
+      "rebuilt": "5de1fb9ef81513bb9f4af207fda215e6e76254a4d4f5b4dd7ed658eeb4795078",
+      "identical": true
+    },
+    {
+      "name": "hold/evaluator/r07.zip",
+      "original": "a4ca8597958fec378f2a11f5f79b3323042c28c842bcba9d8a6c1aa944e32862",
+      "rebuilt": "a4ca8597958fec378f2a11f5f79b3323042c28c842bcba9d8a6c1aa944e32862",
+      "identical": true
+    }
+  ],
+  "differing_entries": {
+    "evaluator/r05.zip": [
+      "evidence/separated/matrix.csv"
+    ]
+  },
+  "identical_reports": {
+    "index.html": true,
+    "release_status.json": true,
+    "dist/manifest.json": false,
+    "dist/SHA256SUMS.txt": false,
+    "review/results.csv": true,
+    "review/source_ledger.csv": true,
+    "review/works.csv": true,
+    "review/exposure.json": true,
+    "review/sources_verified.json": true,
+    "review/isolation.json": true,
+    "review/versions.json": true,
+    "review/listen_checks.json": true,
+    "review/harmony_hits.csv": true,
+    "review/stem_actions.csv": true,
+    "review/priority.html": true,
+    "review/regression.json": true,
+    "review/workflow.json": true,
+    "review/browser_checks.json": true,
+    "review/priority_verified.json": true
+  },
+  "independent_human": false
+}

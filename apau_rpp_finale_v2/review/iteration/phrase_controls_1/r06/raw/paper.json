@@ -1,0 +1,113 @@
+{
+  "task": "r06",
+  "events": [
+    {
+      "id": "h1",
+      "roll": "a01",
+      "stem": "s1",
+      "start": 3.225,
+      "end": 11.4,
+      "gain_db": -9.0,
+      "fade_ms": 65.0
+    },
+    {
+      "id": "h2",
+      "roll": "a01",
+      "stem": "s2",
+      "start": 18.225,
+      "end": 26.4,
+      "gain_db": -9.0,
+      "fade_ms": 65.0
+    },
+    {
+      "id": "h3",
+      "roll": "a02",
+      "stem": "s1",
+      "start": 3.225,
+      "end": 11.4,
+      "gain_db": -9.0,
+      "fade_ms": 65.0
+    },
+    {
+      "id": "h4",
+      "roll": "a02",
+      "stem": "s2",
+      "start": 18.225,
+      "end": 26.4,
+      "gain_db": -9.0,
+      "fade_ms": 65.0
+    },
+    {
+      "id": "h5",
+      "roll": "a03",
+      "stem": "s1",
+      "start": 3.225,
+      "end": 11.4,
+      "gain_db": -9.0,
+      "fade_ms": 65.0
+    },
+    {
+      "id": "h6",
+      "roll": "a03",
+      "stem": "s2",
+      "start": 18.225,
+      "end": 26.4,
+      "gain_db": -9.0,
+      "fade_ms": 65.0
+    },
+    {
+      "id": "h7",
+      "roll": "a04",
+      "stem": "s1",
+      "start": 3.225,
+      "end": 11.4,
+      "gain_db": -9.0,
+      "fade_ms": 65.0
+    },
+    {
+      "id": "h8",
+      "roll": "a04",
+      "stem": "s2",
+      "start": 18.225,
+      "end": 26.4,
+      "gain_db": -9.0,
+      "fade_ms": 65.0
+    },
+    {
+      "id": "h9",
+      "roll": "a05",
+      "stem": "s1",
+      "start": 3.225,
+      "end": 11.4,
+      "gain_db": -9.0,
+      "fade_ms": 65.0
+    },
+    {
+      "id": "h10",
+      "roll": "a05",
+      "stem": "s2",
+      "start": 18.225,
+      "end": 26.4,
+      "gain_db": -9.0,
+      "fade_ms": 65.0
+    },
+    {
+      "id": "h11",
+      "roll": "a06",
+      "stem": "s1",
+      "start": 3.225,
+      "end": 11.4,
+      "gain_db": -9.0,
+      "fade_ms": 65.0
+    },
+    {
+      "id": "h12",
+      "roll": "a06",
+      "stem": "s2",
+      "start": 18.225,
+      "end": 26.4,
+      "gain_db": -9.0,
+      "fade_ms": 65.0
+    }
+  ]
+}

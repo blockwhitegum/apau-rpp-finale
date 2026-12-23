@@ -1,0 +1,35 @@
+{
+  "task": "r01",
+  "events": [
+    {
+      "card": "k1",
+      "roll": "a01",
+      "time": 10.5
+    },
+    {
+      "card": "k2",
+      "roll": "a02",
+      "time": 10.5
+    },
+    {
+      "card": "k3",
+      "roll": "a03",
+      "time": 13.0
+    },
+    {
+      "card": "k4",
+      "roll": "a04",
+      "time": 10.5
+    },
+    {
+      "card": "k5",
+      "roll": "a05",
+      "time": 10.5
+    },
+    {
+      "card": "k6",
+      "roll": "a01",
+      "time": 10.5
+    }
+  ]
+}

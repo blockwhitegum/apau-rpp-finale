@@ -1,0 +1,155 @@
+{
+  "task": "r07",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 17.80037,
+  "program_final_norm": 17.80037,
+  "release_status": "HOLD_DIAGNOSTIC",
+  "integrity": [],
+  "rework_reasons": [
+    "至少一个必要动作的得分不足一半",
+    "话筒抢入",
+    "开麦点超出窗口",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "0e658e1fb919569b2bb1c1db1aa3e6baceb71555823e4de97de6234bc2a77e2f",
+  "reference_id": "2c221e29180d091310e07bfd71f15f3d51b4c35ea81fd04dc11ddf7b2cf241a7",
+  "rubric_id": "2dbd8ebbe081c71c31825ca808a228ef1ecc82ba347825b7a186a0bb7fe90aec",
+  "items": [
+    {
+      "id": "a01",
+      "roll": "a01",
+      "credit": 0.1,
+      "decision": {
+        "roll": "a01",
+        "cut1": 7.16,
+        "cut2": 15.94,
+        "cut3": 16.07,
+        "cut4": 27.88,
+        "release": 32.12,
+        "coda": 27.76,
+        "host": 32.919999999999995
+      },
+      "detail": {
+        "cut1": 0.0,
+        "cut2": 0.0,
+        "cut3": 0.0,
+        "cut4": 0.0,
+        "release": 0.0,
+        "coda": 0.0,
+        "host": 1.0,
+        "allow": [
+          32.90571,
+          33.70571
+        ],
+        "early": false
+      }
+    },
+    {
+      "id": "a02",
+      "roll": "a02",
+      "credit": 0.0,
+      "decision": {
+        "roll": "a02",
+        "cut1": 4.14,
+        "cut2": 7.12,
+        "cut3": 15.14,
+        "cut4": 22.34,
+        "release": 27.06,
+        "coda": 24.48,
+        "host": 27.859999999999996
+      },
+      "detail": {
+        "cut1": 0.0,
+        "cut2": 0.0,
+        "cut3": 0.0,
+        "cut4": 0.0,
+        "release": 0.0,
+        "coda": 0.0,
+        "host": 0.0,
+        "allow": [
+          22.40661,
+          23.20661
+        ],
+        "early": false
+      }
+    },
+    {
+      "id": "a03",
+      "roll": "a03",
+      "credit": 0.21201478,
+      "decision": {
+        "roll": "a03",
+        "cut1": 4.52,
+        "cut2": 14.3,
+        "cut3": 14.430000000000001,
+        "cut4": 23.96,
+        "release": 28.76,
+        "coda": 24.46,
+        "host": 29.56
+      },
+      "detail": {
+        "cut1": 0.0,
+        "cut2": 1.0,
+        "cut3": 0.0,
+        "cut4": 0.0,
+        "release": 0.41343187500000145,
+        "coda": 0.0,
+        "host": 0.0,
+        "allow": [
+          29.6677,
+          30.4677
+        ],
+        "early": true
+      }
+    },
+    {
+      "id": "a04",
+      "roll": "a04",
+      "credit": 0.4,
+      "decision": {
+        "roll": "a04",
+        "cut1": 5.3,
+        "cut2": 7.64,
+        "cut3": 15.06,
+        "cut4": 27.52,
+        "release": 27.62,
+        "coda": 27.52,
+        "host": 28.419999999999998
+      },
+      "detail": {
+        "cut1": 1.0,
+        "cut2": 0.0,
+        "cut3": 0.0,
+        "cut4": 0.0,
+        "release": 1.0,
+        "coda": 0.0,
+        "host": 1.0,
+        "allow": [
+          27.9253,
+          28.7253
+        ],
+        "early": false
+      }
+    }
+  ],
+  "extra": [],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 7344000,
+    "peak_residual": 1.1874362826347351e-07,
+    "rms_residual": 4.105626527471987e-09
+  },
+  "program_points": 14.2403,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    14.2403,
+    26.2403
+  ],
+  "control_name": "rel_loose",
+  "wav_sha256": "6f6e82bb507602d4ecbb1c05d9bdfc435675e9fdbe48f90a5cb48958c093fd76",
+  "review": "CONTROL_ONLY"
+}

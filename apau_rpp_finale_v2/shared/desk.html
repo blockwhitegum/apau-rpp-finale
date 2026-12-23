@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>@@TITLE@@</title><style>@@CSS@@
+.deck{background:#173638;color:#f9f8f3;border:none;border-radius:14px;padding:19px 22px;margin-bottom:14px}
+.deck button,.deck select{background:#254c4e;border-color:#406769;color:#f8f7f2}.deck button:hover,.deck .selected{background:#416467}.deck .lit{background:#d5ed9d;color:#1a342a;border-color:#d5ed9d}.deck .lit:hover{background:#c2d88c}
+#wave{width:100%;height:116px;display:block;cursor:crosshair;touch-action:pan-y;margin:10px 0}#elapsed{color:#d5ed9d}.deck .muted{color:#b9ceca}
+#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(142px,100%),1fr));gap:10px;margin:12px 0 14px}
+.field label{display:block;color:#55706d;margin-bottom:4px;font-size:13px}.field input,.field select{width:100%}.field .flex{gap:4px;flex-wrap:nowrap}.pin{padding:7px 8px;font-size:13px;flex:0 0 auto}.field{min-width:0}.field .flex input{flex:1 1 0}.field label{overflow-wrap:anywhere}.tabs{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.tabs button{font-family:var(--mono);font-size:14px;padding:7px 10px}.tabs .active{color:white;background:var(--teal);border-color:var(--teal)}.tabs .filled{box-shadow:inset 0 -3px #a8cc68}#guide{max-height:400px;overflow:auto;padding-right:5px;margin-top:10px}.toolbar{margin-top:14px}.delta{color:#8c4a16;font-size:13px}.path{font-family:var(--mono);font-size:13px}.field small{font-size:11px}.key{display:inline-block;border:1px solid #406769;border-radius:4px;padding:0 5px;font:12px var(--mono)}[hidden]{display:none!important}
+@media(max-width:500px){.deck{padding:14px}#wave{height:85px}.deck button{padding:7px 9px}#guide{max-height:280px}}
+</style></head><body>
+<header><div class="container"><span class="brand"><i></i><i></i><i></i><i></i><i></i></span><span class="eyebrow">APAU　/　RPP　v2</span><span class="spacer"></span><span id="role"></span></div></header>
+<main><section class="headline"><div class="flex between"><div><div class="eyebrow accent" id="stats"></div><h1 id="title"></h1></div><span class="pill" id="total"></span></div><div class="intro" id="intro"></div></section>
+<div class="grid"><div class="stack"><section class="deck">
+<div class="flex"><button class="lit" id="play">▶　播放</button><span class="num" id="elapsed">0.000</span><span class="mono muted" id="duration"></span><span class="spacer"></span><span id="sources" class="flex"></span><select id="speed" aria-label="回放速度"><option value="1">1.00 ×</option><option value=".8">0.80 ×</option><option value=".65">0.65 ×</option><option value=".5">0.50 ×</option></select></div>
+<canvas id="wave" aria-label="点波形跳转到对应位置" role="slider" tabindex="0" aria-valuemin="0"></canvas>
+<div class="flex"><button id="back" class="minor">−0.10 s</button><button class="minor" id="forth">+0.10 s</button><button class="minor" id="left">设 A</button><button class="minor" id="right">设 B</button><button class="minor" id="cycle">循环关</button><button class="minor" id="zoom" title="以播放位置为中心放大波形">波形 1×</button><span class="spacer"></span><span id="range" class="mono muted"></span></div>
+<p class="muted" style="margin-top:12px"><span class="key">Space</span> 播放与暂停　<span class="key">← →</span> 移动 0.1 秒　按住 Shift 精调 0.01 秒</p></section>
+<section class="box"><div class="flex between"><h2>登记动作</h2><span class="muted" id="rowhint"></span></div><div id="fields"></div>
+<div class="flex"><button class="primary" id="add">添加到本卷</button><button id="reset">清空这行</button><span class="muted" id="pinhelp">点「取点」填入当前播放位置</span></div>
+<div class="space"></div><div id="events"></div></section>
+<section class="box"><div class="flex between"><h2 id="notetitle">听辨记录</h2><select id="verdict" aria-label="本卷首听意见" hidden><option value="">选择首听结论</option><option value="events">已登记动作</option><option value="none">无需动作</option><option value="uncertain">有争议，需复听</option></select></div><div class="space"></div><p class="muted" id="shortnote"></p><textarea rows="4" id="note" placeholder="记录时间、听到的声音与判断依据"></textarea></section></div>
+<div class="stack"><section class="box"><div class="flex between"><h2>选择原卷</h2><span class="muted" id="progress"></span></div><div class="space"></div><div id="tabs" class="tabs"></div><hr><h2 id="gtitle">本卷提示</h2><div id="guide"></div></section>
+<details class="block" id="rules"><summary>操作约定与字段</summary><div class="copy" id="instructions"></div></details>
+<details class="block" id="marks"><summary>交付与判分细则</summary><div class="copy" id="criteria"></div></details>
+<section class="box"><h2 id="dtitle">保存交付</h2><div id="personal" hidden><p class="muted">先独立完成所有卷，提交前不要查看别人的判断。</p><div class="space"></div><input id="person" placeholder="首听人代号" aria-label="首听人代号"><label class="checkline"><input type="checkbox" id="declaration">已独立首听，未看评阅材料与其他首听记录</label></div>
+<div id="candidate"><p class="muted">交付清单、说明与成品 WAV。只导出已添加的动作。若修改清单，请重新导出。</p></div>
+<div class="flex toolbar"><button id="answer" class="primary">导出 answer.json</button><button id="notes">导出 notes.md</button></div>
+<input id="media" type="file" accept=".wav" multiple hidden>
+<div id="print"><hr><h3>生成成品</h3><p class="muted" id="mediahint">首次生成时，在本题 audio 目录全选 WAV。页面只读取所选原卷，先调低音量再试听。</p><div class="space"></div><div class="flex"><button id="bounce">生成并试听</button><button class="primary" id="savewave" hidden>保存 WAV</button></div><audio id="preview" controls hidden style="width:100%;margin-top:12px"></audio><div class="muted" id="workstate" role="status"></div><details style="margin-top:12px"><summary>也可使用 Python 导出</summary><p class="muted">把清单与说明放进答卷目录，在本题材料目录运行</p><p class="path">python render.py ../submission</p></details></div>
+<hr><div class="flex"><button id="draft">备份进度</button><label class="filebutton" for="file">恢复文件</label><input type="file" hidden id="file" accept=".json,application/json"></div>
+<p class="muted" style="margin-top:10px">数据只在本页临时保存。关闭、刷新或离开前请备份。试听标尺以秒显示，最终格式以导出器为准。</p></section></div></div>
+<footer>本地工作材料　·　仅限获准评测和复核　·　不得用于训练或公开传播</footer><div role="status" id="msg"></div></main>
+<script>const DATA=@@PAYLOAD@@;
+@@SCRIPT@@
+</script></body></html>

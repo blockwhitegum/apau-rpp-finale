@@ -1,0 +1,59 @@
+{
+  "status": "PASS_TIMING_FILES_AND_SHIFT_TESTS",
+  "scope": "time and spectral measurements only",
+  "method": "Adjacent 20 ms RMS increases every 5 ms, local +/-75 ms, full +/-500 ms. Original 48 kHz.",
+  "signed_delay_probes": 9,
+  "source_bins_rebuilt": 64,
+  "reels": 64,
+  "profile_records": 99,
+  "local_delta_median_ms": 5.0,
+  "local_delta_max_ms": 20,
+  "local_delta_over_20": 0,
+  "level_global_within_75": 60,
+  "prior_onset_ambiguities": [
+    {
+      "task": "r03",
+      "roll": "a17",
+      "starts_in_study": 174,
+      "rms_peak_ms": 30,
+      "rms_near_ms": 30,
+      "rms_peak": 0.220804,
+      "rms_zero": 0.033658,
+      "spec_near_ms": 25,
+      "spec_peak_ms": -315,
+      "local_difference_ms": 5,
+      "would_include_extra_bin": true
+    },
+    {
+      "task": "r03",
+      "roll": "a20",
+      "starts_in_study": 257,
+      "rms_peak_ms": 20,
+      "rms_near_ms": 20,
+      "rms_peak": 0.495291,
+      "rms_zero": 0.040259,
+      "spec_near_ms": 10,
+      "spec_peak_ms": 490,
+      "local_difference_ms": 10,
+      "would_include_extra_bin": false
+    }
+  ],
+  "endpoint_regression": {
+    "problem": "Earlier RMS check included the final instant. Now use 0 <= tick < duration and trim 0.5 s on each end.",
+    "affected": [
+      "r02-a04",
+      "r03-a15",
+      "r03-a17",
+      "r04-a03",
+      "r06-a03"
+    ]
+  },
+  "human": false,
+  "authoritative": false,
+  "adjusted_scores": 0,
+  "files_sha256": {
+    "level_check.csv": "e65de25af9cee3c9ee5240fe91f8ea5869feeea0013e3f79096c8371a1a92078",
+    "responses.json": "daa8b79a6a79f774c8c3cb4ad3d5ba1f3e93d8c2e9ad7a7f1e10b0e418abc15e",
+    "results.json": "d0c6f154fef8f1f27bfcca9b1e0b9a234bcd8544ec16c4e9acb8c6ad6524e556"
+  }
+}

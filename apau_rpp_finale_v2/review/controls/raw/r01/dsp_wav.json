@@ -1,0 +1,119 @@
+{
+  "task": "r01",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 19.16667,
+  "program_final_norm": 19.16667,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "至少一个必要动作的得分不足一半",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "d23f39e29f9ecc3e00618c846d7d47640443418fcd6f6585f1c54ed479233707",
+  "reference_id": "3f6512ff8ca865818f6233112d6741183b203c06a1a7aa790cb64e025ffa7018",
+  "rubric_id": "62e9ec0c27b3fb8c904402db95bef148d96d8c724894708ddccb7179caae862d",
+  "items": [
+    {
+      "id": "k6",
+      "roll": "a01",
+      "credit": 1.0,
+      "decision": {
+        "card": "k6",
+        "roll": "a01",
+        "time": 7.32
+      },
+      "detail": {
+        "roll": 1,
+        "time": 1.0,
+        "delta_ms": -21.628
+      }
+    },
+    {
+      "id": "k4",
+      "roll": "a02",
+      "credit": 0.15,
+      "decision": {
+        "card": "k4",
+        "roll": "a02",
+        "time": 10.68
+      },
+      "detail": {
+        "roll": 1,
+        "time": 0.0,
+        "delta_ms": -2718.67
+      }
+    },
+    {
+      "id": "k3",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": {
+        "card": "k3",
+        "roll": "a05",
+        "time": 17.9
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "k5",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": {
+        "card": "k5",
+        "roll": "a02",
+        "time": 10.68
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "k2",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": {
+        "card": "k2",
+        "roll": "a02",
+        "time": 10.7
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "k1",
+      "roll": "a05",
+      "credit": 0.0,
+      "decision": {
+        "card": "k1",
+        "roll": "a04",
+        "time": 13.16
+      },
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    }
+  ],
+  "extra": [],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 1236000,
+    "peak_residual": 0.0,
+    "rms_residual": 0.0
+  },
+  "program_points": 15.33334,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    15.33334,
+    27.33334
+  ],
+  "control_name": "card_1.25_0.7_0_False",
+  "wav_sha256": "5aabf6bc637c80ce87be2e2efc6a84499ca5aa610f502c640146b91f8f41371d",
+  "review": "CONTROL_ONLY"
+}

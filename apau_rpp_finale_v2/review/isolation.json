@@ -1,0 +1,142 @@
+{
+  "r01": {
+    "input": {
+      "file_count": 12,
+      "audio": 5,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    },
+    "listener": {
+      "file_count": 7,
+      "audio": 5,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    }
+  },
+  "r02": {
+    "input": {
+      "file_count": 18,
+      "audio": 11,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    },
+    "listener": {
+      "file_count": 13,
+      "audio": 11,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    }
+  },
+  "r03": {
+    "input": {
+      "file_count": 28,
+      "audio": 21,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    },
+    "listener": {
+      "file_count": 23,
+      "audio": 21,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    }
+  },
+  "r04": {
+    "input": {
+      "file_count": 13,
+      "audio": 6,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    },
+    "listener": {
+      "file_count": 8,
+      "audio": 6,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    }
+  },
+  "r05": {
+    "input": {
+      "file_count": 19,
+      "audio": 12,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    },
+    "listener": {
+      "file_count": 14,
+      "audio": 12,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    }
+  },
+  "r06": {
+    "input": {
+      "file_count": 34,
+      "audio": 27,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    },
+    "listener": {
+      "file_count": 29,
+      "audio": 27,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    }
+  },
+  "r07": {
+    "input": {
+      "file_count": 11,
+      "audio": 4,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    },
+    "listener": {
+      "file_count": 6,
+      "audio": 4,
+      "strict_allowlist": true,
+      "public_text_scan": true,
+      "answer_coordinate_scan": true,
+      "wav_header_only": true,
+      "answer_files": 0
+    }
+  }
+}

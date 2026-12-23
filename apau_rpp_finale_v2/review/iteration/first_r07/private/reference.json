@@ -1,0 +1,284 @@
+{
+  "task": "r07",
+  "authority": "PREEXISTING_SESSION_EVENTS",
+  "audibility": "PENDING",
+  "targets": [
+    {
+      "id": "a01",
+      "roll": "a01",
+      "values": {
+        "band": 15.9167166,
+        "voice": 28.2484702,
+        "release": 30.9658615,
+        "coda": 32.7857145
+      },
+      "source_rule": "各指定声部全曲最后一次有效起音，主唱另取最后一次释放。开麦窗按公开工单另算。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A10R DRUMS",
+          "line": 3205,
+          "end_line": 3206,
+          "item": 503,
+          "pitch": 2,
+          "vel": 100,
+          "tick": 112320,
+          "qn": 238.0,
+          "on": 171.6367166,
+          "off": 171.6519605,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A04  VOCAL",
+          "line": 5862,
+          "end_line": 5863,
+          "item": 5114,
+          "pitch": 62,
+          "vel": 100,
+          "tick": 120240,
+          "qn": 254.5,
+          "on": 183.96847021,
+          "off": 186.68586151,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A04  VOCAL",
+          "line": 5862,
+          "end_line": 5863,
+          "item": 5114,
+          "pitch": 62,
+          "vel": 100,
+          "tick": 120240,
+          "qn": 254.5,
+          "on": 183.96847021,
+          "off": 186.68586151,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "A03  A.PIANO",
+          "line": 4978,
+          "end_line": 4993,
+          "item": 4017,
+          "pitch": 90,
+          "vel": 76,
+          "tick": 122880,
+          "qn": 260.0,
+          "on": 188.50571445,
+          "off": 192.25571445,
+          "use": "on"
+        }
+      ]
+    },
+    {
+      "id": "a02",
+      "roll": "a02",
+      "values": {
+        "band": 20.4799838,
+        "voice": 9.2567783,
+        "release": 10.9758523,
+        "coda": 22.2866141
+      },
+      "source_rule": "各指定声部全曲最后一次有效起音，主唱另取最后一次释放。开麦窗按公开工单另算。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A09  VIOLA SOLO",
+          "line": 8345,
+          "end_line": 8350,
+          "item": 8278,
+          "pitch": 54,
+          "vel": 72,
+          "tick": 149760,
+          "qn": 316.0,
+          "on": 280.2799838,
+          "off": 282.08661413,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A04  VOCAL",
+          "line": 4218,
+          "end_line": 4219,
+          "item": 3450,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 143840,
+          "qn": 303.66666667,
+          "on": 269.05677833,
+          "off": 270.77585234,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A04  VOCAL",
+          "line": 4218,
+          "end_line": 4219,
+          "item": 3450,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 143840,
+          "qn": 303.66666667,
+          "on": 269.05677833,
+          "off": 270.77585234,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "A03  A.PIANO",
+          "line": 3330,
+          "end_line": 3334,
+          "item": 683,
+          "pitch": 38,
+          "vel": 82,
+          "tick": 150720,
+          "qn": 318.0,
+          "on": 282.08661413,
+          "off": 292.92639613,
+          "use": "on"
+        }
+      ]
+    },
+    {
+      "id": "a03",
+      "roll": "a03",
+      "values": {
+        "band": 10.3185924,
+        "voice": 26.2677018,
+        "release": 29.2677018,
+        "coda": 27.2277018
+      },
+      "source_rule": "各指定声部全曲最后一次有效起音，主唱另取最后一次释放。开麦窗按公开工单另算。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A04-CELLO",
+          "line": 5426,
+          "end_line": 5430,
+          "item": 4849,
+          "pitch": 55,
+          "vel": 118,
+          "tick": 126720,
+          "qn": 276.0,
+          "on": 251.85859236,
+          "off": 255.89713134,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 13745,
+          "end_line": 13746,
+          "item": 13059,
+          "pitch": 61,
+          "vel": 100,
+          "tick": 134160,
+          "qn": 291.5,
+          "on": 267.80770176,
+          "off": 270.80770176,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 13745,
+          "end_line": 13746,
+          "item": 13059,
+          "pitch": 61,
+          "vel": 100,
+          "tick": 134160,
+          "qn": 291.5,
+          "on": 267.80770176,
+          "off": 270.80770176,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B02-A.PIANO",
+          "line": 10663,
+          "end_line": 10668,
+          "item": 8340,
+          "pitch": 49,
+          "vel": 64,
+          "tick": 134544,
+          "qn": 292.3,
+          "on": 268.76770176,
+          "off": 276.20770176,
+          "use": "on"
+        }
+      ]
+    },
+    {
+      "id": "a04",
+      "roll": "a04",
+      "values": {
+        "band": 15.0673118,
+        "voice": 23.0843446,
+        "release": 27.5252965,
+        "coda": 23.0843446
+      },
+      "source_rule": "各指定声部全曲最后一次有效起音，主唱另取最后一次释放。开麦窗按公开工单另算。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "A10R DRUMS",
+          "line": 3913,
+          "end_line": 3916,
+          "item": 596,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 152640,
+          "qn": 322.0,
+          "on": 162.42731183,
+          "off": 162.44098995,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A04  VOCAL",
+          "line": 6783,
+          "end_line": 6784,
+          "item": 5943,
+          "pitch": 64,
+          "vel": 100,
+          "tick": 158400,
+          "qn": 334.0,
+          "on": 170.44434456,
+          "off": 174.88529653,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "A04  VOCAL",
+          "line": 6783,
+          "end_line": 6784,
+          "item": 5943,
+          "pitch": 64,
+          "vel": 100,
+          "tick": 158400,
+          "qn": 334.0,
+          "on": 170.44434456,
+          "off": 174.88529653,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "A11  E.G",
+          "line": 19805,
+          "end_line": 19810,
+          "item": 19734,
+          "pitch": 47,
+          "vel": 100,
+          "tick": 158400,
+          "qn": 334.0,
+          "on": 170.44434456,
+          "off": 177.27657837,
+          "use": "on"
+        }
+      ]
+    }
+  ],
+  "context": {}
+}

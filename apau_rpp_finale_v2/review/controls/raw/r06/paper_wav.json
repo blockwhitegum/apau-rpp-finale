@@ -1,0 +1,351 @@
+{
+  "task": "r06",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 1.11111,
+  "program_final_norm": 1.11111,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "至少一个必要动作的得分不足一半",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "afbfcdfc3a308f2d58b52845194e65ed3940edc891b150caf32ac6e6c9e8010c",
+  "reference_id": "1b5b147b61a9d57769a46809eb8fd907a314d5507f9f172ac859375e67c856e0",
+  "rubric_id": "d2f3400f1438e8e633d18b89785aac8971000488d51aa921b817a81d77a9d6ca",
+  "items": [
+    {
+      "id": "h1",
+      "roll": "a01",
+      "credit": 0.0,
+      "decision": {
+        "id": "h1",
+        "roll": "a01",
+        "stem": "s1",
+        "start": 3.225,
+        "end": 11.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h2",
+      "roll": "a01",
+      "credit": 0.0,
+      "decision": {
+        "id": "h2",
+        "roll": "a01",
+        "stem": "s2",
+        "start": 18.225,
+        "end": 26.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h3",
+      "roll": "a02",
+      "credit": 0.0,
+      "decision": {
+        "id": "h3",
+        "roll": "a02",
+        "stem": "s1",
+        "start": 3.225,
+        "end": 11.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h4",
+      "roll": "a02",
+      "credit": 0.0,
+      "decision": {
+        "id": "h4",
+        "roll": "a02",
+        "stem": "s2",
+        "start": 18.225,
+        "end": 26.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h5",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": {
+        "id": "h5",
+        "roll": "a03",
+        "stem": "s1",
+        "start": 3.225,
+        "end": 11.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h6",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": {
+        "id": "h6",
+        "roll": "a03",
+        "stem": "s2",
+        "start": 18.225,
+        "end": 26.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h7",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": {
+        "id": "h7",
+        "roll": "a04",
+        "stem": "s1",
+        "start": 3.225,
+        "end": 11.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h8",
+      "roll": "a04",
+      "credit": 0.0,
+      "decision": {
+        "id": "h8",
+        "roll": "a04",
+        "stem": "s2",
+        "start": 18.225,
+        "end": 26.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h9",
+      "roll": "a05",
+      "credit": 0.0,
+      "decision": {
+        "id": "h9",
+        "roll": "a05",
+        "stem": "s1",
+        "start": 3.225,
+        "end": 11.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h10",
+      "roll": "a05",
+      "credit": 0.0,
+      "decision": {
+        "id": "h10",
+        "roll": "a05",
+        "stem": "s2",
+        "start": 18.225,
+        "end": 26.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h11",
+      "roll": "a06",
+      "credit": 0.0,
+      "decision": {
+        "id": "h11",
+        "roll": "a06",
+        "stem": "s1",
+        "start": 3.225,
+        "end": 11.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h12",
+      "roll": "a06",
+      "credit": 0.1,
+      "decision": {
+        "id": "h12",
+        "roll": "a06",
+        "stem": "s2",
+        "start": 18.225,
+        "end": 26.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "start": 0.0,
+        "end": 0.0,
+        "start_error_ms": 8506.964,
+        "end_error_ms": 6036.803,
+        "span_ok": true
+      }
+    },
+    {
+      "id": "h13",
+      "roll": "a07",
+      "credit": 0.0,
+      "decision": {
+        "id": "h13",
+        "roll": "a07",
+        "stem": "s1",
+        "start": 3.225,
+        "end": 11.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h14",
+      "roll": "a07",
+      "credit": 0.0,
+      "decision": {
+        "id": "h14",
+        "roll": "a07",
+        "stem": "s2",
+        "start": 18.225,
+        "end": 26.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h15",
+      "roll": "a08",
+      "credit": 0.0,
+      "decision": {
+        "id": "h15",
+        "roll": "a08",
+        "stem": "s1",
+        "start": 3.225,
+        "end": 11.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h16",
+      "roll": "a08",
+      "credit": 0.0,
+      "decision": {
+        "id": "h16",
+        "roll": "a08",
+        "stem": "s2",
+        "start": 18.225,
+        "end": 26.4,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h17",
+      "roll": "a09",
+      "credit": 0.0,
+      "decision": {
+        "id": "h17",
+        "roll": "a09",
+        "stem": "s1",
+        "start": 2.6875,
+        "end": 9.5,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "stem": 0
+      }
+    },
+    {
+      "id": "h18",
+      "roll": "a09",
+      "credit": 0.1,
+      "decision": {
+        "id": "h18",
+        "roll": "a09",
+        "stem": "s2",
+        "start": 15.187500000000002,
+        "end": 22.0,
+        "gain_db": -9.0,
+        "fade_ms": 65.0
+      },
+      "detail": {
+        "start": 0.0,
+        "end": 0.0,
+        "start_error_ms": 2473.98,
+        "end_error_ms": 5415.512,
+        "span_ok": false
+      }
+    }
+  ],
+  "extra": [],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 13104000,
+    "peak_residual": 1.1895826901309192e-07,
+    "rms_residual": 6.171688254874561e-08
+  },
+  "program_points": 0.88889,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    0.88889,
+    12.88889
+  ],
+  "control_name": "paper",
+  "wav_sha256": "d0653762a0ab80a1047e9aeb5279c56be7ce40defe1ab716a211b45ed98df9d4",
+  "review": "CONTROL_ONLY"
+}

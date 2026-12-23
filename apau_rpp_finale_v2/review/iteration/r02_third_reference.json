@@ -1,0 +1,1779 @@
+{
+  "task": "r02",
+  "authority": "PREEXISTING_SESSION_EVENTS",
+  "audibility": "PENDING",
+  "targets": [
+    {
+      "id": "a01g1",
+      "roll": "a01",
+      "values": {
+        "start": 7.166879,
+        "end": 8.5514944,
+        "arm": 6.4745713,
+        "last": 6.9361098,
+        "follow": 8.7822636,
+        "leave": "solo",
+        "enter": "solo",
+        "pitches": [
+          0,
+          1,
+          9,
+          8
+        ]
+      },
+      "source_rule": "主线收尾与接回各两击。按最后和接回首击的 ±60 ms 内是否有 CHOIR 轨新起音及同音级分路。空档由主线释放至下一次起音，双版本同钟核验。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24346,
+          "end_line": 24347,
+          "item": 23764,
+          "pitch": 61,
+          "vel": 100,
+          "tick": 81120,
+          "qn": 181.0,
+          "on": 78.4561098,
+          "off": 78.68687903,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24348,
+          "end_line": 24349,
+          "item": 23764,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 82800,
+          "qn": 184.5,
+          "on": 80.07149442,
+          "off": 80.30226365,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24343,
+          "end_line": 24344,
+          "item": 23764,
+          "pitch": 60,
+          "vel": 100,
+          "tick": 80640,
+          "qn": 180.0,
+          "on": 77.99457134,
+          "off": 78.14841749,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24346,
+          "end_line": 24347,
+          "item": 23764,
+          "pitch": 61,
+          "vel": 100,
+          "tick": 81120,
+          "qn": 181.0,
+          "on": 78.4561098,
+          "off": 78.68687903,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24350,
+          "end_line": 24351,
+          "item": 23764,
+          "pitch": 56,
+          "vel": 100,
+          "tick": 83040,
+          "qn": 185.0,
+          "on": 80.30226365,
+          "off": 80.68687903,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -14.71,
+        -23.85,
+        -16.73
+      ]
+    },
+    {
+      "id": "a01g2",
+      "roll": "a01",
+      "values": {
+        "start": 12.7053406,
+        "end": 13.6284175,
+        "arm": 12.2438021,
+        "last": 12.4745713,
+        "follow": 13.8591867,
+        "leave": "chord",
+        "enter": "solo",
+        "pitches": [
+          9,
+          6,
+          9,
+          11
+        ]
+      },
+      "source_rule": "主线收尾与接回各两击。按最后和接回首击的 ±60 ms 内是否有 CHOIR 轨新起音及同音级分路。空档由主线释放至下一次起音，双版本同钟核验。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24382,
+          "end_line": 24383,
+          "item": 23764,
+          "pitch": 54,
+          "vel": 100,
+          "tick": 86880,
+          "qn": 193.0,
+          "on": 83.99457134,
+          "off": 84.22534057,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24384,
+          "end_line": 24385,
+          "item": 23764,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 88080,
+          "qn": 195.5,
+          "on": 85.14841749,
+          "off": 85.37918673,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24380,
+          "end_line": 24381,
+          "item": 23764,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 86640,
+          "qn": 192.5,
+          "on": 83.76380211,
+          "off": 83.99457134,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24382,
+          "end_line": 24383,
+          "item": 23764,
+          "pitch": 54,
+          "vel": 100,
+          "tick": 86880,
+          "qn": 193.0,
+          "on": 83.99457134,
+          "off": 84.22534057,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24386,
+          "end_line": 24387,
+          "item": 23764,
+          "pitch": 59,
+          "vel": 100,
+          "tick": 88320,
+          "qn": 196.0,
+          "on": 85.37918673,
+          "off": 85.60995596,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B06-CHOIRS  3",
+          "line": 22558,
+          "end_line": 22561,
+          "item": 22508,
+          "pitch": 66,
+          "vel": 100,
+          "tick": 86880,
+          "qn": 193.0,
+          "on": 83.99457134,
+          "off": 84.4561098,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B06-CHOIRS  3",
+          "line": 22559,
+          "end_line": 22562,
+          "item": 22508,
+          "pitch": 61,
+          "vel": 100,
+          "tick": 86880,
+          "qn": 193.0,
+          "on": 83.99457134,
+          "off": 84.4561098,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B06-CHOIRS  3",
+          "line": 22560,
+          "end_line": 22563,
+          "item": 22508,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 86880,
+          "qn": 193.0,
+          "on": 83.99457134,
+          "off": 84.4561098,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B07-CHOIRS  2",
+          "line": 23110,
+          "end_line": 23111,
+          "item": 22738,
+          "pitch": 66,
+          "vel": 100,
+          "tick": 86880,
+          "qn": 193.0,
+          "on": 83.99457134,
+          "off": 84.22534057,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -16.46,
+        -23.88,
+        -13.0
+      ]
+    },
+    {
+      "id": "a01g3",
+      "roll": "a01",
+      "values": {
+        "start": 20.7822636,
+        "end": 36.0130329,
+        "arm": 20.3207252,
+        "last": 20.5514944,
+        "follow": 36.4745713,
+        "leave": "unison",
+        "enter": "solo",
+        "pitches": [
+          11,
+          9,
+          5,
+          4
+        ]
+      },
+      "source_rule": "主线收尾与接回各两击。按最后和接回首击的 ±60 ms 内是否有 CHOIR 轨新起音及同音级分路。空档由主线释放至下一次起音，双版本同钟核验。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24432,
+          "end_line": 24433,
+          "item": 23764,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 95280,
+          "qn": 210.5,
+          "on": 92.07149442,
+          "off": 92.30226365,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24434,
+          "end_line": 24435,
+          "item": 23764,
+          "pitch": 65,
+          "vel": 100,
+          "tick": 111360,
+          "qn": 244.0,
+          "on": 107.53303288,
+          "off": 107.99457134,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24430,
+          "end_line": 24431,
+          "item": 23764,
+          "pitch": 59,
+          "vel": 100,
+          "tick": 95040,
+          "qn": 210.0,
+          "on": 91.84072519,
+          "off": 92.07149442,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24432,
+          "end_line": 24433,
+          "item": 23764,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 95280,
+          "qn": 210.5,
+          "on": 92.07149442,
+          "off": 92.30226365,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24436,
+          "end_line": 24437,
+          "item": 23764,
+          "pitch": 64,
+          "vel": 100,
+          "tick": 111840,
+          "qn": 245.0,
+          "on": 107.99457134,
+          "off": 109.60995596,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B07-CHOIRS  2",
+          "line": 23130,
+          "end_line": 23131,
+          "item": 22738,
+          "pitch": 69,
+          "vel": 100,
+          "tick": 95280,
+          "qn": 210.5,
+          "on": 92.07149442,
+          "off": 92.30226365,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -11.77,
+        -26.47,
+        -14.13
+      ]
+    },
+    {
+      "id": "a02g1",
+      "roll": "a02",
+      "values": {
+        "start": 4.1261098,
+        "end": 5.279956,
+        "arm": 3.8953406,
+        "last": 4.0491867,
+        "follow": 5.5107252,
+        "leave": "solo",
+        "enter": "chord",
+        "pitches": [
+          9,
+          6,
+          6,
+          6
+        ]
+      },
+      "source_rule": "主线收尾与接回各两击。按最后和接回首击的 ±60 ms 内是否有 CHOIR 轨新起音及同音级分路。空档由主线释放至下一次起音，双版本同钟核验。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24233,
+          "end_line": 24234,
+          "item": 23764,
+          "pitch": 54,
+          "vel": 100,
+          "tick": 68560,
+          "qn": 154.83333333,
+          "on": 66.37918673,
+          "off": 66.4561098,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24235,
+          "end_line": 24236,
+          "item": 23764,
+          "pitch": 54,
+          "vel": 100,
+          "tick": 69840,
+          "qn": 157.5,
+          "on": 67.60995596,
+          "off": 67.84072519,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24231,
+          "end_line": 24232,
+          "item": 23764,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 68400,
+          "qn": 154.5,
+          "on": 66.22534057,
+          "off": 66.37918673,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24233,
+          "end_line": 24234,
+          "item": 23764,
+          "pitch": 54,
+          "vel": 100,
+          "tick": 68560,
+          "qn": 154.83333333,
+          "on": 66.37918673,
+          "off": 66.4561098,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 24237,
+          "end_line": 24238,
+          "item": 23764,
+          "pitch": 54,
+          "vel": 100,
+          "tick": 70080,
+          "qn": 158.0,
+          "on": 67.84072519,
+          "off": 68.07149442,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B07-CHOIRS  2",
+          "line": 22988,
+          "end_line": 22989,
+          "item": 22738,
+          "pitch": 49,
+          "vel": 100,
+          "tick": 69840,
+          "qn": 157.5,
+          "on": 67.60995596,
+          "off": 67.84072519,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -14.44,
+        -19.59,
+        -14.68
+      ]
+    },
+    {
+      "id": "a03g1",
+      "roll": "a03",
+      "values": {
+        "start": 8.9201802,
+        "end": 10.2174775,
+        "arm": 8.4336937,
+        "last": 8.758018,
+        "follow": 10.3796396,
+        "leave": "solo",
+        "enter": "chord",
+        "pitches": [
+          6,
+          5,
+          10,
+          10
+        ]
+      },
+      "source_rule": "主线收尾与接回各两击。按最后和接回首击的 ±60 ms 内是否有 CHOIR 轨新起音及同音级分路。空档由主线释放至下一次起音，双版本同钟核验。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 35950,
+          "end_line": 35951,
+          "item": 35643,
+          "pitch": 65,
+          "vel": 100,
+          "tick": 61200,
+          "qn": 139.5,
+          "on": 42.01801802,
+          "off": 42.18018018,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 35953,
+          "end_line": 35954,
+          "item": 35643,
+          "pitch": 70,
+          "vel": 100,
+          "tick": 63360,
+          "qn": 144.0,
+          "on": 43.47747748,
+          "off": 43.63963964,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 35948,
+          "end_line": 35949,
+          "item": 35643,
+          "pitch": 66,
+          "vel": 100,
+          "tick": 60720,
+          "qn": 138.5,
+          "on": 41.69369369,
+          "off": 42.01801802,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 35950,
+          "end_line": 35951,
+          "item": 35643,
+          "pitch": 65,
+          "vel": 100,
+          "tick": 61200,
+          "qn": 139.5,
+          "on": 42.01801802,
+          "off": 42.18018018,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 35955,
+          "end_line": 35956,
+          "item": 35643,
+          "pitch": 70,
+          "vel": 100,
+          "tick": 63600,
+          "qn": 144.5,
+          "on": 43.63963964,
+          "off": 43.8018018,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B07-CHOIRS  A",
+          "line": 34723,
+          "end_line": 34724,
+          "item": 34643,
+          "pitch": 66,
+          "vel": 100,
+          "tick": 63360,
+          "qn": 144.0,
+          "on": 43.47747748,
+          "off": 43.63963964,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -17.06,
+        -31.7,
+        -14.23
+      ]
+    },
+    {
+      "id": "a04g1",
+      "roll": "a04",
+      "values": {
+        "start": 5.5732209,
+        "end": 19.0426087,
+        "arm": 4.960976,
+        "last": 5.1650577,
+        "follow": 19.2466903,
+        "leave": "unison",
+        "enter": "solo",
+        "pitches": [
+          4,
+          4,
+          4,
+          3
+        ]
+      },
+      "source_rule": "主线收尾与接回各两击。按最后和接回首击的 ±60 ms 内是否有 CHOIR 轨新起音及同音级分路。空档由主线释放至下一次起音，双版本同钟核验。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 37723,
+          "end_line": 37724,
+          "item": 37525,
+          "pitch": 64,
+          "vel": 100,
+          "tick": 47040,
+          "qn": 110.0,
+          "on": 40.43505768,
+          "off": 40.84322095,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 37726,
+          "end_line": 37727,
+          "item": 37525,
+          "pitch": 64,
+          "vel": 100,
+          "tick": 63360,
+          "qn": 144.0,
+          "on": 54.3126087,
+          "off": 54.51669034,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 37721,
+          "end_line": 37722,
+          "item": 37525,
+          "pitch": 64,
+          "vel": 100,
+          "tick": 46800,
+          "qn": 109.5,
+          "on": 40.23097605,
+          "off": 40.43505768,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 37723,
+          "end_line": 37724,
+          "item": 37525,
+          "pitch": 64,
+          "vel": 100,
+          "tick": 47040,
+          "qn": 110.0,
+          "on": 40.43505768,
+          "off": 40.84322095,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 37728,
+          "end_line": 37729,
+          "item": 37525,
+          "pitch": 63,
+          "vel": 100,
+          "tick": 63600,
+          "qn": 144.5,
+          "on": 54.51669034,
+          "off": 54.61873115,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B08-CHOIRS",
+          "line": 37199,
+          "end_line": 37200,
+          "item": 37087,
+          "pitch": 64,
+          "vel": 100,
+          "tick": 47040,
+          "qn": 110.0,
+          "on": 40.43505768,
+          "off": 40.84322095,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -14.63,
+        -20.78,
+        -13.85
+      ]
+    },
+    {
+      "id": "a05g1",
+      "roll": "a05",
+      "values": {
+        "start": 1.1654317,
+        "end": 1.7654317
+      },
+      "source_rule": "主线收尾与接回各两击。按最后和接回首击的 ±60 ms 内是否有 CHOIR 轨新起音及同音级分路。空档由主线释放至下一次起音，双版本同钟核验。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 31558,
+          "end_line": 31559,
+          "item": 31408,
+          "pitch": 53,
+          "vel": 100,
+          "tick": 72000,
+          "qn": 162.0,
+          "on": 55.02543174,
+          "off": 55.62543174,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 31560,
+          "end_line": 31561,
+          "item": 31408,
+          "pitch": 57,
+          "vel": 100,
+          "tick": 73440,
+          "qn": 165.0,
+          "on": 56.22543174,
+          "off": 56.42543174,
+          "use": "on"
+        }
+      ],
+      "optional": true,
+      "contrast_db": [
+        -20.32,
+        -28.56,
+        -17.05
+      ]
+    },
+    {
+      "id": "a05g2",
+      "roll": "a05",
+      "values": {
+        "start": 7.7654317,
+        "end": 9.3654317,
+        "arm": 6.7654317,
+        "last": 6.9654317,
+        "follow": 9.6654317,
+        "leave": "solo",
+        "enter": "unison",
+        "pitches": [
+          5,
+          7,
+          2,
+          2
+        ]
+      },
+      "source_rule": "主线收尾与接回各两击。按最后和接回首击的 ±60 ms 内是否有 CHOIR 轨新起音及同音级分路。空档由主线释放至下一次起音，双版本同钟核验。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 31598,
+          "end_line": 31599,
+          "item": 31408,
+          "pitch": 55,
+          "vel": 100,
+          "tick": 79680,
+          "qn": 178.0,
+          "on": 61.42543174,
+          "off": 62.22543174,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 31601,
+          "end_line": 31602,
+          "item": 31408,
+          "pitch": 50,
+          "vel": 100,
+          "tick": 82560,
+          "qn": 184.0,
+          "on": 63.82543174,
+          "off": 64.12543174,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 31596,
+          "end_line": 31597,
+          "item": 31408,
+          "pitch": 53,
+          "vel": 100,
+          "tick": 79440,
+          "qn": 177.5,
+          "on": 61.22543174,
+          "off": 61.42543174,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 31598,
+          "end_line": 31599,
+          "item": 31408,
+          "pitch": 55,
+          "vel": 100,
+          "tick": 79680,
+          "qn": 178.0,
+          "on": 61.42543174,
+          "off": 62.22543174,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 31603,
+          "end_line": 31604,
+          "item": 31408,
+          "pitch": 50,
+          "vel": 100,
+          "tick": 82920,
+          "qn": 184.75,
+          "on": 64.12543174,
+          "off": 64.42543174,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B08-CHOIRS 1",
+          "line": 30168,
+          "end_line": 30169,
+          "item": 30100,
+          "pitch": 50,
+          "vel": 100,
+          "tick": 82560,
+          "qn": 184.0,
+          "on": 63.82543174,
+          "off": 64.12543174,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -17.26,
+        -35.73,
+        -17.19
+      ]
+    },
+    {
+      "id": "a06g1",
+      "roll": "a06",
+      "values": {
+        "start": 2.7645271,
+        "end": 3.4412188
+      },
+      "source_rule": "主线收尾与接回各两击。按最后和接回首击的 ±60 ms 内是否有 CHOIR 轨新起音及同音级分路。空档由主线释放至下一次起音，双版本同钟核验。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 61540,
+          "end_line": 61541,
+          "item": 60760,
+          "pitch": 69,
+          "vel": 100,
+          "tick": 216720,
+          "qn": 463.5,
+          "on": 197.56227144,
+          "off": 198.46452708,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 61542,
+          "end_line": 61543,
+          "item": 60760,
+          "pitch": 67,
+          "vel": 100,
+          "tick": 218400,
+          "qn": 467.0,
+          "on": 199.14121881,
+          "off": 199.36678272,
+          "use": "on"
+        }
+      ],
+      "optional": true,
+      "contrast_db": [
+        -16.45,
+        -23.22,
+        -13.62
+      ]
+    },
+    {
+      "id": "a06g2",
+      "roll": "a06",
+      "values": {
+        "start": 5.471294,
+        "end": 6.3735496,
+        "arm": 3.6667827,
+        "last": 3.8923466,
+        "follow": 6.5991135,
+        "leave": "solo",
+        "enter": "chord",
+        "pitches": [
+          9,
+          11,
+          9,
+          9
+        ]
+      },
+      "source_rule": "主线收尾与接回各两击。按最后和接回首击的 ±60 ms 内是否有 CHOIR 轨新起音及同音级分路。空档由主线释放至下一次起音，双版本同钟核验。",
+      "witness": [
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 61546,
+          "end_line": 61547,
+          "item": 60760,
+          "pitch": 71,
+          "vel": 100,
+          "tick": 218880,
+          "qn": 468.0,
+          "on": 199.59234662,
+          "off": 201.17129399,
+          "use": "off"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 61548,
+          "end_line": 61549,
+          "item": 60760,
+          "pitch": 69,
+          "vel": 100,
+          "tick": 221520,
+          "qn": 473.5,
+          "on": 202.07354963,
+          "off": 202.29911354,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 61544,
+          "end_line": 61545,
+          "item": 60760,
+          "pitch": 69,
+          "vel": 100,
+          "tick": 218640,
+          "qn": 467.5,
+          "on": 199.36678272,
+          "off": 199.59234662,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 61546,
+          "end_line": 61547,
+          "item": 60760,
+          "pitch": 71,
+          "vel": 100,
+          "tick": 218880,
+          "qn": 468.0,
+          "on": 199.59234662,
+          "off": 201.17129399,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B09-MELODY",
+          "line": 61550,
+          "end_line": 61551,
+          "item": 60760,
+          "pitch": 69,
+          "vel": 100,
+          "tick": 221760,
+          "qn": 474.0,
+          "on": 202.29911354,
+          "off": 202.63745941,
+          "use": "on"
+        },
+        {
+          "type": "note",
+          "track": "B07-CHOIRS  ST",
+          "line": 60003,
+          "end_line": 60004,
+          "item": 59733,
+          "pitch": 66,
+          "vel": 100,
+          "tick": 221520,
+          "qn": 473.5,
+          "on": 202.07354963,
+          "off": 202.29911354,
+          "use": "on"
+        }
+      ],
+      "optional": false,
+      "contrast_db": [
+        -11.7,
+        -21.46,
+        -9.0
+      ]
+    }
+  ],
+  "context": {
+    "a01": {
+      "calibration": {
+        "file": "2026(2)/8/379596-20260801-27/379596-20260801-27_inst.mp3",
+        "sha256": "ec6f53cfd8f97e9b0936f386324d2fa075b1bc5285ed91248588094b4b94c912",
+        "delay_samples": 0,
+        "delay_ms": 0.0,
+        "valid_s": [
+          0.0,
+          152.3076875
+        ],
+        "projection_gain": 5.261136316162435,
+        "windows": [
+          {
+            "start": 2,
+            "samples": 0,
+            "corr": 0.927566
+          },
+          {
+            "start": 10,
+            "samples": 0,
+            "corr": 0.812872
+          },
+          {
+            "start": 18,
+            "samples": 0,
+            "corr": 0.854002
+          },
+          {
+            "start": 26,
+            "samples": 0,
+            "corr": 0.801406
+          },
+          {
+            "start": 34,
+            "samples": 0,
+            "corr": 0.804434
+          },
+          {
+            "start": 42,
+            "samples": 0,
+            "corr": 0.870937
+          },
+          {
+            "start": 50,
+            "samples": 0,
+            "corr": 0.916021
+          },
+          {
+            "start": 58,
+            "samples": 0,
+            "corr": 0.906649
+          },
+          {
+            "start": 66,
+            "samples": 0,
+            "corr": 0.875082
+          },
+          {
+            "start": 74,
+            "samples": 0,
+            "corr": 0.877071
+          },
+          {
+            "start": 82,
+            "samples": 0,
+            "corr": 0.733257
+          },
+          {
+            "start": 90,
+            "samples": 0,
+            "corr": 0.930384
+          },
+          {
+            "start": 98,
+            "samples": 0,
+            "corr": 0.995677
+          },
+          {
+            "start": 106,
+            "samples": 0,
+            "corr": 0.949089
+          },
+          {
+            "start": 114,
+            "samples": 0,
+            "corr": 0.99602
+          },
+          {
+            "start": 122,
+            "samples": 0,
+            "corr": 0.781205
+          },
+          {
+            "start": 130,
+            "samples": 0,
+            "corr": 0.809936
+          },
+          {
+            "start": 138,
+            "samples": 0,
+            "corr": 0.840809
+          }
+        ]
+      },
+      "project_delta": 0.0
+    },
+    "a02": {
+      "calibration": {
+        "file": "2026(2)/8/379596-20260801-27/379596-20260801-27_inst.mp3",
+        "sha256": "ec6f53cfd8f97e9b0936f386324d2fa075b1bc5285ed91248588094b4b94c912",
+        "delay_samples": 0,
+        "delay_ms": 0.0,
+        "valid_s": [
+          0.0,
+          152.3076875
+        ],
+        "projection_gain": 5.261136316162435,
+        "windows": [
+          {
+            "start": 2,
+            "samples": 0,
+            "corr": 0.927566
+          },
+          {
+            "start": 10,
+            "samples": 0,
+            "corr": 0.812872
+          },
+          {
+            "start": 18,
+            "samples": 0,
+            "corr": 0.854002
+          },
+          {
+            "start": 26,
+            "samples": 0,
+            "corr": 0.801406
+          },
+          {
+            "start": 34,
+            "samples": 0,
+            "corr": 0.804434
+          },
+          {
+            "start": 42,
+            "samples": 0,
+            "corr": 0.870937
+          },
+          {
+            "start": 50,
+            "samples": 0,
+            "corr": 0.916021
+          },
+          {
+            "start": 58,
+            "samples": 0,
+            "corr": 0.906649
+          },
+          {
+            "start": 66,
+            "samples": 0,
+            "corr": 0.875082
+          },
+          {
+            "start": 74,
+            "samples": 0,
+            "corr": 0.877071
+          },
+          {
+            "start": 82,
+            "samples": 0,
+            "corr": 0.733257
+          },
+          {
+            "start": 90,
+            "samples": 0,
+            "corr": 0.930384
+          },
+          {
+            "start": 98,
+            "samples": 0,
+            "corr": 0.995677
+          },
+          {
+            "start": 106,
+            "samples": 0,
+            "corr": 0.949089
+          },
+          {
+            "start": 114,
+            "samples": 0,
+            "corr": 0.99602
+          },
+          {
+            "start": 122,
+            "samples": 0,
+            "corr": 0.781205
+          },
+          {
+            "start": 130,
+            "samples": 0,
+            "corr": 0.809936
+          },
+          {
+            "start": 138,
+            "samples": 0,
+            "corr": 0.840809
+          }
+        ]
+      },
+      "project_delta": 0.0
+    },
+    "a03": {
+      "calibration": {
+        "file": "2026(2)/9/380754-20260901-32/380754/380754-20260901-32_inst.mp3",
+        "sha256": "cefaee24f3f77a3fcbea908c221cadd1e731518b93e4c76875fe616b7bd10462",
+        "delay_samples": 0,
+        "delay_ms": 0.0,
+        "valid_s": [
+          0.0,
+          140.9189375
+        ],
+        "projection_gain": 0.946019146977322,
+        "windows": [
+          {
+            "start": 2,
+            "samples": 0,
+            "corr": 0.882457
+          },
+          {
+            "start": 10,
+            "samples": 0,
+            "corr": 0.916618
+          },
+          {
+            "start": 18,
+            "samples": 0,
+            "corr": 0.901914
+          },
+          {
+            "start": 26,
+            "samples": 0,
+            "corr": 0.858887
+          },
+          {
+            "start": 34,
+            "samples": 0,
+            "corr": 0.898215
+          },
+          {
+            "start": 42,
+            "samples": 0,
+            "corr": 0.874479
+          },
+          {
+            "start": 50,
+            "samples": 0,
+            "corr": 0.872151
+          },
+          {
+            "start": 58,
+            "samples": 0,
+            "corr": 0.892224
+          },
+          {
+            "start": 66,
+            "samples": 0,
+            "corr": 0.903518
+          },
+          {
+            "start": 74,
+            "samples": 0,
+            "corr": 0.761394
+          },
+          {
+            "start": 82,
+            "samples": 0,
+            "corr": 0.764238
+          },
+          {
+            "start": 90,
+            "samples": 0,
+            "corr": 0.819586
+          },
+          {
+            "start": 98,
+            "samples": 0,
+            "corr": 0.8727
+          },
+          {
+            "start": 106,
+            "samples": 0,
+            "corr": 0.881451
+          },
+          {
+            "start": 114,
+            "samples": 0,
+            "corr": 0.906688
+          },
+          {
+            "start": 122,
+            "samples": 0,
+            "corr": 0.908721
+          },
+          {
+            "start": 130,
+            "samples": 0,
+            "corr": 0.945472
+          }
+        ]
+      },
+      "project_delta": 0.0
+    },
+    "a04": {
+      "calibration": {
+        "file": "2025/10/368909-20251002-25爱豆/368909-20251002-25_inst.mp3",
+        "sha256": "3e1701e8a4a49f9f2f84002f60eff149f14165d5999e6dcb554754bf04c23abb",
+        "delay_samples": 8131,
+        "delay_ms": 169.39583333333334,
+        "valid_s": [
+          0.16939583333333333,
+          167.16
+        ],
+        "projection_gain": 0.9140306585757885,
+        "windows": [
+          {
+            "start": 2,
+            "samples": 8131,
+            "corr": 0.964992
+          },
+          {
+            "start": 10,
+            "samples": 8131,
+            "corr": 0.93307
+          },
+          {
+            "start": 18,
+            "samples": 8131,
+            "corr": 0.820907
+          },
+          {
+            "start": 26,
+            "samples": 8131,
+            "corr": 0.839148
+          },
+          {
+            "start": 34,
+            "samples": 8131,
+            "corr": 0.820772
+          },
+          {
+            "start": 42,
+            "samples": 8131,
+            "corr": 0.958827
+          },
+          {
+            "start": 50,
+            "samples": 8131,
+            "corr": 0.923656
+          },
+          {
+            "start": 58,
+            "samples": 8131,
+            "corr": 0.823218
+          },
+          {
+            "start": 66,
+            "samples": 8131,
+            "corr": 0.831879
+          },
+          {
+            "start": 74,
+            "samples": 8131,
+            "corr": 0.818726
+          },
+          {
+            "start": 82,
+            "samples": 8131,
+            "corr": 0.952984
+          },
+          {
+            "start": 90,
+            "samples": 8131,
+            "corr": 0.891032
+          },
+          {
+            "start": 98,
+            "samples": 8131,
+            "corr": 0.812384
+          },
+          {
+            "start": 106,
+            "samples": 8131,
+            "corr": 0.852515
+          },
+          {
+            "start": 114,
+            "samples": 8131,
+            "corr": 0.846573
+          },
+          {
+            "start": 122,
+            "samples": 8131,
+            "corr": 0.808528
+          },
+          {
+            "start": 130,
+            "samples": 8131,
+            "corr": 0.863673
+          },
+          {
+            "start": 138,
+            "samples": 8131,
+            "corr": 0.802561
+          },
+          {
+            "start": 146,
+            "samples": 8131,
+            "corr": 0.946875
+          },
+          {
+            "start": 154,
+            "samples": 8131,
+            "corr": 0.95946
+          }
+        ]
+      },
+      "project_delta": 0.16939278755346
+    },
+    "a05": {
+      "calibration": {
+        "file": "2026/6/377199-20260601-34/377199-20260601-34_inst.mp3",
+        "sha256": "ad2b7d29dee5dd10f572bef3f06089094d9e169c49a384158a34fd84d4b93d2f",
+        "delay_samples": 477,
+        "delay_ms": 9.9375,
+        "valid_s": [
+          0.0099375,
+          192.4899375
+        ],
+        "projection_gain": 0.9430948305724756,
+        "windows": [
+          {
+            "start": 2,
+            "samples": 477,
+            "corr": 0.957536
+          },
+          {
+            "start": 10,
+            "samples": 477,
+            "corr": 0.870916
+          },
+          {
+            "start": 18,
+            "samples": 477,
+            "corr": 0.858924
+          },
+          {
+            "start": 26,
+            "samples": 477,
+            "corr": 0.840335
+          },
+          {
+            "start": 34,
+            "samples": 477,
+            "corr": 0.850991
+          },
+          {
+            "start": 42,
+            "samples": 477,
+            "corr": 0.84649
+          },
+          {
+            "start": 50,
+            "samples": 477,
+            "corr": 0.879564
+          },
+          {
+            "start": 58,
+            "samples": 477,
+            "corr": 0.862275
+          },
+          {
+            "start": 66,
+            "samples": 477,
+            "corr": 0.88064
+          },
+          {
+            "start": 74,
+            "samples": 477,
+            "corr": 0.872104
+          },
+          {
+            "start": 82,
+            "samples": 477,
+            "corr": 0.884206
+          },
+          {
+            "start": 90,
+            "samples": 477,
+            "corr": 0.814483
+          },
+          {
+            "start": 98,
+            "samples": 477,
+            "corr": 0.748422
+          },
+          {
+            "start": 106,
+            "samples": 477,
+            "corr": 0.808782
+          },
+          {
+            "start": 114,
+            "samples": 477,
+            "corr": 0.748652
+          },
+          {
+            "start": 122,
+            "samples": 477,
+            "corr": 0.80971
+          },
+          {
+            "start": 130,
+            "samples": 477,
+            "corr": 0.875025
+          },
+          {
+            "start": 138,
+            "samples": 477,
+            "corr": 0.871147
+          },
+          {
+            "start": 146,
+            "samples": 477,
+            "corr": 0.866971
+          },
+          {
+            "start": 154,
+            "samples": 477,
+            "corr": 0.864712
+          },
+          {
+            "start": 162,
+            "samples": 477,
+            "corr": 0.886388
+          },
+          {
+            "start": 170,
+            "samples": 477,
+            "corr": 0.903793
+          },
+          {
+            "start": 178,
+            "samples": 477,
+            "corr": 0.962061
+          }
+        ]
+      },
+      "project_delta": 0.0053116706319009666
+    },
+    "a06": {
+      "calibration": {
+        "file": "2025/8/366868-20250802-10境界线/366868-20250802-10_inst.mp3",
+        "sha256": "a8c9a2f239527d3092f5a7efbbfe90f362c4976a93fe2288b29de53bdc08622c",
+        "delay_samples": 23449,
+        "delay_ms": 488.5208333333333,
+        "valid_s": [
+          0.48852083333333335,
+          295.3551875
+        ],
+        "projection_gain": 0.8575369064751114,
+        "windows": [
+          {
+            "start": 2,
+            "samples": 23452,
+            "corr": 0.400577
+          },
+          {
+            "start": 10,
+            "samples": 23452,
+            "corr": 0.731557
+          },
+          {
+            "start": 18,
+            "samples": 23452,
+            "corr": 0.919353
+          },
+          {
+            "start": 26,
+            "samples": 23452,
+            "corr": 0.847615
+          },
+          {
+            "start": 34,
+            "samples": 23452,
+            "corr": 0.695669
+          },
+          {
+            "start": 42,
+            "samples": 23451,
+            "corr": 0.749254
+          },
+          {
+            "start": 50,
+            "samples": 23451,
+            "corr": 0.644452
+          },
+          {
+            "start": 58,
+            "samples": 23451,
+            "corr": 0.632797
+          },
+          {
+            "start": 66,
+            "samples": 23451,
+            "corr": 0.691889
+          },
+          {
+            "start": 74,
+            "samples": 23451,
+            "corr": 0.675948
+          },
+          {
+            "start": 82,
+            "samples": 23451,
+            "corr": 0.608637
+          },
+          {
+            "start": 90,
+            "samples": 23450,
+            "corr": 0.680937
+          },
+          {
+            "start": 98,
+            "samples": 23450,
+            "corr": 0.912495
+          },
+          {
+            "start": 106,
+            "samples": 23450,
+            "corr": 0.655762
+          },
+          {
+            "start": 114,
+            "samples": 23450,
+            "corr": 0.718712
+          },
+          {
+            "start": 122,
+            "samples": 23450,
+            "corr": 0.664005
+          },
+          {
+            "start": 130,
+            "samples": 23450,
+            "corr": 0.607539
+          },
+          {
+            "start": 138,
+            "samples": 23449,
+            "corr": 0.698749
+          },
+          {
+            "start": 146,
+            "samples": 23449,
+            "corr": 0.610328
+          },
+          {
+            "start": 154,
+            "samples": 23449,
+            "corr": 0.58883
+          },
+          {
+            "start": 162,
+            "samples": 23449,
+            "corr": 0.642261
+          },
+          {
+            "start": 170,
+            "samples": 23449,
+            "corr": 0.888706
+          },
+          {
+            "start": 178,
+            "samples": 23449,
+            "corr": 0.817104
+          },
+          {
+            "start": 186,
+            "samples": 23448,
+            "corr": 0.671358
+          },
+          {
+            "start": 194,
+            "samples": 23448,
+            "corr": 0.652518
+          },
+          {
+            "start": 202,
+            "samples": 23448,
+            "corr": 0.589988
+          },
+          {
+            "start": 210,
+            "samples": 23448,
+            "corr": 0.607639
+          },
+          {
+            "start": 218,
+            "samples": 23448,
+            "corr": 0.590792
+          },
+          {
+            "start": 226,
+            "samples": 23448,
+            "corr": 0.581101
+          },
+          {
+            "start": 234,
+            "samples": 23448,
+            "corr": 0.664791
+          },
+          {
+            "start": 242,
+            "samples": 23447,
+            "corr": 0.594992
+          },
+          {
+            "start": 250,
+            "samples": 23447,
+            "corr": 0.546743
+          },
+          {
+            "start": 258,
+            "samples": 23447,
+            "corr": 0.669681
+          },
+          {
+            "start": 266,
+            "samples": 23447,
+            "corr": 0.914446
+          },
+          {
+            "start": 274,
+            "samples": 23447,
+            "corr": 0.912182
+          },
+          {
+            "start": 282,
+            "samples": 23447,
+            "corr": 0.892375
+          }
+        ]
+      },
+      "project_delta": 0.4830764365094691
+    }
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "version": "2.0-local",
+  "built": "2026-12-23",
+  "eligible_for_internal_listening": [
+    "r01",
+    "r02",
+    "r03",
+    "r04",
+    "r05",
+    "r06"
+  ],
+  "hold": [
+    "r07"
+  ],
+  "public_release": false,
+  "unseen_claim": false,
+  "training_allowed": false,
+  "external_uploads_this_revision": false,
+  "independent_listening": "PENDING",
+  "reference_confirmation": "PENDING",
+  "submission_review": "PENDING",
+  "arbitration": "WHEN_DISPUTED",
+  "independent_code_only_model": "PENDING",
+  "human_difficulty": "PENDING",
+  "copyright_clearance": "PENDING",
+  "human_records": 0,
+  "measured_limits": {
+    "program_gross_norm": 35,
+    "program_final_norm": 30,
+    "applies_to": "observed diagnostic proposals only"
+  },
+  "pilot": {
+    "duration_s": 1404,
+    "reels": 61,
+    "verified_files": 79,
+    "mandatory": 65,
+    "optional": 2,
+    "targets": 67,
+    "note_or_marker_records": 1042,
+    "frames_inspected": 247816,
+    "distinct_dsp_answers": 3150,
+    "tested_dsp_rows": 3900,
+    "max_abs_pcm_error": 2.489066203703594e-07,
+    "exposure": {
+      "projects": 31,
+      "same_rpp": 12,
+      "known_works": 13,
+      "additional_works": 18,
+      "files": 79,
+      "source_files": 33,
+      "prior_tasks_covered": [
+        "PE01",
+        "PE02",
+        "PE03",
+        "PE04",
+        "PE05",
+        "PE06",
+        "PE07",
+        "PE08",
+        "PE09",
+        "PE10"
+      ],
+      "overlap_files": 23,
+      "overlap_reels": 17,
+      "file_seconds": 1934.0,
+      "overlap_file_seconds": 423.27,
+      "reel_seconds": 1404,
+      "overlap_reel_seconds": 298.03
+    }
+  },
+  "including_hold": {
+    "duration_s": 1554,
+    "reels": 65,
+    "verified_files": 83,
+    "mandatory": 69,
+    "optional": 2,
+    "targets": 71,
+    "note_or_marker_records": 1154,
+    "frames_inspected": 265332,
+    "distinct_dsp_answers": 4000,
+    "tested_dsp_rows": 4755,
+    "max_abs_pcm_error": 2.489066203703594e-07,
+    "exposure": {
+      "projects": 33,
+      "same_rpp": 13,
+      "known_works": 14,
+      "additional_works": 19,
+      "files": 83,
+      "source_files": 35,
+      "prior_tasks_covered": [
+        "PE01",
+        "PE02",
+        "PE03",
+        "PE04",
+        "PE05",
+        "PE06",
+        "PE07",
+        "PE08",
+        "PE09",
+        "PE10"
+      ],
+      "overlap_files": 25,
+      "overlap_reels": 19,
+      "file_seconds": 2084.0,
+      "overlap_file_seconds": 501.27,
+      "reel_seconds": 1554,
+      "overlap_reel_seconds": 376.03
+    }
+  },
+  "tasks": {
+    "r01": {
+      "id": "r01",
+      "title": "把六张审听批注放回原带",
+      "category": "审听索引",
+      "brief": "原带有变动，把六条旧批注放回对应的乐句。",
+      "status": "LOCAL_PILOT_ONLY",
+      "duration_s": 110,
+      "work_count": 4,
+      "mandatory": 6,
+      "optional": 0,
+      "reels": 5,
+      "targets": 6,
+      "note_or_marker_records": 36,
+      "negative_reels": 0,
+      "verified_files": 5,
+      "frames_inspected": 14502,
+      "max_abs_error": 2.016394641812802e-07,
+      "known_overlap_s": 21.0,
+      "known_overlap_reels": [
+        "a05"
+      ],
+      "program_gross_norm": 19.16667,
+      "program_final_norm": 19.16667,
+      "tested_dsp_rows": 131,
+      "distinct_dsp_answers": 49,
+      "dsp_above_limit": 0,
+      "random": {
+        "mean": 3.6813,
+        "median": 2.5,
+        "p95": 12.82687,
+        "max": 24.16667,
+        "n": 1000
+      },
+      "paper": 5.0,
+      "modes": {
+        "raw": {
+          "variants": 35,
+          "max_dsp": 19.16667,
+          "winning_name": "card_1.25_0.7_0_False",
+          "exceed": 0,
+          "trials": {
+            "empty": 1,
+            "paper": 1,
+            "dsp": 35,
+            "random": 1000
+          },
+          "end_to_end": 4
+        },
+        "separated": {
+          "variants": 96,
+          "max_dsp": 19.16667,
+          "winning_name": "card_1.25_0.7_0_False",
+          "exceed": 0,
+          "trials": {
+            "empty": 1,
+            "paper": 1,
+            "dsp": 96,
+            "random": 1000
+          },
+          "end_to_end": 4
+        }
+      },
+      "question_sha256": "f705a993df6e965ba0739920c4f9bc9e43a0818ff5ab61f04798f40280fc97fe",
+      "formal_score": null,
+      "confirmed_human_reference": false,
+      "roles": {
+        "input": "dist/input/r01.zip",
+        "listener": "dist/listener/r01.zip",
+        "evaluator": "dist/evaluator/r01.zip"
+      }
+    },
+    "r02": {
+      "id": "r02",
+      "title": "和声歌手的换线返送",
+      "category": "舞台返送",
+      "brief": "持续分声部的首末两击，给和声歌手送双音。",
+      "status": "LOCAL_PILOT_ONLY",
+      "duration_s": 242,
+      "work_count": 6,
+      "mandatory": 6,
+      "optional": 2,
+      "reels": 8,
+      "targets": 8,
+      "note_or_marker_records": 502,
+      "negative_reels": 3,
+      "verified_files": 8,
+      "frames_inspected": 29500,
+      "max_abs_error": 2.246758299961904e-07,
+      "known_overlap_s": 62.24,
+      "known_overlap_reels": [
+        "a02",
+        "a04",
+        "a05"
+      ],
+      "program_gross_norm": 12.14286,
+      "program_final_norm": 12.14286,
+      "tested_dsp_rows": 2496,
+      "distinct_dsp_answers": 2251,
+      "dsp_above_limit": 0,
+      "random": {
+        "mean": 0.2095,
+        "median": 0.0,
+        "p95": 1.11538,
+        "max": 2.38148,
+        "n": 1000
+      },
+      "paper": 0.0,
+      "modes": {
+        "raw": {
+          "variants": 144,
+          "max_dsp": 4.47368,
+          "winning_name": "spectra_q73_b38_h4",
+          "exceed": 0,
+          "trials": {
+            "empty": 1,
+            "paper": 1,
+            "spread": 2,
+            "dsp": 144,
+            "random": 1000
+          },
+          "end_to_end": 5
+        },
+        "separated": {
+          "variants": 2352,
+          "max_dsp": 12.14286,
+          "winning_name": "singer_q73_b112_h4_top",
+          "exceed": 0,
+          "trials": {
+            "empty": 1,
+            "paper": 1,
+            "spread": 2,
+            "dsp": 2352,
+            "random": 1000
+          },
+          "end_to_end": 5
+        }
+      },
+      "question_sha256": "ea36966d8a651ba9feef77235a70b82fcfaa4df5eabbb802c69da011694e7087",
+      "formal_score": null,
+      "confirmed_human_reference": false,
+      "roles": {
+        "input": "dist/input/r02.zip",
+        "listener": "dist/listener/r02.zip",
+        "evaluator": "dist/evaluator/r02.zip"
+      }
+    },
+    "r03": {
+      "id": "r03",
+      "title": "多一拍，少一拍",
+      "category": "排练回放",
+      "brief": "先辨别普通交接，再为变拍小节与归位补点击。",
+      "status": "LOCAL_PILOT_ONLY",
+      "duration_s": 416,
+      "work_count": 10,
+      "mandatory": 11,
+      "optional": 0,
+      "reels": 21,
+      "targets": 11,
+      "note_or_marker_records": 171,
+      "negative_reels": 10,
+      "verified_files": 21,
+      "frames_inspected": 56507,
+      "max_abs_error": 2.2498711449436826e-07,
+      "known_overlap_s": 64.0,
+      "known_overlap_reels": [
+        "a08",
+        "a13",
+        "a15"
+      ],
+      "program_gross_norm": 27.67196,
+      "program_final_norm": 27.67196,
+      "tested_dsp_rows": 337,
+      "distinct_dsp_answers": 168,
+      "dsp_above_limit": 0,
+      "random": {
+        "mean": 1.525,
+        "median": 1.25,
+        "p95": 4.45045,
+        "max": 9.94344,
+        "n": 1000
+      },
+      "paper": 1.25,
+      "modes": {
+        "raw": {
+          "variants": 168,
+          "max_dsp": 12.20424,
+          "winning_name": "rise",
+          "exceed": 0,
+          "trials": {
+            "empty": 1,
+            "paper": 1,
+            "dsp": 168,
+            "random": 1000
+          },
+          "end_to_end": 4
+        },
+        "separated": {
+          "variants": 169,
+          "max_dsp": 27.67196,
+          "winning_name": "phase_cue_0.55_2_0.75",
+          "exceed": 0,
+          "trials": {
+            "empty": 1,
+            "paper": 1,
+            "dsp": 169,
+            "random": 1000
+          },
+          "end_to_end": 4
+        }
+      },
+      "question_sha256": "fec203e0bf16eedc4678ad5a934a607f44b2e6c1e6ca79683308c3813977fc47",
+      "formal_score": null,
+      "confirmed_human_reference": false,
+      "roles": {
+        "input": "dist/input/r03.zip",
+        "listener": "dist/listener/r03.zip",
+        "evaluator": "dist/evaluator/r03.zip"
+      }
+    },
+    "r04": {
+      "id": "r04",
+      "title": "去杂音之前，先保护搓碟",
+      "category": "修复前保护",
+      "brief": "保住推拉擦声，把原混音和两端上下文送审。",
+      "status": "LOCAL_PILOT_ONLY",
+      "duration_s": 107,
+      "work_count": 6,
+      "mandatory": 12,
+      "optional": 0,
+      "reels": 6,
+      "targets": 12,
+      "note_or_marker_records": 254,
+      "negative_reels": 0,
+      "verified_files": 6,
+      "frames_inspected": 15013,
+      "max_abs_error": 2.0257949773228034e-07,
+      "known_overlap_s": 52.29,
+      "known_overlap_reels": [
+        "a02",
+        "a04",
+        "a05",
+        "a06"
+      ],
+      "program_gross_norm": 15.11881,
+      "program_final_norm": 15.11881,
+      "tested_dsp_rows": 435,
+      "distinct_dsp_answers": 215,
+      "dsp_above_limit": 0,
+      "random": {
+        "mean": 3.7388,
+        "median": 2.81088,
+        "p95": 10.21007,
+        "max": 21.39142,
+        "n": 1000
+      },
+      "paper": 2.08333,
+      "modes": {
+        "raw": {
+          "variants": 216,
+          "max_dsp": 15.11881,
+          "winning_name": "repeat_0.84",
+          "exceed": 0,
+          "trials": {
+            "empty": 1,
+            "paper": 1,
+            "spread": 2,
+            "dsp": 216,
+            "random": 1000
+          },
+          "end_to_end": 5
+        },
+        "separated": {
+          "variants": 219,
+          "max_dsp": 15.11881,
+          "winning_name": "repeat_0.84",
+          "exceed": 0,
+          "trials": {
+            "empty": 1,
+            "paper": 1,
+            "spread": 2,
+            "dsp": 219,
+            "random": 1000
+          },
+          "end_to_end": 5
+        }
+      },
+      "question_sha256": "b278dd33e2db532cd9e88c93633d5ad4c885fc3ae696f1bd9d8c981b2827a94a",
+      "formal_score": null,
+      "confirmed_human_reference": false,
+      "roles": {
+        "input": "dist/input/r04.zip",
+        "listener": "dist/listener/r04.zip",
+        "evaluator": "dist/evaluator/r04.zip"
+      }
+    },
+    "r05": {
+      "id": "r05",
+      "title": "双版锁画串剪",
+      "category": "栏目锁画",
+      "brief": "两版各四十秒，按画面帧锁住十二个演奏动作。",
+      "status": "LOCAL_PILOT_ONLY",
+      "duration_s": 264,
+      "work_count": 9,
+      "mandatory": 12,
+      "optional": 0,
+      "reels": 12,
+      "targets": 12,
+      "note_or_marker_records": 43,
+      "negative_reels": 0,
+      "verified_files": 12,
+      "frames_inspected": 34800,
+      "max_abs_error": 2.489066203703594e-07,
+      "known_overlap_s": 35.88,
+      "known_overlap_reels": [
+        "a01",
+        "a04",
+        "a11"
+      ],
+      "program_gross_norm": 20.05647,
+      "program_final_norm": 20.05647,
+      "tested_dsp_rows": 353,
+      "distinct_dsp_answers": 319,
+      "dsp_above_limit": 0,
+      "random": {
+        "mean": 0.968,
+        "median": 0.83333,
+        "p95": 2.5,
+        "max": 11.66667,
+        "n": 1000
+      },
+      "paper": 0.83333,
+      "modes": {
+        "raw": {
+          "variants": 170,
+          "max_dsp": 10.83333,
+          "winning_name": "v2_scene_0.12_1.1_2.3_activity",
+          "exceed": 0,
+          "trials": {
+            "empty": 1,
+            "paper": 1,
+            "dsp": 170,
+            "random": 1000
+          },
+          "end_to_end": 4
+        },
+        "separated": {
+          "variants": 183,
+          "max_dsp": 20.05647,
+          "winning_name": "v2_scene_0.12_2.2_1.15_activity",
+          "exceed": 0,
+          "trials": {
+            "empty": 1,
+            "paper": 1,
+            "dsp": 183,
+            "random": 1000
+          },
+          "end_to_end": 4
+        }
+      },
+      "question_sha256": "9a959137bd351c8e0bf60b01d632a2413a216d23ec16e88eb966759df639a424",
+      "formal_score": null,
+      "confirmed_human_reference": false,
+      "roles": {
+        "input": "dist/input/r05.zip",
+        "listener": "dist/listener/r05.zip",
+        "evaluator": "dist/evaluator/r05.zip"
+      }
+    },
+    "r06": {
+      "id": "r06",
+      "title": "三路伴奏的现场交接",
+      "category": "现场交接",
+      "brief": "九段三路伴奏，听清十八次接手和交还。",
+      "status": "LOCAL_PILOT_ONLY",
+      "duration_s": 265,
+      "work_count": 1,
+      "mandatory": 18,
+      "optional": 0,
+      "reels": 9,
+      "targets": 18,
+      "note_or_marker_records": 36,
+      "negative_reels": 0,
+      "verified_files": 27,
+      "frames_inspected": 97494,
+      "max_abs_error": 2.1999615290591024e-07,
+      "known_overlap_s": 62.62,
+      "known_overlap_reels": [
+        "a01",
+        "a02",
+        "a09"
+      ],
+      "program_gross_norm": 23.8712,
+      "program_final_norm": 23.8712,
+      "tested_dsp_rows": 148,
+      "distinct_dsp_answers": 148,
+      "dsp_above_limit": 0,
+      "random": {
+        "mean": 3.5831,
+        "median": 3.33333,
+        "p95": 5.91034,
+        "max": 10.26764,
+        "n": 1000
+      },
+      "paper": 1.11111,
+      "modes": {
+        "raw": {
+          "variants": 148,
+          "max_dsp": 23.8712,
+          "winning_name": "play_level_1.4_1.3",
+          "exceed": 0,
+          "trials": {
+            "empty": 1,
+            "paper": 1,
+            "dsp": 148,
+            "random": 1000
+          },
+          "end_to_end": 4
+        }
+      },
+      "question_sha256": "8333ecfddb60d6109fe5c75112e5167233c579b6430b010fe6132068c7315af8",
+      "formal_score": null,
+      "confirmed_human_reference": false,
+      "roles": {
+        "input": "dist/input/r06.zip",
+        "listener": "dist/listener/r06.zip",
+        "evaluator": "dist/evaluator/r06.zip"
+      }
+    },
+    "r07": {
+      "id": "r07",
+      "title": "片尾四次切镜与主持开麦",
+      "category": "研究保留",
+      "brief": "演出尾声的四次切镜和开麦窗口。",
+      "status": "HOLD_DIAGNOSTIC",
+      "duration_s": 150,
+      "work_count": 4,
+      "mandatory": 4,
+      "optional": 0,
+      "reels": 4,
+      "targets": 4,
+      "note_or_marker_records": 112,
+      "negative_reels": 0,
+      "verified_files": 4,
+      "frames_inspected": 17516,
+      "max_abs_error": 2.229576591128435e-07,
+      "known_overlap_s": 78.0,
+      "known_overlap_reels": [
+        "a01",
+        "a03"
+      ],
+      "program_gross_norm": 42.3989,
+      "program_final_norm": 42.3989,
+      "tested_dsp_rows": 855,
+      "distinct_dsp_answers": 850,
+      "dsp_above_limit": 134,
+      "random": {
+        "mean": 3.3615,
+        "median": 3.02118,
+        "p95": 10.0,
+        "max": 17.65111,
+        "n": 1000
+      },
+      "paper": 0.0,
+      "modes": {
+        "raw": {
+          "variants": 5,
+          "max_dsp": 17.80037,
+          "winning_name": "rel_loose",
+          "exceed": 0,
+          "trials": {
+            "empty": 1,
+            "paper": 1,
+            "dsp": 5,
+            "random": 1000
+          },
+          "end_to_end": 4
+        },
+        "separated": {
+          "variants": 850,
+          "max_dsp": 42.3989,
+          "winning_name": "end_pitch18_peak95_phrases",
+          "exceed": 134,
+          "trials": {
+            "empty": 1,
+            "paper": 1,
+            "dsp": 850,
+            "random": 1000
+          },
+          "end_to_end": 4
+        }
+      },
+      "question_sha256": "d8e7d981a9d96b40aeaf022e788417016aa9e787210b391ddd5e9bda90f8677a",
+      "formal_score": null,
+      "confirmed_human_reference": false,
+      "roles": {
+        "input": "dist/hold/input/r07.zip",
+        "listener": "dist/hold/listener/r07.zip",
+        "evaluator": "dist/hold/evaluator/r07.zip"
+      }
+    }
+  },
+  "regression": 353,
+  "workflow_tests": 363,
+  "source_check": "PASS_SOURCE_CONSISTENCY",
+  "formal_scores": 0,
+  "package_verification": "review/packages_verified.json",
+  "browser_verification": "review/browser_checks.json",
+  "additional_evidence": {
+    "versions": "review/versions.json",
+    "pcm": "review/pcm_verified.json",
+    "all_proposals": "review/matrices_verified.json",
+    "listening_checks": "review/listen_checks.json",
+    "priority": "review/priority.html",
+    "release_check": "review/final_checks.json"
+  }
+}

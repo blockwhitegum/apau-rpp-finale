@@ -1,0 +1,210 @@
+{
+  "task": "r04",
+  "status": "PENDING_REVIEW",
+  "reference_status": "PENDING",
+  "final_score": null,
+  "program_gross_norm": 2.08333,
+  "program_final_norm": 2.08333,
+  "release_status": "LOCAL_PILOT",
+  "integrity": [],
+  "rework_reasons": [
+    "有额外触发，请逐条复查",
+    "至少一个必要动作的得分不足一半",
+    "缺有效 notes.md，文字项记零"
+  ],
+  "submission_id": "f4838bf9c0e51b53ee7709812731ce82649e2700a1ca042edd22c0e58f0568d3",
+  "reference_id": "3704ffd03c5193479b58a06c5745cc4071e2031a0de63ed30e7d0fe689f9b927",
+  "rubric_id": "fa5ed23a002c81e32189191baaa2af7101a71faf531f65174136ae073865b7b8",
+  "items": [
+    {
+      "id": "a01s1",
+      "roll": "a01",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a02s1",
+      "roll": "a02",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a02s2",
+      "roll": "a02",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a02s3",
+      "roll": "a02",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a02s4",
+      "roll": "a02",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a03s1",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a03s2",
+      "roll": "a03",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a04s1",
+      "roll": "a04",
+      "credit": 0.25,
+      "decision": {
+        "roll": "a04",
+        "start": 12.420000000000002,
+        "end": 14.020000000000001
+      },
+      "detail": {
+        "start": 0.0,
+        "end": 1.0,
+        "start_error_ms": 1780.69,
+        "end_error_ms": 173.793,
+        "span_ok": true
+      }
+    },
+    {
+      "id": "a05s1",
+      "roll": "a05",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a05s2",
+      "roll": "a05",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a05s3",
+      "roll": "a05",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    },
+    {
+      "id": "a06s1",
+      "roll": "a06",
+      "credit": 0.0,
+      "decision": null,
+      "detail": {
+        "reason": "事件缺失或来源卷不符"
+      }
+    }
+  ],
+  "extra": [
+    {
+      "roll": "a01",
+      "start": 3.42,
+      "end": 5.02
+    },
+    {
+      "roll": "a01",
+      "start": 12.420000000000002,
+      "end": 14.020000000000001
+    },
+    {
+      "roll": "a02",
+      "start": 3.23,
+      "end": 4.83
+    },
+    {
+      "roll": "a02",
+      "start": 11.73,
+      "end": 13.33
+    },
+    {
+      "roll": "a03",
+      "start": 3.42,
+      "end": 5.02
+    },
+    {
+      "roll": "a03",
+      "start": 12.420000000000002,
+      "end": 14.020000000000001
+    },
+    {
+      "roll": "a04",
+      "start": 3.42,
+      "end": 5.02
+    },
+    {
+      "roll": "a05",
+      "start": 3.42,
+      "end": 5.02
+    },
+    {
+      "roll": "a05",
+      "start": 12.420000000000002,
+      "end": 14.020000000000001
+    },
+    {
+      "roll": "a06",
+      "start": 3.42,
+      "end": 5.02
+    },
+    {
+      "roll": "a06",
+      "start": 12.420000000000002,
+      "end": 14.020000000000001
+    }
+  ],
+  "ignored_optional": [],
+  "audio": {
+    "frames": 1336800,
+    "peak_residual": 0.0,
+    "rms_residual": 0.0
+  },
+  "program_points": 1.66666,
+  "needs_rework": true,
+  "has_notes": false,
+  "engineering_fixture": false,
+  "pending_range": [
+    1.66666,
+    13.66666
+  ],
+  "control_name": "paper",
+  "wav_sha256": "2d44a1019d04a03174a52c662bf04d3f325083e14cac06604da6974f60652c82",
+  "review": "CONTROL_ONLY"
+}

@@ -1,0 +1,218 @@
+{
+  "summary": {
+    "empty": [
+      0.0,
+      0.0,
+      0
+    ],
+    "paper": [
+      3.59006,
+      3.59006,
+      4
+    ],
+    "rel": [
+      21.21659,
+      21.21659,
+      4
+    ],
+    "rel_tight": [
+      12.5,
+      12.5,
+      4
+    ],
+    "rel_loose": [
+      9.56716,
+      9.56716,
+      4
+    ],
+    "changes": [
+      5.75,
+      5.75,
+      4
+    ],
+    "valley": [
+      0.0,
+      0.0,
+      4
+    ],
+    "split8": [
+      20.75,
+      20.75,
+      4
+    ],
+    "split12": [
+      27.57661,
+      27.57661,
+      4
+    ],
+    "split17": [
+      19.32661,
+      19.32661,
+      4
+    ],
+    "split22": [
+      21.70627,
+      21.70627,
+      4
+    ],
+    "stem_peaks": [
+      25.32661,
+      25.32661,
+      4
+    ]
+  },
+  "best": "split12",
+  "example": [
+    {
+      "task": "r07",
+      "events": [
+        {
+          "roll": "a01",
+          "band": 36.6,
+          "voice": 27.28,
+          "release": 30.9,
+          "coda": 30.0,
+          "host": 37.120000000000005
+        },
+        {
+          "roll": "a02",
+          "band": 11.48,
+          "voice": 22.1,
+          "release": 22.24,
+          "coda": 22.34,
+          "host": 22.979999999999997
+        },
+        {
+          "roll": "a03",
+          "band": 26.86,
+          "voice": 25.94,
+          "release": 27.74,
+          "coda": 24.46,
+          "host": 28.479999999999997
+        },
+        {
+          "roll": "a04",
+          "band": 15.08,
+          "voice": 25.04,
+          "release": 27.54,
+          "coda": 26.04,
+          "host": 28.279999999999998
+        }
+      ]
+    },
+    {
+      "program_gross_norm": 27.57661,
+      "program_final_norm": 27.57661,
+      "damage_deduction": 0,
+      "protected_losses": [],
+      "items": [
+        {
+          "id": "a01",
+          "roll": "a01",
+          "credit": 0.2,
+          "decision": {
+            "roll": "a01",
+            "band": 36.6,
+            "voice": 27.28,
+            "release": 30.9,
+            "coda": 30.0,
+            "host": 37.120000000000005
+          },
+          "detail": {
+            "band": 0.0,
+            "voice": 0.0,
+            "release": 1.0,
+            "coda": 0.0,
+            "host": 0.0,
+            "allow": [
+              32.90571,
+              33.70571
+            ],
+            "early": false
+          }
+        },
+        {
+          "id": "a02",
+          "roll": "a02",
+          "credit": 0.33,
+          "decision": {
+            "roll": "a02",
+            "band": 11.48,
+            "voice": 22.1,
+            "release": 22.24,
+            "coda": 22.34,
+            "host": 22.979999999999997
+          },
+          "detail": {
+            "band": 0.0,
+            "voice": 0.0,
+            "release": 0.0,
+            "coda": 1.0,
+            "host": 1.0,
+            "allow": [
+              22.40661,
+              23.20661
+            ],
+            "early": false
+          }
+        },
+        {
+          "id": "a03",
+          "roll": "a03",
+          "credit": 0.04306427,
+          "decision": {
+            "roll": "a03",
+            "band": 26.86,
+            "voice": 25.94,
+            "release": 27.74,
+            "coda": 24.46,
+            "host": 28.479999999999997
+          },
+          "detail": {
+            "band": 0.0,
+            "voice": 0.17943444444444534,
+            "release": 0.0,
+            "coda": 0.0,
+            "host": 0.0,
+            "allow": [
+              29.6677,
+              30.4677
+            ],
+            "early": true
+          }
+        },
+        {
+          "id": "a04",
+          "roll": "a04",
+          "credit": 0.53,
+          "decision": {
+            "roll": "a04",
+            "band": 15.08,
+            "voice": 25.04,
+            "release": 27.54,
+            "coda": 26.04,
+            "host": 28.279999999999998
+          },
+          "detail": {
+            "band": 1.0,
+            "voice": 0.0,
+            "release": 1.0,
+            "coda": 0.0,
+            "host": 1.0,
+            "allow": [
+              27.9253,
+              28.7253
+            ],
+            "early": false
+          }
+        }
+      ],
+      "extra": [],
+      "ignored_optional": [],
+      "rework_reasons": [
+        "至少一个必要动作信用不足一半",
+        "话筒抢入"
+      ]
+    }
+  ]
+}
