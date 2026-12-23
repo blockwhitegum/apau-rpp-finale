@@ -1,0 +1,19 @@
+{
+  "status": "PASS_ROLE_SELECTIVE_DOWNLOAD",
+  "checks": {
+    "input": [
+      "APAU-R01-input.zip",
+      "APAU-R04-input.zip"
+    ],
+    "listener": [
+      "APAU-R04-listener.zip"
+    ],
+    "evaluator": [
+      "APAU-R04-evaluator.zip"
+    ]
+  },
+  "other_role_refused": true,
+  "same_name_preserved": true,
+  "r07_refused": true,
+  "reused_verified_files": true
+}

@@ -1,0 +1,131 @@
+{
+  "downloads": [
+    {
+      "filename": "APAU-R01-input.zip",
+      "sha256": "d59ca1be918b6a16f46816d2ba113aac940c91af468cd31d63070442f0b0f6bd",
+      "bytes": 31762529
+    },
+    {
+      "filename": "APAU-R02-input.zip",
+      "sha256": "93fdbbfc42c864d41cb2de1bf35d7956af157545f769d5af7118bc20ee580515",
+      "bytes": 97826201
+    },
+    {
+      "filename": "APAU-R03-input.zip",
+      "sha256": "3f5d1ce4cb0b4d5bbc25970460ab8500ab69e8d1e6027b85ca225c83a5037625",
+      "bytes": 120040075
+    },
+    {
+      "filename": "APAU-R04-input.zip",
+      "sha256": "356a526e1942dd16c01d0fbfae8e3b194d275d62676ac3047705c0f412295170",
+      "bytes": 30897443
+    },
+    {
+      "filename": "APAU-R05-input.zip",
+      "sha256": "3e677d230c466108dd1dfccc175e10440ff4fb4d7eb75ef5d03582d8ea5d15a3",
+      "bytes": 76185718
+    },
+    {
+      "filename": "APAU-R06-input.zip",
+      "sha256": "0acc2732e50a3b91593dbd95d0370136603b728f1a385f19b6073d801df30677",
+      "bytes": 229309555
+    },
+    {
+      "filename": "APAU-R01-listener.zip",
+      "sha256": "f739e73d8d3e1e1ac69be28976293363e7ab2c27015c487d52941d227c331b33",
+      "bytes": 31752213
+    },
+    {
+      "filename": "APAU-R02-listener.zip",
+      "sha256": "2830125a9a918339eee1eafc6b675d1093b0ae361543d70496d1440a7d9bece9",
+      "bytes": 97814206
+    },
+    {
+      "filename": "APAU-R03-listener.zip",
+      "sha256": "556558974569f6394f58bb52f372c9f948c88c84d85bf4fda913457b530465f6",
+      "bytes": 120027081
+    },
+    {
+      "filename": "APAU-R04-listener.zip",
+      "sha256": "5c86b696761963ee1843cbef3bbfb71f40531070a33a9d0e16cd5ae5457b52ae",
+      "bytes": 30887131
+    },
+    {
+      "filename": "APAU-R05-listener.zip",
+      "sha256": "8256bb97c419df05142974bde9d99557141338b17319b989f80c2b5dd0ed0147",
+      "bytes": 76173646
+    },
+    {
+      "filename": "APAU-R06-listener.zip",
+      "sha256": "f98009d46e8a2f86a434557b01469e6d4232a18237a57c95808886d91a8dfd24",
+      "bytes": 229296961
+    },
+    {
+      "filename": "APAU-R01-evaluator.zip",
+      "sha256": "9857c0619e9b4b3eb7fb5fec87bb5cc8a60050b39b9e9f044b3fd62855df8cf5",
+      "bytes": 66188888
+    },
+    {
+      "filename": "APAU-R02-evaluator.zip",
+      "sha256": "bdbba9e33da3d5a45ee82fb8a492d533146a097a0bb4aa041f0f8369e93cc6b4",
+      "bytes": 293682446
+    },
+    {
+      "filename": "APAU-R03-evaluator.zip",
+      "sha256": "fbc4eaa5458408e97ab6943efea7ccc71ecd4e4866feb8276d84e7f973ec7601",
+      "bytes": 280293909
+    },
+    {
+      "filename": "APAU-R04-evaluator.zip",
+      "sha256": "bc14a24ff28ff41cce696e34b10e971263db5f2cfeff839536dff45ae4c66823",
+      "bytes": 65215067
+    },
+    {
+      "filename": "APAU-R05-evaluator.zip",
+      "sha256": "8066aade5f8ddc2e3f8e6805673e2fba26ae7c706a46d178ddfb51b0c21b73e5",
+      "bytes": 160372625
+    },
+    {
+      "filename": "APAU-R06-evaluator.zip",
+      "sha256": "b833fc3ee399f2d6f255d79fc5d431a936655d1af7d9eff682eff4bd2a58ce0e",
+      "bytes": 509711180
+    }
+  ],
+  "links": [
+    "apau_rpp_finale_v2/index.html",
+    "apau_rpp_finale_v2/guide.html",
+    "apau_rpp_finale_v2/review/priority.html",
+    "apau_rpp_finale_v2/review/timing/index.html",
+    "apau_rpp_finale_v2/docs/签核操作.html",
+    "apau_rpp_finale_v2/docs/prompts/r01.html",
+    "apau_rpp_finale_v2/tasks/r01/private/index.html",
+    "apau_rpp_finale_v2/docs/prompts/r02.html",
+    "apau_rpp_finale_v2/tasks/r02/private/index.html",
+    "apau_rpp_finale_v2/docs/prompts/r03.html",
+    "apau_rpp_finale_v2/tasks/r03/private/index.html",
+    "apau_rpp_finale_v2/docs/prompts/r04.html",
+    "apau_rpp_finale_v2/tasks/r04/private/index.html",
+    "apau_rpp_finale_v2/docs/prompts/r05.html",
+    "apau_rpp_finale_v2/tasks/r05/private/index.html",
+    "apau_rpp_finale_v2/docs/prompts/r06.html",
+    "apau_rpp_finale_v2/tasks/r06/private/index.html",
+    "apau_rpp_finale_v2/docs/复核边界.html",
+    "apau_rpp_finale_v2/docs/十题去留与证据.html",
+    "apau_rpp_finale_v2/docs/压测与失败记录.html",
+    "apau_rpp_finale_v2/dist/SHA256SUMS.txt"
+  ],
+  "widths": [
+    1380,
+    920,
+    720,
+    390,
+    350,
+    320
+  ],
+  "blocked_missing_input": true,
+  "wrong_folder_rejected": true,
+  "errors": [],
+  "network": [],
+  "playback": true,
+  "status": "PASS_OFFLINE_CUSTODIAN"
+}

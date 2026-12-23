@@ -1,0 +1,17 @@
+{
+  "sha256": "31be31c3e19a0c94dd72c2cf1d4e95d6f94ad34d7571380a1d7b29172ada28b3",
+  "bytes": 1384491034,
+  "original_report_sha256": "a789bc062feeeb5416294c80d73b855671f80ab147e10585d19a4cf9c5d45386",
+  "members": 1084,
+  "browser_exports": 18,
+  "same_name_change_rejected": true,
+  "all_frozen_project_files": 1080,
+  "candidate_archives": 18,
+  "diagnostic_only": 3,
+  "offline_links": {
+    "documents": 91,
+    "relative_destinations": 753
+  },
+  "role_mappings": 18,
+  "status": "PASS_CUSTODIAN_ARCHIVE"
+}

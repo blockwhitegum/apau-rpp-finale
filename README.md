@@ -4,7 +4,7 @@
 
 本仓库供保管人使用，含私有证据、评分逻辑和争议位置。**请勿向答题者或独立首听人开放仓库。** 给参与者单独传送对应的一份 ZIP，完整解压后打开 `index.html`。两位首听人分别作答。
 
-[下载保管人离线总包](https://github.com/blockwhitegum/apau-rpp-finale/releases/download/v2.0.0-rc.1/APAU-RPP-v2-CUSTODIAN.zip) · [查看全部附件](https://github.com/blockwhitegum/apau-rpp-finale/releases/tag/v2.0.0-rc.1) · [核对分包指纹](delivery/roles.json)
+[下载保管人离线总包 · 1.38 GB](https://github.com/blockwhitegum/apau-rpp-finale/releases/download/v2.0.0-rc.1/APAU-RPP-v2-CUSTODIAN.zip) · [查看全部附件](https://github.com/blockwhitegum/apau-rpp-finale/releases/tag/v2.0.0-rc.1) · [核对分包指纹](delivery/roles.json)
 
 ## 按题号取包
 
@@ -17,13 +17,56 @@
 | R05 | [双版锁画串剪](apau_rpp_finale_v2/tasks/r05/input/prompt.md) | 12 | [答题 76 MB](https://github.com/blockwhitegum/apau-rpp-finale/releases/download/v2.0.0-rc.1/APAU-R05-input.zip) | [独立首听 76 MB](https://github.com/blockwhitegum/apau-rpp-finale/releases/download/v2.0.0-rc.1/APAU-R05-listener.zip) | [保管人评阅 160 MB](https://github.com/blockwhitegum/apau-rpp-finale/releases/download/v2.0.0-rc.1/APAU-R05-evaluator.zip) |
 | R06 | [三路伴奏的现场交接](apau_rpp_finale_v2/tasks/r06/input/prompt.md) | 9 | [答题 229 MB](https://github.com/blockwhitegum/apau-rpp-finale/releases/download/v2.0.0-rc.1/APAU-R06-input.zip) | [独立首听 229 MB](https://github.com/blockwhitegum/apau-rpp-finale/releases/download/v2.0.0-rc.1/APAU-R06-listener.zip) | [保管人评阅 510 MB](https://github.com/blockwhitegum/apau-rpp-finale/releases/download/v2.0.0-rc.1/APAU-R06-evaluator.zip) |
 
-文件名末尾的 `input` 供答题，`listener` 供不看参考的首听，`evaluator` 内含答案线索、首听包、评阅与复核工具。表内大小按十进制 MB 取整。原分包仅在 GitHub 上改名，文件内容保持不变。
+文件名末尾的 `input` 供答题，`listener` 供不看参考的首听，`evaluator` 内含答案线索、首听包、评阅与复核工具。表内大小按十进制 MB 取整。为便于分发，附件名中加了题号与角色，压缩包内容保持不变。
 
 ## 保管人从哪里开始
 
 1. **想直接试听**　下载上方的离线总包，解压到本机短路径，打开 `开始.html`。在争议复听页先听 R04 第二组与第四组，再看 R03 的两小节耳返。GitHub 自动生成的源码下载不含录音。
-2. **想分发六题**　按表逐份下载，或在已解压的总包根目录运行 `python -B restore.py`，离线还原 `apau_rpp_finale_v2/dist` 下的原始分包并核对 SHA-256。单独试听和作答不用 Python。R07 的三个研究包只进入 `dist/hold`，禁止发放。
+2. **想分发六题**　按表下载，或在离线总包的 `开始.html` 选定角色和 `tasks` 文件夹，直接保存本机生成并验过的 ZIP。要一次取出所有分包，在总包根目录运行 `python -B restore.py`，离线还原 `apau_rpp_finale_v2/dist` 下的原始分包并核对 SHA-256。单独试听和作答不用 Python。R07 的三个研究包只进入 `dist/hold`，禁止发放。
 3. **想正式评阅**　先封存两份独立首听，再请核定人逐项复核。若听辨和原始记录冲突，先修订或撤题。核定后才做独立交付双评与必要的仲裁。操作见[签核说明](apau_rpp_finale_v2/docs/签核操作.md)。
+
+## 只下载一个角色
+
+有权限的保管人在本仓库根目录使用已登录的 GitHub CLI 和 Python 3.11，可用以下命令取包。示例选取两份答题包、六份独立首听包和一份评阅包，分别进入带角色和版本的子目录。
+
+~~~powershell
+python -B delivery/fetch.py input --task R01 R04 --out ../handoff
+python -B delivery/fetch.py listener --out ../handoff
+python -B delivery/fetch.py evaluator --task R03 --out ../handoff
+~~~
+
+已下载的文件会先比对 SHA-256。目录中有其他角色、同名异版或额外文件时会停止，保留原件。省略 `--task` 即取该角色的全部六题，追加 `--check` 只核验本机文件。只转交本次选择的 ZIP。[下载验证记录](delivery/checks/download.json)
+
+## 评阅包能否单独使用
+
+[六题独立解压实测](delivery/checks/standalone.json)核对了每道题的评阅包与同题两份外发材料，重放 52 份技术样例，完成 324 项评分检查和 337 项流程检查。另回到原始工程核对了 64 卷、67 个事件及 82 个 WAV 的抽样记录。这些检查没有生成任何真人听审意见或正式成绩。
+
+可用 `python -B delivery/test_roles.py 分包目录` 重做测试，目录中需有 18 份带题号和角色的 ZIP，支持分角色子目录。需要 NumPy 和 SoundFile。另装 SciPy 并传入 `--library 原始工程库路径` 可重做来源检查。
+
+## 核对下载和离线使用
+
+[离线使用说明](delivery/使用说明.md)　[全部附件清单](delivery/manifest.json)　[SHA-256](delivery/SHA256SUMS.txt)　[总包复原测试](delivery/checks/bundle.json)　[离线浏览器测试](delivery/checks/browser.json)
+
+在下载目录打开 PowerShell，可用下方命令查看总包的 SHA-256。单个分包用对应文件名替换，再与上方清单比对。
+
+~~~powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\APAU-RPP-v2-CUSTODIAN.zip
+~~~
+
+~~~text
+31be31c3e19a0c94dd72c2cf1d4e95d6f94ad34d7571380a1d7b29172ada28b3
+~~~
+
+测试时断开网络，从未还原 ZIP 的总包中用浏览器导出 18 份角色包，SHA-256 均与封包记录相符。命令行还原后，原项目的 1,080 个文件全部匹配。核验覆盖 91 份说明和页面中的 753 个本地链接。复测可用 `python -B delivery/test_bundle.py 下载的总包路径`，加 `--browser` 还需 Node、Playwright 和 Edge。
+
+<details>
+<summary>预览保管人工作台、争议复听与录音对时</summary>
+
+![按角色取包与试听导航](delivery/checks/offline-1380.png)
+
+[窄屏预览](delivery/checks/offline-390.png)　[争议复听](delivery/priority.png)　[录音对时](delivery/timing.png)
+
+</details>
 
 ## 证据与边界
 

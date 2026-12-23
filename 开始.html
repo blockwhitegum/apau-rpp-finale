@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' data: file:; script-src 'self' file:; style-src 'self' file:; object-src 'none'; connect-src 'none'; base-uri 'none'">
+<title>最后一道交付 · 保管人工作台</title>
+<link rel="stylesheet" href="delivery/offline.css">
+<script defer src="delivery/recipes.js"></script><script defer src="delivery/offline.js"></script>
+</head>
+<body>
+<header><div class="wrap mast"><div class="logo"><svg aria-hidden="true" viewBox="0 0 38 28" width="38" height="28" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round"><path d="M3 10V18M11 3V25M19 8V20M27 5V23M35 11V17"/></svg>APAU &nbsp;/&nbsp; RPP</div><span>保管人专用　·　内部试评</span></div></header>
+<main class="wrap">
+<section class="lead">
+<div><div class="kicker">收官系列　/　V2 RC.1</div>
+<h1>最后一道交付</h1>
+<p class="intro">6 道音频题，取自 31 个原工程。<span>64 卷，合计 25 分 01 秒。</span></p>
+<a class="primary" href="apau_rpp_finale_v2/index.html">进入试听首页 <span>↗</span></a>
+<a class="quiet" href="apau_rpp_finale_v2/guide.html">阅读总览</a>
+</div>
+<aside><a href="apau_rpp_finale_v2/review/priority.html"><b>争议片段复听</b><small>17 处位置，切换原卷、伴奏和工程对照</small><i>↗</i></a>
+<a href="apau_rpp_finale_v2/review/timing/index.html"><b>录音与分谱对时</b><small>99 组对照，先听需复核的 9 卷</small><i>↗</i></a>
+<a href="apau_rpp_finale_v2/docs/签核操作.html"><b>签核与双评</b><small>封存首听后，按卷核定参考依据</small><i>↗</i></a></aside>
+</section>
+<section class="dispatch">
+<div class="heading"><h2>按角色取包</h2><span>仅发送相应 ZIP，勿转发整个目录</span></div>
+<fieldset class="roles"><legend>接收人</legend>
+<label><input type="radio" name="role" value="input" checked><span>答题者</span></label>
+<label><input type="radio" name="role" value="listener"><span>独立首听人</span></label>
+<label><input type="radio" name="role" value="evaluator"><span>评阅保管人</span></label>
+</fieldset>
+<p id="help">交给答题者。解压后打开 index.html，提交工单要求的音频、清单和说明。</p>
+<div class="picker">
+<button id="select" type="button">选择 tasks 文件夹</button><input id="choose" type="file" webkitdirectory multiple hidden>
+<div><p id="where">选取总包内的 <code>apau_rpp_finale_v2/tasks</code>。只在本机读取音频。</p>
+<p id="status" role="status" aria-live="polite">试听和阅读无需选择目录。取包时，页面将核对每份 ZIP 的 SHA-256。</p></div>
+</div>
+<div id="rows"></div>
+<noscript>请启用 JavaScript，或运行总包根目录的 restore.py 还原角色包。</noscript>
+<details><summary>一次还原所有 ZIP，或在浏览器无法取包时使用</summary>
+<p>用 Python 3.11 或更新版本，在总包解压目录运行下列命令。预留 3 GB 可用空间。工具不联网，遇到不同版本的同名文件会停下并保留原件。</p>
+<pre>python -B restore.py</pre>
+<p>原包将出现在 <code>apau_rpp_finale_v2/dist</code>。完成后可使用原文档中的 ZIP 和目录链接。只需六道试评题可追加 <code>--pilot-only</code>，只检查已解压的内容可追加 <code>--check</code>。</p>
+<p>R07 的程序分过线，已经撤下。它的文件隔离在 <code>dist/hold</code>，仅用于诊断。</p></details>
+</section>
+<footer><b>核定前请保留原始记录。</b> 程序示例只能验证技术流程。听感与最终判据需独立首听和专家确认。禁止训练或公开转发。
+<div><a href="apau_rpp_finale_v2/docs/复核边界.html">复核边界</a><a href="apau_rpp_finale_v2/docs/十题去留与证据.html">旧版去留</a><a href="apau_rpp_finale_v2/docs/压测与失败记录.html">压测记录</a><a href="apau_rpp_finale_v2/dist/SHA256SUMS.txt">原包校验值</a></div></footer>
+</main></body></html>
